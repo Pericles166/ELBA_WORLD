@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/authority/signature-envelope.schema.json",
+  "title": "ELBA WORLD V3 Signature Envelope",
+  "type": "object",
+  "required": [
+    "profile",
+    "key_id",
+    "signer_subject",
+    "signature_base64url",
+    "signed_at",
+    "trust_policy_ref"
+  ],
+  "properties": {
+    "profile": {
+      "type": "string",
+      "enum": [
+        "ED25519/JCS-SHA256/v1"
+      ]
+    },
+    "key_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signer_subject": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signature_base64url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "signed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "trust_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

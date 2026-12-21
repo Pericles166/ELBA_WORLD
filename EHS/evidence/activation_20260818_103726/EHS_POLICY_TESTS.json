@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "test": "research_positive",
+      "passed": true,
+      "returncode": 0,
+      "expected_returncode": 0
+    },
+    {
+      "test": "research_negative_numeric_score",
+      "passed": true,
+      "returncode": 2,
+      "expected_returncode": 2
+    },
+    {
+      "test": "evidence_positive",
+      "passed": true,
+      "returncode": 0,
+      "expected_returncode": 0
+    },
+    {
+      "test": "synthesis_positive",
+      "passed": true,
+      "returncode": 0,
+      "expected_returncode": 0
+    },
+    {
+      "test": "synthesis_negative_firewall",
+      "passed": true,
+      "returncode": 2,
+      "expected_returncode": 2
+    }
+  ]
+}

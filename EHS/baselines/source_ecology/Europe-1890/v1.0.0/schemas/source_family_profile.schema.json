@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Source Family Profile",
+  "type": "object",
+  "required": [
+    "source_family",
+    "independence_route_default",
+    "production_regime",
+    "synthetic_document_generation"
+  ],
+  "properties": {
+    "source_family": {
+      "enum": [
+        "OFFICIAL_ADMINISTRATIVE",
+        "DIPLOMATIC",
+        "MILITARY",
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "PARLIAMENTARY_POLITICAL",
+        "PRESS_PUBLIC",
+        "PRIVATE_CORRESPONDENCE_DIARY",
+        "ASSOCIATIONAL_COMMERCIAL",
+        "RELIGIOUS_LOCAL",
+        "MATERIAL_SPATIAL",
+        "TESTIMONY_MEMORY",
+        "LATER_COMPILATION"
+      ]
+    },
+    "independence_route_default": {
+      "type": "string"
+    },
+    "production_regime": {
+      "type": "string"
+    },
+    "contemporaneous_visibility_default": {
+      "type": "string"
+    },
+    "common_distortions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidential_precision_rule": {
+      "type": "string"
+    },
+    "silence_warning": {
+      "type": "string"
+    },
+    "synthetic_document_generation": {
+      "const": "PROHIBITED"
+    },
+    "baseline_status": {
+      "const": "QUALIFIED_FAMILY_TEMPLATE"
+    }
+  },
+  "additionalProperties": false
+}

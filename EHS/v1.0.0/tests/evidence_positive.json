@@ -1,0 +1,15 @@
+{
+  "schema": "EHS-EVIDENCE-CLAIM-1",
+  "id": "EC-T1",
+  "research_question_id": "RQ-T1",
+  "claim": "A documented administrative change occurred.",
+  "epistemic_class": "DOCUMENTED",
+  "evidence_refs": [
+    "SRC-1"
+  ],
+  "precision": {
+    "ontic": "exact internal date",
+    "evidential": "day-level documented",
+    "narrative": "day-level"
+  }
+}

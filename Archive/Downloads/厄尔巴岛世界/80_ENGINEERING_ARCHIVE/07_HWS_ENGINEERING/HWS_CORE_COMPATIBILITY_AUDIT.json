@@ -1,0 +1,161 @@
+{
+  "artifact_id": "EUROPE1890-EP7-HWS341-COMPATIBILITY-AUDIT",
+  "artifact_version": "0.9.0",
+  "generated_on": "2026-08-13",
+  "status": "HWS_CORE_CHANGE_REQUIRED",
+  "authority_requirement": {
+    "source_sha256": "8abc8698be3a341a2c6ca3f5674fa27f34fff4c243b4849b73de270aed1377b6",
+    "locator": "Markdown lines 80-89",
+    "claim_id": "CLM-AUTHRES-GER-VOTING",
+    "ep2_procedure_ids": [
+      "PROC_GER_ORDINARY",
+      "PROC_GER_DEFENSE_RAIL_CUSTOMS",
+      "PROC_GER_MAJOR",
+      "PROC_GER_EMERGENCY"
+    ],
+    "semantics": [
+      "WEIGHTED_VOTE_THRESHOLD",
+      "MEMBER_STATE_COUNT_THRESHOLD",
+      "AFFECTED_MEMBER_AFFIRMATIVE_CONSENT",
+      "TEMPORARY_EMERGENCY_EXPIRY_AND_RATIFICATION"
+    ]
+  },
+  "hws_core_evidence": {
+    "agency_module": {
+      "relative_path": "hws32/agency.py",
+      "sha256": "fc19c11539e326de161d123247da087167825e9f447f5f05428b745364f851d3",
+      "evaluator_lines": "549-610",
+      "observed_decision_inputs": [
+        "eligible_weight",
+        "participating_weight",
+        "approve_weight",
+        "quorum",
+        "approval_threshold",
+        "static veto_offices"
+      ]
+    },
+    "agency_schema": {
+      "relative_path": "schemas/hws34_agency.schema.json",
+      "sha256": "dd4fb1c90e4449e2a95076c844e75b7c82f4e221576af44cec8ff07ac9bdc625",
+      "procedure_lines": "43-60",
+      "has_member_count_threshold": false,
+      "has_conjunctive_threshold_clauses": false,
+      "has_dynamic_affected_member_consent": false
+    },
+    "adapter_module": {
+      "relative_path": "hws32/adapters.py",
+      "sha256": "7e8ecbdc5a2330e6d35b6e77ba9500fc84604ea9892b07e6523fce8a12faa02e",
+      "allowed_input_roots": [
+        "structural",
+        "actors"
+      ],
+      "allowed_output_roots": [
+        "structural"
+      ],
+      "agency_protected": true
+    }
+  },
+  "static_probe": {
+    "adapter_input_agency_error": "ValueError: adapter contract declares invalid input path: agency.procedures",
+    "adapter_output_agency_error": "ValueError: adapter contract declares invalid output path: agency.procedures.GER_CONF",
+    "artifact_id": "EUROPE1890-HWS341-DUAL-THRESHOLD-STATIC-PROBE",
+    "artifact_version": "0.9.0",
+    "author_dual_rule_authorized": false,
+    "case": {
+      "approving_member_count_over_eligible": 0.5,
+      "approving_offices": [
+        "ACT-A",
+        "ACT-B"
+      ],
+      "required_member_fraction": 0.6666666666666666,
+      "required_weight_fraction": 0.6666666666666666,
+      "weighted_yes_over_eligible": 0.7,
+      "weights": {
+        "OFF-A": 0.4,
+        "OFF-B": 0.3,
+        "OFF-C": 0.2,
+        "OFF-D": 0.1
+      }
+    },
+    "execution_class": "STATIC_MONTH_ZERO_SINGLE_PROPOSAL_NO_CAMPAIGN_NO_TIME_ADVANCE",
+    "hws_authorized": true,
+    "hws_report": {
+      "approval_weight": 0.7,
+      "decision": "authorized",
+      "eligible_weight": 1,
+      "participating_weight": 0.7,
+      "procedure_id": "PROC-STATIC-DUAL",
+      "quorum_passed": true,
+      "rejection_weight": 0,
+      "report_sha256": "09e1a61b63d2f2b634295acdc5b7813664c74992b3a5760b6121a8a8082b08a5",
+      "threshold_passed": true,
+      "veto_offices": [],
+      "veto_passed": true
+    },
+    "member_count_threshold_field_ignored_by_current_evaluator": true,
+    "semantic_mismatch_reproduced": true,
+    "status": "PASS_GAP_REPRODUCED"
+  },
+  "blocking_findings": [
+    {
+      "finding_id": "HWSGAP-01-DUAL-THRESHOLD",
+      "severity": "BLOCKING",
+      "conclusion": "No independently auditable member-count threshold exists alongside weighted approval. A single weighted threshold is not a faithful semantic representation of the author-locked conjunction."
+    },
+    {
+      "finding_id": "HWSGAP-02-DYNAMIC-AFFECTED-MEMBER-CONSENT",
+      "severity": "BLOCKING",
+      "conclusion": "Static veto_offices cannot express consent by the member dynamically affected by a territory, sovereignty, dynastic-status or permanent-burden action."
+    },
+    {
+      "finding_id": "HWSGAP-03-TEMPORARY-EMERGENCY-CHAIN",
+      "severity": "BLOCKING",
+      "conclusion": "The built-in proposal path does not natively couple temporary authorization, 30-day expiry and a second normal-threshold ratification decision."
+    },
+    {
+      "finding_id": "HWSGAP-04-ADAPTER-CANNOT-PATCH-AGENCY",
+      "severity": "BLOCKING_FOR_WORKAROUND",
+      "conclusion": "The specialist adapter contract cannot read or write agency, so an EP-7 adapter cannot lawfully repair these procedure semantics."
+    }
+  ],
+  "adversarial_alternatives_rejected": [
+    {
+      "alternative": "ONE_WEIGHTED_THRESHOLD",
+      "reason": "Allows excess weight to compensate for a failed member-count threshold; the static probe reproduces a false authorization."
+    },
+    {
+      "alternative": "STATIC_VETO_LIST",
+      "reason": "Models unanimity of named offices, not a fractional count threshold or action-dependent affected member."
+    },
+    {
+      "alternative": "DUPLICATE_OFFICES",
+      "reason": "No Core rule binds duplicate count/weight ballots to one member decision, and one scalar decision still permits cross-axis compensation."
+    },
+    {
+      "alternative": "TWO_SEPARATE_PROPOSALS",
+      "reason": "The current executor has no atomic dependency requiring both authorizations before one effect is applied."
+    },
+    {
+      "alternative": "SPECIALIST_ADAPTER",
+      "reason": "Agency is outside permitted adapter input/output roots and is a protected output prefix."
+    }
+  ],
+  "minimal_core_change_contract": {
+    "required": true,
+    "changes": [
+      "Add an ordered conjunctive threshold_clauses array with basis APPROVAL_WEIGHT and APPROVING_MEMBER_COUNT plus explicit ELIGIBLE/PARTICIPATING denominators.",
+      "Add action-target-resolved required affirmative consent with stable member/office identity and fail-closed missing-target behavior.",
+      "Add deterministic staged authorization dependencies and expiry/ratification semantics for temporary emergency orders.",
+      "Emit per-clause values, denominators, pass/fail results and causal IDs in the procedure report and replay trace.",
+      "Retain backward compatibility by translating legacy quorum/approval_threshold/veto_offices into the existing single-stage behavior."
+    ],
+    "prohibited_without_authority": [
+      "Modify HWS 3.4.1 Core",
+      "Approximate dual thresholds",
+      "Invent numeric member vote weights",
+      "Start 1891+ simulation",
+      "Open Canonical Freeze Gate"
+    ]
+  },
+  "conclusion": "EP-7 cannot qualify a campaign-executable mapping for the author-locked GER_CONF governance rules without modifying HWS Core."
+}

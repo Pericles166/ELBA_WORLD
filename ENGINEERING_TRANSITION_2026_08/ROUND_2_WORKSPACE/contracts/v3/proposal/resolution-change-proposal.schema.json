@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/proposal/resolution-change-proposal.schema.json",
+  "title": "ELBA WORLD V3 Resolution Change Proposal",
+  "type": "object",
+  "required": [
+    "target_ref",
+    "current_resolution_profile_ref",
+    "requested_vector_changes",
+    "trigger_evidence_refs",
+    "causal_sufficiency_assessment",
+    "evidence_ceiling_assessment",
+    "archive_backing_refs",
+    "conservation_assessment",
+    "information_loss_assessment"
+  ],
+  "properties": {
+    "target_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "current_resolution_profile_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "requested_vector_changes": {
+      "type": "object"
+    },
+    "trigger_evidence_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "causal_sufficiency_assessment": {
+      "type": "object"
+    },
+    "evidence_ceiling_assessment": {
+      "type": "object"
+    },
+    "archive_backing_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "conservation_assessment": {
+      "type": "object"
+    },
+    "information_loss_assessment": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

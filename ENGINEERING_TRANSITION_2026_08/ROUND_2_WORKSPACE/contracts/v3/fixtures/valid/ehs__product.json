@@ -1,0 +1,75 @@
+{
+  "product_id": "fixture",
+  "revision_id": "fixture",
+  "charter_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "question_refs": [],
+  "claim_refs": [],
+  "synthesis_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "citation_refs": [],
+  "author_editor_agent_refs": [],
+  "historiographical_approach": "fixture",
+  "intended_audience": "fixture",
+  "uncertainty": {},
+  "limitations": [],
+  "review_packet_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "harm_review_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "rendering_artifact_refs": [],
+  "product_status": "DRAFT",
+  "publication_decision_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "canon_relation_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "provenance_refs": []
+}

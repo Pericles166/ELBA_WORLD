@@ -1,0 +1,32 @@
+{
+  "registry_id": "urn:elba:registry:semantics:v1",
+  "version": "1.0.0",
+  "vocabularies": [
+    {
+      "id": "urn:elba:vocabulary:entity-kind:v1",
+      "status": "ACTIVE",
+      "terms": [
+        "state",
+        "polity",
+        "government",
+        "regime",
+        "empire",
+        "dependency",
+        "population-community",
+        "aggregate-external-system"
+      ]
+    },
+    {
+      "id": "urn:elba:vocabulary:representation-class:v1",
+      "status": "ACTIVE",
+      "terms": [
+        "INTERNAL",
+        "ADAPTER",
+        "AGGREGATE",
+        "LATENT",
+        "EXOGENOUS"
+      ]
+    }
+  ],
+  "rule": "Modern analytical categories are model assertions unless explicitly evidenced as actor self-description"
+}

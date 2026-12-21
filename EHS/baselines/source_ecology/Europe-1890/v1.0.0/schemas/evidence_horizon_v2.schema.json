@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Evidence Horizon v2",
+  "type": "object",
+  "required": [
+    "schema",
+    "historiographical_present",
+    "source_date_ceiling",
+    "access_scope",
+    "future_knowledge_excluded"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-EVIDENCE-HORIZON-2"
+    },
+    "historiographical_present": {
+      "type": "string"
+    },
+    "source_date_ceiling": {
+      "type": "string"
+    },
+    "access_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "language_catalogue_limits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "reconstruction_methods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "future_knowledge_excluded": {
+      "const": true
+    }
+  },
+  "additionalProperties": false
+}

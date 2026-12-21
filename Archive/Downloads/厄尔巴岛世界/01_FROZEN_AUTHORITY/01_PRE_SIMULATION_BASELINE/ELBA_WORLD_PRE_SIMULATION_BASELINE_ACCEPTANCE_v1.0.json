@@ -1,0 +1,67 @@
+{
+  "schema": "ELBA-WORLD-PRE-SIMULATION-BASELINE-ACCEPTANCE-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T09:38:00+08:00",
+  "decision": "ACCEPT_AND_FREEZE",
+  "decision_authority": "PROJECT_AUTHOR",
+  "author_declaration": "正式接受并冻结 ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0。",
+  "accepted_baseline": {
+    "artifact_id": "ELBA_WORLD_PRE_SIMULATION_BASELINE",
+    "version": "1.0",
+    "status_after_acceptance": "FROZEN AUTHORITATIVE PRE-SIMULATION BASELINE",
+    "archive": {
+      "filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0.zip",
+      "bytes": 21653336,
+      "sha256": "d65c1a4ede3b1f52cd1e84616dd2d36455a3fc692c0dc49ddeca4df2abca838d"
+    },
+    "detached_manifest": {
+      "filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_MANIFEST_v1.0.json",
+      "sha256": "7ed209cc19ca065c5929979a59fb7bf51072f333ae66dd25d6e9de7960a5bad1"
+    },
+    "packaging_audit": {
+      "filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_PACKAGING_AUDIT_v1.0.json",
+      "sha256": "6910bacf35a4360949a589b6166f19a8f199045bfb776c9dd067e2e88b012967"
+    },
+    "sha256_inventory": {
+      "filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_SHA256SUMS_v1.0.txt",
+      "sha256": "d7728ec2006dd18a38a0040aefce43eaa4e75bd50416ea03f174e605ff76c804"
+    }
+  },
+  "freeze_semantics": {
+    "immutable_historical_record": true,
+    "retroactive_editing_prohibited": true,
+    "future_results_may_not_rewrite_this_baseline": true,
+    "status_changes_must_be_recorded_by_separate_governance_artifacts": true,
+    "archive_rebuild_for_status_promotion": false,
+    "supersession_policy": "Any future corrected or extended pre-simulation baseline must be a new version and must not overwrite v1.0."
+  },
+  "authority_scope": {
+    "this_record_grants": [
+      "Authoritative archival status to the exact ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0 archive identified by SHA-256",
+      "Permanent preservation of the project's pre-1891 knowledge, decisions, system identity, engineering history, and launch-ready state"
+    ],
+    "this_record_does_not_grant": [
+      "DAY-1 LAUNCH AUTHORIZED",
+      "Actual 1891+ simulation",
+      "Canonical status to any future simulation output",
+      "Canonical Freeze for future realized history",
+      "Modification of Foundational Canon",
+      "Modification of frozen Day-0 hard state",
+      "Modification of HWS 3.5.0 Core",
+      "Modification of Europe-1890 Capability Pack v1.3.0"
+    ]
+  },
+  "prelaunch_boundary": {
+    "day1_launch_package_status": "READY",
+    "day1_launch_authorization": "NOT_GRANTED",
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "simulation_1891_plus": "NOT_STARTED",
+    "canonical_freeze": "DISABLED"
+  },
+  "next_governance_action": {
+    "required_authority": "PROJECT_AUTHOR",
+    "required_declaration": "DAY-1 LAUNCH AUTHORIZED",
+    "meaning": "Only a separate authorial launch authorization may permit the official actual realization to advance from the frozen Day-0 boundary into 1891."
+  }
+}

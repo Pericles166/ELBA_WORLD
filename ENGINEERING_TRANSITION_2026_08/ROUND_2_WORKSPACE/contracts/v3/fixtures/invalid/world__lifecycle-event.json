@@ -1,0 +1,50 @@
+{
+  "event_type": "FORM",
+  "effective_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "recorded_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "source_entity_refs": [],
+  "target_entity_refs": [],
+  "causal_process_refs": [],
+  "preconditions": [],
+  "state_changes": [],
+  "continuity_allocation_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "inheritance_plan_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "recognition_changes": [],
+  "uncertainty_refs": [],
+  "evidence_refs": [],
+  "provenance_refs": []
+}

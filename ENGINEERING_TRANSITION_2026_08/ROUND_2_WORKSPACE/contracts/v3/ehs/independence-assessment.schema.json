@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/ehs/independence-assessment.schema.json",
+  "title": "ELBA WORLD V3 Independence Assessment",
+  "type": "object",
+  "required": [
+    "independence_assessment_id",
+    "revision_id",
+    "submission_ref",
+    "submitter_ref",
+    "reviewer_ref",
+    "profile_ref",
+    "conflict_attributes",
+    "result",
+    "reason_codes",
+    "assessed_at",
+    "provenance_refs"
+  ],
+  "properties": {
+    "independence_assessment_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "submission_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "submitter_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "reviewer_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "profile_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "conflict_attributes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "result": {
+      "type": [
+        "string"
+      ],
+      "minLength": 1
+    },
+    "reason_codes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "assessed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

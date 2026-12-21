@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Evidence Object",
+  "type": "object",
+  "required": [
+    "schema",
+    "evidence_id",
+    "source_family",
+    "source_origin",
+    "production_date",
+    "access_state",
+    "origin_route_ids",
+    "epistemic_class"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-EVIDENCE-OBJECT-1"
+    },
+    "evidence_id": {
+      "type": "string"
+    },
+    "source_family": {
+      "enum": [
+        "OFFICIAL_ADMINISTRATIVE",
+        "DIPLOMATIC",
+        "MILITARY",
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "PARLIAMENTARY_POLITICAL",
+        "PRESS_PUBLIC",
+        "PRIVATE_CORRESPONDENCE_DIARY",
+        "ASSOCIATIONAL_COMMERCIAL",
+        "RELIGIOUS_LOCAL",
+        "MATERIAL_SPATIAL",
+        "TESTIMONY_MEMORY",
+        "LATER_COMPILATION"
+      ]
+    },
+    "source_origin": {
+      "enum": [
+        "EXISTING_QUALIFIED_SOURCE",
+        "INSTITUTIONALLY_ENTAILED_RECORD",
+        "MATERIAL_OR_PUBLIC_TRACE",
+        "RETROSPECTIVE_RECONSTRUCTION"
+      ]
+    },
+    "production_date": {
+      "type": "string"
+    },
+    "access_state": {
+      "enum": [
+        "PUBLIC_CONTEMPORARY",
+        "INSTITUTIONAL_CONTEMPORARY",
+        "PRIVATE_CONTEMPORARY",
+        "RESTRICTED_CONTEMPORARY",
+        "LATER_OPEN_CONDITIONALLY",
+        "RECONSTRUCTIBLE_INDIRECTLY",
+        "UNKNOWN",
+        "UNAVAILABLE"
+      ]
+    },
+    "opening_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "origin_route_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "derived_from_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "epistemic_class": {
+      "enum": [
+        "DOCUMENTED_DIRECT",
+        "DOCUMENTED_CONTEXTUAL",
+        "CORROBORATED_MULTI_ROUTE",
+        "STRONGLY_INFERRED_FROM_TRACES",
+        "PROVISIONAL_INFERENCE",
+        "SILENCE_PRESUMPTIVE"
+      ]
+    },
+    "model_only_input": {
+      "const": false
+    },
+    "synthetic_primary_source": {
+      "const": false
+    },
+    "record_precision": {
+      "type": "string"
+    },
+    "referent_precision": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

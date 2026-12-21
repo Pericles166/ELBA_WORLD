@@ -1,0 +1,53 @@
+{
+  "schema": "ELBA-WORLD-PROJECT-AUTHOR-TRANCHE-WORKFLOW-DECISION-1",
+  "artifact_id": "ELBA_WORLD_PROJECT_AUTHOR_TRANCHE_WORKFLOW_DECISION",
+  "artifact_version": "1.0",
+  "status": "FINAL_PROJECT_AUTHOR_WORKFLOW_DECISION",
+  "effective_time": "2026-08-18T12:53:12+08:00",
+  "grantor": "PROJECT_AUTHOR",
+  "decision": "APPROVE_BOUNDED_MULTI_MONTH_OFFICIAL_HISTORICAL_TRANCHE_WORKFLOW",
+  "author_intent": [
+    "Routine month-by-month author interaction is rejected as an unacceptable production burden.",
+    "Normal production should minimize author attention, uploads, approvals, and repeated local operations.",
+    "High quality and auditability remain required; reduced author interaction must not be achieved by reroll, hidden retry, outcome selection, or loss of monthly traceability.",
+    "Implementation should be completed in as few rounds as practical."
+  ],
+  "author_instruction_basis": [
+    {
+      "timestamp_utc": "2026-08-18T04:46:46Z",
+      "meaning": "Project Author rejected a workflow requiring a manual upload/approval cycle after every simulated month and required a lower-touch production model."
+    },
+    {
+      "timestamp_utc": "2026-08-18T04:53:12Z",
+      "text": "所有事情尽量一轮做完。要求高质量同时少麻烦"
+    }
+  ],
+  "approved_operating_principle": {
+    "simulation_atomic_unit": "MONTH",
+    "author_interaction_unit": "OFFICIAL_HISTORICAL_TRANCHE",
+    "bounded_sequential_execution": "AUTHORIZED_AFTER_EXPLICIT_USER_START",
+    "unbounded_automatic_future_execution": "PROHIBITED",
+    "normal_author_interruptions": "RESERVED_ISSUES_ONLY"
+  },
+  "first_production_rollout": {
+    "maximum_months": 6,
+    "recommended_period": "1891-03 through 1891-08",
+    "purpose": "First real production qualification of the bounded tranche workflow."
+  },
+  "mature_production_after_success": {
+    "routine_maximum_months_per_tranche": 12,
+    "main_governance_may_issue_without_new_author_signature": true,
+    "conditions": [
+      "first production tranche is technically and governance-qualified",
+      "HWS Core / Capability / execution profile remain materially unchanged",
+      "no open reserved Project Author issue at tranche start"
+    ]
+  },
+  "non_effects": [
+    "does not itself execute March 1891 or any future month",
+    "does not modify HWS Core 3.5.0",
+    "does not modify Europe-1890 Capability Pack v1.3.1",
+    "does not modify January or February Canon",
+    "does not authorize retry, reroll, outcome selection, or Canon self-grant"
+  ]
+}

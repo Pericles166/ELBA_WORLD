@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/ehs/claim-evidence-link.schema.json",
+  "title": "ELBA WORLD V3 Claim Evidence Link",
+  "type": "object",
+  "required": [
+    "claim_evidence_link_id",
+    "revision_id",
+    "claim_ref",
+    "evidence_ref",
+    "evidence_selector",
+    "relation",
+    "inference_method",
+    "strength_basis",
+    "scope",
+    "author_ref",
+    "uncertainty_refs",
+    "status",
+    "provenance_refs"
+  ],
+  "properties": {
+    "claim_evidence_link_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "claim_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "evidence_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "evidence_selector": {
+      "type": "string",
+      "minLength": 1
+    },
+    "relation": {
+      "type": "string",
+      "enum": [
+        "SUPPORTS",
+        "OPPOSES",
+        "CONTEXTUALIZES",
+        "LIMITS",
+        "MISSING_EXPECTED_EVIDENCE"
+      ]
+    },
+    "inference_method": {
+      "type": "string",
+      "minLength": 1
+    },
+    "strength_basis": {
+      "type": "object"
+    },
+    "scope": {
+      "type": "object"
+    },
+    "author_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "ACTIVE",
+        "REJECTED",
+        "SUPERSEDED"
+      ]
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

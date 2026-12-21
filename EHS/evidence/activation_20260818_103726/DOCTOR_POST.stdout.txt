@@ -1,0 +1,169 @@
+{
+  "schema": "HWSCTL-DOCTOR-1",
+  "passed": true,
+  "checks": {
+    "sealed_hws_present": true,
+    "sealed_hws_sha256": true,
+    "sealed_day1_present": true,
+    "sealed_day1_sha256": true,
+    "sealed_run001_present": true,
+    "sealed_run001_sha256": true,
+    "hws_wheel_present": true,
+    "hws_wheel_sha256": true,
+    "official_state_present": true,
+    "official_state_sha256": true,
+    "official_events_present": true,
+    "official_events_sha256": true,
+    "official_checkpoint_present": true,
+    "official_checkpoint_sha256": true,
+    "official_contributions_present": true,
+    "official_contributions_sha256": true,
+    "windows_platform_qualification_present": true,
+    "windows_platform_qualification_sha256": true,
+    "windows_platform_qualification_classification": true,
+    "standing_delegation_present": true,
+    "standing_delegation_sha256": true,
+    "standing_delegation_status": true,
+    "continuation_qualification_present": true,
+    "continuation_qualification_sha256": true,
+    "continuation_qualification_status": true,
+    "january_canon_decision_present": true,
+    "january_canon_decision_sha256": true,
+    "january_canon_decision_decision": true,
+    "controller_qualification_present": true,
+    "controller_qualification_sha256": true,
+    "controller_qualification_classification": true,
+    "python_version": true,
+    "package_numpy": true,
+    "package_scipy": true,
+    "package_scikit_learn": true,
+    "package_joblib": true,
+    "package_threadpoolctl": true,
+    "hash_randomization_disabled": true,
+    "threadpools_single_thread": true,
+    "pip_check": true,
+    "official_mode_qualification_present": true,
+    "official_mode_qualification_class": true,
+    "official_execution_enabled": true
+  },
+  "failed_checks": [],
+  "details": {
+    "sealed_hws": {
+      "path": "D:\\ELBA_WORLD\\HWS\\authoritative\\sealed\\HWS_3.5.0_RELEASE.zip",
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+      "expected": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+    },
+    "sealed_day1": {
+      "path": "D:\\ELBA_WORLD\\HWS\\authoritative\\sealed\\ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+      "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+      "expected": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c"
+    },
+    "sealed_run001": {
+      "path": "D:\\ELBA_WORLD\\HWS\\authoritative\\sealed\\ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_3_COMPLETE_v1.0.0.zip",
+      "sha256": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+      "expected": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0"
+    },
+    "hws_wheel": {
+      "path": "D:\\ELBA_WORLD\\HWS\\sources\\hws350\\HWS_3.5.0_RELEASE\\dist\\hws32-3.5.0-py3-none-any.whl",
+      "sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+      "expected": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2"
+    },
+    "official_state": {
+      "path": "D:\\ELBA_WORLD\\HWS\\sources\\canonical_1891_02\\EUROPE1890_DAY1_POST_BATCH_STATE.json",
+      "sha256": "eec523d72dc0a4254b108a08daf2fac0377aa57a91387cc711fe27d35517813a",
+      "expected": "eec523d72dc0a4254b108a08daf2fac0377aa57a91387cc711fe27d35517813a"
+    },
+    "official_events": {
+      "path": "D:\\ELBA_WORLD\\HWS\\sources\\canonical_1891_02\\EUROPE1890_DAY1_POST_BATCH_EVENTS.json",
+      "sha256": "63f6e73836a341b1ddc72d74f3111290ed9fd15a571b6318e015277402847765",
+      "expected": "63f6e73836a341b1ddc72d74f3111290ed9fd15a571b6318e015277402847765"
+    },
+    "official_checkpoint": {
+      "path": "D:\\ELBA_WORLD\\HWS\\sources\\canonical_1891_02\\EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json",
+      "sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+      "expected": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70"
+    },
+    "official_contributions": {
+      "path": "D:\\ELBA_WORLD\\HWS\\sources\\canonical_1891_02\\EUROPE1890_CANONICAL_CONTRIBUTIONS_THROUGH_1891_02.json",
+      "sha256": "80463ce3021855587d17abfdf5b455af0315b19a5332addd2bc69826fa48912a",
+      "expected": "80463ce3021855587d17abfdf5b455af0315b19a5332addd2bc69826fa48912a"
+    },
+    "windows_platform_qualification": {
+      "path": "D:\\ELBA_WORLD\\HWS\\governance\\EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json",
+      "sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+      "classification": "QUALIFIED"
+    },
+    "standing_delegation": {
+      "path": "D:\\ELBA_WORLD\\HWS\\governance\\ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+      "sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+      "status": "ACTIVE_CURRENT_AUTHORITY"
+    },
+    "continuation_qualification": {
+      "path": "D:\\ELBA_WORLD\\HWS\\governance\\ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION_v1.0.json",
+      "sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+      "status": "CURRENT_AUTHORITY"
+    },
+    "january_canon_decision": {
+      "path": "D:\\ELBA_WORLD\\HWS\\governance\\ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+      "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859",
+      "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE"
+    },
+    "controller_qualification": {
+      "path": "D:\\ELBA_WORLD\\HWS\\governance\\EUROPE1890_HWSCTL_CONTROLLER_QUALIFICATION_v1.0.0.json",
+      "sha256": "1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+      "classification": "QUALIFIED"
+    },
+    "runtime": {
+      "python": "3.12.10",
+      "executable": "D:\\ELBA_WORLD\\HWS\\envs\\europe1890-win31210\\Scripts\\python.exe",
+      "hash_randomization": 0,
+      "packages": {
+        "numpy": "2.3.5",
+        "scipy": "1.15.2",
+        "scikit_learn": "1.6.1",
+        "joblib": "1.5.3",
+        "threadpoolctl": "3.6.0"
+      },
+      "threadpools": [
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\ELBA_WORLD\\HWS\\envs\\europe1890-win31210\\Lib\\site-packages\\numpy.libs\\libscipy_openblas64_-9e3e5a4229c1ca39f10dc82bba9e2b2b.dll",
+          "version": "0.3.30",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        },
+        {
+          "user_api": "openmp",
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "prefix": "vcomp",
+          "filepath": "D:\\ELBA_WORLD\\HWS\\envs\\europe1890-win31210\\Lib\\site-packages\\sklearn\\.libs\\vcomp140.dll",
+          "version": null
+        },
+        {
+          "user_api": "blas",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "filepath": "D:\\ELBA_WORLD\\HWS\\envs\\europe1890-win31210\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-f07f5a5d207a3a47104dca54d6d0c86a.dll",
+          "version": "0.3.28",
+          "threading_layer": "pthreads",
+          "architecture": "Haswell"
+        }
+      ]
+    },
+    "pip_check": {
+      "exit_code": 0,
+      "stdout": "No broken requirements found.",
+      "stderr": ""
+    },
+    "official_mode_qualification": {
+      "path": "D:\\ELBA_WORLD\\HWS\\governance\\EUROPE1890_HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_v1.1.0.json",
+      "sha256": "babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75",
+      "classification": "QUALIFIED_POLICY_ONLY_ZERO_TICK"
+    }
+  }
+}

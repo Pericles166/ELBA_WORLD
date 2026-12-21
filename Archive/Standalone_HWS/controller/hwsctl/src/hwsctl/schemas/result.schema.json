@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "HWSCTL-RESULT-1",
+  "title": "hwsctl result envelope",
+  "type": "object",
+  "required": [
+    "schema"
+  ]
+}

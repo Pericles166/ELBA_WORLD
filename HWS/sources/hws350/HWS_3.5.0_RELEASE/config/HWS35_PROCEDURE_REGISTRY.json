@@ -1,0 +1,51 @@
+{
+  "authority_scopes": [
+    "administration",
+    "agenda",
+    "appointment",
+    "budget",
+    "force",
+    "foreign_policy",
+    "legislation",
+    "veto"
+  ],
+  "compound_conjunction": "ALL",
+  "compound_denominators": [
+    "ELIGIBLE",
+    "PARTICIPATING"
+  ],
+  "compound_threshold_bases": [
+    "APPROVAL_WEIGHT",
+    "APPROVING_MEMBER_COUNT"
+  ],
+  "deadline_tie_break": "EXPIRY_BEFORE_RATIFICATION_AT_EQUAL_INSTANT",
+  "decision_evidence": [
+    "eligible_offices",
+    "vote_weights",
+    "quorum",
+    "approval_threshold",
+    "veto_offices",
+    "eligible_members",
+    "member_identity_by_office",
+    "member_vote_weights",
+    "threshold_clauses",
+    "affected_member_consent",
+    "authorization_lifecycle",
+    "perceived_state_bound_ballots"
+  ],
+  "exact_ratio_schema": "POSITIVE_COPRIME_INTEGER_PAIR",
+  "model_version": "3.5.0",
+  "procedure_families": [
+    "bureaucratic_rule",
+    "executive_council",
+    "military_command",
+    "monarchical_assent",
+    "parliamentary_vote"
+  ],
+  "registry_sha256": "b78f37fb7cdadeebb020599dc85c8eb8f59c531819a4a603d9e839dbe06ffc7b",
+  "schema": "HWS35-PROCEDURE-REGISTRY-1",
+  "semantic_modes": [
+    "HWS34-LEGACY-1",
+    "HWS35-COMPOUND-1"
+  ]
+}

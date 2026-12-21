@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <RestoreLockedMode>true</RestoreLockedMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>ElbaWorld.ControlCenter.V3</AssemblyName>
+    <RootNamespace>ElbaWorld.ControlCenter</RootNamespace>
+    <!-- WPF markup compilation creates a temporary project with a random
+         project name. Keep it on the original lock-bound scratch path. -->
+    <BaseOutputPath>$(Round2ScratchRoot)bin\ElbaWorld.ControlCenter\</BaseOutputPath>
+    <BaseIntermediateOutputPath>$(Round2ScratchRoot)obj\ElbaWorld.ControlCenter\</BaseIntermediateOutputPath>
+    <MSBuildProjectExtensionsPath>$(BaseIntermediateOutputPath)</MSBuildProjectExtensionsPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(ElbaPackagedCandidate)' == 'true'">
+    <!-- This compile-time identity cannot be removed by deleting package
+         metadata beside the executable. A packaged binary therefore never
+         falls back to ambient development configuration. -->
+    <DefineConstants>$(DefineConstants);ELBA_PACKAGED_CANDIDATE</DefineConstants>
+  </PropertyGroup>
+</Project>

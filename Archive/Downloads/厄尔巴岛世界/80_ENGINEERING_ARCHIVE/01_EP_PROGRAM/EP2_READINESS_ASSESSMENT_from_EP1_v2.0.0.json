@@ -1,0 +1,37 @@
+{
+  "artifact_id": "EUROPE1890-EP2-READINESS-ASSESSMENT",
+  "artifact_version": "2.0.0",
+  "generated_on": "2026-08-13",
+  "ep2_title": "Political / Institutional Ontology",
+  "status": "READY_WITH_CONTROLLED_OPEN_EVIDENCE",
+  "ready": true,
+  "basis": [
+    "all Boundary-State actor identities are registered with stable IDs",
+    "all Boundary-State person/office placeholders are registered, including explicit UNKNOWN identities",
+    "Day-0 German, Austrian, Rhine-Ruhr, and Elban hard-state claims are qualified",
+    "prohibited real templates are namespaced and rejected",
+    "source-claim-provenance-uncertainty cross-reference closure passes",
+    "OPEN_EVIDENCE is machine-readable and fail-closed"
+  ],
+  "priority_work_queue": [
+    "OE-ELB-INSTITUTIONS",
+    "OE-GER-MEMBER-LIST",
+    "OE-GER-COMMON-AUTHORITY",
+    "OE-PRU-AUT-RELATION",
+    "OE-RHE-SOVEREIGNTY",
+    "OE-AUT-HUNGARY-GRAPH",
+    "OE-ESP-CROWN"
+  ],
+  "non_blocking_for_ep2_start": [
+    "OE-ELB-NEUTRALITY-GUARANTORS",
+    "OE-ELB-PM",
+    "OE-ELB-MOBILIZATION"
+  ],
+  "constraints": {
+    "overall_campaign_pack_qualified": false,
+    "simulation_1891_plus_permitted": false,
+    "qualified_model_field_mapping_available": false,
+    "foundational_canon_changes_permitted": false
+  },
+  "assessment": "EP-2 may begin ontology reconstruction from the registered identities and qualified Day-0 anchors. Exact institutional choices must be resolved as evidence-backed OPEN_EVIDENCE work, not imported from real 1890 templates."
+}

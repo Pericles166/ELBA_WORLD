@@ -1,0 +1,282 @@
+{
+  "manifest_id": "ELBA_WORLD_WORKSPACE_HYGIENE_MANIFEST_v1.0",
+  "schema_version": "1.0",
+  "created_at": "2026-08-25T13:32:58+08:00",
+  "workspace_root": "D:\\ELBA_WORLD",
+  "scope": "Codex Round 1 controlled hygiene and development-workspace preparation",
+  "authority_note": "This manifest records engineering actions and preservation decisions. It grants no Canon, Actual, execution, deployment, qualification, requalification, or publication authority.",
+  "classification_vocabulary": [
+    "KEEP_ACTIVE",
+    "KEEP_AUTHORITATIVE",
+    "KEEP_EVIDENCE",
+    "ARCHIVE_SUPERSEDED",
+    "REMOVE_REGENERABLE",
+    "REMOVE_PLACEHOLDER",
+    "QUARANTINE_UNCERTAIN"
+  ],
+  "safety_summary": {
+    "existing_project_files_modified": 0,
+    "existing_project_files_deleted": 0,
+    "existing_project_files_moved_or_renamed": 0,
+    "existing_project_files_archived": 0,
+    "existing_project_files_quarantined": 0,
+    "verified_disposable_files_removed": 0,
+    "new_round1_output_files": 6,
+    "new_workspace_policy_files": 2,
+    "independent_git_repository_created": true,
+    "production_hws_ehs_governance_canon_actual_or_evidence_mutations": 0,
+    "reason_for_zero_cleanup_deletions": "The production-root Git repository has no HEAD baseline and contains 9697 staged additions. Apparent caches, duplicates, placeholders and superseded builds overlap runtime, release-manifest, governance or provenance scopes. Without a reliable production rollback point, retention is the only provenance-safe hygiene action."
+  },
+  "production_repository_observation": {
+    "path": "D:\\ELBA_WORLD\\.git",
+    "classification": "QUARANTINE_UNCERTAIN",
+    "action": "RETAIN_IN_PLACE_UNCHANGED",
+    "branch": "main",
+    "head_exists": false,
+    "start_state": {
+      "porcelain_entries": 9702,
+      "staged_additions": 9697,
+      "untracked_entries": 5
+    },
+    "end_state": {
+      "porcelain_entries": 9703,
+      "staged_additions": 9697,
+      "untracked_entries": 6,
+      "new_untracked_scope": "ENGINEERING_TRANSITION_2026_08/"
+    },
+    "sha256": null,
+    "reason": "An unborn, heavily staged repository cannot supply a trustworthy baseline commit, worktree source, or production rollback point.",
+    "provenance_impact": "None; existing index and metadata were not changed.",
+    "reversibility": "Not applicable because no mutation was made."
+  },
+  "filesystem_mutations": [
+    {
+      "original_path": null,
+      "classification": "KEEP_EVIDENCE",
+      "action": "CREATE_AND_REFINE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_1\\ELBA_WORLD_ENGINEERING_BASELINE_AND_ARCHITECTURE_GAP_MAP_v1.0.md",
+      "sha256": "b28d7fbe13470d56641c75c58b5098671f6ef372eaefe21275b5a64f0acf4b49",
+      "size_bytes": 43174,
+      "reason": "Required Round-1 baseline, prior-finding reconciliation and META/DEC architecture map.",
+      "provenance_impact": "Adds review/specification evidence only; no authority transfer.",
+      "reversibility": "New file can be removed from the transition-output scope without changing project/runtime evidence."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_EVIDENCE",
+      "action": "CREATE_AND_REFINE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_1\\ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+      "size_bytes": 86803,
+      "reason": "Required implementation-grade V3 engineering specification.",
+      "provenance_impact": "Adds the Round-2 normative engineering target; does not modify approved architecture or active state.",
+      "reversibility": "New file only."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_EVIDENCE",
+      "action": "CREATE_AND_REFINE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_1\\ELBA_WORLD_V3_GUI_AND_CONTROL_CENTER_SPECIFICATION_v1.0.md",
+      "sha256": "8d056d5a9cbd242d1f3fc7f6e05617f6ddfcb4be5838968de8a13bf47797b189",
+      "size_bytes": 122684,
+      "reason": "Required complete GUI and Control Center implementation specification.",
+      "provenance_impact": "Adds specification evidence; current GUI source/executable remain unchanged.",
+      "reversibility": "New file only."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_EVIDENCE",
+      "action": "CREATE_AND_REFINE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_1\\ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+      "size_bytes": 114605,
+      "reason": "Required directly executable Round-2 work-package blueprint.",
+      "provenance_impact": "Adds implementation sequencing and acceptance evidence only.",
+      "reversibility": "New file only."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_EVIDENCE",
+      "action": "CREATE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_1\\ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md",
+      "sha256": "3ea036047f2307b3291557be89b31aa3c665e2a32cbe0cf691c9d043f52a64f4",
+      "size_bytes": 3694,
+      "reason": "Required operational handoff with exact hashes, paths and readiness.",
+      "provenance_impact": "Adds handoff evidence only.",
+      "reversibility": "New file only."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_EVIDENCE",
+      "action": "CREATE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_1\\ELBA_WORLD_WORKSPACE_HYGIENE_MANIFEST_v1.0.json",
+      "sha256": null,
+      "size_bytes": null,
+      "reason": "Required self-describing hygiene manifest; a self-hash cannot be embedded without recursion.",
+      "provenance_impact": "Adds an audit record of Round-1 filesystem actions.",
+      "reversibility": "New file only."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_ACTIVE",
+      "action": "CREATE_AND_HARDEN",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_2_WORKSPACE\\WORKSPACE_POLICY.md",
+      "sha256": "1dd8c20c11062ed98548eaad3137aefda09ec31fe9b061303380bc3a905dfc55",
+      "reason": "Defines the isolated Round-2 write/protection and authority boundary; the second policy-only commit hardens protection to the entire HWS umbrella.",
+      "provenance_impact": "Creates a development safeguard; no production input changed.",
+      "reversibility": "Tracked by the independent repository and recoverable from its initial commit."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_ACTIVE",
+      "action": "CREATE",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_2_WORKSPACE\\.gitignore",
+      "sha256": "2509c2faceae025805f7c440c2ab29140af330696b81452321573c7f2969cfa4",
+      "reason": "Excludes development-only caches, build products and scratch runtime outputs.",
+      "provenance_impact": "Development repository only.",
+      "reversibility": "Tracked by the independent repository and recoverable from its initial commit."
+    },
+    {
+      "original_path": null,
+      "classification": "KEEP_ACTIVE",
+      "action": "CREATE_INDEPENDENT_REPOSITORY_AND_INITIAL_COMMIT",
+      "destination": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_2_WORKSPACE\\.git",
+      "sha256": null,
+      "git_branch": "engineering/v3-complete-implementation",
+      "initial_rollback_commit": "5d7f214aa81713e034127ea7a1b3341b447ce4fe",
+      "policy_hardening_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8",
+      "current_head": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8",
+      "reason": "The production-root unborn repository cannot safely provide a branch/worktree or rollback commit. A second policy-only commit protects the entire HWS umbrella without changing the initial rollback point.",
+      "provenance_impact": "Creates an isolated development history containing only policy files; no V3 functionality and no production history altered.",
+      "reversibility": "Entirely isolated; removal would affect only the unimplemented development workspace."
+    }
+  ],
+  "hygiene_candidates": [
+    {
+      "path": "D:\\ELBA_WORLD\\HWS; D:\\ELBA_WORLD\\EHS; D:\\ELBA_WORLD\\Governance; D:\\ELBA_WORLD\\History; D:\\ELBA_WORLD\\Archive; D:\\ELBA_WORLD\\Packages; D:\\ELBA_WORLD\\ARCH_REVIEW_2026_08",
+      "classification": "KEEP_AUTHORITATIVE",
+      "action": "RETAIN_IN_PLACE_UNCHANGED",
+      "destination": null,
+      "sha256": null,
+      "reason": "Mixed authoritative, runtime, Canon, governance, qualification, review and reproduction evidence; directory-age or duplicate appearance cannot establish disposability.",
+      "provenance_impact": "Preserved in full.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\HWS\\apps\\HWSControlCenter\\src\\{v1.0.3,v1.1.0,v1.1.1,v1.2.0}\\HWSControlCenter\\{bin,obj}",
+      "classification": "REMOVE_REGENERABLE",
+      "action": "DEFERRED_RETAIN_IN_PLACE",
+      "destination": null,
+      "sha256": null,
+      "inventory": {
+        "directories": 8,
+        "files": 1716,
+        "bytes": 627563700
+      },
+      "reason": "Build outputs appear regenerable, but no production-root rollback commit or reproducible-build attestation exists and installed/superseded product provenance is under review.",
+      "provenance_impact": "No evidence removed; Round 2 ignores its own bin/obj products by policy.",
+      "reversibility": "No mutation. A later cleanup requires a protected baseline and reproducible-build evidence."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\HWS\\envs\\**\\__pycache__",
+      "classification": "KEEP_ACTIVE",
+      "action": "RETAIN_IN_PLACE_UNCHANGED",
+      "destination": null,
+      "sha256": null,
+      "inventory": {
+        "directories": 294,
+        "files": 2454,
+        "bytes": 56311397
+      },
+      "reason": "Members of the installed active runtime environment; deletion would mutate the runtime subject and complicate integrity/qualification evidence.",
+      "provenance_impact": "Active environment preserved.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\HWS\\official_runs\\**\\input_extracted\\tools\\prelaunch\\__pycache__",
+      "classification": "KEEP_EVIDENCE",
+      "action": "RETAIN_IN_PLACE_UNCHANGED",
+      "destination": null,
+      "sha256": null,
+      "inventory": {
+        "directories": 7,
+        "files": 14,
+        "bytes": 207495
+      },
+      "reason": "Embedded within seven official-run input extractions; apparent cache status does not override run-package provenance.",
+      "provenance_impact": "Official-run reproduction evidence preserved.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\HWS\\controller\\hwsctl\\src\\hwsctl\\**\\__pycache__",
+      "classification": "QUARANTINE_UNCERTAIN",
+      "action": "RETAIN_IN_PLACE_UNCHANGED",
+      "destination": null,
+      "sha256": null,
+      "inventory": {
+        "directories": 2,
+        "files": 18,
+        "bytes": 95805
+      },
+      "reason": "Normally regenerable, but the live controller is already a qualification-drift subject; deletion would introduce another source/runtime observation change before reconciliation.",
+      "provenance_impact": "Controller forensic state preserved.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\EHS\\v1.0.0\\reference\\__pycache__\\ehs_validate.cpython-313.pyc",
+      "classification": "KEEP_AUTHORITATIVE",
+      "action": "RETAIN_IN_PLACE_UNCHANGED",
+      "destination": null,
+      "sha256": "ab8c18e401fc8408fbeb49e5795c0b01ef70c07406a1b1f8369d645f8c8d396c",
+      "size_bytes": 4537,
+      "reason": "The bytecode is explicitly listed in EHS v1.0.0 MANIFEST.json and SHA256SUMS.txt; filename appearance cannot override package identity.",
+      "provenance_impact": "Exact EHS package preserved.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\Archive\\CanonicalReleases\\1891_03_08; D:\\ELBA_WORLD\\Governance\\Tranches\\1891_03_08; D:\\ELBA_WORLD\\History\\AnnualSynthesis; D:\\ELBA_WORLD\\History\\AuthorBrief",
+      "classification": "QUARANTINE_UNCERTAIN",
+      "action": "RETAIN_EMPTY_DIRECTORIES_IN_PLACE",
+      "destination": null,
+      "sha256": null,
+      "inventory": {
+        "directories": 4,
+        "entries": 0
+      },
+      "reason": "They are empty placeholders, but paths lie in protected Canon/Governance/History scopes and may encode expected workflow destinations.",
+      "provenance_impact": "No governance or product namespace removed.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\HWS\\apps\\HWSControlCenter\\src\\{v1.0.3,v1.1.0,v1.1.1}; D:\\ELBA_WORLD\\HWS\\apps\\HWSControlCenter\\previous_*",
+      "classification": "ARCHIVE_SUPERSEDED",
+      "action": "RETAIN_AS_EXISTING_ARCHIVAL_EVIDENCE",
+      "destination": null,
+      "sha256": null,
+      "reason": "Superseded sources and executables retain install, rollback and behavior lineage; current location already distinguishes them from current v1.2.0.",
+      "provenance_impact": "Version lineage preserved.",
+      "reversibility": "No mutation."
+    },
+    {
+      "path": "D:\\ELBA_WORLD\\Packages\\Ready; D:\\ELBA_WORLD\\Governance\\RunPackages\\Imported; parent/child tranche and official-run package copies",
+      "classification": "KEEP_EVIDENCE",
+      "action": "RETAIN_IN_PLACE_UNCHANGED",
+      "destination": null,
+      "sha256": null,
+      "reason": "Byte similarity does not make provenance roles duplicate: intake, imported governance, parent/child execution and official-run evidence are distinct.",
+      "provenance_impact": "End-to-end authority/execution lineage preserved.",
+      "reversibility": "No mutation."
+    }
+  ],
+  "round2_workspace": {
+    "path": "D:\\ELBA_WORLD\\ENGINEERING_TRANSITION_2026_08\\ROUND_2_WORKSPACE",
+    "branch": "engineering/v3-complete-implementation",
+    "head": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8",
+    "status": "CLEAN_POLICY_ONLY",
+    "v3_functionality_present": false,
+    "rollback_point": "5d7f214aa81713e034127ea7a1b3341b447ce4fe",
+    "policy_hardening_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "final_readiness": "READY_FOR_ROUND2_COMPLETE_IMPLEMENTATION",
+  "round1_remediation_performed": false
+}

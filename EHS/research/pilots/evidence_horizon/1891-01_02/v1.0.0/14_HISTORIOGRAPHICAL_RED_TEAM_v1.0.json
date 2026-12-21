@@ -1,0 +1,79 @@
+{
+  "schema": "ELBA-EHRP-HISTORIOGRAPHICAL-RED-TEAM-1",
+  "pilot": "EHRP-1891-01-02",
+  "tests": [
+    {
+      "id": "RT-EPIS-01",
+      "result": "PASS",
+      "finding": "Canon/model values are not admitted as evidence merely because true."
+    },
+    {
+      "id": "RT-ARCH-01",
+      "result": "PASS_WITH_EXPLICIT_LIMITS",
+      "finding": "No synthetic document corpus is created; only 8 abstract entailed-record episodes. Public-evidence baseline remains sparse."
+    },
+    {
+      "id": "RT-PREC-01",
+      "result": "PASS",
+      "finding": "Month precision enforced; exact HWS population/GDP/intensity/patch values excluded from historian claims."
+    },
+    {
+      "id": "RT-ANACH-01",
+      "result": "PASS",
+      "finding": "Latent actor perception retained only as anti-anachronism control."
+    },
+    {
+      "id": "RT-TELEO-01",
+      "result": "PASS",
+      "finding": "No later outcome or turning-point thesis is asserted."
+    },
+    {
+      "id": "RT-CAUS-01",
+      "result": "PASS",
+      "finding": "Pilot makes no causal inference from sequence adjacency."
+    },
+    {
+      "id": "RT-SCALE-01",
+      "result": "PASS",
+      "finding": "Monthly scope is explicitly methodological test interval, not historical periodization."
+    },
+    {
+      "id": "RT-PERIOD-01",
+      "result": "PASS",
+      "finding": "No chapter/period boundary proposed."
+    },
+    {
+      "id": "RT-SELECT-01",
+      "result": "PASS",
+      "finding": "Selection is based on evidentiary provenance, not model visibility/quantity."
+    },
+    {
+      "id": "RT-ABS-01",
+      "result": "PASS",
+      "finding": "Negative Canon facts fail silence diagnostics and are not exported as evidence."
+    },
+    {
+      "id": "RT-HORIZ-01",
+      "result": "PASS_WITH_EXPLICIT_LIMITS",
+      "finding": "Horizon sensitivity not testable until future retrospective horizons exist."
+    },
+    {
+      "id": "RT-RIVAL-01",
+      "result": "PASS",
+      "finding": "Three substantive rivals are addressed; one reveals a real nonblocking public-trace gap."
+    },
+    {
+      "id": "RT-MACRO-01",
+      "result": "PASS",
+      "finding": "No competing macro-interpretation requiring Project Author adjudication."
+    }
+  ],
+  "overall": "PASS_FOR_DESIGNATED_PRODUCT",
+  "designated_product": "EVIDENCE_HORIZON_RECONSTRUCTION_PILOT",
+  "limits": [
+    "Not a General History",
+    "Not an Analytical History",
+    "H1 is a distributed institutional envelope, not a single omniscient historian",
+    "H2 awaits future Canon"
+  ]
+}

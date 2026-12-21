@@ -1,0 +1,3381 @@
+{
+  "catalog_sha256": "ec0cd88caf6c2dd86ddedb0a1c5d02a3305f2277586f27b837f7f0a4b427b4ef",
+  "error_code_catalog": {
+    "entry_count": 113,
+    "path": "contracts/v3/protocol/error-code-catalog.json",
+    "schema_version": "1.1.0",
+    "sha256": "be1847e1f51d9e817eee35bbbb08922b9c7045c61a99fa51eb0beca4e767f011"
+  },
+  "schema": "ELBA-V3-SCHEMA-CATALOG-1",
+  "schema_count": 117,
+  "schemas": [
+    {
+      "class_name": "AuthorityAuthorityEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/authority-envelope.schema.json",
+      "path": "contracts/v3/authority/authority-envelope.schema.json",
+      "required": [
+        "authority_id",
+        "revision_id",
+        "subject_ref",
+        "action",
+        "scope",
+        "status",
+        "valid_from",
+        "valid_until",
+        "supersedes",
+        "authority_refs",
+        "trust_policy_ref",
+        "payload_sha256",
+        "signature"
+      ],
+      "sha256": "1695ff3e8ade873b185d4ee35562b4d74c76c96fc5a19d67acf5638fb3f82ebf",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityAuthorityResolutionResult",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/authority-resolution-result.schema.json",
+      "path": "contracts/v3/authority/authority-resolution-result.schema.json",
+      "required": [
+        "resolution_id",
+        "subject_ref",
+        "action",
+        "at_time",
+        "result",
+        "evidence_path",
+        "conflicts",
+        "external_reconciliation_required"
+      ],
+      "sha256": "832307652bec1d47d6b8d2efddd228d9337ef1f941b8228f83f5b5b4d58f49d8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityAuthorizationDecision",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/authorization-decision.schema.json",
+      "path": "contracts/v3/authority/authorization-decision.schema.json",
+      "required": [
+        "decision_id",
+        "subject_ref",
+        "requested_action",
+        "status",
+        "evidence_path",
+        "reason_codes",
+        "decided_at",
+        "authority_refs"
+      ],
+      "sha256": "ea55454cd270975b0db62808eca7f294991f21295889c9123659076ccbd9e5b9",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityCapabilityGrant",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/capability-grant.schema.json",
+      "path": "contracts/v3/authority/capability-grant.schema.json",
+      "required": [
+        "grant_id",
+        "revision_id",
+        "grantee_ref",
+        "capabilities",
+        "subject_scope",
+        "valid_from",
+        "valid_until",
+        "status",
+        "issuer_ref",
+        "authority_ref",
+        "signature"
+      ],
+      "sha256": "2b47cd33c5ffaefdc604d5b6e28c9db1681c0dc72c3dc5778e1b647de75d115b",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityPermissionDecision",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/permission-decision.schema.json",
+      "path": "contracts/v3/authority/permission-decision.schema.json",
+      "required": [
+        "decision_id",
+        "principal_ref",
+        "action",
+        "subject_ref",
+        "status",
+        "reasons",
+        "permission_snapshot_ref",
+        "decided_at",
+        "provenance_refs"
+      ],
+      "sha256": "3a4b24428dd02022be77a0735fbf1aea97e2c68aa6c110dcec952984856fe915",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthoritySignatureEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/signature-envelope.schema.json",
+      "path": "contracts/v3/authority/signature-envelope.schema.json",
+      "required": [
+        "profile",
+        "key_id",
+        "signer_subject",
+        "signature_base64url",
+        "signed_at",
+        "trust_policy_ref"
+      ],
+      "sha256": "bddd310f1b0649f8a8fb8f9c7eb232c446fdb7d4aa1fd02b6c4c07a3f5b76e7a",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthoritySignedEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/signed-envelope.schema.json",
+      "path": "contracts/v3/authority/signed-envelope.schema.json",
+      "required": [
+        "envelope_ref",
+        "unsigned_content_sha256",
+        "signature",
+        "trust_policy_ref",
+        "verification_status"
+      ],
+      "sha256": "f3268b18dc76424c5fb19f0319e8491f04f4f2557e1eace643d657d02a8dd0f8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthoritySupersessionEdge",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/supersession-edge.schema.json",
+      "path": "contracts/v3/authority/supersession-edge.schema.json",
+      "required": [
+        "edge_id",
+        "predecessor_ref",
+        "successor_ref",
+        "subject_ref",
+        "effective_time",
+        "authority_ref",
+        "status"
+      ],
+      "sha256": "dadc50c25a3d17ee1eedf8d285275f67c89a4668fa98ea81e9fcbff370a3df0c",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityTrustBinding",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/trust-binding.schema.json",
+      "path": "contracts/v3/authority/trust-binding.schema.json",
+      "required": [
+        "binding_id",
+        "subject_ref",
+        "trust_policy_ref",
+        "permitted_actions",
+        "valid_interval",
+        "status",
+        "authority_ref"
+      ],
+      "sha256": "a30c26019827b8e3c5d45c89b71c915a27ec7ce3e35d55c9a011ae881fffbf68",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityTrustPolicy",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/trust-policy.schema.json",
+      "path": "contracts/v3/authority/trust-policy.schema.json",
+      "required": [
+        "trust_policy_id",
+        "revision_id",
+        "status",
+        "valid_from",
+        "valid_until",
+        "root_keys",
+        "keys",
+        "roles",
+        "revocations",
+        "delegation_rules",
+        "predecessor_ref",
+        "authority_ref",
+        "signature"
+      ],
+      "sha256": "2ecdfe0ab74f7ff0aab00bbeb33d452a772a24007d5baf111bd5f5df56652a29",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityTrustRootUpdateEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/trust-root-update-envelope.schema.json",
+      "path": "contracts/v3/authority/trust-root-update-envelope.schema.json",
+      "required": [
+        "update_id",
+        "revision_id",
+        "predecessor_trust_policy_ref",
+        "successor_trust_policy_ref",
+        "recovery_procedure_ref",
+        "status",
+        "authority_ref",
+        "signature"
+      ],
+      "sha256": "66d6f9aaa70520a372c43d096bc0f324154cd9f4be737f37ce0f9ebc320f36a8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "AuthorityWriteBoundary",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/write-boundary.schema.json",
+      "path": "contracts/v3/authority/write-boundary.schema.json",
+      "required": [
+        "boundary_id",
+        "revision_id",
+        "logical_root",
+        "resolved_root",
+        "permitted_actions",
+        "prohibited_roots",
+        "status",
+        "authority_ref"
+      ],
+      "sha256": "52121c7370529d7b14f2a61b0ee4ec0839a2860544903782f84c5055929afb77",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "CanonCanonAdmissionRecord",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/canon/canon-admission-record.schema.json",
+      "path": "contracts/v3/canon/canon-admission-record.schema.json",
+      "required": [
+        "admission_id",
+        "revision_id",
+        "canon_decision_ref",
+        "exact_subject_refs",
+        "validation_status",
+        "committed_refs",
+        "recorded_at",
+        "authority_ref",
+        "receipt_ref"
+      ],
+      "sha256": "906a545427422936c165c3a0082ca5c0da2458705a6c835f7248017b4d00d8c8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "CanonCanonDecision",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/canon/canon-decision.schema.json",
+      "path": "contracts/v3/canon/canon-decision.schema.json",
+      "required": [
+        "canon_decision_id",
+        "revision_id",
+        "decision_status",
+        "subject_branch_ref",
+        "run_ref",
+        "input_checkpoint_ref",
+        "output_checkpoint_ref",
+        "object_refs",
+        "valid_scope",
+        "effective_time",
+        "authority_ref",
+        "trust_policy_ref",
+        "signature"
+      ],
+      "sha256": "2c378bfc14f5183edf998e047c7642ccdc2baf335c360c4dddf2252510af6367",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsActivityPlan",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/activity-plan.schema.json",
+      "path": "contracts/v3/ehs/activity-plan.schema.json",
+      "required": [
+        "activity_plan_id",
+        "revision_id",
+        "activity_type",
+        "principal_ref",
+        "agent_ref",
+        "input_refs",
+        "output_schema_refs",
+        "tool_refs",
+        "permission_snapshot_ref",
+        "budget",
+        "retry_policy",
+        "review_requirement",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "7c331c2a904a4013360c509b16329f9b2fe5add0f59ae704e47e571c636c16e6",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsAdjudication",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/adjudication.schema.json",
+      "path": "contracts/v3/ehs/adjudication.schema.json",
+      "required": [
+        "adjudication_id",
+        "revision_id",
+        "submission_ref",
+        "review_report_refs",
+        "decision",
+        "deciding_identity_ref",
+        "rationale",
+        "effective_time",
+        "authority_ref",
+        "status"
+      ],
+      "sha256": "bdfc6265398797ee4f498af92c2d4a34ec1a3381ac37bf67e7bf92854121675d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsAgentIdentity",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/agent-identity.schema.json",
+      "path": "contracts/v3/ehs/agent-identity.schema.json",
+      "required": [
+        "agent_id",
+        "revision_id",
+        "principal_ref",
+        "role",
+        "provider_ref",
+        "model_ref",
+        "tool_registry_ref",
+        "capability_refs",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "ae5e48f34703e2775a09e821156c29be3fd1ba52111eb52a4b52b076e634f201",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsAgentRun",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/agent-run.schema.json",
+      "path": "contracts/v3/ehs/agent-run.schema.json",
+      "required": [
+        "agent_run_id",
+        "activity_ref",
+        "activity_type",
+        "principal_id",
+        "agent_instance_id",
+        "agent_role",
+        "model_provider",
+        "model_id",
+        "model_revision_or_digest",
+        "inference_configuration",
+        "system_prompt_sha256",
+        "instruction_bundle_refs",
+        "tool_registry_ref",
+        "tool_call_records",
+        "permission_snapshot_ref",
+        "input_refs",
+        "input_bundle_sha256",
+        "output_refs",
+        "output_bundle_sha256",
+        "environment_ref",
+        "started_at",
+        "ended_at",
+        "nondeterminism_disclosure",
+        "human_intervention_refs",
+        "failure_or_limitations",
+        "status"
+      ],
+      "sha256": "0678cd4eef875e27fde6ede1a0687f55d967d92349679bd974276431f91f7677",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsAiProviderIdentity",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/ai-provider-identity.schema.json",
+      "path": "contracts/v3/ehs/ai-provider-identity.schema.json",
+      "required": [
+        "provider_id",
+        "revision_id",
+        "provider_name",
+        "service_class",
+        "model_registry_ref",
+        "data_policy_ref",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "aaf95f6cc6fac5406adf30644a449499a648a704108ed9085e2f0e06c675f804",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsCausalExplanation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/causal-explanation.schema.json",
+      "path": "contracts/v3/ehs/causal-explanation.schema.json",
+      "required": [
+        "explanation_id",
+        "revision_id",
+        "question_ref",
+        "claim_refs",
+        "cause_refs",
+        "mechanism_refs",
+        "context_refs",
+        "mediator_refs",
+        "temporal_ordering",
+        "counter_evidence_refs",
+        "rival_explanations",
+        "causal_model_refs",
+        "trace_refs",
+        "sensitivity_refs",
+        "limitations",
+        "claim_ceiling",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "59450b1f4ffe7cb14018741adedd65be6a87e6f0aaecfc846b9559b9d268bd5f",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsCitation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/citation.schema.json",
+      "path": "contracts/v3/ehs/citation.schema.json",
+      "required": [
+        "citation_id",
+        "revision_id",
+        "product_span",
+        "evidence_ref",
+        "source_ref",
+        "source_content_sha256",
+        "locator",
+        "mode",
+        "transformation_trail",
+        "rendering_style",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "e16b8edd998d8c75f63cc8a7a9b9f8db044045b2a3e685fdc1e639e577fb9a34",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsClaimDependency",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim-dependency.schema.json",
+      "path": "contracts/v3/ehs/claim-dependency.schema.json",
+      "required": [
+        "claim_dependency_id",
+        "claim_ref",
+        "dependency_ref",
+        "dependency_kind",
+        "materiality",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "b5e6b9f940fdf62b1ef146f588d746b6f3fcb5f943162a24e98e88081389fa12",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsClaimEvidenceLink",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim-evidence-link.schema.json",
+      "path": "contracts/v3/ehs/claim-evidence-link.schema.json",
+      "required": [
+        "claim_evidence_link_id",
+        "revision_id",
+        "claim_ref",
+        "evidence_ref",
+        "evidence_selector",
+        "relation",
+        "inference_method",
+        "strength_basis",
+        "scope",
+        "author_ref",
+        "uncertainty_refs",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "ff9b13b95013e8345292535097a876ba0f9b017faeb28bf9965d0e02185e7962",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsClaimPolicy",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim-policy.schema.json",
+      "path": "contracts/v3/ehs/claim-policy.schema.json",
+      "required": [
+        "claim_policy_id",
+        "revision_id",
+        "target_level",
+        "rules",
+        "evidence_ceiling_rules",
+        "uncertainty_language_rules",
+        "downgrade_rules",
+        "abstention_rules",
+        "override_policy_ref",
+        "status",
+        "authority_ref"
+      ],
+      "sha256": "917d901caf8bc613c1442a3baa2084d8053fb55084b4961e0a98b12c87235b48",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsClaim",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim.schema.json",
+      "path": "contracts/v3/ehs/claim.schema.json",
+      "required": [
+        "claim_id",
+        "claim_revision_id",
+        "question_ref",
+        "claim_text",
+        "claim_type",
+        "claim_level",
+        "scope",
+        "asserted_by_ref",
+        "support_links",
+        "opposition_links",
+        "uncertainty_statement",
+        "confidence_basis",
+        "qualification_refs",
+        "dependency_refs",
+        "limitations",
+        "status",
+        "submission_ref",
+        "review_disposition_refs"
+      ],
+      "sha256": "273fec4c19fff235eb4b1e77fe24dad9b8f896781ff99aea95cec7bb5289880a",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsCounterfactualComparison",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/counterfactual-comparison.schema.json",
+      "path": "contracts/v3/ehs/counterfactual-comparison.schema.json",
+      "required": [
+        "comparison_id",
+        "revision_id",
+        "factual_branch_ref",
+        "intervention_branch_ref",
+        "minimal_intervention_ref",
+        "comparability_checks",
+        "model_refs",
+        "outcome_contrast",
+        "sensitivity_ensemble_ref",
+        "scope",
+        "claim_restrictions",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "587085008b4d6ebf9722399c7f0af94cedc96f57df1b6aa8224bcbacefd8d32c",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsEvidenceAdmission",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/evidence-admission.schema.json",
+      "path": "contracts/v3/ehs/evidence-admission.schema.json",
+      "required": [
+        "evidence_admission_id",
+        "revision_id",
+        "proposed_observation_ref",
+        "proposed_source_ref",
+        "research_scope",
+        "admissibility_rule_ref",
+        "decision",
+        "deciding_identity_ref",
+        "conflicts",
+        "limitations",
+        "effective_time",
+        "receipt_ref",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "7950d578eca7a9f77699eca03ed4da4d6f0c8995a397df8c4cdbc316a1d81287",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsEvidenceItem",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/evidence-item.schema.json",
+      "path": "contracts/v3/ehs/evidence-item.schema.json",
+      "required": [
+        "evidence_item_id",
+        "revision_id",
+        "admission_ref",
+        "observation_ref",
+        "source_ref",
+        "selector",
+        "transformation",
+        "relevance",
+        "reliability",
+        "limitations",
+        "applicable_scope",
+        "uncertainty_refs",
+        "custody_refs",
+        "status"
+      ],
+      "sha256": "c21c3a99c3fec7ab27da699a3fa4b1fc0c35145cb1495a0147977ed67e40f4b8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsHarmRepresentation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/harm-representation.schema.json",
+      "path": "contracts/v3/ehs/harm-representation.schema.json",
+      "required": [
+        "harm_representation_id",
+        "revision_id",
+        "harm_process_refs",
+        "affected_population_refs",
+        "responsibility_assertion_refs",
+        "aggregation_rules",
+        "source_condition_refs",
+        "access_policy_ref",
+        "claim_restrictions",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "461e59a469cb618091aa9f7f0f0d5143ae90cfc756c21826ff516d12b8c00ffe",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsHarmReview",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/harm-review.schema.json",
+      "path": "contracts/v3/ehs/harm-review.schema.json",
+      "required": [
+        "harm_review_id",
+        "revision_id",
+        "subject_ref",
+        "harm_process_refs",
+        "affected_population_refs",
+        "reviewer_ref",
+        "independence_assessment_ref",
+        "findings",
+        "decision",
+        "limitations",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "9b79f8e39e4045122b0533184bf3de6749f944ae7356ae7e873d4448e22a7a81",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsHypothesis",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/hypothesis.schema.json",
+      "path": "contracts/v3/ehs/hypothesis.schema.json",
+      "required": [
+        "hypothesis_id",
+        "revision_id",
+        "question_ref",
+        "statement",
+        "alternatives",
+        "discriminating_observation_refs",
+        "falsifiers",
+        "prior_basis",
+        "update_history",
+        "unresolved_evidence_refs",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "cac682e7dbc7c497c702dcd980867c75c7030e00692264edcda7995a2dcc7c4d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsIndependenceAssessment",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/independence-assessment.schema.json",
+      "path": "contracts/v3/ehs/independence-assessment.schema.json",
+      "required": [
+        "independence_assessment_id",
+        "revision_id",
+        "submission_ref",
+        "submitter_ref",
+        "reviewer_ref",
+        "profile_ref",
+        "conflict_attributes",
+        "result",
+        "reason_codes",
+        "assessed_at",
+        "provenance_refs"
+      ],
+      "sha256": "9c45edf7452011d021b43021d2dd81d34f81d322e916653806f3c8c6e2b82c68",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsProduct",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/product.schema.json",
+      "path": "contracts/v3/ehs/product.schema.json",
+      "required": [
+        "product_id",
+        "revision_id",
+        "charter_ref",
+        "question_refs",
+        "claim_refs",
+        "synthesis_ref",
+        "citation_refs",
+        "author_editor_agent_refs",
+        "historiographical_approach",
+        "intended_audience",
+        "uncertainty",
+        "limitations",
+        "review_packet_ref",
+        "harm_review_ref",
+        "rendering_artifact_refs",
+        "product_status",
+        "publication_decision_ref",
+        "canon_relation_ref",
+        "provenance_refs"
+      ],
+      "sha256": "7b7646a2405c6c031bd8d0ee0436cd0b7df2436bef16c16e851d9fee6470376a",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsResearchCharter",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/research-charter.schema.json",
+      "path": "contracts/v3/ehs/research-charter.schema.json",
+      "required": [
+        "charter_id",
+        "revision_id",
+        "subject_ref",
+        "lane",
+        "temporal_scope",
+        "spatial_scope",
+        "entity_scope",
+        "canonical_anchor_ref",
+        "allowed_evidence_classes",
+        "excluded_sources",
+        "privileged_source_rules",
+        "question_types",
+        "claim_ceiling",
+        "harm_policy_ref",
+        "sensitivity_policy_ref",
+        "resource_budget",
+        "review_profile_ref",
+        "publication_policy",
+        "authority_ref",
+        "expires_at",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "3cf51e554626396b7c8fe89af85b74887fbb9b2073ca45c496638789884e2725",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsResearchQuestion",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/research-question.schema.json",
+      "path": "contracts/v3/ehs/research-question.schema.json",
+      "required": [
+        "question_id",
+        "revision_id",
+        "charter_ref",
+        "wording",
+        "parent_question_refs",
+        "scope",
+        "horizon",
+        "concept_refs",
+        "required_evidence",
+        "evaluation_criteria",
+        "status",
+        "dependency_refs",
+        "creator_ref",
+        "provenance_refs"
+      ],
+      "sha256": "8a2b6a8fc79987679f7e82fbf5c6d379e40af8da92111b795362e6bc637c4f0d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsReviewAssignment",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-assignment.schema.json",
+      "path": "contracts/v3/ehs/review-assignment.schema.json",
+      "required": [
+        "assignment_id",
+        "revision_id",
+        "submission_ref",
+        "reviewer_principal_ref",
+        "reviewer_agent_ref",
+        "review_profile_ref",
+        "independence_assessment_ref",
+        "assigned_at",
+        "status",
+        "authority_ref"
+      ],
+      "sha256": "8fa52918e7eef9658b51869bbfcd0657b0a54088815c4b8d6d7ece6dadcd8de1",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsReviewRecord",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-record.schema.json",
+      "path": "contracts/v3/ehs/review-record.schema.json",
+      "required": [
+        "review_record_id",
+        "revision_id",
+        "submission_ref",
+        "assignment_ref",
+        "report_ref",
+        "adjudication_ref",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "1171dee386a615bfa92ac85fd3780f60551ac3996071c4b101c00d832247c933",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsReviewReport",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-report.schema.json",
+      "path": "contracts/v3/ehs/review-report.schema.json",
+      "required": [
+        "review_report_id",
+        "revision_id",
+        "assignment_ref",
+        "submission_ref",
+        "reviewer_ref",
+        "findings",
+        "disposition",
+        "recommendation",
+        "input_bundle_sha256",
+        "output_sha256",
+        "submitted_at",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "d9580e36477755065525220714b9227e1c746cec80148f16ce4b8581e0f93679",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsReviewSubmission",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-submission.schema.json",
+      "path": "contracts/v3/ehs/review-submission.schema.json",
+      "required": [
+        "submission_id",
+        "revision_id",
+        "submitted_object_refs",
+        "input_bundle_sha256",
+        "submitter_ref",
+        "sealed_at",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "55763d05b455b7b38a1052d0c3e3561dd3bf9a8041f7f892e9370a251c5e4518",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsRevisionImpact",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/revision-impact.schema.json",
+      "path": "contracts/v3/ehs/revision-impact.schema.json",
+      "required": [
+        "revision_impact_id",
+        "revision_id",
+        "changed_dependency_ref",
+        "affected_refs",
+        "impact",
+        "materiality",
+        "required_actions",
+        "status",
+        "assessed_at",
+        "provenance_refs"
+      ],
+      "sha256": "f42992c523d4fe033405a5ba9e1b07acd12e920c41b35f1061560df681828ba7",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsRevision",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/revision.schema.json",
+      "path": "contracts/v3/ehs/revision.schema.json",
+      "required": [
+        "revision_id",
+        "revision_number",
+        "subject_ref",
+        "predecessor_ref",
+        "change_summary",
+        "dependency_refs",
+        "validation_status",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "ad447b49839c6e4bc28e12cda05cc4f50ba890a9f84c8bdf353e61cee9e9a1e5",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsSourceFamily",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/source-family.schema.json",
+      "path": "contracts/v3/ehs/source-family.schema.json",
+      "required": [
+        "source_family_id",
+        "revision_id",
+        "name",
+        "source_class",
+        "scope",
+        "access_policy_ref",
+        "criticism_profile_ref",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "98ed689e7a3779b606f54bb6404dddc4df39e898068ed5a5bfe4771a96e263d1",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsSourceInstance",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/source-instance.schema.json",
+      "path": "contracts/v3/ehs/source-instance.schema.json",
+      "required": [
+        "source_instance_id",
+        "revision_id",
+        "source_family_ref",
+        "content_ref",
+        "content_sha256",
+        "producer_ref",
+        "production_time",
+        "perspective_ref",
+        "preservation_state",
+        "access_policy_ref",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "094281248e94b641fb47045a4ba7ded30e9f4d17e2e2f219afd199b4fd089d32",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsSynthesis",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/synthesis.schema.json",
+      "path": "contracts/v3/ehs/synthesis.schema.json",
+      "required": [
+        "synthesis_id",
+        "revision_id",
+        "charter_ref",
+        "question_refs",
+        "claim_refs",
+        "explanation_refs",
+        "opposition_refs",
+        "uncertainty_statement",
+        "limitations",
+        "dependency_refs",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "96f793a9d76b524f93e5cfb583f9d99a529e94c0d0de627eb8cc11cf49786202",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "EhsToolInvocation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/tool-invocation.schema.json",
+      "path": "contracts/v3/ehs/tool-invocation.schema.json",
+      "required": [
+        "tool_invocation_id",
+        "revision_id",
+        "agent_run_ref",
+        "tool_ref",
+        "input_sha256",
+        "output_sha256",
+        "started_at",
+        "ended_at",
+        "permission_snapshot_ref",
+        "status",
+        "limitations",
+        "provenance_refs"
+      ],
+      "sha256": "a841fed1be0fefccf551cc47f5ed2a6fb1d243c9e3f70c0a8ff6985ebd40324d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "IdentityBranchIdentity",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/branch-identity.schema.json",
+      "path": "contracts/v3/identity/branch-identity.schema.json",
+      "required": [
+        "branch_id",
+        "lane",
+        "revision_id",
+        "parent_branch_ref",
+        "realization_id",
+        "status",
+        "provenance_refs"
+      ],
+      "sha256": "45977ea9f148007dd5a4f6c34368ea6d76bd22e3423caf7d606e203749ecc0d3",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "IdentityComponentIdentity",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/component-identity.schema.json",
+      "path": "contracts/v3/identity/component-identity.schema.json",
+      "required": [
+        "component_id",
+        "component_version",
+        "artifact_ref",
+        "source_commit",
+        "dependency_lock_ref",
+        "schema_catalog_ref",
+        "environment_ref",
+        "status",
+        "content_sha256",
+        "provenance_refs"
+      ],
+      "sha256": "3ee2e821f7838d501b79d3869e8e12ba12ad8f65b2f79f5332dcdf103530d345",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "IdentityPrincipalIdentity",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/principal-identity.schema.json",
+      "path": "contracts/v3/identity/principal-identity.schema.json",
+      "required": [
+        "principal_id",
+        "principal_type",
+        "revision_id",
+        "display_name",
+        "status",
+        "capability_refs",
+        "provenance_refs"
+      ],
+      "sha256": "16da691b71a8844e6bfa492387c16acac02dc9476174c0269852c0adab585d32",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "IdentityTypedRef",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/typed-ref.schema.json",
+      "path": "contracts/v3/identity/typed-ref.schema.json",
+      "required": [
+        "ref_type",
+        "object_id",
+        "revision_id",
+        "sha256",
+        "schema_sha256",
+        "artifact_path_hint",
+        "valid_time",
+        "selector"
+      ],
+      "sha256": "d540b1bcc6d6807bd4a80a87bcc09fe265a7dabadc909b7e119ceac9377e7d58",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "IntegratedBaselineManifest",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/integrated_baseline_manifest.schema.json",
+      "path": "contracts/v3/integrated_baseline_manifest.schema.json",
+      "required": [
+        "baseline_id",
+        "baseline_version",
+        "status",
+        "purpose",
+        "created_at",
+        "valid_from",
+        "valid_until",
+        "supersedes",
+        "authority_refs",
+        "trust_policy_ref",
+        "architecture_resolution_refs",
+        "hws_kernel_artifact_ref",
+        "world_runtime_artifact_ref",
+        "capability_pack_refs",
+        "schema_set_ref",
+        "model_set_ref",
+        "configuration_set_ref",
+        "environment_ref",
+        "migration_ref",
+        "qualification_refs",
+        "permitted_uses",
+        "prohibited_claims",
+        "content_sha256"
+      ],
+      "sha256": "67f5129f5bfa2d047a8eb464be2d870cc383617b359c2c257dec29823ab1f91c",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ObjectEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/object-envelope.schema.json",
+      "path": "contracts/v3/object-envelope.schema.json",
+      "required": [
+        "schema_uri",
+        "schema_version",
+        "schema_sha256",
+        "object_id",
+        "object_type",
+        "revision_id",
+        "subject_id",
+        "status",
+        "lane",
+        "valid_time",
+        "transaction_time",
+        "recorded_at",
+        "created_by",
+        "baseline_id",
+        "branch_id",
+        "authority_refs",
+        "permission_ref",
+        "supersedes",
+        "content_sha256",
+        "payload",
+        "retention_class",
+        "sensitivity",
+        "signature"
+      ],
+      "sha256": "3b41b5efd6d94cc3f789722b2f39c0f35ac79be5e5a15476314a0473356b17e4",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "OperationAuditReceipt",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/audit-receipt.schema.json",
+      "path": "contracts/v3/operation/audit-receipt.schema.json",
+      "required": [
+        "receipt_id",
+        "revision_id",
+        "command_ref",
+        "action",
+        "target_ref",
+        "input_sha256",
+        "status",
+        "error_code",
+        "authority_path",
+        "changed_destinations",
+        "recorded_at",
+        "executor_ref",
+        "content_sha256"
+      ],
+      "sha256": "306a5c8f10818bdc9f760628c46452e03ce5364334ac3dfac7945e309aaa9cff",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "OperationCommandEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/command-envelope.schema.json",
+      "path": "contracts/v3/operation/command-envelope.schema.json",
+      "required": [
+        "command_id",
+        "command_type",
+        "idempotency_key",
+        "requested_action",
+        "target_subject_ref",
+        "target_lane",
+        "branch_ref",
+        "realization_ref",
+        "expected_snapshot_id",
+        "expected_revision",
+        "principal_ref",
+        "session_ref",
+        "permission_context_ref",
+        "authority_refs",
+        "qualification_refs",
+        "input_refs",
+        "parameters",
+        "parameters_sha256",
+        "requested_at",
+        "not_after",
+        "nonce",
+        "dry_run",
+        "write_plan_hash",
+        "confirmation_token",
+        "correlation_id",
+        "signature"
+      ],
+      "sha256": "2c7ad43e8472ab28c9bf58a7780a00c0db99064ac3fceec6c4f7d1314da92621",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "OperationCommandResult",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/command-result.schema.json",
+      "path": "contracts/v3/operation/command-result.schema.json",
+      "required": [
+        "command_id",
+        "correlation_id",
+        "status",
+        "outcome",
+        "error_code",
+        "write_plan",
+        "write_plan_hash",
+        "validation_receipt_ref",
+        "authorization_decision_ref",
+        "execution_ref",
+        "committed_revision_refs",
+        "audit_receipt_ref",
+        "pre_state_ref",
+        "post_state_ref",
+        "changed_destinations",
+        "started_at",
+        "completed_at",
+        "executor_ref"
+      ],
+      "sha256": "42d88f05b96ef2a2e451c106407e1f5f2815cfe7530d11141a14561e02f59230",
+      "version": "2.0.0"
+    },
+    {
+      "class_name": "OperationWritePlan",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/write-plan.schema.json",
+      "path": "contracts/v3/operation/write-plan.schema.json",
+      "required": [
+        "write_plan_id",
+        "revision_id",
+        "command_ref",
+        "expected_snapshot_ref",
+        "destinations",
+        "operations",
+        "content_sha256",
+        "status"
+      ],
+      "sha256": "77dadbfc57514ff4e0396867506bb149e03240ff1568387799280fd920d4d45c",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProposalBranchInterventionProposal",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/branch-intervention-proposal.schema.json",
+      "path": "contracts/v3/proposal/branch-intervention-proposal.schema.json",
+      "required": [
+        "parent_branch_ref",
+        "parent_checkpoint_ref",
+        "proposed_fork_time",
+        "lane",
+        "changed_fact_or_rule_declarations",
+        "scope",
+        "rationale",
+        "uncertainty_refs",
+        "comparability_assessment",
+        "random_address_policy_ref"
+      ],
+      "sha256": "543d95cbf0eaba3c2a5c69d9e91c43163751e05276d5b0d615563f5b4f84bfbc",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProposalEntityChangeProposal",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/entity-change-proposal.schema.json",
+      "path": "contracts/v3/proposal/entity-change-proposal.schema.json",
+      "required": [
+        "entity_ref",
+        "vocabulary_refs",
+        "assertion_operations",
+        "relation_operations",
+        "lifecycle_operations",
+        "proposed_valid_time",
+        "lineage_allocation_implications",
+        "conservation_implications"
+      ],
+      "sha256": "819cec9156934743649094f0862680684bc9948c16b9850fc9c456981ed69f3e",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProposalProposalEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/proposal-envelope.schema.json",
+      "path": "contracts/v3/proposal/proposal-envelope.schema.json",
+      "required": [
+        "proposal_id",
+        "revision",
+        "previous_revision_ref",
+        "proposal_kind",
+        "status",
+        "creator_ref",
+        "created_at",
+        "base_snapshot_ref",
+        "target_subject_refs",
+        "proposed_valid_time",
+        "input_refs",
+        "rationale",
+        "uncertainty_refs",
+        "payload",
+        "payload_sha256",
+        "proposal_permission_ref",
+        "provenance_refs"
+      ],
+      "sha256": "99fef01540f893bc6acc43844c816bd7e732acd22ae73b63c2ab6d40d68038c1",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProposalResolutionChangeProposal",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/resolution-change-proposal.schema.json",
+      "path": "contracts/v3/proposal/resolution-change-proposal.schema.json",
+      "required": [
+        "target_ref",
+        "current_resolution_profile_ref",
+        "requested_vector_changes",
+        "trigger_evidence_refs",
+        "causal_sufficiency_assessment",
+        "evidence_ceiling_assessment",
+        "archive_backing_refs",
+        "conservation_assessment",
+        "information_loss_assessment"
+      ],
+      "sha256": "9ce18d8fdbdefbe10f5a20efc980b6ff05d2196eb8fd6101ccb97eba20eb22bb",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProtocolClientHello",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/client-hello.schema.json",
+      "path": "contracts/v3/protocol/client-hello.schema.json",
+      "required": [
+        "protocol_version",
+        "component_identity_ref",
+        "executable_sha256",
+        "schema_catalog_sha256",
+        "supported_capabilities",
+        "nonce"
+      ],
+      "sha256": "42c158318dabf6527fb5a60f21bd1d650f053cc31787afe4c36d0ccd46d3f08d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProtocolErrorDescriptor",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/error-descriptor.schema.json",
+      "path": "contracts/v3/protocol/error-descriptor.schema.json",
+      "required": [
+        "code",
+        "reason_key",
+        "correlation_id",
+        "domain",
+        "severity",
+        "retryable",
+        "human_summary",
+        "machine_details",
+        "evidence_refs",
+        "remediation_authority_class"
+      ],
+      "sha256": "ef28c0cfaba004d142666f2d0419846f039a73bf8473e8b8f2fb704404a18c51",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProtocolEventNotification",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/event-notification.schema.json",
+      "path": "contracts/v3/protocol/event-notification.schema.json",
+      "required": [
+        "notification_id",
+        "event_type",
+        "contract_version",
+        "sequence",
+        "occurred_at",
+        "subject_ref",
+        "payload"
+      ],
+      "sha256": "658e66ed5fccc757d574671813811f8ea634aa239e727c96f0c7698f264fc319",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProtocolRequest",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/request.schema.json",
+      "path": "contracts/v3/protocol/request.schema.json",
+      "required": [
+        "request_id",
+        "correlation_id",
+        "method",
+        "contract_version",
+        "snapshot_token",
+        "principal_context_ref",
+        "deadline",
+        "payload"
+      ],
+      "sha256": "2f138f0ad2f072bb53322f6f6646902e51da6a66243933724a2de9495328999a",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProtocolResponse",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/response.schema.json",
+      "path": "contracts/v3/protocol/response.schema.json",
+      "required": [
+        "request_id",
+        "correlation_id",
+        "status",
+        "contract_version",
+        "snapshot_id",
+        "source_refs",
+        "as_of_transaction_time",
+        "staleness",
+        "payload",
+        "error"
+      ],
+      "sha256": "b3113497bbd82945286a6720b9b5bcc39f25eb3bd781f6e18a80becbe0c2fcb1",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "ProtocolServerHello",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/server-hello.schema.json",
+      "path": "contracts/v3/protocol/server-hello.schema.json",
+      "required": [
+        "protocol_version",
+        "component_identity_ref",
+        "executable_sha256",
+        "schema_catalog_sha256",
+        "accepted_capabilities",
+        "session_id",
+        "nonce",
+        "status"
+      ],
+      "sha256": "179698d3faa0fa76ff6e4bbbcf13b69d50bed950214ecfbaa39a8bb0b94aec26",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "QualificationQualificationCandidate",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/qualification/qualification-candidate.schema.json",
+      "path": "contracts/v3/qualification/qualification-candidate.schema.json",
+      "required": [
+        "candidate_id",
+        "revision_id",
+        "profile_ref",
+        "subject_ref",
+        "dependency_refs",
+        "environment_ref",
+        "scope",
+        "intended_use",
+        "evidence_refs",
+        "assessor_ref",
+        "independence_assessment_ref",
+        "assumptions",
+        "uncertainty_quantification",
+        "claims_permitted",
+        "claims_excluded",
+        "limitations",
+        "failure_effects",
+        "requalification_triggers",
+        "status",
+        "acceptance_criteria",
+        "assessor",
+        "test_evidence_refs",
+        "known_limitations",
+        "suspension_conditions",
+        "revocation_conditions",
+        "supersession_conditions",
+        "issued_at",
+        "valid_from",
+        "valid_until",
+        "validity_event_refs",
+        "issuer_ref",
+        "authority_ref",
+        "status_transition_refs"
+      ],
+      "sha256": "f443f0975fde6ba9bb40b2fc45def43c64e6b27f3e5c902db6f7480602210583",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "QualificationQualificationEnvelope",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/qualification/qualification-envelope.schema.json",
+      "path": "contracts/v3/qualification/qualification-envelope.schema.json",
+      "required": [
+        "qualification_id",
+        "revision_id",
+        "record",
+        "payload_sha256",
+        "signature"
+      ],
+      "sha256": "6490b3e02aaf9122138ef9be7dce96ff02cdd7f9b6e19f6b34e9112b6c8304f5",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "QualificationQualificationProfile",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/qualification/qualification-profile.schema.json",
+      "path": "contracts/v3/qualification/qualification-profile.schema.json",
+      "required": [
+        "profile_id",
+        "profile_revision",
+        "primary_family",
+        "subject_types",
+        "intended_uses",
+        "acceptance_criteria",
+        "failure_effects",
+        "requalification_triggers",
+        "status",
+        "authority_ref"
+      ],
+      "sha256": "7ded19c93fb224ef3dd4745899ccaa811520a28a0f48b6db79b7be627e2412ad",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "StatusHistoricalInstant",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/historical-instant.schema.json",
+      "path": "contracts/v3/status/historical-instant.schema.json",
+      "required": [
+        "calendar_id",
+        "original_label",
+        "normalized_ordinal",
+        "subday_fraction",
+        "precision",
+        "boundary_convention",
+        "uncertainty"
+      ],
+      "sha256": "b1b35e888819443900071704e5ea2cbcfc6da8fb9d222912f4c4fb13693594db",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "StatusLaneFrontier",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/lane-frontier.schema.json",
+      "path": "contracts/v3/status/lane-frontier.schema.json",
+      "required": [
+        "frontier_id",
+        "lane",
+        "frontier_kind",
+        "status",
+        "frontier_time",
+        "source_refs",
+        "confidence",
+        "staleness"
+      ],
+      "sha256": "934dc2de5026f09739bcb111f105635d6a0f5e2a7a5cf9a68fe4df47fb8ae958",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "StatusMultiClockSet",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/multi-clock-set.schema.json",
+      "path": "contracts/v3/status/multi-clock-set.schema.json",
+      "required": [
+        "occurrence_time",
+        "actor_knowledge_time",
+        "record_creation_revision_time",
+        "archive_access_time",
+        "ehs_acquisition_time",
+        "interpretation_review_time",
+        "publication_time",
+        "system_transaction_supersession_time"
+      ],
+      "sha256": "0d79dfe0520cf978f782f6ce8fd374a23f6277c1c65ea75b23c0698bf3c0a3c4",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "StatusProjectStatusSnapshot",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/project-status-snapshot.schema.json",
+      "path": "contracts/v3/status/project-status-snapshot.schema.json",
+      "required": [
+        "snapshot_id",
+        "revision_id",
+        "actual_execution_frontier",
+        "local_canon_frontier",
+        "governance_frontier",
+        "ehs_research_frontier",
+        "tranche_review_frontier",
+        "qualification_frontiers",
+        "publication_frontier",
+        "control_display_frontier",
+        "transaction_time",
+        "source_refs"
+      ],
+      "sha256": "81104eec3f4d31c91414aabf2e020c67544b161911780f8f44057d098c8b6e58",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "StatusStaleDeclaration",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/stale-declaration.schema.json",
+      "path": "contracts/v3/status/stale-declaration.schema.json",
+      "required": [
+        "declaration_id",
+        "revision_id",
+        "subject_ref",
+        "declared_status",
+        "declared_at",
+        "authority_refs",
+        "supersession_refs",
+        "provenance_refs"
+      ],
+      "sha256": "1ecf925277c83955f63b06d419390e305993b10e8821a225a8506ab4c8c7173f",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "StatusStalenessAssessment",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/staleness-assessment.schema.json",
+      "path": "contracts/v3/status/staleness-assessment.schema.json",
+      "required": [
+        "assessment_id",
+        "declaration_ref",
+        "assessed_at",
+        "result",
+        "reasons",
+        "effective_authority_refs"
+      ],
+      "sha256": "4f556cef93b17354db8f90f021fef3ecb969c0bee7c868f6812344c7a7b5b017",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldAccessEvent",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/access-event.schema.json",
+      "path": "contracts/v3/world/access-event.schema.json",
+      "required": [
+        "access_event_id",
+        "observer_ref",
+        "source_ref",
+        "access_time",
+        "access_mechanism",
+        "authorization_ref",
+        "completeness",
+        "redactions",
+        "custody_refs",
+        "result_sha256"
+      ],
+      "sha256": "b819b5817f92672292f2c89f4be59ed69edd0c8009f37802f32f00afbf97a322",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldAgencyEpisode",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/agency-episode.schema.json",
+      "path": "contracts/v3/world/agency-episode.schema.json",
+      "required": [
+        "agency_episode_id",
+        "entity_ref",
+        "representation_ref",
+        "office_or_mandate_ref",
+        "valid_interval",
+        "authority_scope",
+        "decision_capacity",
+        "goal_and_interest_assertions",
+        "institutional_constraints",
+        "belief_state_ref",
+        "memory_state_ref",
+        "relationship_view_ref",
+        "strategic_culture_assertions",
+        "ideological_assertions",
+        "action_repertoire_ref",
+        "decision_policy_ref",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "7e08913f6ee8f32973efbe02cea234b50e5d222292aff36839e26ed3bd5fefc2",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldBeliefState",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/belief-state.schema.json",
+      "path": "contracts/v3/world/belief-state.schema.json",
+      "required": [
+        "belief_state_id",
+        "revision_id",
+        "entity_ref",
+        "perspective_ref",
+        "valid_interval",
+        "beliefs",
+        "information_cutoff",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "e33d746243029ed86faf7f5d67553a577f972c85f5060373eb9603dd62ecad2c",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldBranchManifest",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/branch-manifest.schema.json",
+      "path": "contracts/v3/world/branch-manifest.schema.json",
+      "required": [
+        "branch_id",
+        "lane",
+        "parent_branch_id",
+        "parent_checkpoint_ref",
+        "fork_time",
+        "intervention_ref",
+        "realization_id",
+        "random_root",
+        "random_address_policy_ref",
+        "world_version",
+        "model_version",
+        "schema_version",
+        "purpose",
+        "permitted_claims",
+        "prohibited_claims",
+        "authority_ref"
+      ],
+      "sha256": "ff5bb697c4a4810a43af5ec212b4ee8597eef1b09d0f100b933b037227e9ae52",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldBranchSummary",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/branch-summary.schema.json",
+      "path": "contracts/v3/world/branch-summary.schema.json",
+      "required": [
+        "branch_id",
+        "branch_ref",
+        "lane",
+        "parent_branch_ref",
+        "checkpoint_ref",
+        "fork_time",
+        "realization_id",
+        "purpose",
+        "claim_restrictions",
+        "source_refs"
+      ],
+      "sha256": "411f1f44d24e5e511032fadc7560ce33b17aed937e1030e1bc41eb848f9953f9",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldCausalEdge",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-edge.schema.json",
+      "path": "contracts/v3/world/causal-edge.schema.json",
+      "required": [
+        "causal_edge_id",
+        "source_ref",
+        "target_ref",
+        "mechanism_ref",
+        "lag",
+        "scale",
+        "strength",
+        "precondition_refs",
+        "mediator_refs",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "21f6299775c938bdb420a700b044ed3ca0a6b81f981dd80f8ff6bc0df18397d0",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldCausalEffect",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-effect.schema.json",
+      "path": "contracts/v3/world/causal-effect.schema.json",
+      "required": [
+        "causal_effect_id",
+        "source_event_or_process_ref",
+        "target_ref",
+        "mechanism_ref",
+        "domain",
+        "effective_interval",
+        "lag_model_ref",
+        "scale",
+        "direction",
+        "magnitude_or_distribution",
+        "precondition_refs",
+        "mediator_refs",
+        "conservation_account_ref",
+        "unmodeled_residual",
+        "uncertainty_refs",
+        "observation_consequence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "76f6066ee550ac8f0bb8082ff3e9635632f46246126fb518aa1ac26e32005c78",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldCausalEvent",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-event.schema.json",
+      "path": "contracts/v3/world/causal-event.schema.json",
+      "required": [
+        "event_id",
+        "event_type",
+        "occurrence_interval",
+        "participant_refs",
+        "effect_refs",
+        "process_refs",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "70ad459cc14a18e07e164820b6e4ec939fe097267f50a767716bf215047f03f8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldCausalProcess",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-process.schema.json",
+      "path": "contracts/v3/world/causal-process.schema.json",
+      "required": [
+        "process_id",
+        "process_type",
+        "owner_refs",
+        "participant_refs",
+        "target_refs",
+        "start_time",
+        "state_ref",
+        "scheduled_transition_refs",
+        "termination_conditions",
+        "feedback_links",
+        "resource_account_refs",
+        "responsibility_refs",
+        "uncertainty_refs"
+      ],
+      "sha256": "03ff6d537688db35f057e1cb41e3e1200c56f55c5548c114fab647cf99dea6d4",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldCheckpointManifest",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/checkpoint-manifest.schema.json",
+      "path": "contracts/v3/world/checkpoint-manifest.schema.json",
+      "required": [
+        "checkpoint_id",
+        "world_id",
+        "branch_id",
+        "lane",
+        "baseline_ref",
+        "parent_checkpoint_ref",
+        "world_valid_time",
+        "transaction_time",
+        "state_root_ref",
+        "entity_registry_ref",
+        "process_queue_ref",
+        "resolution_state_ref",
+        "coverage_manifest_ref",
+        "uncertainty_context_ref",
+        "event_chain_head",
+        "rng_trace_head",
+        "scheduler_manifest_ref",
+        "migration_lineage",
+        "content_sha256"
+      ],
+      "sha256": "3f481fb5e7af6b28ffc84eda3e137d9f0ef16cea3b99ce08f159e90c1ff11166",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldCoverageManifest",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/coverage-manifest.schema.json",
+      "path": "contracts/v3/world/coverage-manifest.schema.json",
+      "required": [
+        "coverage_manifest_id",
+        "revision_id",
+        "domain",
+        "valid_interval",
+        "covered_nodes",
+        "covered_edges",
+        "boundary_interfaces",
+        "imports",
+        "exports",
+        "residual_accounts",
+        "known_omissions",
+        "evidence_ceilings",
+        "closure_metrics",
+        "qualification_ref"
+      ],
+      "sha256": "31ad5672ff30b211967e1dfa3c0adc4d66240e1c022b79f7075dba35ebef46b8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldDecisionPolicy",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/decision-policy.schema.json",
+      "path": "contracts/v3/world/decision-policy.schema.json",
+      "required": [
+        "decision_policy_id",
+        "revision_id",
+        "mechanism_ref",
+        "valid_interval",
+        "action_repertoire_ref",
+        "scoring_rules",
+        "adaptation_rules",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "e3392a8866e65486646d01502850fb7e453729116aef6c637a43377a2f4a4166",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldDecisionTrace",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/decision-trace.schema.json",
+      "path": "contracts/v3/world/decision-trace.schema.json",
+      "required": [
+        "decision_id",
+        "agency_episode_ref",
+        "decision_time",
+        "knowledge_cutoff",
+        "observation_refs",
+        "belief_revision_refs",
+        "memory_input_refs",
+        "perceived_option_refs",
+        "constraint_refs",
+        "relationship_state_refs",
+        "decision_mechanism_ref",
+        "selected_action_ref",
+        "expected_effect_refs",
+        "authorization_ref",
+        "uncertainty_refs"
+      ],
+      "sha256": "40200536d23a54770c572dd2fff51126890a82160a1bf3a522399a9d25a10adc",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldEntityAssertion",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity-assertion.schema.json",
+      "path": "contracts/v3/world/entity-assertion.schema.json",
+      "required": [
+        "assertion_id",
+        "entity_ref",
+        "predicate_ref",
+        "value",
+        "valid_interval",
+        "transaction_time",
+        "perspective_ref",
+        "status",
+        "uncertainty_refs",
+        "evidence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "04f618b0436d72c57b1485ae5604d6bddc231fb6e3f6593fa6fb0d306d8434af",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldEntityDetail",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity-detail.schema.json",
+      "path": "contracts/v3/world/entity-detail.schema.json",
+      "required": [
+        "entity_id",
+        "revision_id",
+        "entity_ref",
+        "assertion_refs",
+        "relation_refs",
+        "facet_refs",
+        "lifecycle_refs",
+        "lineage_ref",
+        "agency_refs",
+        "population_refs",
+        "provenance_refs"
+      ],
+      "sha256": "97d9c6f7c8433e01345e320b6eadd3c2f0ac0fda7b981e92985120ee5432f40f",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldEntitySummary",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity-summary.schema.json",
+      "path": "contracts/v3/world/entity-summary.schema.json",
+      "required": [
+        "entity_id",
+        "revision_id",
+        "entity_kind",
+        "display_name",
+        "lifecycle_status",
+        "valid_interval",
+        "resolution_profile_ref",
+        "source_refs"
+      ],
+      "sha256": "8996dd6396ac59aa0722283f69f9d6c0d20dc8ed7ba70dfd50008a47153112b1",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldEntity",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity.schema.json",
+      "path": "contracts/v3/world/entity.schema.json",
+      "required": [
+        "entity_id",
+        "entity_kind",
+        "schema_epoch",
+        "name_assertions",
+        "category_assertions",
+        "valid_interval",
+        "lifecycle_status",
+        "predecessor_relations",
+        "successor_relations",
+        "representation_refs",
+        "membership_refs",
+        "containment_refs",
+        "spatial_extent_refs",
+        "agency_episode_refs",
+        "memory_ref",
+        "resolution_profile_ref",
+        "uncertainty_refs",
+        "evidence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "cd9a1830a8b67c11f328a291246fecdce09d28bfa3b9a9461480d0aed53eb1fc",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldFederateContract",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/federate-contract.schema.json",
+      "path": "contracts/v3/world/federate-contract.schema.json",
+      "required": [
+        "component_id",
+        "component_version",
+        "artifact_ref",
+        "model_form_ref",
+        "reads",
+        "writes",
+        "consumes_events",
+        "emits_events",
+        "owns_process_types",
+        "time_semantics",
+        "causal_dependencies",
+        "feedback_group",
+        "conservation_contract_refs",
+        "input_schema_refs",
+        "output_schema_refs",
+        "uncertainty_contract_ref",
+        "qualification_ref"
+      ],
+      "sha256": "f2db2fc7ef5de8ad2fb267bda0aecb77fbec8d8390d6ba3bf92cd3a7370b80fa",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldFrontierContract",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/frontier-contract.schema.json",
+      "path": "contracts/v3/world/frontier-contract.schema.json",
+      "required": [
+        "frontier_id",
+        "world_ref",
+        "branch_ref",
+        "valid_time",
+        "parent_checkpoint_ref",
+        "capability_refs",
+        "authority_refs",
+        "status"
+      ],
+      "sha256": "412bd5e7a0a70b3ca5559e3147582cde104c94c6113b5ccfb7c277e1149b8c28",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldGeneratedSource",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/generated-source.schema.json",
+      "path": "contracts/v3/world/generated-source.schema.json",
+      "required": [
+        "source_id",
+        "producer_entity_ref",
+        "producer_representation_ref",
+        "perspective_ref",
+        "production_time",
+        "medium",
+        "content_sha256",
+        "blob_ref",
+        "access_policy_ref",
+        "intended_audience",
+        "preservation_state",
+        "fabrication_error_uncertainty_refs",
+        "suppression_destruction_event_refs",
+        "source_class",
+        "provenance_refs"
+      ],
+      "sha256": "4f0b08d8302b01f91aee3501ad4607c821b00095e9ea5245a5e794444ba20ad8",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldHarmProcess",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/harm-process.schema.json",
+      "path": "contracts/v3/world/harm-process.schema.json",
+      "required": [
+        "harm_process_id",
+        "harm_type",
+        "event_or_process_refs",
+        "affected_person_or_population_refs",
+        "responsible_entity_assertions",
+        "command_participation_facilitation_refs",
+        "coercive_institution_refs",
+        "spatial_extent_refs",
+        "valid_interval",
+        "dimensions",
+        "uncertainty_refs",
+        "contested_attribution_refs",
+        "source_refs",
+        "source_silence_or_suppression_refs",
+        "memory_and_aftereffect_refs",
+        "claim_restrictions",
+        "accountable_owner_ref",
+        "review_profile_ref"
+      ],
+      "sha256": "1f0de5927157cfeb912d7f071faf4dc82590f02ccdb6cffe2f6ebfb1eeb3d7da",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldLifecycleEvent",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/lifecycle-event.schema.json",
+      "path": "contracts/v3/world/lifecycle-event.schema.json",
+      "required": [
+        "lifecycle_event_id",
+        "event_type",
+        "effective_time",
+        "recorded_time",
+        "source_entity_refs",
+        "target_entity_refs",
+        "causal_process_refs",
+        "preconditions",
+        "state_changes",
+        "continuity_allocation_ref",
+        "inheritance_plan_ref",
+        "recognition_changes",
+        "uncertainty_refs",
+        "evidence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "5ece0e4e5cef34bf6e3c81ab2e5fd164186393d691fbcb8c9f97762ce02dffde",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldLifecycleLineage",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/lifecycle-lineage.schema.json",
+      "path": "contracts/v3/world/lifecycle-lineage.schema.json",
+      "required": [
+        "lineage_id",
+        "entity_ref",
+        "predecessor_edges",
+        "successor_edges",
+        "lifecycle_event_refs",
+        "allocation_refs",
+        "content_sha256"
+      ],
+      "sha256": "a3568fac8942d238fabbc9f67cb1044bfee7b6adc26fcfc6a4ecc15ae9134787",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldLineageAllocation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/lineage-allocation.schema.json",
+      "path": "contracts/v3/world/lineage-allocation.schema.json",
+      "required": [
+        "allocation_id",
+        "item_ref",
+        "disposition",
+        "source_refs",
+        "target_refs",
+        "quantity",
+        "unit",
+        "conservation_account_ref",
+        "uncertainty_refs"
+      ],
+      "sha256": "accc09d701ac5f93c2eb6891931c22cf882d7ff33ea9ab6da6495c98117c1150",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldMemoryState",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/memory-state.schema.json",
+      "path": "contracts/v3/world/memory-state.schema.json",
+      "required": [
+        "memory_state_id",
+        "revision_id",
+        "entity_ref",
+        "valid_interval",
+        "episodic_refs",
+        "summarized_patterns",
+        "inherited_memory_refs",
+        "forgetting_suppression_refs",
+        "confidence",
+        "derivation_refs",
+        "provenance_refs"
+      ],
+      "sha256": "ea1162b95e8ff9f77b3874700a9b995c892a850a6475b7a8b5f4f994cbf8f8f7",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldObservation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/observation.schema.json",
+      "path": "contracts/v3/world/observation.schema.json",
+      "required": [
+        "observation_id",
+        "observer_ref",
+        "observation_time",
+        "world_valid_time_scope",
+        "information_cutoff",
+        "source_refs",
+        "access_event_refs",
+        "method_ref",
+        "extraction_output_sha256",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "ff1072732695214b8e9e94a6108672f4dc6874fcadaed8c555ad55aa42c98e27",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldPathDependenceCarrier",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/path-dependence-carrier.schema.json",
+      "path": "contracts/v3/world/path-dependence-carrier.schema.json",
+      "required": [
+        "path_dependence_carrier_id",
+        "carrier_type",
+        "subject_refs",
+        "origin_event_or_process_refs",
+        "state_ref",
+        "persistence_rule_ref",
+        "decay_rule_ref",
+        "reinforcement_rule_ref",
+        "disruption_conditions",
+        "cross_resolution_preservation_rule_ref",
+        "uncertainty_refs",
+        "evidence_refs",
+        "claim_effect"
+      ],
+      "sha256": "4935c61bfd0b09c1e691a6d9a4e8a6a8d7c9ed86e44577951cbe33a7a261c02a",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldPoliticalFacets",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/political-facets.schema.json",
+      "path": "contracts/v3/world/political-facets.schema.json",
+      "required": [
+        "political_facets_id",
+        "revision_id",
+        "polity_refs",
+        "state_refs",
+        "government_refs",
+        "regime_refs",
+        "sovereignty_claim_refs",
+        "territory_refs",
+        "representation_refs",
+        "recognition_refs",
+        "jurisdiction_refs",
+        "control_refs",
+        "perspective_ref",
+        "valid_interval",
+        "evidence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "c7d905623f6e172f3b2ec79fbba8c1b9d4cd15ad6695cea809b718a08063d903",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldRegionResolution",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/region-resolution.schema.json",
+      "path": "contracts/v3/world/region-resolution.schema.json",
+      "required": [
+        "region_resolution_id",
+        "revision_id",
+        "region_ref",
+        "entity_profile_refs",
+        "process_profile_refs",
+        "network_profile_refs",
+        "boundary_profile_refs",
+        "valid_interval",
+        "status"
+      ],
+      "sha256": "903740b0eee7e1c4390ac90064adbd0edad5b081defc8459b64546d465529698",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldRelation",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/relation.schema.json",
+      "path": "contracts/v3/world/relation.schema.json",
+      "required": [
+        "relation_id",
+        "relation_type",
+        "source_ref",
+        "target_ref",
+        "directionality",
+        "valid_interval",
+        "status",
+        "perspective_ref",
+        "uncertainty_refs",
+        "evidence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "3a723a33fa3dc8da73ef9a0d459c10ae97d03b1714f25d7e79621245a1403517",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldRelationshipView",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/relationship-view.schema.json",
+      "path": "contracts/v3/world/relationship-view.schema.json",
+      "required": [
+        "relationship_view_id",
+        "revision_id",
+        "entity_ref",
+        "valid_interval",
+        "perspective_ref",
+        "relation_beliefs",
+        "uncertainty_refs",
+        "provenance_refs"
+      ],
+      "sha256": "9b1aaa4b983dc9358c1555ef19000a964392242479bf05a516a809beb3cd437f",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldResolutionProfile",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/resolution-profile.schema.json",
+      "path": "contracts/v3/world/resolution-profile.schema.json",
+      "required": [
+        "resolution_profile_id",
+        "revision_id",
+        "target_ref",
+        "current_vector",
+        "evidence_ceiling",
+        "causal_floor",
+        "latent_backing_refs",
+        "promotion_rules",
+        "demotion_rules",
+        "minimum_dwell",
+        "promotion_threshold",
+        "demotion_threshold",
+        "retained_invariants",
+        "conservation_rules",
+        "information_loss_budget",
+        "reversibility",
+        "qualification_scope"
+      ],
+      "sha256": "d7d9779efc95a80b1bddd7ee1f04a510003a7964e10d4866f8c0acf1d80d82a6",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldResolutionTransition",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/resolution-transition.schema.json",
+      "path": "contracts/v3/world/resolution-transition.schema.json",
+      "required": [
+        "transition_id",
+        "target_ref",
+        "from_profile_ref",
+        "to_vector",
+        "transition_type",
+        "effective_time",
+        "trigger_refs",
+        "loss_ledger",
+        "epistemic_realization",
+        "preserved_invariants",
+        "status"
+      ],
+      "sha256": "1c795ec3a13243fabfa9cedcc72f59116b5adef14bc2fb87abc3d6b59ea113b5",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldSchedulerManifest",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/scheduler-manifest.schema.json",
+      "path": "contracts/v3/world/scheduler-manifest.schema.json",
+      "required": [
+        "scheduler_manifest_id",
+        "revision_id",
+        "components",
+        "phases",
+        "dependency_graph",
+        "feedback_groups",
+        "commit_order_fields",
+        "schema_set_ref",
+        "model_set_ref",
+        "configuration_set_ref",
+        "random_address_policy_ref",
+        "content_sha256"
+      ],
+      "sha256": "784e4d506d37042e7da13525f9ebdc252b8f264077516c190f632b6bb1cb6365",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldSemanticAssertion",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/semantic-assertion.schema.json",
+      "path": "contracts/v3/world/semantic-assertion.schema.json",
+      "required": [
+        "assertion_id",
+        "term_ref",
+        "vocabulary_revision_ref",
+        "asserting_perspective_ref",
+        "actor_self_description",
+        "mapping_refs",
+        "valid_interval",
+        "transaction_time",
+        "confidence",
+        "uncertainty_refs",
+        "contested_by_refs",
+        "evidence_refs",
+        "provenance_refs"
+      ],
+      "sha256": "26f71f90bab7fa481ff5896eb95d3aec3e1037f75f261bd939f393cee64a0f24",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldSemanticMapping",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/semantic-mapping.schema.json",
+      "path": "contracts/v3/world/semantic-mapping.schema.json",
+      "required": [
+        "mapping_id",
+        "source_vocabulary_ref",
+        "target_vocabulary_ref",
+        "term_mappings",
+        "compatibility",
+        "status",
+        "valid_interval",
+        "provenance_refs"
+      ],
+      "sha256": "b779c7bf85b867456639392ffb2b612dfb71573291d2362a0d23375371291a82",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldSemanticVocabulary",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/semantic-vocabulary.schema.json",
+      "path": "contracts/v3/world/semantic-vocabulary.schema.json",
+      "required": [
+        "vocabulary_id",
+        "revision_id",
+        "terms",
+        "valid_from",
+        "valid_until",
+        "predecessor_ref",
+        "compatibility_mappings",
+        "status",
+        "authority_ref",
+        "provenance_refs"
+      ],
+      "sha256": "292e5434183aded9a4db1d2ddc0172d41fefce8e1d8e2b51b582581707eaa47d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldStateFact",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/state-fact.schema.json",
+      "path": "contracts/v3/world/state-fact.schema.json",
+      "required": [
+        "fact_id",
+        "subject_ref",
+        "predicate_ref",
+        "value",
+        "valid_interval",
+        "transaction_interval",
+        "status",
+        "perspective_ref",
+        "uncertainty_refs",
+        "evidence_refs",
+        "derivation_ref",
+        "resolution_profile_ref",
+        "provenance_refs"
+      ],
+      "sha256": "6016874c9502aaf5385e720fd890a7e558c4c89b5ad1af136b9f0189bf614bc4",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldTimelineEvent",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/timeline-event.schema.json",
+      "path": "contracts/v3/world/timeline-event.schema.json",
+      "required": [
+        "timeline_event_id",
+        "event_ref",
+        "branch_ref",
+        "occurrence_time",
+        "display_time",
+        "source_refs",
+        "status"
+      ],
+      "sha256": "71dcd14d5513839b2f4d5b5291226833c813bfbb8b485bb8a2a2d4295fa8986a",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldUncertainty",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/uncertainty.schema.json",
+      "path": "contracts/v3/world/uncertainty.schema.json",
+      "required": [
+        "uncertainty_id",
+        "uncertainty_type",
+        "carrier_ref",
+        "representation",
+        "parameters",
+        "dependence_refs",
+        "evidence_refs",
+        "reducibility",
+        "propagation_rule_ref",
+        "sensitivity_ref",
+        "claim_effect",
+        "provenance_refs"
+      ],
+      "sha256": "8af333482342850245901d430e09ceec2ff7b121dc3e8b6ceb372b0e658d833d",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldWorldState",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/world-state.schema.json",
+      "path": "contracts/v3/world/world-state.schema.json",
+      "required": [
+        "world_id",
+        "schema_version",
+        "baseline_id",
+        "branch_id",
+        "lane",
+        "parent_checkpoint_ref",
+        "valid_time",
+        "transaction_time",
+        "foundational_canon_anchor_ref",
+        "entity_registry_ref",
+        "entity_state_refs",
+        "relation_refs",
+        "process_refs",
+        "network_refs",
+        "spatial_topology_ref",
+        "scheduler_profile_ref",
+        "resolution_state_ref",
+        "uncertainty_context_ref",
+        "coverage_manifest_ref",
+        "observation_policy_ref",
+        "provenance_root_ref"
+      ],
+      "sha256": "6b486942f8d282a29045775edb8edf46a1809ebfde5a0d73eddcec63160705eb",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldWorldSummary",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/world-summary.schema.json",
+      "path": "contracts/v3/world/world-summary.schema.json",
+      "required": [
+        "world_id",
+        "checkpoint_ref",
+        "branch_ref",
+        "lane",
+        "valid_time",
+        "entity_count",
+        "process_count",
+        "coverage_refs",
+        "resolution_summary_ref",
+        "source_refs"
+      ],
+      "sha256": "d8437ebd0cbff78432ea596f89af8211cfe0b135d340b9fbf740d4487791b255",
+      "version": "1.0.0"
+    },
+    {
+      "class_name": "WorldWorldTrace",
+      "compatibility": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/world-trace.schema.json",
+      "path": "contracts/v3/world/world-trace.schema.json",
+      "required": [
+        "trace_id",
+        "checkpoint_ref",
+        "event_or_process_ref",
+        "visibility_class",
+        "emitted_content_sha256",
+        "trace_time",
+        "permitted_conversions",
+        "provenance_refs"
+      ],
+      "sha256": "95a253f6e634236f57030faeb3d5125c9d44c19318e9fd346da0e4e4cc6b6563",
+      "version": "1.0.0"
+    }
+  ],
+  "version": "1.0.0"
+}

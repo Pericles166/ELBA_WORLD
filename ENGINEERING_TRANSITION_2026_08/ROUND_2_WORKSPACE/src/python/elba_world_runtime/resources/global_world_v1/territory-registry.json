@@ -1,0 +1,169 @@
+{
+  "registry_id": "urn:elba:registry:territories:v1",
+  "version": "1.0.0",
+  "topology_policy": "Versioned boundary references; control, claim, administration and sovereignty remain distinct",
+  "territories": [
+    {
+      "territory_id": "territory:european-core-network",
+      "entity_id": "european-core-network",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:qing-china",
+      "entity_id": "qing-china",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:japan",
+      "entity_id": "japan",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:korea-joseon",
+      "entity_id": "korea-joseon",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:united-states",
+      "entity_id": "united-states",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:canada",
+      "entity_id": "canada",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:mexico",
+      "entity_id": "mexico",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:brazil",
+      "entity_id": "brazil",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:southern-cone",
+      "entity_id": "southern-cone",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:andean-america",
+      "entity_id": "andean-america",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:caribbean",
+      "entity_id": "caribbean",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:americas",
+      "entity_id": "americas",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:north-africa",
+      "entity_id": "north-africa",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:west-africa",
+      "entity_id": "west-africa",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:central-africa",
+      "entity_id": "central-africa",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:east-africa",
+      "entity_id": "east-africa",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:southern-africa",
+      "entity_id": "southern-africa",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:africa",
+      "entity_id": "africa",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:ottoman-middle-east",
+      "entity_id": "ottoman-middle-east",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:persia",
+      "entity_id": "persia",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:british-india",
+      "entity_id": "british-india",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:southeast-asia",
+      "entity_id": "southeast-asia",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:maritime-asia",
+      "entity_id": "maritime-asia",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:central-asia",
+      "entity_id": "central-asia",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:asia-outside-europe",
+      "entity_id": "asia-outside-europe",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:oceania",
+      "entity_id": "oceania",
+      "geometry_status": "UNKNOWN",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    },
+    {
+      "territory_id": "territory:world-oceans",
+      "entity_id": "world-oceans",
+      "geometry_status": "AGGREGATE_BOUNDARY",
+      "uncertainty": "BOUNDARY_DEPENDENT"
+    }
+  ]
+}

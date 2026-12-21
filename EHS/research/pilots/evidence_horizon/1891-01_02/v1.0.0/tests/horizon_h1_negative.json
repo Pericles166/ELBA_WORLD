@@ -1,0 +1,21 @@
+{
+  "id": "EHRP-H1",
+  "name": "DISTRIBUTED_INSTITUTIONAL_CONTEMPORARY_ENVELOPE",
+  "role": "HISTORIAN_OMNISCIENT",
+  "historiographical_present": "1891-02-28T24:00:00",
+  "retrospective_horizon": "1891-02-28T24:00:00",
+  "source_date_ceiling": "1891-02-28T24:00:00",
+  "access_scope": [
+    "PUBLIC_CONTEMPORARY",
+    "INSTITUTIONAL_CONTEMPORARY",
+    "MATERIAL_OR_PUBLIC_TRACE"
+  ],
+  "excluded": [
+    "PRIVATE_CONTEMPORARY",
+    "RESTRICTED_CONTEMPORARY unless explicitly qualified",
+    "LATER_OPEN_CONDITIONALLY",
+    "MODEL_ONLY"
+  ],
+  "purpose": "Diagnostic upper envelope of what contemporaneous institutions collectively recorded/know; cannot be used as a single omniscient historian position.",
+  "status": "DIAGNOSTIC_ONLY"
+}

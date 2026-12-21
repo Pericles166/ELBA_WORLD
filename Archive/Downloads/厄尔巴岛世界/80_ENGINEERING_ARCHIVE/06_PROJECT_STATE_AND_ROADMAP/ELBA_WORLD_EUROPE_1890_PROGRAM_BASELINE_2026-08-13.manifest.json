@@ -1,0 +1,33 @@
+{
+  "package": "ELBA_WORLD_EUROPE_1890_PROGRAM_BASELINE_2026-08-13",
+  "build_date": "2026-08-13",
+  "status": "EP0_COMPLETE_EP1_READY",
+  "files": [
+    {
+      "name": "PROJECT_STATE_2026-08-13.md",
+      "bytes": 5881,
+      "sha256": "c26c0c1e1b8f91ba54fe746b7ececcad47866647fb9b2c63099fd9f3815f52a3"
+    },
+    {
+      "name": "EUROPE_1890_ROADMAP_v2.0.md",
+      "bytes": 10949,
+      "sha256": "33519e244fa39d123a413cbb769d2be7fa58a239771d00bd30b3a92c16faeb8c"
+    },
+    {
+      "name": "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0.md",
+      "bytes": 15133,
+      "sha256": "27f60ee28b3a2298416bce5f182b6438113628c4bf38d0f425e3bf31afa0aa5b"
+    },
+    {
+      "name": "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0.json",
+      "bytes": 2852,
+      "sha256": "d0081e886f30667aa475dc6ae81ab2d69d016d8e1ba15f52636e4b97f918e21d"
+    },
+    {
+      "name": "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0.validation.json",
+      "bytes": 214,
+      "sha256": "ab1ba458e048863ecd26f49a52f16ee374be5a344aa7996a294e67cae8823765"
+    }
+  ],
+  "validation_all_pass": true
+}

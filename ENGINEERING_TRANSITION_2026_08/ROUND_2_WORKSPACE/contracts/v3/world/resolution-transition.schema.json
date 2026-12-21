@@ -1,0 +1,135 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/resolution-transition.schema.json",
+  "title": "ELBA WORLD V3 Resolution Transition",
+  "type": "object",
+  "required": [
+    "transition_id",
+    "target_ref",
+    "from_profile_ref",
+    "to_vector",
+    "transition_type",
+    "effective_time",
+    "trigger_refs",
+    "loss_ledger",
+    "epistemic_realization",
+    "preserved_invariants",
+    "status"
+  ],
+  "properties": {
+    "transition_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "from_profile_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "to_vector": {
+      "type": "object",
+      "required": [
+        "temporal",
+        "spatial",
+        "actor",
+        "institutional",
+        "material",
+        "informational",
+        "causal",
+        "observational"
+      ],
+      "properties": {
+        "temporal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spatial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institutional": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material": {
+          "type": "string",
+          "minLength": 1
+        },
+        "informational": {
+          "type": "string",
+          "minLength": 1
+        },
+        "causal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observational": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "transition_type": {
+      "type": "string",
+      "enum": [
+        "PROMOTE",
+        "DEMOTE"
+      ]
+    },
+    "effective_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "trigger_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "loss_ledger": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "epistemic_realization": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "preserved_invariants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "PROPOSED",
+        "VALIDATED",
+        "COMMITTED",
+        "REJECTED",
+        "SUPERSEDED"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

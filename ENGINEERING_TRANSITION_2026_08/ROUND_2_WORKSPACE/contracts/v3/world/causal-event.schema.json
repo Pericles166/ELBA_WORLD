@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/causal-event.schema.json",
+  "title": "ELBA WORLD V3 Causal Event",
+  "type": "object",
+  "required": [
+    "event_id",
+    "event_type",
+    "occurrence_interval",
+    "participant_refs",
+    "effect_refs",
+    "process_refs",
+    "uncertainty_refs",
+    "provenance_refs"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "FORM",
+        "ACTIVATE",
+        "TRANSFORM",
+        "SPLIT",
+        "MERGE",
+        "ANNEX",
+        "DISSOLVE",
+        "SECEDE",
+        "SUCCEED",
+        "TRANSFER_TERRITORY",
+        "GAIN_AGENCY",
+        "LOSE_AGENCY",
+        "CHANGE_REPRESENTATION"
+      ]
+    },
+    "occurrence_interval": {
+      "type": "object",
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+        },
+        "end": {
+          "oneOf": [
+            {
+              "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "participant_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "effect_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "process_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

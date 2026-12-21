@@ -1,0 +1,193 @@
+{
+  "schema": "ELBA-EHS-RELEASE-MANIFEST-1",
+  "system": "Elba Historiographical System",
+  "short_name": "EHS",
+  "version": "1.0.0",
+  "status": "ACTIVE_CURRENT_HISTORIOGRAPHICAL_SYSTEM",
+  "release_classification": "QUALIFIED_DOWNSTREAM_HISTORIOGRAPHICAL_SYSTEM",
+  "project": "厄尔巴岛世界 / ELBA_WORLD",
+  "authority_artifact": "15_EHS_AUTHORITY_AND_ACTIVATION_v1.0.json",
+  "qualification_artifact": "19_EHS_PACKAGE_QUALIFICATION_v1.0.json",
+  "hws_core": "3.5.0 — unchanged",
+  "capability_pack": "Europe-1890 v1.3.1 — unchanged",
+  "canonical_frontier": "1891-02-28T24:00:00",
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED",
+  "file_count": 35,
+  "files": [
+    {
+      "path": "00_START_HERE_EHS_v1.0.md",
+      "sha256": "590be8c947044b810dde0448a746d831e8a23197c4a13dbdfbae00ed6220ecc0",
+      "bytes": 6108
+    },
+    {
+      "path": "01_ELBA_HISTORIOGRAPHICAL_CONSTITUTION_v1.0.md",
+      "sha256": "e93ccbd0560a824e1e0a7ebfce4e4bd60154551c30f7cfb5ca7905648ea67115",
+      "bytes": 10132
+    },
+    {
+      "path": "02_EHS_ARCHITECTURE_AND_DATA_BOUNDARIES_v1.0.md",
+      "sha256": "1ddc0782ca8eb20a5aca605b5aad2c41fd10f9cc067497ddbbdfb662a1a70377",
+      "bytes": 4415
+    },
+    {
+      "path": "03_EHS_SOURCE_ECOLOGY_AND_EVIDENCE_HORIZON_STANDARD_v1.0.md",
+      "sha256": "85d488e22c1e66d0281d4b76c0144b539055e6530336118998aaf3bd1eadf159",
+      "bytes": 6021
+    },
+    {
+      "path": "04_EHS_HISTORICAL_RESEARCH_WORKFLOW_v1.0.md",
+      "sha256": "2cbaaf121bdbd5c6a6ce2cf604f1393c205315fe20a4ab367f87bad5ee52301b",
+      "bytes": 3829
+    },
+    {
+      "path": "05_EHS_RETROSPECTIVE_HORIZON_AND_MATURITY_PROTOCOL_v1.0.md",
+      "sha256": "2a57752f0ffb5e6249b3a8ec8141cb09d1505f8d81055c461821d2a9abd204e0",
+      "bytes": 4909
+    },
+    {
+      "path": "06_EHS_CAUSAL_SCALE_PERIODIZATION_PROTOCOL_v1.0.md",
+      "sha256": "dd78d5aba500b5d615086a83a1c923645c37ef53c8596c0a9ca304b82d6a3d43",
+      "bytes": 4304
+    },
+    {
+      "path": "07_EHS_HISTORIAN_ANALYST_RED_TEAM_PROTOCOL_v1.0.md",
+      "sha256": "c5720ab9a48b05419acb0320583fde68f999cbd66e5306cd40fc01781786b2b3",
+      "bytes": 2505
+    },
+    {
+      "path": "08_HISTORICAL_PROSE_AND_LITERARY_STANDARD_v2.0.md",
+      "sha256": "e5dfbf0e637088a8874fbbef5293a07f1ecaad70f01c177057eb89b5eec38f3c",
+      "bytes": 4707
+    },
+    {
+      "path": "09_EHS_PRODUCT_TAXONOMY_AND_AUTHOR_EXPERIENCE_v1.0.md",
+      "sha256": "3393f9e20161bc25f357294cc484bd9eef70343b1d4609369adaaffc2828292f",
+      "bytes": 1869
+    },
+    {
+      "path": "10_ELBA_WORLD_MONTHLY_CANONICAL_PRODUCTION_LOOP_v2.0.md",
+      "sha256": "07cd41a821d395c3acf5a09aebd95f56346ddb067228fb617ede79bdcc24ae1e",
+      "bytes": 2497
+    },
+    {
+      "path": "11_ELBA_WORLD_SYSTEM_ARCHITECTURE_WORKFLOW_ADDENDUM_v3.0.md",
+      "sha256": "a5111978fadf69c8debffde4499782ce16e7a2050c88e4a8b2b4e100a84c2589",
+      "bytes": 2004
+    },
+    {
+      "path": "12_EHS_HWS_CORE_CHANGE_ASSESSMENT_v1.0.json",
+      "sha256": "4f23212d97a0a90bc82213657dd52d339bfa1cb0fe1ebae0f131f7bb02f2177e",
+      "bytes": 1626
+    },
+    {
+      "path": "13_EHS_CURRENT_STATE_AND_RESEARCH_AGENDA_1891_02_v1.0.json",
+      "sha256": "fbf3239a75a33c1fcdce3725169cca9307f01f47647408f8d70b3f183991c709",
+      "bytes": 2266
+    },
+    {
+      "path": "14_EHS_SUPERSESSION_AND_PROSE_DISPOSITION_v1.0.json",
+      "sha256": "6f80eecb109cf5d800d5f0b5fa21595530cb9179a879bafbc5eae7d874273ef3",
+      "bytes": 1958
+    },
+    {
+      "path": "15_EHS_AUTHORITY_AND_ACTIVATION_v1.0.json",
+      "sha256": "1ca241e7d8017a477b02bb3311bfbc7878cb58fc9e19ac9d5c94072307b7f94e",
+      "bytes": 1850
+    },
+    {
+      "path": "16_EHS_SCHOLARLY_BASIS_AUDIT_v1.0.md",
+      "sha256": "6fd42c2e45ecd0a03615c003233886ca381638e2b14ecc20995d1ebe864a85ce",
+      "bytes": 5252
+    },
+    {
+      "path": "17_EHS_ENGINEERING_IMPLEMENTATION_AUDIT_v1.0.md",
+      "sha256": "580c1a03606af0f9855e85e454639dd2af878d4bc5a1dce5a0380354d4776dea",
+      "bytes": 2646
+    },
+    {
+      "path": "18_EHS_LOCAL_INSTALLATION_SPEC_v1.0.md",
+      "sha256": "e7e4cdd7211bdf679688f2c74a8dd99c922b0a6eb5e17ea8a66c155ba29996f5",
+      "bytes": 617
+    },
+    {
+      "path": "19_EHS_PACKAGE_QUALIFICATION_v1.0.json",
+      "sha256": "48fa3cc521d9f69f502854d780069d9347e7f1c8c4b6cc44e3dd2b568b539aad",
+      "bytes": 3962
+    },
+    {
+      "path": "ELBA_HISTORIOGRAPHICAL_SYSTEM_v1.0_MASTER_DOSSIER.docx",
+      "sha256": "3a0c815d3ccbc24858835b23d16035e2b3307321db202feb078b488601be21b7",
+      "bytes": 46717
+    },
+    {
+      "path": "reference/__pycache__/ehs_validate.cpython-313.pyc",
+      "sha256": "ab8c18e401fc8408fbeb49e5795c0b01ef70c07406a1b1f8369d645f8c8d396c",
+      "bytes": 4537
+    },
+    {
+      "path": "reference/ehs_validate.py",
+      "sha256": "c18dca1e7f73c40b117471e454d267d3ac0d5e68e718c044e90eee0dbeb69557",
+      "bytes": 2354
+    },
+    {
+      "path": "schemas/evidence_claim.schema.json",
+      "sha256": "686a451ecf01c8c11459cfcfd7ee4ce479e21d9dc74f994835312c4319452a28",
+      "bytes": 1450
+    },
+    {
+      "path": "schemas/interpretation.schema.json",
+      "sha256": "c109f716ce7249862850c8b15833826891b1b904b40f9ae8d4d03d6923d74999",
+      "bytes": 1300
+    },
+    {
+      "path": "schemas/red_team.schema.json",
+      "sha256": "9fee3b1eb6379a196d93d38e1822a2c50e18116974db65602d1e96b9fa040f17",
+      "bytes": 849
+    },
+    {
+      "path": "schemas/research_question.schema.json",
+      "sha256": "d798a2a3c011e50ca3bfaac6af47b4db56be451113b38984a93c044b4cd65fd3",
+      "bytes": 1072
+    },
+    {
+      "path": "schemas/revision.schema.json",
+      "sha256": "3ec034bcd89b78dcf1634a2d07ef5fd547effafe96029848c32b86fd57d677e8",
+      "bytes": 890
+    },
+    {
+      "path": "schemas/source_observability.schema.json",
+      "sha256": "db915aae34458805bb6094765e4c437ca5d16f31f7331b8dbfd8cd32f5d4e54e",
+      "bytes": 1297
+    },
+    {
+      "path": "schemas/synthesis_packet.schema.json",
+      "sha256": "e6a44b582449316b282481e1811ba75d69d80274269dac4a0325715cb4257ca1",
+      "bytes": 1771
+    },
+    {
+      "path": "tests/evidence_positive.json",
+      "sha256": "1fd39d0941a94e1add73d363d90c9d144a0752869f2531bbc9d5419a1d94746e",
+      "bytes": 352
+    },
+    {
+      "path": "tests/research_negative_numeric_score.json",
+      "sha256": "be173efef8c54a9bb376cfe63a9bee8aa9224fe5a4a2ccbee47a9b918bd06bcc",
+      "bytes": 230
+    },
+    {
+      "path": "tests/research_positive.json",
+      "sha256": "de2df712a176f15769024673a3f77cf0642bb6c1f34788410366fa2f264ccbd9",
+      "bytes": 376
+    },
+    {
+      "path": "tests/synthesis_negative_firewall.json",
+      "sha256": "38908c6551b3d0864dd277675fea91d0887cd9a9d6b8eb367ec2c24c1a2dfb11",
+      "bytes": 361
+    },
+    {
+      "path": "tests/synthesis_positive.json",
+      "sha256": "454e1340578f1147321dc16c82d681fc5f1afa7273ab5145ac1bbc7efed0894e",
+      "bytes": 443
+    }
+  ]
+}

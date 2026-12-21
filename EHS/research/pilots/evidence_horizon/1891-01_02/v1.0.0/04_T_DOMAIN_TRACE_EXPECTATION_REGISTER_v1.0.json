@@ -1,0 +1,116 @@
+{
+  "schema": "ELBA-EHRP-T-DOMAIN-REGISTER-1",
+  "pilot": "EHRP-1891-01-02",
+  "count": 8,
+  "records": [
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-001",
+      "occurrence_ref": "CANON_PROPOSAL:77e761eb903362d1e4d9997b5bfc8c6257656403e78d65409caea23e2c716576",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "creator_institution_id": "INS_ELB_CHAMBER",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-002",
+      "occurrence_ref": "CANON_PROPOSAL:c9d2ef3f54f23c337141bde821a5ea75888999ee6cd2638a75dfe7ba1ce2a6dd",
+      "source_family": "MILITARY",
+      "creator_institution_id": "INS_ESP_MIL_COMMAND",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_MIL_COMMAND"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-003",
+      "occurrence_ref": "CANON_PROPOSAL:310c32d691def5c57f34e99a34cc9753a688127274de47a44f1cc293c0bd2e2d",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "creator_institution_id": "INS_ELB_CHAMBER",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-004",
+      "occurrence_ref": "CANON_PROPOSAL:aa6203a280bedde3cb72786b5b3a78849e7e864a58415a1669ef342e464c5536",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "creator_institution_id": "INS_ELB_CHAMBER",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-005",
+      "occurrence_ref": "CANON_PROPOSAL:cb007dcf73cfda5616878028613c0fb007ad48568a5072daab542bfaf87fffe8",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "creator_institution_id": "INS_ELB_CHAMBER",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-006",
+      "occurrence_ref": "CANON_PROPOSAL:629049bbff9d1e72f7a25136332a69038d52560735d3f964069a199b31565ee8",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "creator_institution_id": "INS_ESP_CONGRESS",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_CONGRESS"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-007",
+      "occurrence_ref": "CANON_PROPOSAL:7eb6416ebc2b0dade5492cc3bb0dd728b8a30ea2b4c4ca20a0b49c428361e477",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "creator_institution_id": "INS_ESP_CONGRESS",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_CONGRESS"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    },
+    {
+      "schema": "EHS-TRACE-EXPECTATION-1",
+      "trace_id": "EHRP-TR-008",
+      "occurrence_ref": "CANON_PROPOSAL:a5e751c6588462cef04e61aa56ede22bf5cc1e8af26d824d1c53f45aa990fdc8",
+      "source_family": "MILITARY",
+      "creator_institution_id": "INS_ESP_MIL_COMMAND",
+      "production_status": "ENTAILED",
+      "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_MIL_COMMAND"
+      ],
+      "notes": "Formal closed procedure at a qualified explicit institution. No document title/text inferred."
+    }
+  ],
+  "excluded_classes": {
+    "generic_runtime_registered_proposals": 145,
+    "pre_registration_rejections": 23,
+    "reason": "No qualified explicit institutional provenance sufficient for EHRP entailed-record admission."
+  }
+}

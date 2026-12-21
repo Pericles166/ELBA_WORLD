@@ -1,0 +1,69 @@
+{
+  "evidence_admission_id": "fixture",
+  "revision_id": "fixture",
+  "proposed_observation_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "proposed_source_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "research_scope": {},
+  "admissibility_rule_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "decision": "fixture",
+  "deciding_identity_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "conflicts": [],
+  "limitations": [],
+  "effective_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "receipt_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "status": "DRAFT",
+  "provenance_refs": []
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "ELBA-EHS-SUPERSESSION-PROSE-DISPOSITION-1",
+  "status": "CURRENT_METHODOLOGY_DISPOSITION",
+  "ehs_version": "1.0.0",
+  "methodology_supersession": [
+    {
+      "artifact": "ELBA_WORLD_MONTHLY_CANONICAL_PRODUCTION_LOOP_v1.0.md",
+      "new_role": "SUPERSEDED_METHOD_SNAPSHOT",
+      "replacement": "ELBA_WORLD_MONTHLY_CANONICAL_PRODUCTION_LOOP_v2.0.md"
+    },
+    {
+      "artifact": "ELBA_WORLD_SYSTEM_ARCHITECTURE_WORKFLOW_ADDENDUM_v2.0.1.md",
+      "new_role": "SUPERSEDED_METHOD_SNAPSHOT",
+      "replacement": "ELBA_WORLD_SYSTEM_ARCHITECTURE_WORKFLOW_ADDENDUM_v3.0.md"
+    },
+    {
+      "artifact": "HISTORICAL_PROSE_STYLE_STANDARD_v1.0.md",
+      "new_role": "SUPERSEDED_PROSE_BASELINE_ARCHIVE",
+      "replacement": "HISTORICAL_PROSE_AND_LITERARY_STANDARD_v2.0.md"
+    }
+  ],
+  "prose_disposition": [
+    {
+      "artifact": "ELBA_WORLD_GENERAL_HISTORY_1891_01_v1.0.docx",
+      "sha256": "576350ab0c50252db8e2b28e804b220be917b085ce1b15f046215cfc70b3e6f3",
+      "former_role": "FORMAL_GENERAL_HISTORY",
+      "current_role": "SUPERSEDED_HISTORIOGRAPHICAL_DRAFT_MONTHLY_METHOD_FAILURE_SAMPLE",
+      "preserve_bytes": true,
+      "canon_effect": "NONE"
+    },
+    {
+      "artifact": "ELBA_WORLD_GENERAL_HISTORY_1891_02_v1.0.docx",
+      "sha256": "f53ad2c33cc231fbd30b1e21bcd59b6396350bcee515507b429adb073cff3a2c",
+      "former_role": "FORMAL_GENERAL_HISTORY",
+      "current_role": "SUPERSEDED_HISTORIOGRAPHICAL_DRAFT_MONTHLY_METHOD_FAILURE_SAMPLE",
+      "preserve_bytes": true,
+      "canon_effect": "NONE"
+    }
+  ],
+  "current_formal_general_history": "NONE_NO_MATURE_SYNTHESIS",
+  "january_canon": "UNCHANGED_CANON_FROZEN",
+  "february_canon": "UNCHANGED_CANON_FROZEN",
+  "immediate_rewrite_january_february": false,
+  "reason": "Current retrospective horizon is insufficient; rewriting immediately would repeat the simulation-frontier problem even with better prose.",
+  "march_authorized": false,
+  "march_executed": false
+}

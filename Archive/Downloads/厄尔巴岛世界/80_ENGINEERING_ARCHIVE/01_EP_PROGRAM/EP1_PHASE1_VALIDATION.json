@@ -1,0 +1,45 @@
+{
+  "schema": "EUROPE_1890_EP1_PHASE1_VALIDATION",
+  "version": "1.0.1",
+  "validation_date": "2026-08-13",
+  "result": "PASS",
+  "validation_scope": "PHASE_1_HARDENING",
+  "validator": {
+    "runtime": "v24.14.0",
+    "ajv": "8.17.1",
+    "json_schema_draft": "2020-12"
+  },
+  "content_checks_total": 115,
+  "checks_total": 162,
+  "checks_passed": 162,
+  "checks_failed": 0,
+  "categories": {
+    "schema_meta_validation": "PASS",
+    "baseline_instance_validation": "PASS",
+    "id_contracts": "PASS",
+    "provenance_contract": "PASS",
+    "provenance_locator_precision": "PASS",
+    "model_field_mapping_discipline": "PASS",
+    "uncertainty_fail_closed": "PASS",
+    "reality_inheritance_protocol": "PASS",
+    "acquisition_plan_coverage": "PASS",
+    "cross_reference_readiness": "PASS",
+    "anti_ingestion_guard": "PASS"
+  },
+  "baseline_counts": {
+    "sources": 0,
+    "claims": 0,
+    "uncertainties": 0,
+    "entity_identities": 0,
+    "provenance_records": 0,
+    "reality_inheritance_reviews": 0,
+    "unresolved_conflicts": 0,
+    "canon_conflicts": 0
+  },
+  "blockers": [],
+  "canon_escalation_required": false,
+  "europe_1890_pack_status": "NOT_QUALIFIED",
+  "post_1890_simulation": "PROHIBITED",
+  "next_gate": "EP1_PHASE2_SMALL_AUDITABLE_PILOT_INGESTION",
+  "next_gate_started": false
+}

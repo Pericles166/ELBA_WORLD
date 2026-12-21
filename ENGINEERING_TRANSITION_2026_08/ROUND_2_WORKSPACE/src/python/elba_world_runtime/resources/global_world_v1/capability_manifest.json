@@ -1,0 +1,32 @@
+{
+  "capability_id": "urn:elba:capability:global-world-v1",
+  "version": "1.0.0",
+  "status": "IMPLEMENTATION_BASELINE",
+  "purpose": "Global causal presence without uniform maximum detail",
+  "entity_registry": "entity_registry.json",
+  "coverage_domains": [
+    "diplomacy",
+    "security",
+    "trade",
+    "finance",
+    "migration",
+    "resources",
+    "environment",
+    "disease",
+    "infrastructure-technology",
+    "information-media",
+    "transnational"
+  ],
+  "representation_classes": [
+    "INTERNAL",
+    "ADAPTER",
+    "AGGREGATE",
+    "LATENT",
+    "EXOGENOUS"
+  ],
+  "claim_restrictions": [
+    "No global historical qualification is implied",
+    "Aggregate and latent representations are not full-resolution actors",
+    "Known omissions and closure debt remain visible"
+  ]
+}

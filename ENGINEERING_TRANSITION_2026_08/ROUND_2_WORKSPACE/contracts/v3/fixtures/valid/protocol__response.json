@@ -1,0 +1,20 @@
+{
+  "request_id": "fixture",
+  "correlation_id": "fixture",
+  "status": "OK",
+  "contract_version": "fixture",
+  "snapshot_id": "fixture",
+  "source_refs": [],
+  "as_of_transaction_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "staleness": "FRESH",
+  "payload": {},
+  "error": "fixture"
+}

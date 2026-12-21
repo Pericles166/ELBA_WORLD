@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/scheduler-manifest.schema.json",
+  "title": "ELBA WORLD V3 Scheduler Manifest",
+  "type": "object",
+  "required": [
+    "scheduler_manifest_id",
+    "revision_id",
+    "components",
+    "phases",
+    "dependency_graph",
+    "feedback_groups",
+    "commit_order_fields",
+    "schema_set_ref",
+    "model_set_ref",
+    "configuration_set_ref",
+    "random_address_policy_ref",
+    "content_sha256"
+  ],
+  "properties": {
+    "scheduler_manifest_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "components": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      },
+      "minItems": 1
+    },
+    "phases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      },
+      "minItems": 1
+    },
+    "dependency_graph": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "feedback_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "commit_order_fields": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 5
+    },
+    "schema_set_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "model_set_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "configuration_set_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "random_address_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,677 @@
+{
+  "schema": "ELBA-SEB-PRE1891-CALIBRATION-1",
+  "input_source_registry_sha256": "ca7c1eab28bd236de8d46aa0165bc97e411b73dc754ea9754e6634d858424dff",
+  "source_count": 67,
+  "records": [
+    {
+      "source_id": "SRC-ARG-SENATE-CONSTITUTION",
+      "title": "Constitution of the Argentine Confederation, 1853",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "ARGENTINE-SENATE",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-AUT-CENSUS-RAUCHBERG-1895",
+      "title": "Die Bevölkerung Österreichs auf Grund der Ergebnisse der Volkszählung vom 31. December 1890",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "KK-STATISTISCHE-CENTRAL-COMMISSION-1890-CENSUS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-AUT-PARLIAMENT-FEBRUARY-PATENT",
+      "title": "February Patent and the creation of the Reichsrat",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "AUSTRIAN-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-BAEDEKER-RHINE-1878",
+      "title": "The Rhine from Rotterdam to Constance",
+      "source_family_mapping": "MATERIAL_SPATIAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "SRC-BAEDEKER-RHINE-1878",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-BEL-SENATE-CONSTITUTION",
+      "title": "The Belgian Constitution of 7 February 1831",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "BELGIAN-SENATE",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-BERLIN-TREATY-1878-AJIL",
+      "title": "Treaty of Berlin, July 13, 1878",
+      "source_family_mapping": "DIPLOMATIC",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "TREATY-BERLIN-1878",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-BRA-DECREE-1-1889",
+      "title": "Decreto No. 1, 15 November 1889",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "BRAZIL-OFFICIAL-LEGISLATION",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-BUL-PARLIAMENT-TARNOVO",
+      "title": "Tarnovo Constitution and the establishment of the Bulgarian National Assembly",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "BULGARIAN-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CANADA-FEDERATION-STATUS",
+      "title": "Statute of Westminster and the evolution of Canadian autonomy",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "GOVERNMENT-OF-CANADA",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CHE-PARLIAMENT-1874",
+      "title": "Federal Constitution: historical development",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SWISS-FEDERAL-ASSEMBLY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-COW-NMC-V7",
+      "title": "National Material Capabilities v7.0",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "COW-NMC-V7",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-AMERICAN-CYCLOPAEDIA-1879",
+      "title": "The American Cyclopaedia, Volume VI — Political systems of Europe table",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "AMERICAN-CYCLOPAEDIA-1879",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-EB1911-BALKAN-POPULATION",
+      "title": "Encyclopædia Britannica, Eleventh Edition — Montenegro and Servia population sections",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "EB1911",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-LIE-MIGRATION-HISTORY-2016",
+      "title": "Wanderungen — Liechtenstein resident-population series, 1784–2014",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "BOEHLAU-LIE-MIGRATION-2016",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-LIE-OFFICIAL-CENSUS-HISTORY",
+      "title": "Liechtenstein Office of Statistics — Beginning of statistics",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "LIE-OFFICIAL-STATISTICS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-RUMSEY-TRANSATLANTIC-1890",
+      "title": "Map of North America and Western Europe showing direct passenger transportation lines",
+      "source_family_mapping": "MATERIAL_SPATIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "RUMSEY-4100.002",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-SOHR-EUROPE-RAIL-1889",
+      "title": "Eisenbahn- und Dampf-Schifffahrts-Karte von Europa",
+      "source_family_mapping": "MATERIAL_SPATIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "BNF-SOHR-1889-MAP",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-SRB-OFFICIAL-CENSUS-HISTORY",
+      "title": "Statistical Office of the Republic of Serbia — History: 1890 Population Census",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "SRB-OFFICIAL-STATISTICS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-STATESMAN-1899",
+      "title": "The Statesman's Year-Book, 1899, American Edition",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "STATESMAN-YEARBOOK-1899",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CQ-US-CENSUS-1890-STATE-TABLE",
+      "title": "U.S. Census Bureau — State populations in 1890 accessibility table",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "US-CENSUS-1890",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CSA-CONSTITUTION-LOC",
+      "title": "Constitution for the Provisional Government of the Confederate States of America",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "CSA-CONGRESS-CONSTITUTION",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-CSHAPES-2-PAPER",
+      "title": "CShapes 2.0: New Data and Tools for Historical Geographic Information Systems",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "CSHAPES-RESEARCH-GROUP",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-DHM-GERMAN-WAR-1866",
+      "title": "Deutscher Krieg 1866",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "DHM-GERMAN-CONFEDERATION-HISTORY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-DHM-NORTH-GERMAN-STATES-1866",
+      "title": "Die Mitgliedsstaaten des Norddeutschen Bundes",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "DHM-GERMAN-CONFEDERATION-HISTORY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-DHM-PRUSSIAN-ANNEXATIONS-1866",
+      "title": "Die preussischen Annexionen 1866",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "DHM-GERMAN-CONFEDERATION-HISTORY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-DHM-ZOLLVEREIN-1867",
+      "title": "Die Reform des Deutschen Zollvereins 1867",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "DHM-GERMAN-CONFEDERATION-HISTORY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-DNK-FOLKETING-CONSTITUTION",
+      "title": "Development of the Constitution and representative government",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "DANISH-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-EGY-HANSARD-1890",
+      "title": "The Zanzibar Protectorate: statement on Egypt",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "UK-PARLIAMENT-HANSARD",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-ESP-CONGRESS-CONSTITUTION-1876",
+      "title": "Constitucion espanola de 1876",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SPAIN-CONGRESS-1876",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-FONTAINEBLEAU-TREATY-1814",
+      "title": "Treaty of Fontainebleau (1814)",
+      "source_family_mapping": "DIPLOMATIC",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-FONTAINEBLEAU-TREATY-1814",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-FRA-ELYSEE-CONSTITUTION-1852",
+      "title": "The Constitution of 14 January 1852 and its modifications",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "ELYSEE-CONSTITUTIONAL-ARCHIVE",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-FRANK-AH-COMPROMISE-2000",
+      "title": "The Austro-Hungarian Compromise of 1867 and Its Contemporary Critics",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "SRC-FRANK-AH-COMPROMISE-2000",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GBR-NATIONAL-ARCHIVES-RIGHTS",
+      "title": "Declaration and Bill of Rights 1689",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "UK-NATIONAL-ARCHIVES",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GER-STAT-JAHRBUCH-1890",
+      "title": "Statistisches Jahrbuch für das Deutsche Reich, 11. Jahrgang, 1890",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "KAISERLICHES-STATISTISCHES-AMT-YEARBOOKS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GER-STAT-JAHRBUCH-1893",
+      "title": "Statistisches Jahrbuch für das Deutsche Reich, 14. Jahrgang, 1893",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "KAISERLICHES-STATISTISCHES-AMT-YEARBOOKS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GHDI-FINAL-ACT-1820",
+      "title": "Final Act of the Viennese Ministerial Conferences (May 15, 1820)",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-GHDI-FINAL-ACT-1820",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GHDI-GERMAN-EMPIRE-CONSTITUTION-1871",
+      "title": "Constitution of the German Empire (April 16, 1871)",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-GHDI-GERMAN-EMPIRE-CONSTITUTION-1871",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GHDI-GERMAN-FEDERAL-ACT-1815",
+      "title": "German Federal Act (June 8, 1815)",
+      "source_family_mapping": "DIPLOMATIC",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-GHDI-GERMAN-FEDERAL-ACT-1815",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-GRC-PARLIAMENT-1864",
+      "title": "Constitutional history: Constitution of 1864",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "HELLENIC-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-ITA-STAT-ANNUARIO-1897",
+      "title": "Annuario statistico italiano, volume 1897",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-ITA-STAT-ANNUARIO-1897",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-LUX-DYNASTY-1890",
+      "title": "The history of the Nassau dynasty: 1890 succession",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "LUXEMBOURG-GRAND-DUCAL-COURT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-MADDISON-PROJECT-2023",
+      "title": "Maddison Project Database 2023",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "MADDISON-PROJECT-2023",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-MAHDIST-SUDAN-SCHOLARSHIP",
+      "title": "The fiscal and monetary systems in the Mahdist Sudan, 1881-1898",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "NAKASH-MAHDIST-STUDY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-MEX-PROVISIONAL-STATUTE-1865",
+      "title": "Provisional Statute of the Mexican Empire, 10 April 1865",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "MEXICO-CONSTITUTIONAL-HISTORY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-MURAT-RIMINI-PROCLAMATION",
+      "title": "Proclama di Rimini, 30 March 1815",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "MURAT-PROCLAMATION-1815",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-NGC-BGBL-CONSTITUTION-1867",
+      "title": "Constitution of the North German Confederation (1867), Article 6",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "NGC-BUNDESGESETZBLATT-1867",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-NLD-GOV-CONSTITUTION",
+      "title": "Constitution of the Netherlands",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "NETHERLANDS-GOVERNMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-NOR-STORTING-UNION",
+      "title": "Stortinget and the union with Sweden",
+      "source_family_mapping": "PARLIAMENTARY_POLITICAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "NORWEGIAN-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-OTT-CONSTITUTION-1876",
+      "title": "1876 Kanun-i Esasi",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "OTTOMAN-CONSTITUTION-1876",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-OTT-KAYALI-ELECTIONS",
+      "title": "Elections and the Electoral Process in the Ottoman Empire, 1876-1919",
+      "source_family_mapping": "PARLIAMENTARY_POLITICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_SECONDARY",
+      "primary_secondary": "SECONDARY",
+      "independence_group": "KAYALI-OTTOMAN-ELECTIONS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PROJECT-AUTHORIAL-RESOLUTION-1890-V1",
+      "title": "AUTHORIAL_WORLD_STRUCTURE_RESOLUTION_1890_v1.0",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "PROJECT_CANON",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "PROJECT-AUTHORIAL-DAY0-SUPPLEMENT-1890-V1",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PROJECT-BOUNDARY-STATE",
+      "title": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "PROJECT_CANON",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "PROJECT-CANON-AUTHORITY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PROJECT-BOUNDARY-STATE-MD-V1",
+      "title": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0 — Markdown authority rendering",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "PROJECT_CANON",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "PROJECT-BOUNDARY-STATE-V1-MD",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PROJECT-FOUNDATIONAL-CANON",
+      "title": "FOUNDATIONAL_CANON_1814_1890_v1.0",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "PROJECT_CANON",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "PROJECT-CANON-AUTHORITY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PROJECT-ROADMAP",
+      "title": "EUROPE_1890_ROADMAP_v2.0",
+      "source_family_mapping": "MATERIAL_SPATIAL",
+      "authority_class": "PROJECT_GOVERNANCE",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-PROJECT-ROADMAP",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PRT-PARLIAMENT-PEERS",
+      "title": "Archive guide to the Chamber of Peers, 1826-1910",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "PORTUGUESE-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-PRU-GAZETTE-CONSTITUTION-1850",
+      "title": "Verfassungs-Urkunde fuer den Preussischen Staat, 31 January 1850",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "PRUSSIAN-LAW-GAZETTE",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-ROU-SENATE-CONSTITUTION-1866",
+      "title": "Constitution of Romania, 1866",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "ROMANIAN-SENATE",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-RUS-STATESMAN-HANDBOOK",
+      "title": "Statesman's Handbook for Russia",
+      "source_family_mapping": "OFFICIAL_ADMINISTRATIVE",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "RUSSIAN-FUNDAMENTAL-LAWS",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-SAV-SENATE-STATUTO",
+      "title": "The history of the Senate: the Subalpine Senate, 1848-1860",
+      "source_family_mapping": "PARLIAMENTARY_POLITICAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "ITALIAN-SENATE-STATUTO",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-SMYTH-MEDITERRANEAN-1854",
+      "title": "The Mediterranean: a memoir physical, historical, and nautical",
+      "source_family_mapping": "MATERIAL_SPATIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-SMYTH-MEDITERRANEAN-1854",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-SRB-PARLIAMENT-1888",
+      "title": "Serbian National Assembly under the Constitution of 1888",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SERBIAN-PARLIAMENT",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-STATESMANS-YEARBOOK-1890",
+      "title": "The Statesman's Year-Book 1890",
+      "source_family_mapping": "FISCAL_STATISTICAL",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "STATESMANS-YEARBOOK-1890",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-TRECCANI-EMANUELE-FILIBERTO",
+      "title": "SAVOIA AOSTA, Emanuele Filiberto di, duca d'Aosta",
+      "source_family_mapping": "LATER_COMPILATION",
+      "authority_class": "INDEPENDENT_REFERENCE",
+      "primary_secondary": "REFERENCE",
+      "independence_group": "TRECCANI-BIOGRAPHICAL-DICTIONARY",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-UCHICAGO-RAIL-MAP-1865",
+      "title": "Eisenbahn-Karte von Central Europa",
+      "source_family_mapping": "MATERIAL_SPATIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "SRC-UCHICAGO-RAIL-MAP-1865",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-UKPP-VIENNA-ACT-IX-1815",
+      "title": "Final Act of the Congress of Vienna, Act IX (German Federal Act), Article VI",
+      "source_family_mapping": "DIPLOMATIC",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "UKPP-FINAL-ACT-VIENNA-1815",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    },
+    {
+      "source_id": "SRC-USA-CONSTITUTION-CONGRESS",
+      "title": "Constitution of the United States: Articles I-II and Tenth Amendment",
+      "source_family_mapping": "LEGAL_JUDICIAL",
+      "authority_class": "INDEPENDENT_HISTORICAL_PRIMARY",
+      "primary_secondary": "PRIMARY",
+      "independence_group": "US-CONGRESS-CONSTITUTION",
+      "mapping_role": "PRE_1891_FAMILY_CALIBRATION_ONLY",
+      "future_inheritance": "PROHIBITED_WITHOUT_REALITY_INHERITANCE_AND_SOURCE_ECOLOGY_REVIEW"
+    }
+  ]
+}

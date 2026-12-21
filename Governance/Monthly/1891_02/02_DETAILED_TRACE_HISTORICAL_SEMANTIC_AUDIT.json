@@ -1,0 +1,3969 @@
+{
+  "actor_action_chain": {
+    "all_chain_hashes_valid": true,
+    "all_nonhold_actions_accounted_for": true,
+    "authorized_effects_applied": 64,
+    "hash_failures": [],
+    "hold_count": 125,
+    "nonhold_action_counts": {
+      "arm": 7,
+      "austerity": 2,
+      "challenge": 13,
+      "conciliate": 8,
+      "deescalate": 13,
+      "deter": 4,
+      "negotiate": 17,
+      "organize": 21,
+      "pressure_government": 7,
+      "reform": 6,
+      "repress": 3,
+      "stimulate": 7
+    },
+    "nonhold_count": 108,
+    "pre_registration_rejections": 13,
+    "procedure_authorized": 64,
+    "procedure_rejected": 31,
+    "proposal_rows": [
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.CSA.policy.conciliation": 1.0
+        },
+        "ballot_count": 2,
+        "country": "CSA",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "CSA::procedure::security_council",
+        "proposal_id": "0b354f4350471a918bf4309d040c6d69885c91c1c27c6966b389a237a9609168",
+        "proposer_actor_id": "CSA::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.GBR.policy.conciliation": 0.4
+        },
+        "ballot_count": 1,
+        "country": "GBR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "GBR::procedure::cabinet",
+        "proposal_id": "0bcbb32970fd2be9379df0f2b66ce8a0c5df2d3d20dc9f2419ce034770234104",
+        "proposer_actor_id": "GBR::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.SAX.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "SAX",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SAX::procedure::security_council",
+        "proposal_id": "0e79ca27b7857c7f97e6bbfd0409792b31c195e0fd4d6f854a91b4cd19dcfdc9",
+        "proposer_actor_id": "SAX::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "BRA_TRANS",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "BRA_TRANS",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "BRA_TRANS::procedure::parliament",
+        "proposal_id": "10ea1809c165bdab9718b2d99214c6616b6f2f89ccf535781fb4969dbae3b9ed",
+        "proposer_actor_id": "BRA_TRANS::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "RUS",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "RUS",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "RUS::procedure::parliament",
+        "proposal_id": "1273a21950a4235a9f147547ae1d3e933db1d9bb39c4b074143983b0bd417f58",
+        "proposer_actor_id": "RUS::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "HAN",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.HAN.policy.fiscal_stance": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "HAN",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "HAN::procedure::cabinet",
+        "proposal_id": "1660e2721cc29dd7ef68dd72ce5a0e3619909bd6fe3f6b36aaad19f04898bf3f",
+        "proposer_actor_id": "HAN::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.MEC_STR.policy.conciliation": 0.708
+        },
+        "ballot_count": 1,
+        "country": "MEC_STR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MEC_STR::procedure::cabinet",
+        "proposal_id": "18780e2476d59f575f526efc3aa51a1f8f0580b6ffb08ff96cb50b638891fca3",
+        "proposer_actor_id": "MEC_STR::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "FRA_CITY",
+          "type": "repress"
+        },
+        "applied_patch": {
+          "structural.countries.FRA_CITY.policy.repression": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "FRA_CITY",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "FRA_CITY::procedure::cabinet",
+        "proposal_id": "18dc904baaafb0595be175268b0188ddedf02f44c620d54d8566c93041a99bb5",
+        "proposer_actor_id": "FRA_CITY::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "MAH_SDN",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.MAH_SDN.policy.conciliation": 0.21
+        },
+        "ballot_count": 2,
+        "country": "MAH_SDN",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MAH_SDN::procedure::parliament",
+        "proposal_id": "1d028249dbfb6cf1ea61724fa610884b68ac680c8896efe6e1450a9b2b2177df",
+        "proposer_actor_id": "MAH_SDN::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.BAD.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "BAD",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "BAD::procedure::security_council",
+        "proposal_id": "1df47dd53d1673ecc1d1a911cd7bdf39ec8c717adb80ce3f6c78a64ab7b95b81",
+        "proposer_actor_id": "BAD::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "ROU",
+          "type": "reform"
+        },
+        "applied_patch": {
+          "structural.countries.ROU.policy.reform_effort": 0.6936
+        },
+        "ballot_count": 2,
+        "country": "ROU",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "ROU::procedure::parliament",
+        "proposal_id": "293f875ac210a7c2a3e9a056e6c8035b04c0b80dd45408c3c1728fefe0cf4eed",
+        "proposer_actor_id": "ROU::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "AUT",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "AUT",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "AUT::procedure::parliament",
+        "proposal_id": "2c853c764ba65141784f8ca567c7bd7c374e3a23ce9b9b2560b7bb23bab3825d",
+        "proposer_actor_id": "AUT::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "ELB",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.ELB.policy.fiscal_stance": 0.6
+        },
+        "ballot_count": 3,
+        "country": "ELB",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "ELB::procedure::parliament",
+        "proposal_id": "310c32d691def5c57f34e99a34cc9753a688127274de47a44f1cc293c0bd2e2d",
+        "proposer_actor_id": "ELB::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "SCH_SON",
+          "type": "reform"
+        },
+        "applied_patch": {
+          "structural.countries.SCH_SON.policy.reform_effort": 0.6936
+        },
+        "ballot_count": 2,
+        "country": "SCH_SON",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SCH_SON::procedure::parliament",
+        "proposal_id": "314c41b0488a33d03d40647f39d6b6ace418ba46f9e439b2f2e580105a657d26",
+        "proposer_actor_id": "SCH_SON::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.MEC_STR.policy.conciliation": 1.0
+        },
+        "ballot_count": 2,
+        "country": "MEC_STR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MEC_STR::procedure::security_council",
+        "proposal_id": "3635b0c1e36332bb0b81d5bb95b81f8c98b688b12a8c76e0959a52732b4ac97e",
+        "proposer_actor_id": "MEC_STR::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.58,
+          "target": "FRA_2E",
+          "type": "deter"
+        },
+        "applied_patch": {
+          "structural.countries.MAH_SDN.policy.deterrence": 0.46399999999999997
+        },
+        "ballot_count": 1,
+        "country": "MAH_SDN",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MAH_SDN::procedure::cabinet",
+        "proposal_id": "366c8d5ea73fe2c9231407bed51a13d749abd9363838eaaf08b5235fcb623875",
+        "proposer_actor_id": "MAH_SDN::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "REU_YNG",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "REU_YNG",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "REU_YNG::procedure::parliament",
+        "proposal_id": "3758ef1d7cbe58e77e1ed806c607ab99ae1913d96bc3f0766c5e474b2a7d28c5",
+        "proposer_actor_id": "REU_YNG::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "SCH_SON",
+          "type": "pressure_government"
+        },
+        "applied_patch": {
+          "structural.countries.SCH_SON.policy.opposition_pressure": 0.18
+        },
+        "ballot_count": 2,
+        "country": "SCH_SON",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SCH_SON::procedure::security_council",
+        "proposal_id": "42db8daaaf1338463cb5166cbf2d875a09ffa112dd0d82f3a95d043bd141db32",
+        "proposer_actor_id": "SCH_SON::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.SCH_RUD.policy.conciliation": 0.4
+        },
+        "ballot_count": 1,
+        "country": "SCH_RUD",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SCH_RUD::procedure::cabinet",
+        "proposal_id": "4575dc989107aa707fe52ec457b610aaec06817169bb07df6cd3929a4cd4534a",
+        "proposer_actor_id": "SCH_RUD::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "ANH",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.ANH.policy.conciliation": 0.21
+        },
+        "ballot_count": 2,
+        "country": "ANH",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "ANH::procedure::parliament",
+        "proposal_id": "49481383d4ccfc9c83c1851a9b173c5635c2fe65d576942b1aa36c4d245cbd86",
+        "proposer_actor_id": "ANH::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "OLD",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "OLD",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "OLD::procedure::parliament",
+        "proposal_id": "4abdc92eff0a240880235b8388299cf492739696fc25117bacf63511d12a06ff",
+        "proposer_actor_id": "OLD::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "REU_YNG",
+          "type": "austerity"
+        },
+        "applied_patch": {
+          "structural.countries.REU_YNG.policy.fiscal_stance": -0.1476
+        },
+        "ballot_count": 1,
+        "country": "REU_YNG",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "REU_YNG::procedure::cabinet",
+        "proposal_id": "4c9d6f70931c942eca36477ded76fcbdb7528a54d20796cf0f33a347cd940b58",
+        "proposer_actor_id": "REU_YNG::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "LIP",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.LIP.policy.fiscal_stance": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "LIP",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "LIP::procedure::cabinet",
+        "proposal_id": "4d099db498c92a96a9b41c7cc229dde66b7753776f942b39a770b14755303dd1",
+        "proposer_actor_id": "LIP::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "SAX_MEI",
+          "type": "repress"
+        },
+        "applied_patch": {
+          "structural.countries.SAX_MEI.policy.repression": 0.8363999999999998
+        },
+        "ballot_count": 1,
+        "country": "SAX_MEI",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SAX_MEI::procedure::cabinet",
+        "proposal_id": "52cea4a95892702ceb610a4fc48a8da32745ddca1976a7209d0890aaa7d833d8",
+        "proposer_actor_id": "SAX_MEI::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "HES_DAR",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "HES_DAR",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "HES_DAR::procedure::parliament",
+        "proposal_id": "550c6b18d0133bb814c3b3546ad4c591ae3b8f3b3ed07854c6593f42904c0f80",
+        "proposer_actor_id": "HES_DAR::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "HAN",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.HAN.policy.conciliation": 0.357
+        },
+        "ballot_count": 2,
+        "country": "HAN",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "HAN::procedure::parliament",
+        "proposal_id": "5dcb7b27e96d55f8571eb4688ed4f6e6ca79fb9727e8569db9ed7132b0e6dee0",
+        "proposer_actor_id": "HAN::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "SAX_COB_GOT",
+          "type": "repress"
+        },
+        "applied_patch": {
+          "structural.countries.SAX_COB_GOT.policy.repression": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "SAX_COB_GOT",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SAX_COB_GOT::procedure::cabinet",
+        "proposal_id": "5dddd3a380ee04af21edd3b21d44dee506f01c1bb5889b9e37c0b819e9b50870",
+        "proposer_actor_id": "SAX_COB_GOT::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.RHE_SYS.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "RHE_SYS",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "RHE_SYS::procedure::security_council",
+        "proposal_id": "61935c525c9aef9a2801b02c03e616034e24d818e42fdb5370d67c759fe845fb",
+        "proposer_actor_id": "RHE_SYS::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "ESP",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 4,
+        "country": "ESP",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "ESP::procedure::parliament",
+        "proposal_id": "629049bbff9d1e72f7a25136332a69038d52560735d3f964069a199b31565ee8",
+        "proposer_actor_id": "ESP::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "RHE_SYS",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "RHE_SYS",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "RHE_SYS::procedure::parliament",
+        "proposal_id": "6ac1055c42dbb5f6c3a526b8f205cc6ea8253e203dbfb7385ec2ef613b603bad",
+        "proposer_actor_id": "RHE_SYS::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "BRE",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.BRE.policy.fiscal_stance": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "BRE",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "BRE::procedure::cabinet",
+        "proposal_id": "6d233cba40f60a2d79b251398aa95baac6e7c7da18072ff49fdee7e651c43bc2",
+        "proposer_actor_id": "BRE::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "WAL_PYR",
+          "type": "pressure_government"
+        },
+        "applied_patch": {
+          "structural.countries.WAL_PYR.policy.opposition_pressure": 0.18
+        },
+        "ballot_count": 2,
+        "country": "WAL_PYR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "WAL_PYR::procedure::security_council",
+        "proposal_id": "71277f675d6bd066eb42580432a25c2f69d8f299505f31ca5eaa43111b02a5e8",
+        "proposer_actor_id": "WAL_PYR::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "MNE",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "MNE",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "MNE::procedure::parliament",
+        "proposal_id": "72317a15b31f945959fc626fbb946dce9f6977cb042348cc3aedc32091da919c",
+        "proposer_actor_id": "MNE::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "CHE",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.CHE.policy.fiscal_stance": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "CHE",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "CHE::procedure::cabinet",
+        "proposal_id": "75b5877f47d89395b60987ee5cc6bca854bbd4e4635ac7b259114656a3090679",
+        "proposer_actor_id": "CHE::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "SAX_MEI",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "SAX_MEI",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "SAX_MEI::procedure::parliament",
+        "proposal_id": "7615a2a4b2124be35d01d9ccc28bbe022896340e7774e6607a7ce2a4568c006f",
+        "proposer_actor_id": "SAX_MEI::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.63,
+          "target": "FRA_2E",
+          "type": "arm"
+        },
+        "applied_patch": {
+          "structural.countries.RUS.policy.deterrence": 0.5544
+        },
+        "ballot_count": 2,
+        "country": "RUS",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "RUS::procedure::security_council",
+        "proposal_id": "7749a4c116091017da0c39cc026d8552a893ea075dd76c471903304d475afe77",
+        "proposer_actor_id": "RUS::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "ROU",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "ROU",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "ROU::procedure::parliament",
+        "proposal_id": "78dd69635965fb6447f1a15d472433a80ee055508a5fe905c897098ec1040050",
+        "proposer_actor_id": "ROU::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "NLD",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "NLD",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "NLD::procedure::parliament",
+        "proposal_id": "7a3b0541cf3512540f573ce1862dfe58a7c8bf3696fbee537892e9d6ead2c018",
+        "proposer_actor_id": "NLD::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "PRU",
+          "type": "reform"
+        },
+        "applied_patch": {
+          "structural.countries.PRU.policy.reform_effort": 0.6936
+        },
+        "ballot_count": 2,
+        "country": "PRU",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "PRU::procedure::parliament",
+        "proposal_id": "7a5b2f4ca85736ccec896197e0cea7ba5d7d38a739b2ec86644b3cf2df411178",
+        "proposer_actor_id": "PRU::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "SAX",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "SAX",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "SAX::procedure::parliament",
+        "proposal_id": "7b61f94af543f3db4749a52f08369c42387d990c833d33aefef2c60ff335a041",
+        "proposer_actor_id": "SAX::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "PRT",
+          "type": "austerity"
+        },
+        "applied_patch": {
+          "structural.countries.PRT.policy.fiscal_stance": -0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "PRT",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "PRT::procedure::cabinet",
+        "proposal_id": "7e680e1c7fd8c48a7747ba9e90cabe023d1c599c0980130d3c2d167b39bdc3c9",
+        "proposer_actor_id": "PRT::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "ESP",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 4,
+        "country": "ESP",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "ESP::procedure::parliament",
+        "proposal_id": "7eb6416ebc2b0dade5492cc3bb0dd728b8a30ea2b4c4ca20a0b49c428361e477",
+        "proposer_actor_id": "ESP::senate",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "BUL",
+          "type": "pressure_government"
+        },
+        "applied_patch": {
+          "structural.countries.BUL.policy.opposition_pressure": 0.306
+        },
+        "ballot_count": 2,
+        "country": "BUL",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "BUL::procedure::security_council",
+        "proposal_id": "81a624740bdd36027ff0343f6954f2d108179d8526e360cf5cb081698b0fd77d",
+        "proposer_actor_id": "BUL::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.USA.policy.conciliation": 0.4
+        },
+        "ballot_count": 1,
+        "country": "USA",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "USA::procedure::cabinet",
+        "proposal_id": "8207a2ee5c302cdbd27dbba4ca80453537611270f474f492cb05f47acff5c537",
+        "proposer_actor_id": "USA::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "LIE",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "LIE",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "LIE::procedure::parliament",
+        "proposal_id": "830f89fc607e0c4618c408d273a7c75d1a3b68369eeec0a7bbdec3ab38ecdb5f",
+        "proposer_actor_id": "LIE::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "REU_ELD",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.REU_ELD.policy.conciliation": 0.357
+        },
+        "ballot_count": 2,
+        "country": "REU_ELD",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "REU_ELD::procedure::parliament",
+        "proposal_id": "83d0d4249677113eacb854fe4ddf89cbaeb2aa0066f33880ae6585ce13c8c5f1",
+        "proposer_actor_id": "REU_ELD::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "NOR",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "NOR",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "NOR::procedure::parliament",
+        "proposal_id": "8807bb2bd0f72f48b69c90fb0a1d9072405cecf1230b3665b82ebf6a02eb064d",
+        "proposer_actor_id": "NOR::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.58,
+          "target": "FRA_2E",
+          "type": "deter"
+        },
+        "applied_patch": {
+          "structural.countries.SMR.policy.deterrence": 0.46399999999999997
+        },
+        "ballot_count": 1,
+        "country": "SMR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SMR::procedure::cabinet",
+        "proposal_id": "88bfb42729ce78233dae98db62a7469153567a74358ecbf39c95ba03e7fbb77e",
+        "proposer_actor_id": "SMR::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.63,
+          "target": "FRA_2E",
+          "type": "arm"
+        },
+        "applied_patch": {
+          "structural.countries.GRC.policy.deterrence": 0.94248
+        },
+        "ballot_count": 2,
+        "country": "GRC",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "GRC::procedure::security_council",
+        "proposal_id": "8cc9605aeb63fb333849dba71361e7105496df74d511d34e85d14c89cb3f0881",
+        "proposer_actor_id": "GRC::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.BAD.policy.conciliation": 0.8400000000000001
+        },
+        "ballot_count": 1,
+        "country": "BAD",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "BAD::procedure::cabinet",
+        "proposal_id": "9042ac63a8160421dce47675a5198fcf10e08fc4b2e23fe6cc00ee94ff305ac7",
+        "proposer_actor_id": "BAD::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "SCH_RUD",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "SCH_RUD",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "SCH_RUD::procedure::parliament",
+        "proposal_id": "9de8c2eda61c31b59a7ee07a8cdaabc0614d1ad7cbb989607428731f8d7899d5",
+        "proposer_actor_id": "SCH_RUD::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "BAV",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "BAV",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "BAV::procedure::parliament",
+        "proposal_id": "9e98e883be942694199ce4faa701a2310f45db11c5bfa21962a1533ba35b3032",
+        "proposer_actor_id": "BAV::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "BEL",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.BEL.policy.conciliation": 0.21
+        },
+        "ballot_count": 2,
+        "country": "BEL",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "BEL::procedure::parliament",
+        "proposal_id": "a28f5f875f9da8445e982271c8bf2774acdff30c253833474064e207ad4c2bab",
+        "proposer_actor_id": "BEL::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "PAP",
+          "type": "pressure_government"
+        },
+        "applied_patch": {
+          "structural.countries.PAP.policy.opposition_pressure": 0.18
+        },
+        "ballot_count": 2,
+        "country": "PAP",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "PAP::procedure::security_council",
+        "proposal_id": "a2ac81c3e86bea86fb60c81144a880237874e9b5c93b19b0f55295e7664dc4fa",
+        "proposer_actor_id": "PAP::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "USA",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "USA",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "USA::procedure::parliament",
+        "proposal_id": "a30b77e8c39a33ded637e5344b5fde2d94a81cf31c176796a685baf02b628cef",
+        "proposer_actor_id": "USA::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.OTT.policy.conciliation": 1.0
+        },
+        "ballot_count": 2,
+        "country": "OTT",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "OTT::procedure::security_council",
+        "proposal_id": "a3dc388ba9201222ba99d1d8acc64e2123d38399a6db564383ace804d5042f40",
+        "proposer_actor_id": "OTT::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.SAX_COB_GOT.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "SAX_COB_GOT",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SAX_COB_GOT::procedure::security_council",
+        "proposal_id": "a571ba0badfc8c638affb8e3c8e12fb6f256ade961004f8cab6fbe99efbeb13a",
+        "proposer_actor_id": "SAX_COB_GOT::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.58,
+          "target": "FRA_2E",
+          "type": "deter"
+        },
+        "applied_patch": {
+          "structural.countries.ESP.policy.deterrence": 0.986
+        },
+        "ballot_count": 3,
+        "country": "ESP",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "ESP::procedure::security_council",
+        "proposal_id": "a5e751c6588462cef04e61aa56ede22bf5cc1e8af26d824d1c53f45aa990fdc8",
+        "proposer_actor_id": "ESP::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "EGY",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "EGY",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "EGY::procedure::parliament",
+        "proposal_id": "a972ec18a4eca5b66665ae8c17bf31b0b027faf3364074bb42e9b9e173daa700",
+        "proposer_actor_id": "EGY::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.63,
+          "target": "FRA_2E",
+          "type": "arm"
+        },
+        "applied_patch": {
+          "structural.countries.MAH_SDN.policy.deterrence": 1.0
+        },
+        "ballot_count": 2,
+        "country": "MAH_SDN",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MAH_SDN::procedure::security_council",
+        "proposal_id": "a9ed52e4d416901188d1c3c4cb94df74f3eaead414459bf3180d61112664cc7e",
+        "proposer_actor_id": "MAH_SDN::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "BUL",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "BUL",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "BUL::procedure::parliament",
+        "proposal_id": "a9f821586a126f663f1ff330aa1ec1505385bbc49ab446ffb7f2c3fcf1a2b03e",
+        "proposer_actor_id": "BUL::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "ELB",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 3,
+        "country": "ELB",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "ELB::procedure::parliament",
+        "proposal_id": "aa6203a280bedde3cb72786b5b3a78849e7e864a58415a1669ef342e464c5536",
+        "proposer_actor_id": "ELB::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "LUX",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "LUX",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "LUX::procedure::parliament",
+        "proposal_id": "aaac02d10ae7e1eec45f57d5ed9136647bf45bd0918c801edfc8c6eefd05ae26",
+        "proposer_actor_id": "LUX::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "WAL_PYR",
+          "type": "reform"
+        },
+        "applied_patch": {
+          "structural.countries.WAL_PYR.policy.reform_effort": 0.40800000000000003
+        },
+        "ballot_count": 2,
+        "country": "WAL_PYR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "WAL_PYR::procedure::parliament",
+        "proposal_id": "abe572c48adadb78c9b789120415aae47f728e766398270047a713ac366dd889",
+        "proposer_actor_id": "WAL_PYR::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "WAL_PYR",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.WAL_PYR.policy.conciliation": 0.6649999999999999
+        },
+        "ballot_count": 2,
+        "country": "WAL_PYR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "WAL_PYR::procedure::parliament",
+        "proposal_id": "aeb7e1f79f875937718146d926cb11aa75d4dbe4ed3cce9201d9f5f9e175ce6f",
+        "proposer_actor_id": "WAL_PYR::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "MUR_SOUTH",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.MUR_SOUTH.policy.conciliation": 0.357
+        },
+        "ballot_count": 2,
+        "country": "MUR_SOUTH",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MUR_SOUTH::procedure::parliament",
+        "proposal_id": "b80f0d1710bcc97c15fa2f47c1273936747110e62901ad99cc81a33120a343e2",
+        "proposer_actor_id": "MUR_SOUTH::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.OLD.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "OLD",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "OLD::procedure::security_council",
+        "proposal_id": "ba693f1dae7b1bc583b42199f45cd5836fe4d0e582be0e990daa08069def3392",
+        "proposer_actor_id": "OLD::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.63,
+          "target": "FRA_2E",
+          "type": "arm"
+        },
+        "applied_patch": {
+          "structural.countries.PRT.policy.deterrence": 0.5544
+        },
+        "ballot_count": 2,
+        "country": "PRT",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "PRT::procedure::security_council",
+        "proposal_id": "bd263fe224b1d8f4d54d7341df530c61e7de0dec88e0cf0f82fcc2ee97bdd128",
+        "proposer_actor_id": "PRT::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "SWE",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "SWE",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "SWE::procedure::parliament",
+        "proposal_id": "bdf88ed73f64bfd844ba1d21cc32773106d6125fa3061091baf42a6097f64737",
+        "proposer_actor_id": "SWE::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "GBR_CAN",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "GBR_CAN",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "GBR_CAN::procedure::parliament",
+        "proposal_id": "bf5d8e5ce1f90d8bb6b9c020221eb259174d1b4ea55308c41c854396cc693c25",
+        "proposer_actor_id": "GBR_CAN::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "SAX_WEI",
+          "type": "pressure_government"
+        },
+        "applied_patch": {
+          "structural.countries.SAX_WEI.policy.opposition_pressure": 0.18
+        },
+        "ballot_count": 2,
+        "country": "SAX_WEI",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SAX_WEI::procedure::security_council",
+        "proposal_id": "c0f6aab22772d861404d26513ee8a32dc3db5ca017f674255c868e17beaf1a7f",
+        "proposer_actor_id": "SAX_WEI::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "HES_DAR",
+          "type": "pressure_government"
+        },
+        "applied_patch": {
+          "structural.countries.HES_DAR.policy.opposition_pressure": 0.18
+        },
+        "ballot_count": 2,
+        "country": "HES_DAR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "HES_DAR::procedure::security_council",
+        "proposal_id": "c14a3d3fcaed7d9373d139164e15297873f70426e2946c932a118a810d998fcc",
+        "proposer_actor_id": "HES_DAR::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "WUR",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "WUR",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "WUR::procedure::parliament",
+        "proposal_id": "c6c6033224eb4f1db38efc46a831c43a7e5669fe502d6b514b978d555f4b6682",
+        "proposer_actor_id": "WUR::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "CSA",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.CSA.policy.conciliation": 1.0
+        },
+        "ballot_count": 2,
+        "country": "CSA",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "CSA::procedure::parliament",
+        "proposal_id": "c75487733c004332157b02c17a4ecaf77e5a4620f49c46703ef78c9821512153",
+        "proposer_actor_id": "CSA::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "GRC",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.GRC.policy.fiscal_stance": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "GRC",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "GRC::procedure::cabinet",
+        "proposal_id": "c779365a4cb94835126b37e6946253b3580d9244ca66557b1adcfa24cb550e0e",
+        "proposer_actor_id": "GRC::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.ELB.policy.conciliation": 0.5
+        },
+        "ballot_count": 3,
+        "country": "ELB",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "ELB::procedure::parliament",
+        "proposal_id": "cb007dcf73cfda5616878028613c0fb007ad48568a5072daab542bfaf87fffe8",
+        "proposer_actor_id": "ELB::crown",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.SCH_LIP.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "SCH_LIP",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SCH_LIP::procedure::security_council",
+        "proposal_id": "cdf0c049a2df4430c3ed1918832473bb3a375a651bf214bee0dc6341524592cd",
+        "proposer_actor_id": "SCH_LIP::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.ROU.policy.conciliation": 0.748
+        },
+        "ballot_count": 2,
+        "country": "ROU",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "ROU::procedure::security_council",
+        "proposal_id": "ce2753392945a32c26bbfeb8a23bfe7e6f2d767bf782d91c491012f38a822e2e",
+        "proposer_actor_id": "ROU::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "MNE",
+          "type": "reform"
+        },
+        "applied_patch": {
+          "structural.countries.MNE.policy.reform_effort": 0.6936
+        },
+        "ballot_count": 2,
+        "country": "MNE",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MNE::procedure::parliament",
+        "proposal_id": "cefa2952e6deb868a5c09164da1e1b3c2bda85ab176bc42355150d28692c922f",
+        "proposer_actor_id": "MNE::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.OTT.policy.conciliation": 1.0
+        },
+        "ballot_count": 1,
+        "country": "OTT",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "OTT::procedure::cabinet",
+        "proposal_id": "cfabc9b7a9e6a7cfdc33862c5f541f34417907abc66a4c74cf6b54c73272c0f3",
+        "proposer_actor_id": "OTT::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "BAD",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "BAD",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "BAD::procedure::parliament",
+        "proposal_id": "d0e51df43ca74003edb7e8676d18918318ebcaa035312b08d4496fe7b399745d",
+        "proposer_actor_id": "BAD::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.63,
+          "target": "FRA_2E",
+          "type": "arm"
+        },
+        "applied_patch": {
+          "structural.countries.MUR_SOUTH.policy.deterrence": 0.5544
+        },
+        "ballot_count": 2,
+        "country": "MUR_SOUTH",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "MUR_SOUTH::procedure::security_council",
+        "proposal_id": "d35c10631f20b653eead1648bc0ddf0a805d70350e5484b690b9c56f4f9037c4",
+        "proposer_actor_id": "MUR_SOUTH::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.PRU.policy.conciliation": 0.748
+        },
+        "ballot_count": 2,
+        "country": "PRU",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "PRU::procedure::security_council",
+        "proposal_id": "d6da35a5b5d77fedf7c826cb67c7f509dcda3c5ab814bdc4ce2d812b27de7e49",
+        "proposer_actor_id": "PRU::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.63,
+          "target": "FRA_2E",
+          "type": "arm"
+        },
+        "applied_patch": {
+          "structural.countries.HES_KAS.policy.deterrence": 0.94248
+        },
+        "ballot_count": 2,
+        "country": "HES_KAS",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "HES_KAS::procedure::security_council",
+        "proposal_id": "d82afad7d86c0de3a6d25c3cafd9abf778eac41a1a2618c0f6e5c80e9bda9fad",
+        "proposer_actor_id": "HES_KAS::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "conciliate"
+        },
+        "applied_patch": {
+          "structural.countries.PAP.policy.conciliation": 0.6799999999999999
+        },
+        "ballot_count": 1,
+        "country": "PAP",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "PAP::procedure::cabinet",
+        "proposal_id": "d929f279893efeecf189111a7803e92a86403cc8e58f6a607ddb5e34994d669d",
+        "proposer_actor_id": "PAP::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "DNK",
+          "type": "negotiate"
+        },
+        "applied_patch": {
+          "structural.countries.DNK.policy.conciliation": 0.21
+        },
+        "ballot_count": 2,
+        "country": "DNK",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "DNK::procedure::parliament",
+        "proposal_id": "dd549072b57306451723a8e210474c5b1a2e0685d130d0567d824edc8a8eadf3",
+        "proposer_actor_id": "DNK::opposition",
+        "role": "opposition",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "DNK",
+          "type": "reform"
+        },
+        "applied_patch": {
+          "structural.countries.DNK.policy.reform_effort": 0.40800000000000003
+        },
+        "ballot_count": 2,
+        "country": "DNK",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "DNK::procedure::parliament",
+        "proposal_id": "e047b73c82cbc5284eb635034760c8b0b21eb1bcc00712594e030d5d72a4ba41",
+        "proposer_actor_id": "DNK::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "FRA_2E",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "FRA_2E",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "FRA_2E::procedure::parliament",
+        "proposal_id": "ed3c185eeaeedfe41d71da7fb04e37a8362cd73690070e1b5b359534fc603d3d",
+        "proposer_actor_id": "FRA_2E::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.NLD.policy.conciliation": 0.895
+        },
+        "ballot_count": 2,
+        "country": "NLD",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "NLD::procedure::security_council",
+        "proposal_id": "edd9719fb39e22513d90282e0b8373a4e600d114772bff3692e6c908270ba4d3",
+        "proposer_actor_id": "NLD::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "CHE",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "CHE",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "CHE::procedure::parliament",
+        "proposal_id": "f05a6f762665f87a480a8d6527604d199e30214b99a41774c4b217b02b2b32fa",
+        "proposer_actor_id": "CHE::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "NOR",
+          "type": "stimulate"
+        },
+        "applied_patch": {
+          "structural.countries.NOR.policy.fiscal_stance": 0.49199999999999994
+        },
+        "ballot_count": 1,
+        "country": "NOR",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "NOR::procedure::cabinet",
+        "proposal_id": "f13fc8e3e715aa9a0115eaff91fc065769f4cd7bf5451364bfe58252d82eb9f6",
+        "proposer_actor_id": "NOR::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.5,
+          "target": "FRA_2E",
+          "type": "deescalate"
+        },
+        "applied_patch": {
+          "structural.countries.SRB.policy.conciliation": 0.44
+        },
+        "ballot_count": 2,
+        "country": "SRB",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "SRB::procedure::security_council",
+        "proposal_id": "f4cf666c914a3a0f78a6a0276ac2502d02046da2bd3e2922fcf352a119f1cf34",
+        "proposer_actor_id": "SRB::military",
+        "role": "military",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.58,
+          "target": "FRA_2E",
+          "type": "deter"
+        },
+        "applied_patch": {
+          "structural.countries.CSA.policy.deterrence": 0.46399999999999997
+        },
+        "ballot_count": 1,
+        "country": "CSA",
+        "decision": "authorized",
+        "effect_record_hash_ok": true,
+        "execution_report_hash_ok": true,
+        "procedure_id": "CSA::procedure::cabinet",
+        "proposal_id": "f591824e64e6692ff21698ca2fe97e4e155d327405e4788b87009d8228a8eee2",
+        "proposer_actor_id": "CSA::government",
+        "role": "government",
+        "status": "effect_applied"
+      },
+      {
+        "action": {
+          "intensity": 0.6,
+          "target": "MEX_EMP",
+          "type": "organize"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "MEX_EMP",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "MEX_EMP::procedure::parliament",
+        "proposal_id": "f634b04bbd6ad0512947dcbfceca49dbe7dcbbefc633f12b2806894bb0ded93e",
+        "proposer_actor_id": "MEX_EMP::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      },
+      {
+        "action": {
+          "intensity": 0.7,
+          "target": "LIP",
+          "type": "challenge"
+        },
+        "applied_patch": null,
+        "ballot_count": 2,
+        "country": "LIP",
+        "decision": "rejected",
+        "effect_record_hash_ok": null,
+        "execution_report_hash_ok": null,
+        "procedure_id": "LIP::procedure::parliament",
+        "proposal_id": "ff954d57dd59b762362baece11d3c5966751007e7dc42e6f73dc904d44c65e9d",
+        "proposer_actor_id": "LIP::opposition",
+        "role": "opposition",
+        "status": "rejected"
+      }
+    ],
+    "registered_proposals": 95,
+    "total_actor_decisions": 233
+  },
+  "external_target_concentration_audit": {
+    "FRA_2E_external_ledger_share": 0.7954545454545454,
+    "all_have_tied_perceived_mobilization_maximum": true,
+    "all_selected_targets_are_first_tied_mapping_entry": true,
+    "canonical_scope_restriction": "EXCLUDE_TARGET_SPECIFIC_EXTERNAL_ACTION_NARRATIVE; generic authorized domestic policy effects may remain within qualified scope.",
+    "finding": "SYSTEMATIC_ORDER_DEPENDENT_TARGET_SELECTION_ARTIFACT_PERSISTS",
+    "government_or_military_actor_count": 130,
+    "rows": [
+      {
+        "actor_id": "ANH::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ANH::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "AUT::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "AUT::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BAD::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BAD::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BAV::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BAV::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BEL::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BEL::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BRA_TRANS::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BRA_TRANS::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BRE::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BRE::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BRU::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BRU::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BUL::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "BUL::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "CHE::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "CHE::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "CSA::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "CSA::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "DNK::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "DNK::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "EGY::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "EGY::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ELB::crown",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ELB::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ELB::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ESP::crown",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ESP::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ESP::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "FRA_2E::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "MAH_SDN",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "FRA_2E::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "MAH_SDN",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "FRA_CITY::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "FRA_CITY::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "GBR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "GBR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "GBR_CAN::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "GBR_CAN::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "GRC::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "GRC::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HAM::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HAM::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HAN::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HAN::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HES_DAR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HES_DAR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HES_KAS::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HES_KAS::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HUN_KINGDOM::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "HUN_KINGDOM::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LIE::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LIE::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LIP::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LIP::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LUB::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LUB::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LUX::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "LUX::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MAH_SDN::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MAH_SDN::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MEC_SCH::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MEC_SCH::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MEC_STR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MEC_STR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MEX_EMP::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MEX_EMP::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MNE::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MNE::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MUR_SOUTH::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "MUR_SOUTH::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "NAS::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "NAS::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "NLD::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "NLD::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "NOR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "NOR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "OLD::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "OLD::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "OTT::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "OTT::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "PAP::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "PAP::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "PRT::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "PRT::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "PRU::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "PRU::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "REU_ELD::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "REU_ELD::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "REU_YNG::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "REU_YNG::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "RHE_SYS::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "RHE_SYS::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ROU::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "ROU::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "RUS::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT"
+        ]
+      },
+      {
+        "actor_id": "RUS::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 4,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT"
+        ]
+      },
+      {
+        "actor_id": "SAV_ITA::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAV_ITA::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_ALT::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_ALT::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_COB_GOT::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_COB_GOT::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_MEI::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_MEI::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_WEI::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SAX_WEI::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SCH_LIP::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SCH_LIP::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SCH_RUD::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SCH_RUD::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SCH_SON::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SCH_SON::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SHL_DUCHIES::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SHL_DUCHIES::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SMR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SMR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SRB::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SRB::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SWE::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "SWE::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "USA::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "USA::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "WAL_PYR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "WAL_PYR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "WUR::government",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      },
+      {
+        "actor_id": "WUR::military",
+        "maximum_perceived_mobilization": 0.23,
+        "selected_is_first_tied_mapping_entry": true,
+        "selected_target": "FRA_2E",
+        "tied_target_count": 5,
+        "tied_targets": [
+          "FRA_2E",
+          "MAH_SDN",
+          "MEX_EMP",
+          "OTT",
+          "RUS"
+        ]
+      }
+    ],
+    "selected_target_counts": {
+      "FRA_2E": 128,
+      "MAH_SDN": 2
+    }
+  },
+  "historical_boundary": {
+    "negative_facts": [
+      "No treaty semantic event occurred in February.",
+      "No crisis, war, armistice, political transition, or contingency semantic event occurred in February.",
+      "All 101 conflict records remained latent."
+    ],
+    "positive_generic_fact": "64 institutionally authorized policy effects were applied at model-month resolution.",
+    "prohibited_overinterpretations": [
+      "Perception/choice/proposal/rejection is not a completed historical act.",
+      "Do not narrate FRA_2E target concentration as historical alignment or operational focus.",
+      "Do not invent named laws, decrees, treaties, mobilizations, recruitments, incidents, battles, or political transitions.",
+      "Do not treat military personnel stock convergence as recruitment/mobilization without a semantic event."
+    ]
+  },
+  "ledger_linkage": {
+    "all_external_entries_reference_effect_applied_proposals": true,
+    "diplomatic_action_count": 21,
+    "external_target_counts": {
+      "ANH": 1,
+      "BEL": 1,
+      "CSA": 1,
+      "DNK": 1,
+      "FRA_2E": 35,
+      "HAN": 1,
+      "MAH_SDN": 1,
+      "MUR_SOUTH": 1,
+      "REU_ELD": 1,
+      "WAL_PYR": 1
+    },
+    "force_action_count": 23
+  },
+  "month2_event_count": 22,
+  "release_blocking_defects": [],
+  "schema": "EUROPE1890-FEB1891-DETAILED-TRACE-HISTORICAL-SEMANTIC-AUDIT-1",
+  "semantic_category_counts": {
+    "actor_decision": 108,
+    "authorized_effect_applied": 64,
+    "institutional_proposal": 95,
+    "institutional_proposal_rejected": 13,
+    "proposal_authorized": 64,
+    "proposal_rejected": 31
+  },
+  "semantic_event_count": 375,
+  "status": "PASS_WITH_CANONICAL_SCOPE_RESTRICTIONS",
+  "transitions": [
+    {
+      "event_type": "TICK_OPEN",
+      "historical_scale_classification": "technical_boundary",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 469,
+      "producer": "CORE",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 23
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "no_material_change",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 1,
+      "producer": "PEACE_IMPLEMENTATION",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 24
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "routine_environment_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 129,
+      "producer": "ENVIRONMENT",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 25
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "routine_meso_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 155,
+      "producer": "AGRICULTURE",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 26
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "routine_meso_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 1,
+      "producer": "HEALTH",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 27
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 449,
+      "producer": "DEMOGRAPHY",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 28
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 897,
+      "producer": "ECONOMY",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 29
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "routine_meso_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 193,
+      "producer": "LABOR",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 30
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 641,
+      "producer": "FINANCE",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 31
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 257,
+      "producer": "FISCAL",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 32
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "epistemic_actor_state_update",
+      "narratability": "NOT_AS_COMPLETED_HISTORY",
+      "operation_count": 6582,
+      "producer": "PERCEPTION",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 33
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "actor_choice_trace",
+      "narratability": "NOT_AS_COMPLETED_HISTORY",
+      "operation_count": 1130,
+      "producer": "ACTOR_DECISIONS",
+      "semantic_categories": {
+        "actor_decision": 108
+      },
+      "semantic_event_count": 108,
+      "sequence": 34
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "institutional_process_trace",
+      "narratability": "NOT_AS_COMPLETED_HISTORY",
+      "operation_count": 157,
+      "producer": "INSTITUTION_PROPOSAL",
+      "semantic_categories": {
+        "institutional_proposal": 95,
+        "institutional_proposal_rejected": 13
+      },
+      "semantic_event_count": 108,
+      "sequence": 35
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "institutional_authorization_trace",
+      "narratability": "PROCESS_ONLY",
+      "operation_count": 368,
+      "producer": "INSTITUTION_PROCEDURE",
+      "semantic_categories": {
+        "proposal_authorized": 64,
+        "proposal_rejected": 31
+      },
+      "semantic_event_count": 95,
+      "sequence": 36
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "authorized_policy_effect",
+      "narratability": "GENERIC_EFFECT_ONLY",
+      "operation_count": 254,
+      "producer": "AUTHORIZED_ACTION_EXECUTION",
+      "semantic_categories": {
+        "authorized_effect_applied": 64
+      },
+      "semantic_event_count": 64,
+      "sequence": 37
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "authority_guard_trace",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 1,
+      "producer": "EUROPE1890_AUTHORITY_GUARD",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 38
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 385,
+      "producer": "POLITICS",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 39
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "no_material_change",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 1,
+      "producer": "POLITICAL_TRANSITION",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 40
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 130,
+      "producer": "MULTILATERAL_DIPLOMACY",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 41
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "latent_conflict_state_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 102,
+      "producer": "MULTILATERAL_CONFLICT",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 42
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "meso_quantitative_update",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 321,
+      "producer": "MILITARY",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 43
+    },
+    {
+      "event_type": "FEDERATE_TRANSITION",
+      "historical_scale_classification": "no_material_change",
+      "narratability": "NOT_INDIVIDUALLY_NARRATABLE",
+      "operation_count": 1,
+      "producer": "CONTINGENCY",
+      "semantic_categories": {},
+      "semantic_event_count": 0,
+      "sequence": 44
+    }
+  ]
+}

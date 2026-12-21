@@ -1,0 +1,41 @@
+{
+  "bytes": 3836,
+  "canonical_state_sha256": null,
+  "content_sha256": "2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4",
+  "copy": {
+    "destination": "runtime/scratch/protected-imports/day1-governance-review/2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4",
+    "performed": true,
+    "tracked": false
+  },
+  "files": [
+    {
+      "bytes": 3836,
+      "path": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2_MAIN_GOVERNANCE_REVIEW.json",
+      "sha256": "2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4"
+    }
+  ],
+  "kind": "file",
+  "license": {
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only.",
+    "status": "UNKNOWN"
+  },
+  "manifest": null,
+  "provenance": {
+    "import_tool": "tools/import_protected_artifacts.py@1.0.0",
+    "round1_authority": [
+      "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md"
+    ],
+    "subject_set": "migrations/import-manifests/import-subjects.json",
+    "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+    "verified_at_utc": "2026-08-25T08:00:41.279645Z",
+    "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "role": "governance review evidence",
+  "schema": "ELBA-V3-IMPORTED-DEPENDENCY-RECORD-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\sources\\run001_attempt3\\00_AUTHORITY\\EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2_MAIN_GOVERNANCE_REVIEW.json",
+  "source_relative": "HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2_MAIN_GOVERNANCE_REVIEW.json",
+  "subject_id": "day1-governance-review",
+  "version": "1.0.0"
+}

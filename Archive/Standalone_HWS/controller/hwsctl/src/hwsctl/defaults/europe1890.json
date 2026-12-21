@@ -1,0 +1,90 @@
+{
+  "schema": "HWSCTL-PROJECT-CONFIG-1",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "controller": {
+    "version": "1.1.0",
+    "qualification_status": "QUALIFIED",
+    "qualification_artifact": "governance/EUROPE1890_HWSCTL_CONTROLLER_QUALIFICATION_v1.0.0.json",
+    "noncanonical_execution_enabled": true,
+    "official_execution_enabled": false,
+    "official_execution_lock_reason": "OFFICIAL_MODE_POLICY_NOT_YET_QUALIFIED",
+    "official_mode_qualification_status": "UNQUALIFIED_CANDIDATE",
+    "official_mode_qualification_artifact": "governance/EUROPE1890_HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_v1.1.0.json",
+    "official_execution_requires_scoped_authority": true
+  },
+  "governance": {
+    "official_boundary": "1891-01-31T24:00:00",
+    "official_second_tick_authorized": false,
+    "february_1891_authorized": false,
+    "canon_status": "SCOPED_CANON_FREEZE_ACTIVE",
+    "canonical_freeze": "SCOPED_ACTIVE_THROUGH_1891-01-31T24:00:00",
+    "january_1891_canon": "CANON_FROZEN"
+  },
+  "execution_profile": {
+    "profile_id": "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1",
+    "qualified_python": "envs/europe1890-win31210/Scripts/python.exe",
+    "python_version": "3.12.10",
+    "packages": {
+      "numpy": "2.3.5",
+      "scipy": "1.15.2",
+      "scikit_learn": "1.6.1",
+      "joblib": "1.5.3",
+      "threadpoolctl": "3.6.0"
+    },
+    "environment": {
+      "PYTHONHASHSEED": "0",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "paths": {
+    "sealed_hws": "authoritative/sealed/HWS_3.5.0_RELEASE.zip",
+    "sealed_day1": "authoritative/sealed/ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+    "sealed_run001": "authoritative/sealed/ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_3_COMPLETE_v1.0.0.zip",
+    "hws_wheel": "sources/hws350/HWS_3.5.0_RELEASE/dist/hws32-3.5.0-py3-none-any.whl",
+    "official_state": "sources/run001_attempt3/03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_STATE.json",
+    "official_events": "sources/run001_attempt3/03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_EVENTS.json",
+    "official_checkpoint": "sources/run001_attempt3/03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json",
+    "official_contributions": "sources/run001_attempt3/04_TRACE/EUROPE1890_DAY1_CONTRIBUTIONS.json",
+    "windows_platform_qualification": "governance/EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json",
+    "day1_source": "sources/day1_launch_v1.0.2",
+    "latch_dir": "governance/hwsctl_latches",
+    "controller_qualification": "governance/EUROPE1890_HWSCTL_CONTROLLER_QUALIFICATION_v1.0.0.json",
+    "experiments": "experiments/hwsctl",
+    "controller_evidence": "evidence/hwsctl",
+    "standing_delegation": "governance/ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+    "continuation_qualification": "governance/ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION_v1.0.json",
+    "january_canon_decision": "governance/ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+    "official_mode_qualification": "governance/EUROPE1890_HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_v1.1.0.json",
+    "official_mode_qualification_latch": "governance/HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_LATCH_v1.1.0.json",
+    "official_authority_latch_dir": "governance/hwsctl_official_authority_latches",
+    "official_runs": "official_runs/hwsctl",
+    "official_mode_activation_authority": "governance/ELBA_WORLD_HWSCTL_V1_1_OFFICIAL_MODE_POLICY_ACTIVATION_AUTHORITY_v1.0.json"
+  },
+  "hashes": {
+    "sealed_hws": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "sealed_day1": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+    "sealed_run001": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+    "hws_wheel": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "official_state": "27325d3450d635adfd363b2578381899e40f4dd6705e7cca4555b674288d48e3",
+    "official_events": "711542537891908d900db1039533466ac3531bbf4859b0d1f81adf327214e3a3",
+    "official_checkpoint": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af",
+    "official_contributions": "ef4b4cdc261d0e7d2ca5633dc45ac146f0cf85b3d714dea9e56ca9e3b621c206",
+    "windows_platform_qualification": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+    "controller_qualification": "1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+    "standing_delegation": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+    "continuation_qualification": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+    "january_canon_decision": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859",
+    "official_mode_activation_authority": "ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8"
+  },
+  "official_semantics": {
+    "event_count": 22,
+    "contribution_count": 21,
+    "final_state_sha256": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0",
+    "final_event_sha256": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a",
+    "checkpoint_payload_sha256": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717"
+  }
+}

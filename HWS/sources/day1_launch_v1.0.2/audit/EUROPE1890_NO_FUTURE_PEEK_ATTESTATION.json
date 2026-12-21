@@ -1,0 +1,23 @@
+{
+  "actual_project_event_count": 0,
+  "actual_project_state_time": "1890-12-31T23:59:59",
+  "actual_project_tick_count": 0,
+  "artifact_id": "EUROPE1890-NO-FUTURE-PEEK-ATTESTATION",
+  "artifact_version": "1.0.0",
+  "authority_boundary_sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82",
+  "canonical_freeze": "DISABLED",
+  "checkpoint_restore_only": true,
+  "events_at_or_after_1891_01_01": 0,
+  "future_runtime_draw_count": 0,
+  "generated_on": "2026-08-14",
+  "launch_authorization": "NOT_GRANTED",
+  "model_form_shopping": false,
+  "official_candidate_seed_count": 1,
+  "parameter_shopping": false,
+  "post_day0_outcome_inspection": false,
+  "scheduler_invoked_on_actual_project_state": false,
+  "schema": "EUROPE1890-NO-FUTURE-PEEK-ATTESTATION-1",
+  "seed_shopping": false,
+  "selected_seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+  "status": "ATTESTED_NO_FUTURE_PEEK"
+}

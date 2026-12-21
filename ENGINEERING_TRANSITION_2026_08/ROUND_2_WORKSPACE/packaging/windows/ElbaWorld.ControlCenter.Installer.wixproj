@@ -1,0 +1,13 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <OutputName>ELBA_WORLD_V3_ControlCenter</OutputName>
+    <OutputType>Package</OutputType>
+    <InstallerPlatform>x64</InstallerPlatform>
+    <PublishDir Condition="'$(PublishDir)' == ''">$(MSBuildThisFileDirectory)..\..\runtime\scratch\installer-publish\</PublishDir>
+  </PropertyGroup>
+  <ItemGroup><Compile Include="Package.wxs" /></ItemGroup>
+  <Import Project="$(WixTargetsPath)" Condition="'$(WixTargetsPath)' != '' and Exists('$(WixTargetsPath)')" />
+  <Target Name="Build" Condition="'$(WixTargetsPath)' == '' or !Exists('$(WixTargetsPath)')">
+    <Error Text="A preinstalled, explicitly pinned WiX toolset is required; this project never downloads one implicitly." />
+  </Target>
+</Project>

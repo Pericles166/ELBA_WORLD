@@ -1,0 +1,17 @@
+{
+  "assessment_id": "fixture",
+  "declaration_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "assessed_at": "2026-08-25T00:00:00Z",
+  "result": "fixture",
+  "reasons": [],
+  "effective_authority_refs": []
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws32_evidence_record.schema.json",
+  "title": "HWS 3.2 Evidence Record",
+  "type": "object",
+  "required": ["path", "value", "evidence_level", "evidence_grade", "uncertainty_kind", "source_id", "source_type", "source_sha256", "source_locator"],
+  "properties": {
+    "evidence_level": {"enum": ["H", "W", "R", "M"]},
+    "evidence_grade": {"enum": ["A", "B", "C", "D", "M"]},
+    "uncertainty_kind": {"enum": ["none", "measurement", "epistemic", "aleatory", "model_form"]},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  }
+}

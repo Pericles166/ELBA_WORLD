@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/proposal/entity-change-proposal.schema.json",
+  "title": "ELBA WORLD V3 Entity Change Proposal",
+  "type": "object",
+  "required": [
+    "entity_ref",
+    "vocabulary_refs",
+    "assertion_operations",
+    "relation_operations",
+    "lifecycle_operations",
+    "proposed_valid_time",
+    "lineage_allocation_implications",
+    "conservation_implications"
+  ],
+  "properties": {
+    "entity_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "vocabulary_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "assertion_operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "relation_operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "lifecycle_operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "proposed_valid_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "lineage_allocation_implications": {
+      "type": "object"
+    },
+    "conservation_implications": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "anyOf": [
+    {
+      "properties": {
+        "assertion_operations": {
+          "minItems": 1
+        }
+      }
+    },
+    {
+      "properties": {
+        "relation_operations": {
+          "minItems": 1
+        }
+      }
+    },
+    {
+      "properties": {
+        "lifecycle_operations": {
+          "minItems": 1
+        }
+      }
+    }
+  ],
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

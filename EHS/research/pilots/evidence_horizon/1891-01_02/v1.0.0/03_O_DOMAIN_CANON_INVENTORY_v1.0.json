@@ -1,0 +1,116 @@
+{
+  "schema": "ELBA-EHRP-O-DOMAIN-INVENTORY-1",
+  "pilot": "EHRP-1891-01-02",
+  "input_identities": {
+    "january_attempt3_zip_sha256": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+    "february_ai_review_zip_sha256": "d5af2a7caad880e7575110d65dc0590ded2ee4968f3f381b28a6356251f9026b",
+    "january_freeze_candidate_zip_sha256": "06942dd633ee316f2696e30426e46958cd0728d5b076321cac0bb7cd8504790a",
+    "february_publication_zip_sha256": "7ac39753d860614824b667da287a6d3ab87e0f25fc92abe732380010391e74e4",
+    "ehs_release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+    "source_ecology_release_sha256": "14d880e3c54189d93a715eacbc9173e845e40abf7dbd52cffa481a96aea5b3c5"
+  },
+  "canonical_interval": "1891-01-01 through 1891-02-28T24:00:00",
+  "counts": {
+    "transition_events": 44,
+    "january_transitions": 22,
+    "february_transitions": 22,
+    "semantic_events_total": 602,
+    "january_semantic_events": 227,
+    "february_semantic_events": 375,
+    "actor_decisions": 176,
+    "registered_proposals": 153,
+    "proposal_authorized": 97,
+    "authorized_effect_applied": 97,
+    "proposal_rejected_after_registration": 56,
+    "proposal_rejected_before_registration": 23,
+    "registered_proposals_at_qualified_explicit_institutions": 8
+  },
+  "semantic_counts": {
+    "january": {
+      "actor_decision": 68,
+      "institutional_proposal": 58,
+      "institutional_proposal_rejected": 10,
+      "proposal_rejected": 25,
+      "proposal_authorized": 33,
+      "authorized_effect_applied": 33
+    },
+    "february": {
+      "actor_decision": 108,
+      "institutional_proposal": 95,
+      "institutional_proposal_rejected": 13,
+      "proposal_authorized": 64,
+      "proposal_rejected": 31,
+      "authorized_effect_applied": 64
+    }
+  },
+  "producer_counts": {
+    "january": {
+      "CORE": 1,
+      "PEACE_IMPLEMENTATION": 1,
+      "ENVIRONMENT": 1,
+      "AGRICULTURE": 1,
+      "HEALTH": 1,
+      "DEMOGRAPHY": 1,
+      "ECONOMY": 1,
+      "LABOR": 1,
+      "FINANCE": 1,
+      "FISCAL": 1,
+      "PERCEPTION": 1,
+      "ACTOR_DECISIONS": 1,
+      "INSTITUTION_PROPOSAL": 1,
+      "INSTITUTION_PROCEDURE": 1,
+      "AUTHORIZED_ACTION_EXECUTION": 1,
+      "EUROPE1890_AUTHORITY_GUARD": 1,
+      "POLITICS": 1,
+      "POLITICAL_TRANSITION": 1,
+      "MULTILATERAL_DIPLOMACY": 1,
+      "MULTILATERAL_CONFLICT": 1,
+      "MILITARY": 1,
+      "CONTINGENCY": 1
+    },
+    "february": {
+      "CORE": 1,
+      "PEACE_IMPLEMENTATION": 1,
+      "ENVIRONMENT": 1,
+      "AGRICULTURE": 1,
+      "HEALTH": 1,
+      "DEMOGRAPHY": 1,
+      "ECONOMY": 1,
+      "LABOR": 1,
+      "FINANCE": 1,
+      "FISCAL": 1,
+      "PERCEPTION": 1,
+      "ACTOR_DECISIONS": 1,
+      "INSTITUTION_PROPOSAL": 1,
+      "INSTITUTION_PROCEDURE": 1,
+      "AUTHORIZED_ACTION_EXECUTION": 1,
+      "EUROPE1890_AUTHORITY_GUARD": 1,
+      "POLITICS": 1,
+      "POLITICAL_TRANSITION": 1,
+      "MULTILATERAL_DIPLOMACY": 1,
+      "MULTILATERAL_CONFLICT": 1,
+      "MILITARY": 1,
+      "CONTINGENCY": 1
+    }
+  },
+  "canon_narrative_exclusions": {
+    "january": [
+      "Any target-specific historical interpretation of FRA_2E external-action concentration.",
+      "Any claim that the small aggregate GDP decline is a robust historical downturn.",
+      "Any conversion of perceptions, rejected preferences, proposals or unmatched warnings into completed historical acts.",
+      "Any named bill, decree, treaty, mobilization, recruitment, diplomatic incident, crisis, battle or political transition absent from semantic events.",
+      "Any interpretation of 101 latent conflict records as 101 historical conflicts."
+    ],
+    "february": [
+      "No target-specific FRA_2E external-action narrative.",
+      "No perception/choice/proposal/rejected warning as completed act.",
+      "No invented named law/decree/treaty/mobilization/recruitment/incident/battle/political transition.",
+      "101 latent conflict records are not 101 historical conflicts.",
+      "ELB military pressure_government warning is non-admitted process trace, not a historical confrontation.",
+      "GER_CONF technical-role warnings are non-admitted process trace.",
+      "Small aggregate GDP decline is not a robust recession claim.",
+      "Military personnel stock movement is not recruitment/mobilization without semantic evidence."
+    ]
+  },
+  "epistemic_warning": "All items in this artifact are O-domain project truths/technical identities. They are not historian evidence by virtue of being Canon."
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Interpretation",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "research_question_id",
+    "thesis",
+    "claims",
+    "rivals",
+    "causal_method",
+    "periodization",
+    "horizon_sensitivity"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-INTERPRETATION-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "research_question_id": {
+      "type": "string"
+    },
+    "thesis": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "rivals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "causal_method": {
+      "type": "string"
+    },
+    "mechanisms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "periodization": {
+      "type": "object"
+    },
+    "actor_horizon_check": {
+      "type": "string"
+    },
+    "retrospective_horizon": {
+      "type": "string"
+    },
+    "horizon_sensitivity": {
+      "enum": [
+        "NOT_TESTABLE_YET",
+        "HIGH_MATERIAL_SENSITIVITY",
+        "MODERATE_SENSITIVITY",
+        "LOW_RETROSPECTIVE_SENSITIVITY"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

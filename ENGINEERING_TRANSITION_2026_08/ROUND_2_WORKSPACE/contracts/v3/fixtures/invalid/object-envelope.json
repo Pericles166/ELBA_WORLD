@@ -1,0 +1,69 @@
+{
+  "schema_version": "fixture",
+  "schema_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "object_id": "fixture",
+  "object_type": "fixture",
+  "revision_id": "fixture",
+  "subject_id": "fixture",
+  "status": "DRAFT",
+  "lane": "ACTUAL",
+  "valid_time": {
+    "start": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "end": null
+  },
+  "transaction_time": "2026-08-25T00:00:00Z",
+  "recorded_at": "2026-08-25T00:00:00Z",
+  "created_by": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "baseline_id": "fixture",
+  "branch_id": "fixture",
+  "authority_refs": [],
+  "permission_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "supersedes": [],
+  "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "payload": {},
+  "retention_class": "AUTHORITATIVE",
+  "sensitivity": "PUBLIC",
+  "signature": {
+    "profile": "ED25519/JCS-SHA256/v1",
+    "key_id": "key-fixture",
+    "signer_subject": "urn:elba:principal:fixture",
+    "signature_base64url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "signed_at": "2026-08-25T00:00:00Z",
+    "trust_policy_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    }
+  }
+}

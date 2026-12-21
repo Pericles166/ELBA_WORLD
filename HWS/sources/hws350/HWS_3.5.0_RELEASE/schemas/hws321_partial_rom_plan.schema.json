@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws321_partial_rom_plan.schema.json",
+  "title": "HWS 3.2.1 Partial ROM Plan",
+  "type": "object",
+  "required": ["schema", "model_version", "sample_index", "realization_id", "master_seed", "months", "scenario_sha256", "country_names", "parameter_draw", "model_forms", "coverage", "terminal_reference", "plan_sha256"],
+  "properties": {
+    "schema": {"const": "HWS321-PARTIAL-ROM-PLAN-1"},
+    "model_version": {"enum": ["3.2.1", "3.3.0", "3.4.1", "3.5.0"]},
+    "sample_index": {"type": "integer", "minimum": 0},
+    "realization_id": {"type": "string", "minLength": 1},
+    "master_seed": {"type": "integer"},
+    "months": {"type": "integer", "minimum": 0},
+    "scenario_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "country_names": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string"}},
+    "parameter_draw": {"type": "object"},
+    "model_forms": {"type": "object"},
+    "coverage": {
+      "type": "object",
+      "required": ["schema", "qualification_status", "parameters", "model_forms", "stochastic_processes", "complete_realization_manifest", "coverage_sha256"],
+      "properties": {
+        "schema": {"const": "HWS321-REALIZATION-COVERAGE-1"},
+        "qualification_status": {"const": "NOT_QUALIFIED"},
+        "complete_realization_manifest": {"const": "ABSENT"},
+        "coverage_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": true
+    },
+    "terminal_reference": {"type": "object"},
+    "plan_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "additionalProperties": false
+}

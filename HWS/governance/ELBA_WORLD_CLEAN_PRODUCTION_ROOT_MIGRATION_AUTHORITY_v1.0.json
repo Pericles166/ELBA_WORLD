@@ -1,0 +1,38 @@
+{
+  "schema": "ELBA-WORLD-CLEAN-PRODUCTION-ROOT-MIGRATION-AUTHORITY-1",
+  "artifact_id": "ELBA_WORLD_CLEAN_PRODUCTION_ROOT_MIGRATION_AUTHORITY",
+  "artifact_version": "1.0",
+  "status": "CURRENT_SCOPED_MIGRATION_AUTHORITY",
+  "issuer": "MAIN_GOVERNANCE",
+  "issuer_basis": {
+    "standing_delegation": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0",
+    "standing_delegation_sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6"
+  },
+  "authorized_operation": {
+    "source_root": "D:\\HWS",
+    "target_project_root": "D:\\ELBA_WORLD",
+    "legacy_source_disposition": "PRESERVE_READ_ONLY_UNCHANGED",
+    "new_environment_role": "CLEAN_LONG_TERM_PRODUCTION_ENVIRONMENT",
+    "hws_core_change": false,
+    "capability_change": false,
+    "official_realization_change": false,
+    "seed_draw_model_form_change": false,
+    "january_canon_change": false,
+    "future_run_authorized": false
+  },
+  "qualification_scope": {
+    "method": "ZERO_TICK_RELOCATION_AND_INTEGRITY_QUALIFICATION",
+    "source_status_doctor_replay_required": true,
+    "target_status_doctor_replay_required": true,
+    "post_january_tick_allowed": false,
+    "february_execution_allowed": false,
+    "future_outcome_inspection_allowed": false,
+    "windows_hws_full_requalification_required": false
+  },
+  "success_effect": {
+    "target_becomes_current_production_root": true,
+    "legacy_source_remains_validation_archive": true,
+    "gui_install_location_reserved": "D:\\ELBA_WORLD\\HWS\\apps\\HWSControlCenter",
+    "ordinary_monthly_requalification_required": false
+  }
+}

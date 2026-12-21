@@ -1,0 +1,79 @@
+{
+  "schema": "EUROPE1890-ACTUAL-RUN-001-TECHNICAL-FAILURE-MAIN-GOVERNANCE-REVIEW-1",
+  "artifact_id": "EUROPE1890-ACTUAL-RUN-001-TECHNICAL-FAILURE-MAIN-GOVERNANCE-REVIEW",
+  "artifact_version": "1.0",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14",
+  "review_target": {
+    "technical_failure_package_filename": "ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_TECHNICAL_FAILURE_001_v1.0.0(1).zip",
+    "technical_failure_package_sha256": "5b88b9888b9558789333dede6dcfd6f22307c10f237fbe90c04374ae38cda6a1",
+    "failed_launch_package_filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip",
+    "failed_launch_package_sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b",
+    "launch_authority_sha256": "d3ba3cc8c2e89a59eaf402da3b0f920e2d64ac0adf647024ad03b15eaa4da0e4",
+    "run_001_authorization_sha256": "289f8f0ab107e9e993e59e429c9922466beb1552019b7d9a2d56981d37ab7734"
+  },
+  "independent_integrity_review": {
+    "failure_zip_crc": "PASS",
+    "failure_zip_member_count": 25,
+    "failure_manifest_payload_files": 23,
+    "failure_manifest_payload_hashes": "23/23 PASS",
+    "failure_sha256sums_entries": 24,
+    "failure_sha256sums_verification": "24/24 PASS",
+    "failure_package_sha256_recomputed": "PASS"
+  },
+  "historical_boundary": {
+    "valid_completed_batch": false,
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "checkpoint_time": "1890-12-31T23:59:59",
+    "second_month_executed": false,
+    "reroll_performed": false,
+    "canonical_freeze": "DISABLED",
+    "canonical_timeline_promotion": false,
+    "assessment": "NO HISTORICAL OUTPUT WAS GENERATED; THE OFFICIAL WORLDLINE REMAINS AT DAY-0."
+  },
+  "root_cause_review": {
+    "status": "CONFIRMED",
+    "class": "SEALED_RUNTIME_REPRESENTATION_NORMALIZATION_DEFECT",
+    "failure_location": "HWS32Core.tick execution-manifest guard before month_index increment",
+    "mechanism": [
+      "The stored Launch Config is JSON, therefore FederateContract reads/writes deserialize as Python lists.",
+      "The frozen HWS runtime federate_descriptor uses dataclasses.asdict and preserves FederateContract reads/writes as tuples.",
+      "HWS32Core.tick compares the runtime descriptor list directly to execution_manifest['federates'] using raw Python equality.",
+      "The representation mismatch triggers fail-closed before the first monthly transition."
+    ],
+    "historical_semantics_changed": false,
+    "hws_core_semantics_defect_requires_core_change": false,
+    "preferred_repair_layer": "SEALED LAUNCHER JSON↔RUNTIME REPRESENTATION BOUNDARY",
+    "governance_reason": "A launcher boundary repair can preserve HWS 3.5.0 Core, Launch Config, Execution ID, Day-0 checkpoint, seed, realization, parameters, model forms, actors and perceptions byte-for-byte."
+  },
+  "additional_governance_finding": {
+    "prelaunch_test_coverage_gap": true,
+    "finding": "The original pre-launch validators validated the execution manifest structurally but did not exercise the exact raw runtime descriptor equality path used by HWS32Core.tick.",
+    "previous_go_no_go_record": "PRESERVED_AS_HISTORICAL_RECORD_NOT_REWRITTEN",
+    "correction": "The previous runtime-readiness PASS was too broad because this exact guard path was not tested. This corrective review supersedes that specific readiness inference without rewriting the prior artifact."
+  },
+  "repair_decision": {
+    "decision": "AUTHORIZE_TARGETED_LAUNCH_RUNTIME_REPRESENTATION_REPAIR",
+    "hws_core_change": "PROHIBITED",
+    "launch_config_change": "PROHIBITED",
+    "day0_checkpoint_change": "PROHIBITED",
+    "seed_change": "PROHIBITED",
+    "realization_change": "PROHIBITED",
+    "historical_input_change": "PROHIBITED",
+    "permitted_changes": [
+      "sealed launcher representation adapter",
+      "pre-launch validator hardening for exact descriptor guard compatibility",
+      "package metadata/version/build tooling needed to seal patch release v1.0.1",
+      "repair audit and regression evidence"
+    ],
+    "target_release": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.1.zip",
+    "execution_after_repair_in_same_work_turn": "PROHIBITED"
+  },
+  "authority_status": {
+    "project_author_day1_decision": "REMAINS GRANTED IN SUBSTANCE",
+    "old_launch_authority_v1_0": "BOUND_TO_DEFECTIVE_v1.0.0_PACKAGE_AND_MUST_NOT_BE_REUSED_FOR_v1.0.1",
+    "run_001": "NOT_COMPLETED",
+    "next_attempt": "RUN_001 ATTEMPT 2 ONLY AFTER MAIN GOVERNANCE ACCEPTS v1.0.1 AND ISSUES MATCHING TECHNICAL REAUTHORIZATION"
+  }
+}

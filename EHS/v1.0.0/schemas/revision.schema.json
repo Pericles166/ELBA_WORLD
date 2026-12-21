@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Historiographical Revision",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "prior_edition",
+    "new_edition",
+    "material_reason",
+    "change_type"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-REVISION-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "prior_edition": {
+      "type": "string"
+    },
+    "new_edition": {
+      "type": "string"
+    },
+    "material_reason": {
+      "type": "string"
+    },
+    "change_type": {
+      "enum": [
+        "NEW_EVIDENCE",
+        "LATER_OUTCOME_REIDENTIFICATION",
+        "CAUSAL_REVISION",
+        "PERIODIZATION_REVISION",
+        "NEW_MAJOR_QUESTION",
+        "MULTIPLE"
+      ]
+    },
+    "canon_changed": {
+      "const": false
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

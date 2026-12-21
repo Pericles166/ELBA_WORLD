@@ -1,0 +1,32 @@
+{
+  "schema": "HWS350-INPUT-PREFLIGHT-1",
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "immutable_baseline": {
+    "canonical_name": "HWS_3.4.1_RELEASE.zip",
+    "sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42",
+    "sidecar_match": true,
+    "zip_integrity_passed": true,
+    "regular_files": 175,
+    "manifested_files_excluding_checksum_self": 174,
+    "complete_inventory_passed": true,
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4"
+  },
+  "baseline_acceptance": {
+    "canonical_name": "HWS_3.4.1_FINAL_ACCEPTANCE.json",
+    "sha256": "7eac4ec37dc47af26eeae7dc0d985669a1996a22aac87651e78b87ef92be9598",
+    "coherent_with_archive": true
+  },
+  "consumer_checkpoint": {
+    "canonical_name": "ELBA_WORLD_EUROPE_1890_EP7_HWS_INTEGRATION_BLOCKER_CHECKPOINT_v0.9.0.zip",
+    "sha256": "7848bbe67d55463701812e145e0d6e457499c140648bc3b201a4d874827f2501",
+    "detached_manifest_sha256": "6b3a149048114d691708f45be4ed6d0279c080c69ce336024296c5d7c9c91ab9",
+    "regular_files": 19,
+    "path_and_member_hashes_passed": true,
+    "zip_integrity_passed": true,
+    "required_contract_files_present": true
+  },
+  "authorial_resolution_sha256": "8abc8698be3a341a2c6ca3f5674fa27f34fff4c243b4849b73de270aed1377b6",
+  "terminology_authority_sha256": "204d90ef1992a5a76920d67b0295bc9fe52e75d425227a0ecf9219ba7f7142ec",
+  "engineering_authorization_sha256": "12409066df06346db55a1d7d67c52e54d5180564ab0e2fa886006635ada8a614"
+}

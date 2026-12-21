@@ -1,0 +1,110 @@
+{
+  "registry_id": "urn:elba:registry:political-facets:v1",
+  "version": "1.0.0",
+  "rules": [
+    "polity,state,government,regime,sovereignty,territory,recognition are separate facets",
+    "representation_class does not imply sovereignty or agency"
+  ],
+  "entries": [
+    {
+      "entity_id": "qing-china",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "UNKNOWN",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "japan",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "EXPLICIT",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "korea-joseon",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "UNKNOWN",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "united-states",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "EXPLICIT",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "canada",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "UNKNOWN",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "mexico",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "EXPLICIT",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "brazil",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "EXPLICIT",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "ottoman-middle-east",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "UNKNOWN",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "persia",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "EXPLICIT",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    },
+    {
+      "entity_id": "british-india",
+      "polity_facet": "EXPLICIT_OR_UNKNOWN",
+      "state_facet": "UNKNOWN",
+      "government_facet": "LATENT_OR_ADAPTER",
+      "regime_facet": "UNKNOWN",
+      "sovereignty_facet": "CONTESTABLE",
+      "territory_facet": "BOUNDARY_REFERENCE",
+      "recognition_facet": "PERSPECTIVE_DEPENDENT"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "HWS350-ACCEPTANCE-CANDIDATE-1",
+  "generated_on": "2026-08-13",
+  "product": "Historical World Simulator Core",
+  "version": "3.5.0",
+  "candidate_status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "governance_acceptance": "PENDING",
+  "candidate_is_authoritative": false,
+  "authoritative_predecessor": {
+    "version": "3.4.1",
+    "status": "FROZEN AUTHORITATIVE CORE",
+    "archive_sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42"
+  },
+  "candidate_archive": {
+    "filename": "HWS_3.5.0_RELEASE.zip",
+    "size_bytes": 499540,
+    "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "prefix": "HWS_3.5.0_RELEASE/",
+    "regular_files": 212,
+    "manifested_files_excluding_checksum_self": 211,
+    "zip_integrity_passed": true,
+    "independent_build_count": 2,
+    "independent_build_hashes_equal": true,
+    "clean_unpack_inventory_passed": true,
+    "clean_unpack_audit_passed": true,
+    "clean_unpack_cli_smoke_passed": true
+  },
+  "internal_integrity": {
+    "release_manifest_sha256": "0b60c2a0937eb18d93dc7f709b313d64dce3d0ff6c7fd8e729e0a20b05a27eb8",
+    "sha256_inventory_sha256": "35fb9eeac44a7b0b59a751881bdd21896aadf2f7184647877f2a888040c0cf0b",
+    "wheel_sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "procedure_specification_sha256": "372891f52262d5e624ad12617f3f146fe8904869994cc3aa0aeff3f767950fdd",
+    "temporal_specification_sha256": "0e7b2b201784fcdb28041f39592df7f6691ea961f5b1086b9b43c495bb96b743",
+    "migration_specification_sha256": "a8b40d5591e577db0c963ab5eee6b01650d349c670fb55233874bb9c393aa207"
+  },
+  "technical_qualification": {
+    "passed": true,
+    "complete_test_count": 127,
+    "test_failures": 0,
+    "independent_audit_checks": 19,
+    "independent_audit_failures": 0,
+    "targeted_mutations": 7,
+    "targeted_mutation_survivors": 0,
+    "detailed_long_run_months": 360,
+    "detailed_replay_verified": true,
+    "rom_stress_samples": 400,
+    "rom_stress_months": 1200,
+    "rom_stress_passed": true,
+    "checkpoint_restore_verified": true,
+    "schema_checks_passed": true,
+    "registry_regeneration_passed": true,
+    "wheel_reproducibility_passed": true,
+    "clean_install_passed": true
+  },
+  "consumer_contract": {
+    "unchanged_probe_sha256": "aa0da44c838204b7f1cab6099e19f696ef874f976be273127ecc3dd6f49ca401",
+    "hws_authorized": false,
+    "semantic_mismatch_reproduced": false,
+    "false_authorization_eliminated": true,
+    "fail_closed_reason": "MIXED_OR_UNVERSIONED_PROCEDURE_SEMANTICS",
+    "probe_modified": false,
+    "pack_status": "NOT_QUALIFIED / BLOCKED_AT_EP7",
+    "mainline_continued": false
+  },
+  "source_control": {
+    "branch": "hws-3.5.0-core",
+    "package_commit": "88a6ab4d265f79b273d2f63b5eb2f66e8d6687bb",
+    "candidate_tag": "v3.5.0-candidate",
+    "baseline_commit": "59d06185db34d5b9cd3b933d1109dff6296ecaea"
+  },
+  "qualification_evidence_sha256": {
+    "release_validation": "ec729d72dc8a897f75f97e1043706249d8298d1d2744ea4860003027267ec8ae",
+    "independent_audit": "662abaff7d0d592ba39f027ec299e71903cb24ec0f3de4065944e4792018fb13",
+    "mutation_review": "07b070708f69a16c9ec6cd80c4c7824fe1cef69f2be4fb2b5d77168d288de093",
+    "long_run_360": "8f71e9be7fd3836e48d3b40b24a1a429cd46f67808c01d0d362c9ff39152dd70",
+    "package_validation": "f98955a2e464d15b206f78e2867e63d4e310300b1c27a0181b1afee2ee9b9869",
+    "archive_validation": "7de6e058ec75008aaa7985c9ac20a00a4d5397cfcec3f9302e203df11432c7ba",
+    "remaining_not_qualified": "811cc5941b08e6585a7d986a93191827b2e818b708e15ae33a399c88f3398188"
+  },
+  "remaining_statuses": {
+    "HWS 3.4.1": "FROZEN AUTHORITATIVE CORE",
+    "Europe-1890 Pack": "NOT_QUALIFIED / BLOCKED_AT_EP7",
+    "1891+": "NOT STARTED",
+    "Canonical Freeze": "DISABLED",
+    "ROM trajectory accuracy": "NOT_QUALIFIED"
+  },
+  "governance_decision_required": {
+    "action": "Explicitly accept, reject, or return the HWS 3.5.0 Core candidate for revision",
+    "automatic_acceptance": false,
+    "automatic_mainline_resume": false,
+    "automatic_canonical_freeze": false
+  },
+  "technical_recommendation": "ACCEPTABLE_FOR_GOVERNANCE_REVIEW",
+  "declaration": "This JSON is a technical acceptance candidate, not a governance acceptance record or Canonical certificate."
+}

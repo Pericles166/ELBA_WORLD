@@ -1,0 +1,69 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Controls.StructuredQueryWorkbench"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ AutomationProperties.Name="Functional typed query results">
+  <ItemsControl ItemsSource="{Binding QueryGroups}" AutomationProperties.Name="Functional query groups">
+    <ItemsControl.ItemTemplate>
+      <DataTemplate>
+        <Expander Header="{Binding AccessibleSummary}" IsExpanded="True" Margin="0,3"
+                  AutomationProperties.Name="{Binding AccessibleSummary}">
+          <ItemsControl ItemsSource="{Binding Sections}">
+            <ItemsControl.ItemTemplate>
+              <DataTemplate>
+                <Border BorderBrush="#557386" BorderThickness="1" Padding="7" Margin="0,3">
+                  <StackPanel>
+                    <TextBlock FontWeight="SemiBold" Text="{Binding AccessibleSummary}" TextWrapping="Wrap"
+                               AutomationProperties.Name="{Binding AccessibleSummary}"/>
+                    <TextBlock Foreground="{StaticResource SecondaryText}" Text="{Binding Binding.AccessibleSummary}"
+                               TextWrapping="Wrap"/>
+                    <ItemsControl ItemsSource="{Binding Issues}">
+                      <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                          <Border BorderBrush="#B56B57" BorderThickness="1" Padding="4" Margin="0,2">
+                            <TextBlock Text="{Binding Summary}" TextWrapping="Wrap" AutomationProperties.Name="{Binding ReasonKey}"/>
+                          </Border>
+                        </DataTemplate>
+                      </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                    <ItemsControl ItemsSource="{Binding Items}" AutomationProperties.Name="Structured domain records">
+                      <ItemsControl.ItemTemplate>
+                        <DataTemplate>
+                          <Expander Margin="0,2" AutomationProperties.Name="{Binding AccessibleSummary}">
+                            <Expander.Header>
+                              <DockPanel LastChildFill="True">
+                                <Button DockPanel.Dock="Right" Content="Open detail" Margin="8,0,0,0"
+                                        Command="{Binding DataContext.OpenStructuredItemCommand, RelativeSource={RelativeSource AncestorType={x:Type UserControl}}}"
+                                        CommandParameter="{Binding}" AutomationProperties.Name="Open exact object detail workbench"/>
+                                <TextBlock Text="{Binding AccessibleSummary}" TextWrapping="Wrap"/>
+                              </DockPanel>
+                            </Expander.Header>
+                            <StackPanel Margin="12,4,0,4">
+                              <TextBox IsReadOnly="True" Text="{Binding ImmutableDeepLink, Mode=OneWay, TargetNullValue=NO IMMUTABLE DETAIL ROUTE}"
+                                       AutomationProperties.Name="Copyable immutable object deep link"/>
+                              <ItemsControl ItemsSource="{Binding Fields}">
+                                <ItemsControl.ItemTemplate>
+                                  <DataTemplate>
+                                    <Grid Margin="0,1">
+                                      <Grid.ColumnDefinitions><ColumnDefinition Width="220"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+                                      <TextBlock FontWeight="SemiBold" Text="{Binding Label}"/>
+                                      <TextBox Grid.Column="1" IsReadOnly="True" Text="{Binding Value, Mode=OneWay}" TextWrapping="Wrap"
+                                               AutomationProperties.Name="{Binding AccessibleSummary}"/>
+                                    </Grid>
+                                  </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                              </ItemsControl>
+                            </StackPanel>
+                          </Expander>
+                        </DataTemplate>
+                      </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                  </StackPanel>
+                </Border>
+              </DataTemplate>
+            </ItemsControl.ItemTemplate>
+          </ItemsControl>
+        </Expander>
+      </DataTemplate>
+    </ItemsControl.ItemTemplate>
+  </ItemsControl>
+</UserControl>

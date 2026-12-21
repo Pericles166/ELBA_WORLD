@@ -1,0 +1,25 @@
+{
+  "schema": "HWS35-FREEZE-MANIFEST-1",
+  "campaign_id": "REPLACE_WITH_CAMPAIGN_ID",
+  "candidate": {
+    "sample_index": 0,
+    "realization_id": "REPLACE_WITH_REALIZATION_ID"
+  },
+  "artifacts": {
+    "release_manifest": {"path": "artifacts/release_manifest.json", "sha256": "REPLACE_WITH_SHA256"},
+    "campaign_manifest": {"path": "artifacts/campaign_manifest.json", "sha256": "REPLACE_WITH_SHA256"},
+    "scenario_state": {"path": "artifacts/scenario_state.json", "sha256": "REPLACE_WITH_SHA256"},
+    "rom_candidate": {"path": "artifacts/rom_candidate.json", "sha256": "REPLACE_WITH_SHA256"},
+    "detailed_trace_bundle": {"path": "artifacts/detailed_trace_bundle.json", "sha256": "REPLACE_WITH_SHA256"},
+    "evidence_coverage_report": {"path": "artifacts/evidence_coverage_report.json", "sha256": "REPLACE_WITH_SHA256"},
+    "model_form_report": {"path": "artifacts/model_form_report.json", "sha256": "REPLACE_WITH_SHA256"},
+    "epistemic_report": {"path": "artifacts/epistemic_report.json", "sha256": "REPLACE_WITH_SHA256"},
+    "rdm_report": {"path": "artifacts/rdm_report.json", "sha256": "REPLACE_WITH_SHA256"},
+    "confidence_report": {"path": "artifacts/confidence_report.json", "sha256": "REPLACE_WITH_SHA256"},
+    "issue_ledger": {"path": "artifacts/issue_ledger.json", "sha256": "REPLACE_WITH_SHA256"}
+  },
+  "approvals": [
+    {"role": "simulation_owner", "approver": "REPLACE", "decision": "approve", "timestamp": "REPLACE_ISO8601"},
+    {"role": "independent_reviewer", "approver": "REPLACE", "decision": "approve", "timestamp": "REPLACE_ISO8601"}
+  ]
+}

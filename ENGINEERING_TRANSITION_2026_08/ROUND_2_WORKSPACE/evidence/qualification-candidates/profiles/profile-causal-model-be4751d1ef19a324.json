@@ -1,0 +1,193 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "causal-model.cross-model-composition.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "causal-model.cross-model-composition"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "causal-model.global-boundary-closure.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "causal-model.global-boundary-closure"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "causal-model.uncertainty-sensitivity.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "causal-model.uncertainty-sensitivity"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "causal-model.resolution-dependent-causal-validity.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "causal-model.resolution-dependent-causal-validity"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "causal-model.branch-comparability.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "causal-model.branch-comparability"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.cross-model-composition"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.global-boundary-closure"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.uncertainty-sensitivity"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.resolution-dependent-causal-validity"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.branch-comparability"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "intended_uses": [
+    "Exact mechanism/interface composition assessment",
+    "Exact boundary/closure claim assessment",
+    "Exact uncertainty/sensitivity mechanism assessment",
+    "Exact resolution-sensitive causal claim assessment",
+    "Exact branch/counterfactual comparability assessment"
+  ],
+  "primary_family": [
+    "Causal Model Qualification"
+  ],
+  "profile_id": "urn:elba:v3:qualification-profile:causal-model",
+  "profile_revision": "32dbf6a66fee160c349358fb2a155d7637c9743172e2d11509a2b9ca9fe90b4c",
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.cross-model-composition"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "causal-model.cross-model-composition.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.global-boundary-closure"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "causal-model.global-boundary-closure.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.uncertainty-sensitivity"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "causal-model.uncertainty-sensitivity.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.resolution-dependent-causal-validity"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "causal-model.resolution-dependent-causal-validity.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.branch-comparability"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "causal-model.branch-comparability.exact-binding-drift"
+    }
+  ],
+  "status": "CANDIDATE",
+  "subject_types": [
+    "causal-model.cross-model-composition",
+    "causal-model.global-boundary-closure",
+    "causal-model.uncertainty-sensitivity",
+    "causal-model.resolution-dependent-causal-validity",
+    "causal-model.branch-comparability"
+  ]
+}

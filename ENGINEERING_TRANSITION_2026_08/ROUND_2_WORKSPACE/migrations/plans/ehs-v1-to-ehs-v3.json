@@ -1,0 +1,13 @@
+{
+  "schema": "ELBA-V3-MIGRATION-PLAN-1",
+  "plan_id": "ehs-v1-to-ehs-v3",
+  "version": "1.0.0",
+  "source_subjects": ["ehs-v1", "source-ecology-v1", "ehrp-v1"],
+  "target_lane": "DERIVED_NONOFFICIAL_EHS_IMPORT",
+  "claim_ceiling": "LEGACY_METHODOLOGY_OR_RESEARCH_EVIDENCE",
+  "review_independence_inherited": false,
+  "publication_status_inherited": false,
+  "output_boundary": "runtime/scratch/migration-rehearsal/ehs",
+  "official_output_forbidden": true
+}
+

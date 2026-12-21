@@ -1,0 +1,42 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElbaWorld.ControlCenter", "src\ElbaWorld.ControlCenter\ElbaWorld.ControlCenter.csproj", "{BD95C06A-61DC-49AF-BB70-3A67D1979510}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElbaWorld.ControlCenter.UnitTests", "tests\ElbaWorld.ControlCenter.UnitTests\ElbaWorld.ControlCenter.UnitTests.csproj", "{49AF575B-A546-4F04-A94D-36BC9D1442AF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElbaWorld.ControlCenter.ContractTests", "tests\ElbaWorld.ControlCenter.ContractTests\ElbaWorld.ControlCenter.ContractTests.csproj", "{466CC94C-F1D9-4AE9-9BB7-D55A1C98D5C6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElbaWorld.ControlCenter.AccessibilityTests", "tests\ElbaWorld.ControlCenter.AccessibilityTests\ElbaWorld.ControlCenter.AccessibilityTests.csproj", "{0373200E-D338-4693-AD2F-D87F528A8A36}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ElbaWorld.ControlCenter.IntegrationTests", "tests\ElbaWorld.ControlCenter.IntegrationTests\ElbaWorld.ControlCenter.IntegrationTests.csproj", "{4EBAFB8A-E50E-4E89-ACB5-3B6756B68E42}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BD95C06A-61DC-49AF-BB70-3A67D1979510}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD95C06A-61DC-49AF-BB70-3A67D1979510}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BD95C06A-61DC-49AF-BB70-3A67D1979510}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BD95C06A-61DC-49AF-BB70-3A67D1979510}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49AF575B-A546-4F04-A94D-36BC9D1442AF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49AF575B-A546-4F04-A94D-36BC9D1442AF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49AF575B-A546-4F04-A94D-36BC9D1442AF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49AF575B-A546-4F04-A94D-36BC9D1442AF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{466CC94C-F1D9-4AE9-9BB7-D55A1C98D5C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{466CC94C-F1D9-4AE9-9BB7-D55A1C98D5C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{466CC94C-F1D9-4AE9-9BB7-D55A1C98D5C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{466CC94C-F1D9-4AE9-9BB7-D55A1C98D5C6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0373200E-D338-4693-AD2F-D87F528A8A36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0373200E-D338-4693-AD2F-D87F528A8A36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0373200E-D338-4693-AD2F-D87F528A8A36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0373200E-D338-4693-AD2F-D87F528A8A36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4EBAFB8A-E50E-4E89-ACB5-3B6756B68E42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4EBAFB8A-E50E-4E89-ACB5-3B6756B68E42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4EBAFB8A-E50E-4E89-ACB5-3B6756B68E42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4EBAFB8A-E50E-4E89-ACB5-3B6756B68E42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

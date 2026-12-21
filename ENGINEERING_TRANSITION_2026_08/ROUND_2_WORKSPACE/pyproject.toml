@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools==70.2.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elba-world-v3"
+version = "3.0.0"
+description = "ELBA WORLD V3 historical world, historiography, and control systems"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+elba-world = "elba_world_runtime.cli:main"
+elba-ehs = "elba_ehs.cli:main"
+elba-control = "elba_control.server:main"
+
+[tool.setuptools]
+package-dir = {"" = "src/python"}
+
+[tool.setuptools.packages.find]
+where = ["src/python"]
+include = ["elba_world_runtime*", "elba_ehs*", "elba_control*"]
+
+[tool.setuptools.package-data]
+elba_world_runtime = [
+  "resources/global_world_v1/*.json",
+  "resources/global_world_v1/coverage/*.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/python"]
+pythonpath = ["src/python"]
+addopts = "-ra --strict-markers"
+markers = [
+  "contract: shared contract conformance",
+  "migration: protected legacy migration rehearsal",
+  "integration: cross-component nonofficial integration",
+  "reproducibility: deterministic/replay behavior",
+  "long_horizon: multi-decade continuity behavior",
+]

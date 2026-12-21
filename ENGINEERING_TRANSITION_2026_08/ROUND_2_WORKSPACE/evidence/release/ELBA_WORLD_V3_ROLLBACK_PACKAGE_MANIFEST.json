@@ -1,0 +1,70 @@
+{
+  "authority_effect": "NONE",
+  "control_center_candidate_sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+  "control_center_rollback_metadata_sha256": "e116c5b68f4fbd21d2d6c30edc9bffd4ee634846552af981aedb000cab4da6ce",
+  "migration_package_sha256": "5d73f921878397dad01c4c5b42128b942b524cc7e4468df07d361f1338ecd64b",
+  "package": {
+    "archive_format": "DETERMINISTIC_ZIP_DEFLATE9",
+    "archive_path": "runtime/scratch/wp19-release/d21d3bf7c693/ELBA_WORLD_V3_ROLLBACK_3.0.0.zip",
+    "archive_sha256": "4fe31f4c071c6ec8ca24253a1c18981122c5beb390d50296a3a6431f89fea7b3",
+    "archive_size": 3715,
+    "member_count": 5,
+    "member_root_sha256": "b79745e2b36a1f281ee4d1c105806abad3eb0b08c910bff05a9751f64b206729",
+    "members": [
+      {
+        "path": "ELBA_WORLD_V3_ROLLBACK_SUBJECT.json",
+        "sha256": "8f5d0adb9e2bc808f1bef2dc0a7493c3a7582509786aff84dccfd654168b45fe",
+        "size": 1181
+      },
+      {
+        "path": "procedures/ROLLBACK.md",
+        "sha256": "16100011f7f44263f779383842dcc238414e511e3b82b629b6433150e9a150f6",
+        "size": 708
+      },
+      {
+        "path": "procedures/UNINSTALL.md",
+        "sha256": "fc4a55b2f92c5093272751e3b648cdf2466eb2cdc43730e64da0701b8ecb47bc",
+        "size": 672
+      },
+      {
+        "path": "receipts/CONTROL_CENTER_INSTALL_ROLLBACK_UNINSTALL.json",
+        "sha256": "785065cc37e723c312129456c2354221f6d2d77b41a048ba11a3e290c13f54f6",
+        "size": 2303
+      },
+      {
+        "path": "release-metadata/CONTROL_CENTER_ROLLBACK_METADATA.json",
+        "sha256": "e116c5b68f4fbd21d2d6c30edc9bffd4ee634846552af981aedb000cab4da6ce",
+        "size": 727
+      }
+    ],
+    "rollback_subject_sha256": "702375a11607ebea3c23ad13a58759b41a2cdf85ff816fc9c608347d2e9872c3"
+  },
+  "procedures": [
+    {
+      "path": "release/procedures/UNINSTALL.md",
+      "sha256": "fc4a55b2f92c5093272751e3b648cdf2466eb2cdc43730e64da0701b8ecb47bc",
+      "size": 672
+    },
+    {
+      "path": "release/procedures/ROLLBACK.md",
+      "sha256": "16100011f7f44263f779383842dcc238414e511e3b82b629b6433150e9a150f6",
+      "size": 708
+    }
+  ],
+  "production_pointer_switch_authorized": false,
+  "schema": "ELBA-V3-WP19-ROLLBACK-PACKAGE-MANIFEST-1",
+  "source_subject": {
+    "commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+    "commit_timestamp": "2026-09-05T03:42:45Z",
+    "tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac"
+  },
+  "status": "PASS_ROLLBACK_IDENTITIES_BOUND",
+  "wp18_predecessor": {
+    "commit": "aeafe085262de3b0f3b2009132847a21f04a1c78",
+    "commit_subject": "test(conformance): complete architecture and qualification evidence",
+    "tag": "round2/wp18-conformance-complete",
+    "tag_object": "df8875b4768b6e636e74cb49862cc41548771ffe",
+    "tag_type": "annotated",
+    "tree": "d9229e87f6cdfa5bd999394fb4c3441ec12d0019"
+  }
+}

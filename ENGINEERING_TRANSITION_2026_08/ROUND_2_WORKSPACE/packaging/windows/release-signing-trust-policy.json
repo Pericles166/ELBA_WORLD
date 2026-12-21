@@ -1,0 +1,14 @@
+{
+  "schema_version": "elba.release-signing-trust-policy.v1",
+  "status": "EXTERNAL_AUTHORITY_NOT_PROVISIONED",
+  "product": "ELBA WORLD V3 Control Center",
+  "certificate_thumbprint": null,
+  "sign_tool_sha256": null,
+  "authority_artifact_sha256": null,
+  "authority_signer_thumbprint": null,
+  "rfc3161_timestamp_url": null,
+  "release_candidate_signing_authorized": false,
+  "A0_ACTIVATION_AUTHORIZED": false,
+  "authority_effect": "NONE",
+  "reason": "EXTERNAL_SIGNING_IDENTITY_TOOL_AND_CONTENT_BOUND_AUTHORITY_REQUIRED"
+}

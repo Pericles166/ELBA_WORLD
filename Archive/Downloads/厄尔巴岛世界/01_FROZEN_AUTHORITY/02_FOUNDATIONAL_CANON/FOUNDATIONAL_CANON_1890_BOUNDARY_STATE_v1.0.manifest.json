@@ -1,0 +1,22 @@
+{
+  "package": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0",
+  "build_date": "2026-08-13",
+  "files": [
+    {
+      "name": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.md",
+      "sha256": "f0ad1a9f9b9a1b46b65bf51ff5a030d7aa6183afabf75ec466f4a26df235427c",
+      "bytes": 37102
+    },
+    {
+      "name": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.json",
+      "sha256": "f1f8c840843ca1e25ae7531ae6e59b4b0f188d749d258ebe74e8f2ba961144e1",
+      "bytes": 12166
+    },
+    {
+      "name": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.validation.json",
+      "sha256": "199f56a6cbcd2736bbd7f824022e9cbb6379b10e66a822bb53fc856feb0b8100",
+      "bytes": 309
+    }
+  ],
+  "validation_all_pass": true
+}

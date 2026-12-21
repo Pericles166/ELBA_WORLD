@@ -1,0 +1,295 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/sr6/historical-world-package.schema.json",
+  "title": "ELBA WORLD SR-6 Nonofficial Historical World Package",
+  "description": "A content-bound conversion envelope for the existing SR-1 InitialState. It grants no Actual, Canon, or Publication authority.",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "package_id",
+    "title",
+    "effective_date",
+    "source_cutoff",
+    "classification",
+    "official",
+    "authority",
+    "initial_state",
+    "conversion",
+    "source_assets",
+    "warnings",
+    "digest"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ELBA-SR6-HISTORICAL-WORLD-PACKAGE/1"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "package_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective_date": {
+      "const": "1891-01-01"
+    },
+    "source_cutoff": {
+      "const": "1890-12-31T23:59:59"
+    },
+    "classification": {
+      "const": "CANON_INTEGRATION_CANDIDATE_NONOFFICIAL"
+    },
+    "official": {
+      "const": false
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "actual",
+        "canon",
+        "publication",
+        "grants"
+      ],
+      "properties": {
+        "actual": {
+          "const": false
+        },
+        "canon": {
+          "const": false
+        },
+        "publication": {
+          "const": false
+        },
+        "grants": {
+          "type": "array",
+          "maxItems": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "initial_state": {
+      "type": "object",
+      "required": [
+        "kind",
+        "resource_id",
+        "relative_path",
+        "schema",
+        "initial_state_id",
+        "content_sha256"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "RUNTIME_RESOURCE",
+            "PACKAGE_RELATIVE_FILE"
+          ]
+        },
+        "resource_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "relative_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "schema": {
+          "const": "ELBA-SR1-INITIAL-STATE-1"
+        },
+        "initial_state_id": {
+          "const": "urn:elba:sr1:initial-state:europe-1890-12-31"
+        },
+        "content_sha256": {
+          "const": "a12da31ea83c3ecb782d2b62a8893079bb4b997b88653a085b9c8a8c50dd6ffd"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "kind": {
+                "const": "RUNTIME_RESOURCE"
+              }
+            },
+            "required": [
+              "kind"
+            ]
+          },
+          "then": {
+            "properties": {
+              "resource_id": {
+                "const": "europe-1890-12-31"
+              },
+              "relative_path": {
+                "const": null
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "resource_id": {
+                "const": null
+              },
+              "relative_path": {
+                "type": "string",
+                "pattern": "^(?!.*:)(?!\\.{1,2}(?:/|$))(?!.*\\/\\.{1,2}(?:/|$))[^/\\\\]+(?:/[^/\\\\]+)*$"
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "conversion": {
+      "type": "object",
+      "required": [
+        "adapter",
+        "input_schema",
+        "output_schema",
+        "mapping_profile",
+        "unknown_policy",
+        "authority_effect"
+      ],
+      "properties": {
+        "adapter": {
+          "const": "ELBA-SR6-SR1-COMPATIBILITY/1"
+        },
+        "input_schema": {
+          "const": "ELBA-SR1-INITIAL-STATE-1"
+        },
+        "output_schema": {
+          "const": "ELBA-RUNTIME-SCENARIO-NUMERIC-STATE/1"
+        },
+        "mapping_profile": {
+          "const": "EXISTING_SR1_PROJECTION_V1"
+        },
+        "unknown_policy": {
+          "const": "PRESERVE_LEDGER_FAIL_CLOSED"
+        },
+        "authority_effect": {
+          "const": "NONE"
+        }
+      },
+      "additionalProperties": false
+    },
+    "source_assets": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/sourceReference"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "digest": {
+      "$ref": "#/$defs/sha256"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "sourceReference": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "source_kind",
+        "artifact_sha256",
+        "artifact_path_hint",
+        "revision_id",
+        "schema_id",
+        "classification",
+        "valid_time",
+        "member_path",
+        "member_sha256"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_kind": {
+          "enum": [
+            "ARCHIVE_MEMBER",
+            "JSON_ARTIFACT"
+          ]
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "artifact_path_hint": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "classification": {
+          "enum": [
+            "FIXED_FOUNDATIONAL_CANON",
+            "LEGACY_ACTUAL_MODEL_STATE_NOT_CANON",
+            "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION"
+          ]
+        },
+        "valid_time": {
+          "enum": [
+            "1890-12-31T23:59:59",
+            null
+          ]
+        },
+        "member_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "member_sha256": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "x-elba-canonicalization": {
+    "profile": "SORTED_UTF8_JSON_NO_WHITESPACE",
+    "content-digest": "SHA-256",
+    "self-hash-field": "digest"
+  },
+  "x-elba-authority": {
+    "official": false,
+    "actual": false,
+    "canon": false,
+    "publication": false
+  }
+}

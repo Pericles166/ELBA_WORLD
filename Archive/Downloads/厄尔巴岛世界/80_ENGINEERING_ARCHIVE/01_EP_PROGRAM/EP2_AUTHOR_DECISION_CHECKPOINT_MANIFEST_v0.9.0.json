@@ -1,0 +1,205 @@
+{
+  "artifact_id": "EUROPE1890-EP2-AUTHOR-DECISION-CHECKPOINT-MANIFEST",
+  "artifact_version": "0.9.0",
+  "generated_on": "2026-08-13",
+  "status": "PACKAGE_CONFORMANT_CHECKPOINT",
+  "qualification": "NOT_QUALIFIED",
+  "checkpoint_reason": "AUTHORIAL_WORLD_STRUCTURE_DECISION_REQUIRED",
+  "manifest_scope": "The files array is the exact regular-file inventory of the ZIP; Manifest and SHA inventory are detached controls.",
+  "file_count": 29,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 582,
+      "sha256": "99fb18f06eb326b9acd29c0361e932c3177e1c8a90a69ba993d7ad83e780f9ef"
+    },
+    {
+      "path": "EP2_SECOND_PASS_VALIDATION.json",
+      "bytes": 31641,
+      "sha256": "1fc1a9d8f648e4be9a849830866aaf1dca9bc116d0ae71c41d706acdb170c044"
+    },
+    {
+      "path": "EP2_STATUS.json",
+      "bytes": 465,
+      "sha256": "4a44a4b09ef0fc48e8e4cec42f04afa340c29a0317cf44cc38938ae2a21fd4a1"
+    },
+    {
+      "path": "EP2_VALIDATION.json",
+      "bytes": 17823,
+      "sha256": "a971f7bbd64ea6955243d12286adf6efcf418cdc2464c919a9ec8a18419ebf26"
+    },
+    {
+      "path": "README.md",
+      "bytes": 755,
+      "sha256": "e2d567f4dd10c96f95eb2e031742f8f49da0181f882e8d8e0aac2aecf3019a2c"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "9d8c94f1ad3ea96b1e2ac4914fda4cb93c76b4a3e0d8cc6dd8976d6c0b227d15"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 2501,
+      "sha256": "1ec778ec8da5039ab5ec4e32e92ab447f85b6bab366d8448aac35bf780cc9106"
+    },
+    {
+      "path": "package.json",
+      "bytes": 309,
+      "sha256": "0bc55536c3756256617e7cbc2b53e44e37a5e910420b7f64ac9078d8ea745bc8"
+    },
+    {
+      "path": "provenance/EP2_CONSTRUCTION_PROVENANCE.json",
+      "bytes": 1009,
+      "sha256": "a8274a102cbc8894837d5b39f6f02d6c5b977e4135b106d58598e08f9b10f456"
+    },
+    {
+      "path": "registries/actors.json",
+      "bytes": 24995,
+      "sha256": "bdb2a8841585830aac9c5be4c82af6d78107691962db388e73c01851c7bf73a6"
+    },
+    {
+      "path": "registries/appointments.json",
+      "bytes": 6368,
+      "sha256": "c96ac87b07f62e478306088c5a1bac4b74b1a4431cce44437a25e9a8268a0912"
+    },
+    {
+      "path": "registries/authority_edges.json",
+      "bytes": 7710,
+      "sha256": "3654ce2a24c70c331c7d326da1422fde631707ba7e895e8da4ecfe12087c933c"
+    },
+    {
+      "path": "registries/institutions.json",
+      "bytes": 7778,
+      "sha256": "ab71c77b5d1701f14c8c79e440c8c13a3e0e239435e774dbe90f6a0bae47b7ce"
+    },
+    {
+      "path": "registries/membership_edges.json",
+      "bytes": 3929,
+      "sha256": "9d9e63a1abbd36894a3e6193c49b5c9d978913b327bdf4de50ad4293e07422d1"
+    },
+    {
+      "path": "registries/offices.json",
+      "bytes": 6228,
+      "sha256": "7bae098931e63b61f70b88a6904c7cbf7a732006c2909a9ebf1b982ef6ff4010"
+    },
+    {
+      "path": "registries/persons.json",
+      "bytes": 5674,
+      "sha256": "66a890d4a555104902d6e8e7eaf6cb18d2ceeeb434e680ce83211c6bd02b7cb8"
+    },
+    {
+      "path": "reports/AUTHORIAL_WORLD_STRUCTURE_DECISION_REQUIRED.json",
+      "bytes": 7916,
+      "sha256": "0ee84c9afbdeb0801949daea610c91cb9588126de99f974266b80ed18bcdd297"
+    },
+    {
+      "path": "reports/CANON_CONFLICT_REPORT.json",
+      "bytes": 381,
+      "sha256": "e1fcd8e8fcec44fe3895cacba6ff8f75675c501d2a37fc6e594b2c2d778d47d7"
+    },
+    {
+      "path": "reports/EP2_COVERAGE_AND_BLOCKERS.json",
+      "bytes": 1390,
+      "sha256": "a34e7e234fe2a4ad4aab41c9d5c4911f540644187315cfc0729100491d431e4c"
+    },
+    {
+      "path": "schemas/actor.schema.json",
+      "bytes": 2638,
+      "sha256": "7690859efc146c4dfe250e7a57141f24961942c8a03635919c15b138d81bf338"
+    },
+    {
+      "path": "schemas/appointment.schema.json",
+      "bytes": 2433,
+      "sha256": "73d7bf644695fdc1bd4ca7d46fac5e72850fd84fbb36e6cab0e70f1177b1fc70"
+    },
+    {
+      "path": "schemas/authority_edge.schema.json",
+      "bytes": 3244,
+      "sha256": "5c851152d46cf09a71232910fccd92defd4fc1f98fae20a8cf4ae44dfb870e26"
+    },
+    {
+      "path": "schemas/institution.schema.json",
+      "bytes": 2312,
+      "sha256": "6b5c1ec791e1d49ffa916566e8f3f467db759a2f1210d37e9f67f2f1bdcc6508"
+    },
+    {
+      "path": "schemas/membership_edge.schema.json",
+      "bytes": 2661,
+      "sha256": "63364f8cf75df5d12cc7cf6795bd7949ac9e60e472dd3f073eaf7a4c507d4dc2"
+    },
+    {
+      "path": "schemas/office.schema.json",
+      "bytes": 2463,
+      "sha256": "c345aea8a2ff1af5498d3896cfc867096b132496fafb431aadb1947c83320f82"
+    },
+    {
+      "path": "schemas/person.schema.json",
+      "bytes": 2147,
+      "sha256": "1e400904cb0b48651cd2803dcf9f771390cb4bddbf5e10cbafea7c6346d8fbe0"
+    },
+    {
+      "path": "tests/validate_ep2.mjs",
+      "bytes": 5218,
+      "sha256": "b8478b1ee577d3b85e8d9f160d2ac36669ccd94f7b3af7f5e9b2c0611e956c0e"
+    },
+    {
+      "path": "tests/validate_ep2_second_pass.mjs",
+      "bytes": 8703,
+      "sha256": "65684d29a62eefca8012bab1165f6341fb28b4ace6677b9bf4c7dc492df3400c"
+    },
+    {
+      "path": "tools/verify_manifest_archive.mjs",
+      "bytes": 2400,
+      "sha256": "bfae59be97a9ea127c93498bf248d496ede60190ab882373f7f099aab894ff88"
+    }
+  ],
+  "validation": {
+    "primary": {
+      "status": "PASS",
+      "check_total": 144,
+      "pass_count": 144
+    },
+    "independent_second_pass": {
+      "status": "PASS",
+      "check_total": 226,
+      "pass_count": 226
+    }
+  },
+  "counts": {
+    "actors": 40,
+    "persons": 12,
+    "offices": 12,
+    "institutions": 17,
+    "authority_edges": 10,
+    "membership_edges": 7,
+    "appointments": 12
+  },
+  "author_decision_count": 7,
+  "authority_boundary": {
+    "hard_canon_conflicts": 0,
+    "canon_escalation_required": false,
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_3_4_1_core_modified": false,
+    "simulation_1891_plus_started": false
+  },
+  "archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_EP2_AUTHOR_DECISION_CHECKPOINT_v0.9.0.zip",
+    "bytes": 32177,
+    "sha256": "10ab641c27854aac1f433ecbbd61e5f37995b6fd5c47fbfac2aa73aee1bdf657",
+    "regular_file_count": 29,
+    "path_set_match": true,
+    "member_bytes_and_sha256_match": true,
+    "independent_rebuild_byte_identical": true
+  },
+  "clean_copy_validation": {
+    "dependency_restore": "NPM_CI_PINNED_LOCKFILE",
+    "status": "PASS",
+    "primary_check_total": 144,
+    "primary_pass_count": 144,
+    "independent_second_pass_check_total": 226,
+    "independent_second_pass_pass_count": 226,
+    "sha256_inventory_members_verified": 29
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "authority_effect": "NONE",
+  "permitted_claims": [
+    "The exact tagged subject is an ELBA WORLD V3 engineering implementation candidate when every bound WP19 verification is PASS.",
+    "The exact candidate passed the recorded nonofficial tests and isolated rehearsals only when their hash-bound receipts are PASS.",
+    "The exact candidate can be transferred for separately governed qualification, signing, and activation review."
+  ],
+  "prohibited_claims": [
+    "The candidate is an official simulation result.",
+    "The candidate replaces Actual or advances Canon.",
+    "The candidate or any qualification candidate is formally qualified without a separate exact authority artifact.",
+    "The candidate is a signed release or deployment-ready while release signing remains unprovisioned.",
+    "The candidate is authorized for production installation, pointer switching, or activation without exact A0 authority.",
+    "A historiographical product is published without separate publication authority.",
+    "Nonofficial deterministic, stress, or long-horizon evidence is historical truth or calibrated probability."
+  ],
+  "schema": "ELBA-V3-WP19-CLAIM-REGISTER-1",
+  "status": "FAIL_CLOSED_CLAIM_BOUNDARY"
+}

@@ -1,0 +1,412 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "creationInfo": {
+    "created": "2026-09-05T03:42:45Z",
+    "creators": [
+      "Tool: ELBA-WORLD-V3-WP19-release_candidate.py"
+    ],
+    "licenseListVersion": "3.26"
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://elba.world/spdx/elba-world-v3/d21d3bf7c6939d798bfa348d29ace3d4018c819d/3040ef66dce1bf97f657ae642b6d450e9481d9f52209e29b0b035a29c5f9bef8",
+  "name": "ELBA WORLD V3 complete implementation candidate SBOM",
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-ELBA-WORLD-V3",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "881a6746d510d63e4da23bb7485c03b47baa0790824f48bbb5760c42ea4f5245"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "ELBA WORLD V3",
+      "primaryPackagePurpose": "APPLICATION",
+      "supplier": "Organization: ELBA WORLD",
+      "versionInfo": "3.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Control-Center-Candidate",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "ELBA WORLD V3 Control Center candidate",
+      "primaryPackagePurpose": "APPLICATION",
+      "supplier": "Organization: ELBA WORLD",
+      "versionInfo": "3.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Migration-Package",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5d73f921878397dad01c4c5b42128b942b524cc7e4468df07d361f1338ecd64b"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "ELBA WORLD V3 migration package",
+      "primaryPackagePurpose": "APPLICATION",
+      "supplier": "Organization: ELBA WORLD",
+      "versionInfo": "3.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-ELBA-WORLD-V3-Python-Wheel",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9a15516cd608b82cacf5143a99d47dde881b76697c0270b6b2c0479900da0841"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "elba-world-v3 Python wheel",
+      "primaryPackagePurpose": "APPLICATION",
+      "supplier": "Organization: ELBA WORLD",
+      "versionInfo": "3.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Rollback-Package",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4fe31f4c071c6ec8ca24253a1c18981122c5beb390d50296a3a6431f89fea7b3"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "ELBA WORLD V3 rollback package",
+      "primaryPackagePurpose": "APPLICATION",
+      "supplier": "Organization: ELBA WORLD",
+      "versionInfo": "3.0.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-Build-Backend-setuptools-70.2.0",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b8b8060bb426838fbe942479c90296ce976249451118ef566a5a0b7d8b78fb05"
+        }
+      ],
+      "comment": "EXACT_HASH_CONSTRAINED_PEP517_BUILD_BACKEND",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/42/54/2a8ecfcc9a714a6fbf86559a4b0f50b126a4ac4269ea8134f2c75c3e73de/setuptools-70.2.0-py3-none-any.whl",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "setuptools",
+      "primaryPackagePurpose": "BUILD_TOOL",
+      "supplier": "Organization: Python Packaging Authority",
+      "versionInfo": "70.2.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-colorama-0.4.6",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+        }
+      ],
+      "comment": "EXACT_LOCKED_DISTRIBUTION_SHA256",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/colorama@0.4.6",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "colorama",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "0.4.6"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-iniconfig-2.3.0",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f631c04d2c48c52b84d0d0549c99ff3859c98df65b3101406327ecc7d53fbf12"
+        }
+      ],
+      "comment": "EXACT_LOCKED_DISTRIBUTION_SHA256",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/cb/b1/3846dd7f199d53cb17f49cba7e651e9ce294d8497c8c150530ed11865bb8/iniconfig-2.3.0-py3-none-any.whl",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/iniconfig@2.3.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "iniconfig",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "2.3.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-packaging-26.3",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c"
+        }
+      ],
+      "comment": "EXACT_LOCKED_DISTRIBUTION_SHA256",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/63/34/ba1c580383c9eada3711951fef0795c80b829a078d72188184bcab9dd527/packaging-26.3-py3-none-any.whl",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/packaging@26.3",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "packaging",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "26.3"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-pluggy-1.6.0",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e920276dd6813095e9377c0bc5566d94c932c33b27a3e3945d8389c374dd4746"
+        }
+      ],
+      "comment": "EXACT_LOCKED_DISTRIBUTION_SHA256",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/54/20/4d324d65cc6d9205fabedc306948156824eb9f0ee1633355a8f7ec5c66bf/pluggy-1.6.0-py3-none-any.whl",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pluggy@1.6.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "pluggy",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "1.6.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-pygments-2.21.0",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+        }
+      ],
+      "comment": "EXACT_LOCKED_DISTRIBUTION_SHA256",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pygments@2.21.0",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "pygments",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "2.21.0"
+    },
+    {
+      "SPDXID": "SPDXRef-Python-pytest-9.0.2",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "711ffd45bf766d5264d487b917733b453d917afd2b0ad65223959f59089f875b"
+        }
+      ],
+      "comment": "EXACT_LOCKED_DISTRIBUTION_SHA256",
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "https://files.pythonhosted.org/packages/3b/ab/b3226f0bd7cdcf710fbede2b3548584366da3b19b5021e74f5bde2a8fa3f/pytest-9.0.2-py3-none-any.whl",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:pypi/pytest@9.0.2",
+          "referenceType": "purl"
+        }
+      ],
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "pytest",
+      "primaryPackagePurpose": "LIBRARY",
+      "supplier": "NOASSERTION",
+      "versionInfo": "9.0.2"
+    },
+    {
+      "SPDXID": "SPDXRef-Toolchain-10-toolchain-python-executable",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d70fced7f461f38f9f224d8673fb74e96e4facb4283ff4e8697543b457fea8a0"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "toolchain/python-executable",
+      "primaryPackagePurpose": "RUNTIME",
+      "supplier": "NOASSERTION",
+      "versionInfo": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Toolchain-11-toolchain-python-base-executable",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7d96a4ed35d6e596cd9dd8933feafc66349cc21f75be3b15c89fd336e50140c1"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "toolchain/python-base-executable",
+      "primaryPackagePurpose": "RUNTIME",
+      "supplier": "NOASSERTION",
+      "versionInfo": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-Toolchain-12-toolchain-dotnet-executable",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ab1b71fd3dd71062e074c9fab8312081a81b7f2b3e0327c48c4d249c8d1a3135"
+        }
+      ],
+      "copyrightText": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "name": "toolchain/dotnet-executable",
+      "primaryPackagePurpose": "RUNTIME",
+      "supplier": "NOASSERTION",
+      "versionInfo": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "relatedSpdxElement": "SPDXRef-ELBA-WORLD-V3",
+      "relationshipType": "DESCRIBES",
+      "spdxElementId": "SPDXRef-DOCUMENT"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Control-Center-Candidate",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Migration-Package",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-ELBA-WORLD-V3-Python-Wheel",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Rollback-Package",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-Build-Backend-setuptools-70.2.0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-colorama-0.4.6",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-iniconfig-2.3.0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-packaging-26.3",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-pluggy-1.6.0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-pygments-2.21.0",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Python-pytest-9.0.2",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Toolchain-10-toolchain-python-executable",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Toolchain-11-toolchain-python-base-executable",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    },
+    {
+      "relatedSpdxElement": "SPDXRef-Toolchain-12-toolchain-dotnet-executable",
+      "relationshipType": "DEPENDS_ON",
+      "spdxElementId": "SPDXRef-ELBA-WORLD-V3"
+    }
+  ],
+  "spdxVersion": "SPDX-2.3"
+}

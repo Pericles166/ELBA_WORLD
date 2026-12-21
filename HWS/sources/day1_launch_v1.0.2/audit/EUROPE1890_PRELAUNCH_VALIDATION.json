@@ -1,0 +1,269 @@
+{
+  "actual_project_event_count": 0,
+  "actual_project_tick_count": 0,
+  "artifact_id": "EUROPE1890-PRELAUNCH-VALIDATION",
+  "artifact_version": "1.0.2",
+  "authority_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+  "checks": [
+    {
+      "check_id": "I-01",
+      "evidence": {
+        "candidate_archive_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+        "candidate_status": "PENDING_MAIN_GOVERNANCE_REQUALIFICATION",
+        "frozen_realization_source_archive_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+        "historical_v1_3_0_status": "CAMPAIGN_QUALIFIED"
+      },
+      "status": "PASS",
+      "title": "Exact v1.3.1 corrective candidate and frozen v1.3.0 realization source"
+    },
+    {
+      "check_id": "I-02",
+      "evidence": {
+        "hws_release_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+      },
+      "status": "PASS",
+      "title": "Exact frozen HWS 3.5.0 input"
+    },
+    {
+      "check_id": "I-03",
+      "evidence": {
+        "authority_members": 5,
+        "base_bytes_preserved": true,
+        "base_state_sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+      },
+      "status": "PASS",
+      "title": "Foundational Canon and frozen Day-0 hard state unchanged"
+    },
+    {
+      "check_id": "I-04",
+      "evidence": {
+        "candidate_seed_count": 1,
+        "full_bits": 256,
+        "seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620"
+      },
+      "status": "PASS",
+      "title": "Exact seed derivation with no seed shopping"
+    },
+    {
+      "check_id": "I-05",
+      "evidence": {
+        "materialization_state_at_freeze": "NOT_STARTED_AT_PRECOMMIT",
+        "precommit_sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0"
+      },
+      "status": "PASS",
+      "title": "Policy precommit existed and was frozen before draws"
+    },
+    {
+      "check_id": "I-06",
+      "evidence": {
+        "actor_residuals": 585,
+        "model_forms": 10,
+        "parameters": 77,
+        "trace_sha256": "4c0434ea985929199e278a1831be083f2477f0f9f6c060457f0aa6a44dc4557e"
+      },
+      "status": "PASS",
+      "title": "Deterministic draw reproducibility"
+    },
+    {
+      "check_id": "I-07",
+      "evidence": {
+        "dummy_inserted": true,
+        "reversed": true,
+        "stable_addresses_checked": 585
+      },
+      "status": "PASS",
+      "title": "Roster-order and dummy-actor invariance"
+    },
+    {
+      "check_id": "I-08",
+      "evidence": {
+        "declared_groups": 7,
+        "ordered_constraint_margin": 0.05
+      },
+      "status": "PASS",
+      "title": "Declared correlation and constraint handling"
+    },
+    {
+      "check_id": "I-09",
+      "evidence": {
+        "actor_bindings": 233,
+        "foreign_pairs": 14679,
+        "inaccessible_pairs": 15,
+        "truth_substitutions": 0
+      },
+      "status": "PASS",
+      "title": "Actor-local epistemic state preserved"
+    },
+    {
+      "check_id": "I-10",
+      "evidence": {
+        "domains": 10,
+        "rule": "WEIGHTED_QUALIFIED_EPISTEMIC_DRAW"
+      },
+      "status": "PASS",
+      "title": "Qualified model-form realization rule"
+    },
+    {
+      "check_id": "I-11",
+      "evidence": {
+        "blocked": 0,
+        "campaign_material_required": 672,
+        "missing": 0,
+        "records": 15879
+      },
+      "status": "PASS",
+      "title": "Complete campaign-material classification"
+    },
+    {
+      "check_id": "I-12",
+      "evidence": {
+        "checkpoint_payload_sha256": "1059c68ecaba9a042b60dc891e7eb254fdfc1847d7aadc4cd76fa4e4e5ea6a25",
+        "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+        "state_identical": true
+      },
+      "status": "PASS",
+      "title": "Native checkpoint/restore identity"
+    },
+    {
+      "check_id": "I-13",
+      "evidence": {
+        "roundtrip_equal": true,
+        "semantic_state_sha256": "af5a229edc74e82ce2391e43e10b5b080a4cf2bae082164cc3e7e0a9ffdbeff7"
+      },
+      "status": "PASS",
+      "title": "Serialization semantic round-trip"
+    },
+    {
+      "check_id": "I-14",
+      "evidence": {
+        "boundary": "1891-01-01T00:00:00",
+        "events_at_or_after_boundary": 0,
+        "events_total": 0
+      },
+      "status": "PASS",
+      "title": "No actual event at or after 1891-01-01"
+    },
+    {
+      "check_id": "I-15",
+      "evidence": {
+        "month_index": 0,
+        "tick_count": 0,
+        "time": "1890-12-31T23:59:59"
+      },
+      "status": "PASS",
+      "title": "No scheduler advancement into Day 1"
+    },
+    {
+      "check_id": "I-16",
+      "evidence": {
+        "future_draws": 0,
+        "post_day0_outcomes_consulted": false,
+        "registered_address_only_processes": 12
+      },
+      "status": "PASS",
+      "title": "No future-peek or outcome-based selection"
+    },
+    {
+      "check_id": "I-17",
+      "evidence": {
+        "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+        "input_tree_root_sha256": "8e32155401b79cdc586979fbabad4d66324c05eb6c1946af0e17f987d59e9322"
+      },
+      "status": "PASS",
+      "title": "Complete execution identity and hash tree"
+    },
+    {
+      "check_id": "I-18",
+      "evidence": {
+        "authority_admission_targeted_regression": "11/11",
+        "authority_guard": true,
+        "federates": 31,
+        "implementation_module_hash_matches": "31/31",
+        "implementation_runtime_hash_matches": "31/31",
+        "qualified_finance": true,
+        "qualified_perception": true,
+        "qualified_proposal_admission": true
+      },
+      "status": "PASS",
+      "title": "Detailed federate/adaptor wiring"
+    },
+    {
+      "check_id": "I-19",
+      "evidence": {
+        "canonical_freeze": "DISABLED"
+      },
+      "status": "PASS",
+      "title": "Canonical Freeze remains disabled"
+    },
+    {
+      "check_id": "I-20",
+      "evidence": {
+        "fail_closed_probe": "LaunchAuthorityError: external authority artifact SHA-256 was not explicitly bound",
+        "launch_authorization": "NOT_GRANTED"
+      },
+      "status": "PASS",
+      "title": "Day-1 launch authorization remains not granted"
+    },
+    {
+      "check_id": "I-21",
+      "evidence": {
+        "missing": 0,
+        "required_artifacts_present": 11
+      },
+      "status": "PASS",
+      "title": "Required Day-0/pre-launch artifact coverage"
+    }
+  ],
+  "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+  "final_boundary": {
+    "canonical_freeze": "DISABLED",
+    "launch_authorization": "NOT_GRANTED",
+    "state_time": "1890-12-31T23:59:59"
+  },
+  "future_outcomes_inspected": false,
+  "generated_on": "2026-08-14",
+  "mandatory_check_count": 21,
+  "mandatory_pass_count": 21,
+  "negative_control_count": 6,
+  "negative_control_rejected_count": 6,
+  "negative_controls": [
+    {
+      "control_id": "N-01",
+      "evidence": "ValidationFailure: authoritative seed digest changed",
+      "status": "PASS_REJECTED",
+      "title": "Changed seed"
+    },
+    {
+      "control_id": "N-02",
+      "evidence": "ValidationFailure: qualified archive SHA changed",
+      "status": "PASS_REJECTED",
+      "title": "Altered qualified input SHA"
+    },
+    {
+      "control_id": "N-03",
+      "evidence": "ValidationFailure: RNG address order changed digest",
+      "status": "PASS_REJECTED",
+      "title": "Incorrectly reordered RNG address"
+    },
+    {
+      "control_id": "N-04",
+      "evidence": "ValidationFailure: actor belief was substituted with hidden true state",
+      "status": "PASS_REJECTED",
+      "title": "Actor belief substituted with hidden true state"
+    },
+    {
+      "control_id": "N-05",
+      "evidence": "ValueError: lifted state does not match realization manifest: actor state",
+      "status": "PASS_REJECTED",
+      "title": "Realized field changed after ExecutionID"
+    },
+    {
+      "control_id": "N-06",
+      "evidence": "ValueError: actual realization is not at the frozen Day-0 time",
+      "status": "PASS_REJECTED",
+      "title": "Attempted one actual-project tick into 1891"
+    }
+  ],
+  "schema": "EUROPE1890-PRELAUNCH-VALIDATION-1",
+  "status": "PASS_ALL_21_MANDATORY_CHECKS_AND_6_NEGATIVE_CONTROLS"
+}

@@ -1,0 +1,75 @@
+{
+  "schema": "EUROPE1890-DYNAMIC-CAMPAIGN-HARDENED-GOVERNANCE-REVIEW-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T01:24:00+08:00",
+  "review_target": {
+    "archive": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0.zip",
+    "archive_bytes": 18405321,
+    "archive_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "manifest": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.0.json",
+    "manifest_sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee",
+    "packaging_audit_sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5",
+    "manifest_file_count": 319,
+    "predecessor_archive_sha256": "740aebcfcf5d84dd30734323d92eeb405c97121a38d8cd8bcadbb6fbf90455be"
+  },
+  "independent_governance_checks": {
+    "archive_sha256_recomputed": "PASS",
+    "detached_manifest_sha256_recomputed": "PASS",
+    "detached_packaging_audit_sha256_recomputed": "PASS",
+    "archive_path_bytes_sha256_verification": "319/319 PASS",
+    "targeted_hardening_validator_rerun": "6/6 PASS",
+    "exact_v1_2_negative_control_rerun": "0/6 PASS; 6/6 expected failures observed",
+    "dynamic_primary_validator_rerun": "61/61 PASS",
+    "dynamic_red_team_rerun": "25/25 detected",
+    "dynamic_independent_second_pass_rerun": "53/53 PASS",
+    "institutional_probes_direct_rerun": "14/14 PASS",
+    "full_16_run_synthetic_ensemble_independent_rerun": "NOT_REPEATED_IN_MAIN-GOVERNANCE RUNTIME; packaged clean-copy evidence reviewed"
+  },
+  "targeted_findings": [
+    {
+      "id": "GH-1",
+      "finding": "ELB/ESP affirmative ministerial countersignature",
+      "decision": "CLOSED",
+      "evidence": "Frozen HWS 3.5.0 compound procedures now reject minister/PM negative vote or absence; direct institutional probes passed."
+    },
+    {
+      "id": "GH-2",
+      "finding": "first-update information asymmetry erasure",
+      "decision": "CLOSED",
+      "evidence": "14,679/14,679 foreign actor-target pairs classified; broad priors and inaccessible states are preserved unless a qualified information-access transition exists; no unclassified new foreign pair is admitted."
+    },
+    {
+      "id": "GH-3",
+      "finding": "roster/index-driven pseudo-heterogeneity",
+      "decision": "CLOSED",
+      "evidence": "Index/identifier modal jitter removed; hierarchical regime/actor-kind priors used; roster reorder and unrelated dummy insertion invariance are validated."
+    }
+  ],
+  "scope_integrity": {
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_3_5_0_core_modified": false,
+    "actual_1891_plus_project_simulation_started": false,
+    "canonical_actual_realization_created": false,
+    "canonical_freeze": "DISABLED",
+    "candidate_self_granted_campaign_qualification": false
+  },
+  "governance_assessment": {
+    "package_engineering_integrity": "PASS",
+    "static_day0_qualification": "PASS",
+    "dynamic_parameter_and_model_form_qualification": "PASS",
+    "runtime_institutional_fidelity": "PASS",
+    "epistemic_initialization_and_update_contract": "PASS",
+    "agency_prior_invariance": "PASS",
+    "targeted_hardening_closure": "PASS",
+    "release_blocking_defects_found": [],
+    "recommendation": "GRANT_CAMPAIGN_QUALIFIED"
+  },
+  "authority_boundary": {
+    "campaign_qualified": "PENDING_AUTHOR_DECISION",
+    "day1_preparation": "NOT_YET_AUTHORIZED_BY_THIS_REVIEW",
+    "actual_1891_plus_simulation": "NOT_AUTHORIZED_BY_THIS_REVIEW",
+    "canonical_freeze": "DISABLED",
+    "promotion_rule": "If the author accepts, bind the existing sealed archive SHA-256 by a separate governance acceptance record; do not rebuild the archive merely to change status."
+  }
+}

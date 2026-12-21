@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.ResearchClaimsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Research questions plans evidence claims and explanations">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Research and claims sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <GroupBox Header="Charters, questions, activity plans, and agent runs" Margin="0,0,6,0"><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="Research workbench objects"/></GroupBox>
+      <StackPanel Grid.Column="1" Margin="6,0,0,0"><controls:CausalGraph/><GroupBox Header="Evidence language ceiling and rivals" Margin="0,8,0,0"><TextBlock Text="Claims retain evidence cutoff, uncertainty, intended use, opposition, rivals, and counter-evidence." TextWrapping="Wrap"/></GroupBox></StackPanel>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

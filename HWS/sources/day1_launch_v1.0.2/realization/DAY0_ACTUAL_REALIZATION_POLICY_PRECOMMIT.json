@@ -1,0 +1,137 @@
+{
+  "actor_residual_semantics": {
+    "actor_insertion_order_dependency": false,
+    "address_fields": [
+      "actor_id",
+      "field"
+    ],
+    "modal_roster_index_dependency": false,
+    "rule": "ONE_BOUNDED_TRIANGULAR_DRAW_PER_STABLE_ACTOR_ID_AND_FIELD",
+    "special_authority_actor_structure_redrawn": false
+  },
+  "artifact_id": "EUROPE1890-DAY0-ACTUAL-REALIZATION-POLICY-PRECOMMIT",
+  "artifact_version": "1.0.0",
+  "authoritative_seed": {
+    "integer_decimal": "14756008541955171393077520398739766798422602378926575426959527898215197771296",
+    "integer_rule": "FULL_256_BIT_BIG_ENDIAN_INTEGER",
+    "sample_index": 0,
+    "seed_shopping_permitted": false,
+    "sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+    "truncated": false,
+    "utf8_material": "ELBA_WORLD|EUROPE1890|DAY0_ACTUAL_REALIZATION|v1|114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d|75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af|ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+  },
+  "boundary": {
+    "actual_tick_count": 0,
+    "canonical_freeze": "DISABLED",
+    "launch_authorization": "NOT_GRANTED",
+    "prohibited_effective_time_at_or_after": "1891-01-01T00:00:00",
+    "state_time": "1890-12-31T23:59:59"
+  },
+  "classification_rules": {
+    "actor_epistemic_truth_substitution_prohibited": true,
+    "artifact": "realization/DAY0_ACTUAL_REALIZATION_CLASSIFICATION.json",
+    "artifact_sha256": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38",
+    "blocked_count": 0,
+    "fixed_day0_redraw_prohibited": true,
+    "runtime_future_process_predraw_prohibited": true
+  },
+  "correlation_handling": {
+    "conflict_margin_rule": {
+      "deescalation_max": "crisis_threshold - 0.05",
+      "war_min": "crisis_threshold + 0.05"
+    },
+    "ordered_constraints": "SHARED_GROUP_LATENT_THEN_QUALIFIED_CONFLICT_MARGIN_REPAIR",
+    "positive_rank": "ONE_SEMANTIC_GROUP_LATENT_QUANTILE_SHARED_BY_DECLARED_GROUP",
+    "undeclared_dependence": "NONE"
+  },
+  "distribution_sampling": {
+    "bounds_inclusive": true,
+    "rounding": "NO_POLICY_ROUNDING_IEEE754_BINARY64_SERIALIZED_BY_JSON",
+    "triangular": "ANALYTIC_INVERSE_CDF_MINIMUM_MODE_MAXIMUM"
+  },
+  "epistemic_state_preservation": {
+    "foreign_pair_count": 14679,
+    "inaccessible_value_substitution": "PROHIBITED",
+    "omniscient_truth_copy": "PROHIBITED",
+    "rule": "PRESERVE_QUALIFIED_ACTOR_LOCAL_DAY0_STATE_EXACTLY"
+  },
+  "exact_input_hashes": {
+    "actor_perception_state_sha256": "a0addbed36cc76e595e8c28e0767aa1947172e2a9faab13e3242315287f35eb4",
+    "agency_qualification_sha256": "dd96c894b0ea8551804a0c740a5b664f5667af9a2b824d14c075794cb2736b79",
+    "campaign_qualification_acceptance_sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458",
+    "capability_pack_archive_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "capability_pack_manifest_sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee",
+    "capability_pack_packaging_audit_sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5",
+    "classification_sha256": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38",
+    "day0_hard_state_sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b",
+    "day0_preparation_authorization_sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82",
+    "dynamic_campaign_overlay_sha256": "9a8778b149b0bd174dc612221dbb837889f553eff11ec29b08b40eb2194b4fa9",
+    "existing_seed_draw_audit_sha256": "f559d7128c9eab14d06b49c723ed53eb30384f9254b55756dd1a94f20990600e",
+    "hws_3_5_0_release_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "main_governance_review_sha256": "79517af5be99881a25afc16a209c29feb4f5d7a1f6fba1ea7f48edbedd03ce5e",
+    "model_form_qualification_sha256": "7e55685d41197d8af0292d14aa80c4ab656123c7e62e6b5f2ddf668c39a15e45",
+    "parameter_qualification_sha256": "7b0258ce0418476246109d901ebd59268ad5ca454d8f0102370b11ab6ed817f1"
+  },
+  "failure_semantics": {
+    "blocked_item": "FAIL_CLOSED",
+    "future_peek_attempt": "FAIL_CLOSED_AND_RECORD",
+    "input_hash_mismatch": "FAIL_INPUT_NONCONFORMANT",
+    "missing_campaign_material_prior": "FAIL_QUALIFICATION_REGRESSION",
+    "policy_hash_mismatch": "FAIL_CLOSED",
+    "seed_change": "FAIL_CLOSED_NO_RESELECTION",
+    "unknown_classification": "FAIL_CLOSED"
+  },
+  "forbidden_operations": [
+    "ACTUAL_PROJECT_SCHEDULER_TICK",
+    "ACTUAL_PROJECT_EVENT_AT_OR_AFTER_1891_01_01",
+    "OFFICIAL_FUTURE_OUTCOME_INSPECTION",
+    "SEED_SHOPPING",
+    "PARAMETER_SHOPPING",
+    "MODEL_FORM_SHOPPING",
+    "CANONICAL_FREEZE",
+    "CANONICAL_TIMELINE_GENERATION",
+    "DAY1_AUTHORIZATION_SELF_GRANT"
+  ],
+  "future_runtime_rng": {
+    "address_schema": "HWS-RNG-ADDRESS-1",
+    "future_draws_materialized_now": false,
+    "implementation": "FROZEN_HWS_3_5_0_RANDOM_GATEWAY",
+    "master_seed": "FULL_256_BIT_BIG_ENDIAN_INTEGER",
+    "process_count": 12,
+    "process_registry_sha256": "bab28d3942a8930189ceb796d44e4603f500aed4012582646566026cd6e254e4"
+  },
+  "generated_on": "2026-08-14",
+  "materialization_state": "NOT_STARTED_AT_PRECOMMIT",
+  "model_form_selection": {
+    "order": "DECLARED_RETAINED_FORMS_ORDER",
+    "outcome_selection": false,
+    "rule": "ONE_WEIGHTED_CATEGORICAL_EPISTEMIC_DRAW_PER_DOMAIN",
+    "weights": "DECLARED_EPISTEMIC_WEIGHT_NORMALIZED"
+  },
+  "post_day0_outcomes_consulted": false,
+  "prelaunch_rng": {
+    "address_payload_fields": [
+      "schema",
+      "realization_semantics_version",
+      "top_level_seed_sha256",
+      "kind",
+      "parts"
+    ],
+    "address_schema": "EUROPE1890-SEMANTIC-RNG-ADDRESS-1",
+    "address_serialization": "UTF8_CANONICAL_JSON_SORTED_KEYS_NO_WHITESPACE",
+    "digest": "SHA256",
+    "digest_truncation": false,
+    "file_traversal_order_dependency": false,
+    "process_scheduling_dependency": false,
+    "roster_order_dependency": false,
+    "uniform_mapping": "(BIG_ENDIAN_UINT256(digest)+0.5)/2^256"
+  },
+  "realization_semantics_version": "EUROPE1890-DAY0-ACTUAL-REALIZATION-1",
+  "schema": "EUROPE1890-DAY0-ACTUAL-REALIZATION-POLICY-PRECOMMIT-1",
+  "serialization": {
+    "artifact_serialization": "UTF8_JSON_SORTED_KEYS_INDENT_2_FINAL_NEWLINE",
+    "nonfinite_numbers": "PROHIBITED",
+    "semantic_hash_serialization": "UTF8_CANONICAL_JSON_SORTED_KEYS_NO_WHITESPACE"
+  },
+  "status": "FROZEN_PRECOMMIT_BEFORE_REALIZATION_MATERIALIZATION"
+}

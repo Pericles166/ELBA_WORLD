@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "HWSCTL-JOB-1",
+  "title": "hwsctl job",
+  "type": "object",
+  "required": [
+    "schema",
+    "job_id",
+    "project",
+    "operation",
+    "policy"
+  ],
+  "properties": {
+    "schema": {
+      "const": "HWSCTL-JOB-1"
+    },
+    "job_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,119}$"
+    },
+    "project": {
+      "const": "ELBA_WORLD_EUROPE_1890"
+    },
+    "operation": {
+      "enum": [
+        "REPLAY",
+        "VALIDATE",
+        "COMPARE",
+        "NONCANONICAL_RUN",
+        "OFFICIAL_MONTH_RUN"
+      ]
+    },
+    "months": {
+      "type": "integer",
+      "const": 1
+    },
+    "input": {
+      "type": "object",
+      "properties": {
+        "checkpoint": {
+          "type": "string"
+        },
+        "checkpoint_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        }
+      }
+    },
+    "authority": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-fA-F]{64}$"
+        }
+      }
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "automatic_retry",
+        "reroll"
+      ],
+      "properties": {
+        "automatic_retry": {
+          "const": false
+        },
+        "reroll": {
+          "const": false
+        },
+        "canon_authority": {
+          "type": "boolean"
+        },
+        "outcome_selection": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

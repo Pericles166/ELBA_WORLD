@@ -1,0 +1,1359 @@
+{
+  "catalog_id": "urn:elba:protocol:route-catalog:v3.0.0",
+  "schema_version": "1.0.0",
+  "contract_version": "3.0.0",
+  "query_count": 81,
+  "command_count": 69,
+  "routes": [
+    {
+      "route_id": "query:IProjectStatusAggregator.GetSnapshot",
+      "kind": "QUERY",
+      "interface": "IProjectStatusAggregator",
+      "operation": "GetSnapshot",
+      "method": "GET",
+      "path": "/api/v3/query/project-status-aggregator/get-snapshot",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProjectStatusAggregator.RefreshSnapshot",
+      "kind": "QUERY",
+      "interface": "IProjectStatusAggregator",
+      "operation": "RefreshSnapshot",
+      "method": "GET",
+      "path": "/api/v3/query/project-status-aggregator/refresh-snapshot",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProjectStatusAggregator.GetLaneEvidence",
+      "kind": "QUERY",
+      "interface": "IProjectStatusAggregator",
+      "operation": "GetLaneEvidence",
+      "method": "GET",
+      "path": "/api/v3/query/project-status-aggregator/get-lane-evidence",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IComponentIdentityService.ListComponents",
+      "kind": "QUERY",
+      "interface": "IComponentIdentityService",
+      "operation": "ListComponents",
+      "method": "GET",
+      "path": "/api/v3/query/component-identity-service/list-components",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IComponentIdentityService.GetComponent",
+      "kind": "QUERY",
+      "interface": "IComponentIdentityService",
+      "operation": "GetComponent",
+      "method": "GET",
+      "path": "/api/v3/query/component-identity-service/get-component",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IComponentIdentityService.VerifyRuntimeIdentity",
+      "kind": "QUERY",
+      "interface": "IComponentIdentityService",
+      "operation": "VerifyRuntimeIdentity",
+      "method": "GET",
+      "path": "/api/v3/query/component-identity-service/verify-runtime-identity",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IComponentIdentityService.GetProtocolCompatibility",
+      "kind": "QUERY",
+      "interface": "IComponentIdentityService",
+      "operation": "GetProtocolCompatibility",
+      "method": "GET",
+      "path": "/api/v3/query/component-identity-service/get-protocol-compatibility",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IHwsReadService.GetExecutionAdmission",
+      "kind": "QUERY",
+      "interface": "IHwsReadService",
+      "operation": "GetExecutionAdmission",
+      "method": "GET",
+      "path": "/api/v3/query/hws-read-service/get-execution-admission",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IHwsReadService.ListRunPackages",
+      "kind": "QUERY",
+      "interface": "IHwsReadService",
+      "operation": "ListRunPackages",
+      "method": "GET",
+      "path": "/api/v3/query/hws-read-service/list-run-packages",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IHwsReadService.ListRuns",
+      "kind": "QUERY",
+      "interface": "IHwsReadService",
+      "operation": "ListRuns",
+      "method": "GET",
+      "path": "/api/v3/query/hws-read-service/list-runs",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IHwsReadService.GetRun",
+      "kind": "QUERY",
+      "interface": "IHwsReadService",
+      "operation": "GetRun",
+      "method": "GET",
+      "path": "/api/v3/query/hws-read-service/get-run",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IHwsReadService.GetTranche",
+      "kind": "QUERY",
+      "interface": "IHwsReadService",
+      "operation": "GetTranche",
+      "method": "GET",
+      "path": "/api/v3/query/hws-read-service/get-tranche",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IHwsReadService.GetCheckpointLineage",
+      "kind": "QUERY",
+      "interface": "IHwsReadService",
+      "operation": "GetCheckpointLineage",
+      "method": "GET",
+      "path": "/api/v3/query/hws-read-service/get-checkpoint-lineage",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IWorldReadService.GetWorld",
+      "kind": "QUERY",
+      "interface": "IWorldReadService",
+      "operation": "GetWorld",
+      "method": "GET",
+      "path": "/api/v3/query/world-read-service/get-world",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IWorldReadService.QueryRegions",
+      "kind": "QUERY",
+      "interface": "IWorldReadService",
+      "operation": "QueryRegions",
+      "method": "GET",
+      "path": "/api/v3/query/world-read-service/query-regions",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IWorldReadService.QueryCoverage",
+      "kind": "QUERY",
+      "interface": "IWorldReadService",
+      "operation": "QueryCoverage",
+      "method": "GET",
+      "path": "/api/v3/query/world-read-service/query-coverage",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IWorldReadService.GetResolutionHistory",
+      "kind": "QUERY",
+      "interface": "IWorldReadService",
+      "operation": "GetResolutionHistory",
+      "method": "GET",
+      "path": "/api/v3/query/world-read-service/get-resolution-history",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IWorldReadService.GetResidualBoundary",
+      "kind": "QUERY",
+      "interface": "IWorldReadService",
+      "operation": "GetResidualBoundary",
+      "method": "GET",
+      "path": "/api/v3/query/world-read-service/get-residual-boundary",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.QueryEntities",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "QueryEntities",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/query-entities",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.GetEntity",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "GetEntity",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/get-entity",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.GetLifecycle",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "GetLifecycle",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/get-lifecycle",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.GetLineage",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "GetLineage",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/get-lineage",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.GetAgencyEpisodes",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "GetAgencyEpisodes",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/get-agency-episodes",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.GetPoliticalFacets",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "GetPoliticalFacets",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/get-political-facets",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEntityReadService.GetRelationships",
+      "kind": "QUERY",
+      "interface": "IEntityReadService",
+      "operation": "GetRelationships",
+      "method": "GET",
+      "path": "/api/v3/query/entity-read-service/get-relationships",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.QueryTimeline",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "QueryTimeline",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/query-timeline",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.GetEvent",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "GetEvent",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/get-event",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.GetProcess",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "GetProcess",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/get-process",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.QueryCausalEdges",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "QueryCausalEdges",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/query-causal-edges",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.TraceCause",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "TraceCause",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/trace-cause",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.TraceEffect",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "TraceEffect",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/trace-effect",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:ITimelineCausalReadService.GetExecutionOrder",
+      "kind": "QUERY",
+      "interface": "ITimelineCausalReadService",
+      "operation": "GetExecutionOrder",
+      "method": "GET",
+      "path": "/api/v3/query/timeline-causal-read-service/get-execution-order",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IBranchReadService.ListBranches",
+      "kind": "QUERY",
+      "interface": "IBranchReadService",
+      "operation": "ListBranches",
+      "method": "GET",
+      "path": "/api/v3/query/branch-read-service/list-branches",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IBranchReadService.GetBranch",
+      "kind": "QUERY",
+      "interface": "IBranchReadService",
+      "operation": "GetBranch",
+      "method": "GET",
+      "path": "/api/v3/query/branch-read-service/get-branch",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IBranchReadService.CompareBranches",
+      "kind": "QUERY",
+      "interface": "IBranchReadService",
+      "operation": "CompareBranches",
+      "method": "GET",
+      "path": "/api/v3/query/branch-read-service/compare-branches",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IBranchReadService.GetUncertainty",
+      "kind": "QUERY",
+      "interface": "IBranchReadService",
+      "operation": "GetUncertainty",
+      "method": "GET",
+      "path": "/api/v3/query/branch-read-service/get-uncertainty",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProposalQueryService.QueryProposals",
+      "kind": "QUERY",
+      "interface": "IProposalQueryService",
+      "operation": "QueryProposals",
+      "method": "GET",
+      "path": "/api/v3/query/proposal-query-service/query-proposals",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProposalQueryService.GetProposal",
+      "kind": "QUERY",
+      "interface": "IProposalQueryService",
+      "operation": "GetProposal",
+      "method": "GET",
+      "path": "/api/v3/query/proposal-query-service/get-proposal",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProposalQueryService.GetProposalHistory",
+      "kind": "QUERY",
+      "interface": "IProposalQueryService",
+      "operation": "GetProposalHistory",
+      "method": "GET",
+      "path": "/api/v3/query/proposal-query-service/get-proposal-history",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryCharters",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryCharters",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-charters",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryQuestions",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryQuestions",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-questions",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryActivityPlans",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryActivityPlans",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-activity-plans",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QuerySources",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QuerySources",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-sources",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryAccessEvents",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryAccessEvents",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-access-events",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryObservations",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryObservations",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-observations",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryEvidenceItems",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryEvidenceItems",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-evidence-items",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryCitations",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryCitations",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-citations",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryHypotheses",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryHypotheses",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-hypotheses",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryClaims",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryClaims",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-claims",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryClaimEvidenceLinks",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryClaimEvidenceLinks",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-claim-evidence-links",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryExplanations",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryExplanations",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-explanations",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryCounterfactualComparisons",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryCounterfactualComparisons",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-counterfactual-comparisons",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryAgentRuns",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryAgentRuns",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-agent-runs",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryReviewSubmissions",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryReviewSubmissions",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-review-submissions",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryIndependenceAssessments",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryIndependenceAssessments",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-independence-assessments",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryReviewAssignments",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryReviewAssignments",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-review-assignments",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryReviewReports",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryReviewReports",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-review-reports",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryAdjudications",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryAdjudications",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-adjudications",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QuerySyntheses",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QuerySyntheses",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-syntheses",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryRevisions",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryRevisions",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-revisions",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryProducts",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryProducts",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-products",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryRevisionImpacts",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryRevisionImpacts",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-revision-impacts",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IEhsQueryService.QueryHarmRepresentations",
+      "kind": "QUERY",
+      "interface": "IEhsQueryService",
+      "operation": "QueryHarmRepresentations",
+      "method": "GET",
+      "path": "/api/v3/query/ehs-query-service/query-harm-representations",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IGovernanceReadService.QueryAuthorities",
+      "kind": "QUERY",
+      "interface": "IGovernanceReadService",
+      "operation": "QueryAuthorities",
+      "method": "GET",
+      "path": "/api/v3/query/governance-read-service/query-authorities",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IGovernanceReadService.GetCapabilityDecision",
+      "kind": "QUERY",
+      "interface": "IGovernanceReadService",
+      "operation": "GetCapabilityDecision",
+      "method": "GET",
+      "path": "/api/v3/query/governance-read-service/get-capability-decision",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IGovernanceReadService.QueryAssignments",
+      "kind": "QUERY",
+      "interface": "IGovernanceReadService",
+      "operation": "QueryAssignments",
+      "method": "GET",
+      "path": "/api/v3/query/governance-read-service/query-assignments",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IGovernanceReadService.QueryDecisionLineage",
+      "kind": "QUERY",
+      "interface": "IGovernanceReadService",
+      "operation": "QueryDecisionLineage",
+      "method": "GET",
+      "path": "/api/v3/query/governance-read-service/query-decision-lineage",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IGovernanceReadService.GetUnassignedDocket",
+      "kind": "QUERY",
+      "interface": "IGovernanceReadService",
+      "operation": "GetUnassignedDocket",
+      "method": "GET",
+      "path": "/api/v3/query/governance-read-service/get-unassigned-docket",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IQualificationReadService.QueryQualifications",
+      "kind": "QUERY",
+      "interface": "IQualificationReadService",
+      "operation": "QueryQualifications",
+      "method": "GET",
+      "path": "/api/v3/query/qualification-read-service/query-qualifications",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IQualificationReadService.GetQualification",
+      "kind": "QUERY",
+      "interface": "IQualificationReadService",
+      "operation": "GetQualification",
+      "method": "GET",
+      "path": "/api/v3/query/qualification-read-service/get-qualification",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IQualificationReadService.GetProfile",
+      "kind": "QUERY",
+      "interface": "IQualificationReadService",
+      "operation": "GetProfile",
+      "method": "GET",
+      "path": "/api/v3/query/qualification-read-service/get-profile",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IQualificationReadService.GetSubjectDrift",
+      "kind": "QUERY",
+      "interface": "IQualificationReadService",
+      "operation": "GetSubjectDrift",
+      "method": "GET",
+      "path": "/api/v3/query/qualification-read-service/get-subject-drift",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.GetArtifact",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "GetArtifact",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/get-artifact",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.ResolveRef",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "ResolveRef",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/resolve-ref",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.GetForwardGraph",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "GetForwardGraph",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/get-forward-graph",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.GetReverseGraph",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "GetReverseGraph",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/get-reverse-graph",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.TraceSourceToProduct",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "TraceSourceToProduct",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/trace-source-to-product",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.GetGraphExportPayload",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "GetGraphExportPayload",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/get-graph-export-payload",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.VerifyArtifact",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "VerifyArtifact",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/verify-artifact",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.VerifyDependencyClosure",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "VerifyDependencyClosure",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/verify-dependency-closure",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "query:IProvenanceGraphService.VerifyCanonBinding",
+      "kind": "QUERY",
+      "interface": "IProvenanceGraphService",
+      "operation": "VerifyCanonBinding",
+      "method": "GET",
+      "path": "/api/v3/query/provenance-graph-service/verify-canon-binding",
+      "authority_effect": "NONE"
+    },
+    {
+      "route_id": "command:status_evidence.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "status_evidence.export",
+      "method": "POST",
+      "path": "/api/v3/commands/status_evidence.export",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:world_execution.preflight",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "world_execution.preflight",
+      "method": "POST",
+      "path": "/api/v3/commands/world_execution.preflight",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:world_execution.start",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "world_execution.start",
+      "method": "POST",
+      "path": "/api/v3/commands/world_execution.start",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:world_execution.cancel_safe_boundary",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "world_execution.cancel_safe_boundary",
+      "method": "POST",
+      "path": "/api/v3/commands/world_execution.cancel_safe_boundary",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:legacy_run_package.validate",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "legacy_run_package.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/legacy_run_package.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:legacy_tranche_package.validate",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "legacy_tranche_package.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/legacy_tranche_package.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:legacy_hws_run.request",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "legacy_hws_run.request",
+      "method": "POST",
+      "path": "/api/v3/commands/legacy_hws_run.request",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:legacy_tranche.request",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "legacy_tranche.request",
+      "method": "POST",
+      "path": "/api/v3/commands/legacy_tranche.request",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:legacy_hws_stop_safe_boundary.request",
+      "kind": "COMMAND",
+      "gateway": "IOperationsCommandGateway",
+      "command_type": "legacy_hws_stop_safe_boundary.request",
+      "method": "POST",
+      "path": "/api/v3/commands/legacy_hws_stop_safe_boundary.request",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:review_bundle.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "review_bundle.export",
+      "method": "POST",
+      "path": "/api/v3/commands/review_bundle.export",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:branch_comparison.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "branch_comparison.export",
+      "method": "POST",
+      "path": "/api/v3/commands/branch_comparison.export",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:canon_delivery.validate",
+      "kind": "COMMAND",
+      "gateway": "ICanonDeliveryGateway",
+      "command_type": "canon_delivery.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/canon_delivery.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:canon_delivery.commit",
+      "kind": "COMMAND",
+      "gateway": "ICanonDeliveryGateway",
+      "command_type": "canon_delivery.commit",
+      "method": "POST",
+      "path": "/api/v3/commands/canon_delivery.commit",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:resolution_proposal.create",
+      "kind": "COMMAND",
+      "gateway": "IProposalCommandGateway",
+      "command_type": "resolution_proposal.create",
+      "method": "POST",
+      "path": "/api/v3/commands/resolution_proposal.create",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:resolution_proposal.revise",
+      "kind": "COMMAND",
+      "gateway": "IProposalCommandGateway",
+      "command_type": "resolution_proposal.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/resolution_proposal.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:entity_change_proposal.create",
+      "kind": "COMMAND",
+      "gateway": "IProposalCommandGateway",
+      "command_type": "entity_change_proposal.create",
+      "method": "POST",
+      "path": "/api/v3/commands/entity_change_proposal.create",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:entity_change_proposal.revise",
+      "kind": "COMMAND",
+      "gateway": "IProposalCommandGateway",
+      "command_type": "entity_change_proposal.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/entity_change_proposal.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:observation.create",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "observation.create",
+      "method": "POST",
+      "path": "/api/v3/commands/observation.create",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:observation.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "observation.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/observation.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:evidence_admission.validate",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "evidence_admission.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/evidence_admission.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:evidence_admission.commit",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "evidence_admission.commit",
+      "method": "POST",
+      "path": "/api/v3/commands/evidence_admission.commit",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:research_charter.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "research_charter.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/research_charter.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:research_charter.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "research_charter.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/research_charter.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:research_question.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "research_question.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/research_question.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:research_question.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "research_question.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/research_question.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:research_question.decompose",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "research_question.decompose",
+      "method": "POST",
+      "path": "/api/v3/commands/research_question.decompose",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:research_question.transition",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "research_question.transition",
+      "method": "POST",
+      "path": "/api/v3/commands/research_question.transition",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:activity_plan.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "activity_plan.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/activity_plan.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:activity_plan.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "activity_plan.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/activity_plan.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:activity_plan.validate",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "activity_plan.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/activity_plan.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:agent_activity.submit",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "agent_activity.submit",
+      "method": "POST",
+      "path": "/api/v3/commands/agent_activity.submit",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:citation.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "citation.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/citation.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:citation.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "citation.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/citation.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:citation.validate_binding",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "citation.validate_binding",
+      "method": "POST",
+      "path": "/api/v3/commands/citation.validate_binding",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:hypothesis.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "hypothesis.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/hypothesis.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:hypothesis.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "hypothesis.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/hypothesis.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:claim.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "claim.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/claim.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:claim.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "claim.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/claim.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:claim_evidence_link.create",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "claim_evidence_link.create",
+      "method": "POST",
+      "path": "/api/v3/commands/claim_evidence_link.create",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:claim_evidence_link.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "claim_evidence_link.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/claim_evidence_link.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:causal_explanation.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "causal_explanation.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/causal_explanation.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:causal_explanation.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "causal_explanation.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/causal_explanation.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:counterfactual_comparison.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "counterfactual_comparison.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/counterfactual_comparison.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:counterfactual_comparison.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "counterfactual_comparison.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/counterfactual_comparison.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:review_submission.seal",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "review_submission.seal",
+      "method": "POST",
+      "path": "/api/v3/commands/review_submission.seal",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:review_submission.reseal_after_revision",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "review_submission.reseal_after_revision",
+      "method": "POST",
+      "path": "/api/v3/commands/review_submission.reseal_after_revision",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:independence_assessment.request",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "independence_assessment.request",
+      "method": "POST",
+      "path": "/api/v3/commands/independence_assessment.request",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:review_assignment.evaluate",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "review_assignment.evaluate",
+      "method": "POST",
+      "path": "/api/v3/commands/review_assignment.evaluate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:review_assignment.commit",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "review_assignment.commit",
+      "method": "POST",
+      "path": "/api/v3/commands/review_assignment.commit",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:review_report.submit",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "review_report.submit",
+      "method": "POST",
+      "path": "/api/v3/commands/review_report.submit",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:adjudication.record",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "adjudication.record",
+      "method": "POST",
+      "path": "/api/v3/commands/adjudication.record",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:synthesis.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "synthesis.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/synthesis.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:synthesis.revise",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "synthesis.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/synthesis.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:revision.create_draft",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "revision.create_draft",
+      "method": "POST",
+      "path": "/api/v3/commands/revision.create_draft",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:revision.validate",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "revision.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/revision.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:dependency_impact.preview",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "dependency_impact.preview",
+      "method": "POST",
+      "path": "/api/v3/commands/dependency_impact.preview",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:dependency_impact.record",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "dependency_impact.record",
+      "method": "POST",
+      "path": "/api/v3/commands/dependency_impact.record",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:product.create_revision",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "product.create_revision",
+      "method": "POST",
+      "path": "/api/v3/commands/product.create_revision",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:product.request_publication",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "product.request_publication",
+      "method": "POST",
+      "path": "/api/v3/commands/product.request_publication",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:product.publish",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "product.publish",
+      "method": "POST",
+      "path": "/api/v3/commands/product.publish",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:product.suspend",
+      "kind": "COMMAND",
+      "gateway": "IEhsCommandGateway",
+      "command_type": "product.suspend",
+      "method": "POST",
+      "path": "/api/v3/commands/product.suspend",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:branch_proposal.create",
+      "kind": "COMMAND",
+      "gateway": "IProposalCommandGateway",
+      "command_type": "branch_proposal.create",
+      "method": "POST",
+      "path": "/api/v3/commands/branch_proposal.create",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:branch_proposal.revise",
+      "kind": "COMMAND",
+      "gateway": "IProposalCommandGateway",
+      "command_type": "branch_proposal.revise",
+      "method": "POST",
+      "path": "/api/v3/commands/branch_proposal.revise",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:governance_package.validate",
+      "kind": "COMMAND",
+      "gateway": "IGovernancePackageGateway",
+      "command_type": "governance_package.validate",
+      "method": "POST",
+      "path": "/api/v3/commands/governance_package.validate",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:governance_package.commit",
+      "kind": "COMMAND",
+      "gateway": "IGovernancePackageGateway",
+      "command_type": "governance_package.commit",
+      "method": "POST",
+      "path": "/api/v3/commands/governance_package.commit",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:authority_evidence.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "authority_evidence.export",
+      "method": "POST",
+      "path": "/api/v3/commands/authority_evidence.export",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:provenance_graph.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "provenance_graph.export",
+      "method": "POST",
+      "path": "/api/v3/commands/provenance_graph.export",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:audit_bundle.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "audit_bundle.export",
+      "method": "POST",
+      "path": "/api/v3/commands/audit_bundle.export",
+      "authority_effect": "ROUTING_ONLY"
+    },
+    {
+      "route_id": "command:diagnostics_bundle.export",
+      "kind": "COMMAND",
+      "gateway": "IArtifactExportService",
+      "command_type": "diagnostics_bundle.export",
+      "method": "POST",
+      "path": "/api/v3/commands/diagnostics_bundle.export",
+      "authority_effect": "ROUTING_ONLY"
+    }
+  ]
+}

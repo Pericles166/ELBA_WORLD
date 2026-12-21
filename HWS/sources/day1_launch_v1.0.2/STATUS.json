@@ -1,0 +1,17 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-PACKAGE-STATUS",
+  "artifact_version": "1.0.2",
+  "campaign_capability_status": "v1.3.1_CANDIDATE_PENDING_MAIN_GOVERNANCE_REQUALIFICATION",
+  "canonical_freeze": "DISABLED",
+  "day0_actual_realization_status": "PRESERVED_BYTE_IDENTICAL",
+  "final_project_narrative_dossier_created": false,
+  "generated_on": "2026-08-14",
+  "historical_v1_3_0_execution_eligibility": "SUSPENDED_BY_MAIN_GOVERNANCE",
+  "launch_authorization": "NOT_GRANTED",
+  "next_gate": "MAIN_GOVERNANCE_REVIEW_v1.3.1_AND_v1.0.2_CANDIDATES",
+  "prelaunch_engineering_status": "COMPLETE_ZERO_OFFICIAL_TICKS",
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-STATUS-1",
+  "simulation_1891_plus": "NOT_STARTED",
+  "status": "EUROPE-1890 TARGETED AUTHORITY-ADMISSION HARDENING CANDIDATE READY",
+  "stop_condition_reached": "EUROPE-1890 TARGETED AUTHORITY-ADMISSION HARDENING CANDIDATE READY — STOP FOR MAIN GOVERNANCE REVIEW"
+}

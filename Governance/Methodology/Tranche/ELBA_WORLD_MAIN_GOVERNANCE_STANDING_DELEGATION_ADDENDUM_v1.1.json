@@ -1,0 +1,82 @@
+{
+  "schema": "ELBA-WORLD-MAIN-GOVERNANCE-STANDING-DELEGATION-ADDENDUM-1",
+  "artifact_id": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_ADDENDUM",
+  "artifact_version": "1.1",
+  "status": "ACTIVE_CURRENT_AUTHORITY_ADDENDUM",
+  "effective_time": "2026-08-18T12:53:12+08:00",
+  "grantor": "PROJECT_AUTHOR",
+  "delegate": "MAIN_GOVERNANCE",
+  "base_delegation": {
+    "artifact": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+    "sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+    "status": "REMAINS_ACTIVE_EXCEPT_AS_EXPLICITLY_AMENDED"
+  },
+  "author_decision": {
+    "artifact": "ELBA_WORLD_PROJECT_AUTHOR_TRANCHE_WORKFLOW_DECISION_v1.0.json",
+    "sha256": "5b936557be36b6a3d7511ec7a74a80ba815fc732a7ee9a477824ea5a3a4f80ac"
+  },
+  "amendments": {
+    "author_interaction_unit": {
+      "old": "MONTH",
+      "new": "OFFICIAL_HISTORICAL_TRANCHE"
+    },
+    "bounded_future_execution": {
+      "authorized": true,
+      "definition": "After one explicit Project Author/local user start, Main Governance may authorize a finite contiguous tranche whose internal months execute sequentially without intermediate author interaction.",
+      "first_rollout_max_months": 6,
+      "routine_max_months_after_first_qualification": 12,
+      "unbounded_execution": false
+    },
+    "monthly_atomicity": {
+      "preserved": true,
+      "each_month_single_invocation": true,
+      "each_month_derived_single_use_authority": true,
+      "automatic_retry": false,
+      "reroll": false,
+      "outcome_selection": false,
+      "canon_authority_during_execution": false
+    },
+    "intermediate_canon": {
+      "required_before_next_internal_month": false,
+      "reason": "Tranche continuation follows the immutable actual-output checkpoint chain under one bounded parent authority; Canon adjudication occurs after the tranche."
+    },
+    "post_tranche_canon": {
+      "review_once_per_tranche": true,
+      "prefix_freeze_allowed": true,
+      "dependent_tail_quarantine_required_from_earliest_material_issue": true,
+      "no_outcome_shopping": true
+    },
+    "ehs_cadence": {
+      "routine_delta_review": "TRANCHE_BOUNDARY",
+      "monthly_author_interaction": false,
+      "deep_historiographical_review": "QUESTION_PROCESS_EVENT_DRIVEN"
+    }
+  },
+  "reserved_scope_unchanged": [
+    "Foundational Canon / authorial world structure",
+    "material HWS Core or Capability semantics",
+    "material official realization / seed / draw / model-form change",
+    "reroll or replacement",
+    "unresolved material historical ambiguity",
+    "major competing macro-historiographical interpretation",
+    "project constitution/delegation changes beyond this addendum"
+  ],
+  "failure_policy": {
+    "technical_failure_mid_tranche": "STOP_NO_AUTOMATIC_RETRY",
+    "ambiguous_partial_invocation": "STOP_AND_ESCALATE_TO_MAIN_GOVERNANCE",
+    "postrun_material_author_issue": "FREEZE_VALID_PREFIX_IF_QUALIFIED_AND_QUARANTINE_DEPENDENT_TAIL",
+    "routine_warning": "DO_NOT_INTERRUPT_PROJECT_AUTHOR"
+  },
+  "supersession_effect": {
+    "supersedes_base_clauses": [
+      "monthly_execution_policy.months_per_authority = 1 as the user-interaction unit",
+      "delegated_scope.automatic_future_execution = PROHIBITED for bounded, explicitly-started tranche continuation only"
+    ],
+    "does_not_supersede": [
+      "single-invocation month atomicity",
+      "no retry / no reroll / no outcome selection",
+      "all immutable historical artifacts",
+      "Project Author reserved scope"
+    ]
+  }
+}

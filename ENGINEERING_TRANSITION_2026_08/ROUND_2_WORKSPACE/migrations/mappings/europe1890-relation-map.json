@@ -1,0 +1,118 @@
+{
+  "container_count": 17,
+  "containers": [
+    {
+      "legacy_pointer": "/structural/world/campaign_protected_constraints",
+      "legacy_shape": "LIST",
+      "record_count": 3,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/campaign_supply_binding",
+      "legacy_shape": "DICT",
+      "record_count": 4,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/campaign_transport_binding",
+      "legacy_shape": "DICT",
+      "record_count": 6,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/conflicts",
+      "legacy_shape": "DICT",
+      "record_count": 0,
+      "v3_projection": "CAUSAL_PROCESS_CONFLICT"
+    },
+    {
+      "legacy_pointer": "/structural/world/contingencies",
+      "legacy_shape": "LIST",
+      "record_count": 0,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/crises",
+      "legacy_shape": "DICT",
+      "record_count": 3,
+      "v3_projection": "CAUSAL_PROCESS_CRISIS"
+    },
+    {
+      "legacy_pointer": "/structural/world/diplomatic_action_ledger",
+      "legacy_shape": "LIST",
+      "record_count": 0,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/diplomatic_edges",
+      "legacy_shape": "LIST",
+      "record_count": 101,
+      "v3_projection": "CAUSAL_RELATION_DIPLOMACY"
+    },
+    {
+      "legacy_pointer": "/structural/world/force_action_ledger",
+      "legacy_shape": "LIST",
+      "record_count": 0,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/idea_catalog",
+      "legacy_shape": "DICT",
+      "record_count": 0,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/migration_edges",
+      "legacy_shape": "LIST",
+      "record_count": 0,
+      "v3_projection": "CAUSAL_RELATION_MIGRATION"
+    },
+    {
+      "legacy_pointer": "/structural/world/multilateral_treaties",
+      "legacy_shape": "DICT",
+      "record_count": 5,
+      "v3_projection": "INSTITUTIONAL_RELATION_MULTILATERAL_TREATY"
+    },
+    {
+      "legacy_pointer": "/structural/world/technology_catalog",
+      "legacy_shape": "DICT",
+      "record_count": 0,
+      "v3_projection": "LEGACY_WORLD_RELATION_OR_CATALOG_UNRESOLVED_SUBTYPE"
+    },
+    {
+      "legacy_pointer": "/structural/world/territorial_owner",
+      "legacy_shape": "DICT",
+      "record_count": 0,
+      "v3_projection": "TERRITORIAL_CONTROL_ASSERTION"
+    },
+    {
+      "legacy_pointer": "/structural/world/trade_edges",
+      "legacy_shape": "LIST",
+      "record_count": 102,
+      "v3_projection": "CAUSAL_RELATION_TRADE"
+    },
+    {
+      "legacy_pointer": "/structural/world/treaties",
+      "legacy_shape": "DICT",
+      "record_count": 0,
+      "v3_projection": "INSTITUTIONAL_RELATION_TREATY"
+    },
+    {
+      "legacy_pointer": "/structural/world/treaty_obligations",
+      "legacy_shape": "LIST",
+      "record_count": 0,
+      "v3_projection": "INSTITUTIONAL_RELATION_OBLIGATION"
+    }
+  ],
+  "rules": [
+    "legacy identifiers remain immutable aliases",
+    "mapping does not merge or split historical identity",
+    "mapping does not confer qualification, activation, Canon, or Actual status",
+    "unknown legacy semantics remain explicitly unresolved"
+  ],
+  "schema": "ELBA-V3-EUROPE1890-RELATION-MAP-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\sources\\day1_launch_v1.0.2\\realization\\EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+  "source_sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+  "status": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+  "version": "1.0.0"
+}

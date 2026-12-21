@@ -1,0 +1,1643 @@
+{
+  "catalog_id": "urn:elba:protocol:error-code-catalog:v3.0.0",
+  "schema_version": "1.1.0",
+  "policy": {
+    "authority": "SHARED_CONTRACT_ONLY",
+    "bijection_required": true,
+    "private_gui_or_control_strings_authoritative": false,
+    "unknown_values_fail_closed": true,
+    "controlling_sections": [
+      "ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md#20.3",
+      "ELBA_WORLD_V3_GUI_AND_CONTROL_CENTER_SPECIFICATION_v1.0.md#15.2"
+    ]
+  },
+  "entry_count": 113,
+  "errors": [
+    {
+      "code": "EW-AUTH-403-ACCESS_DENIED",
+      "reason_key": "ACCESS_DENIED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Access Denied.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-AUTHORITY_EXPIRED",
+      "reason_key": "AUTHORITY_EXPIRED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Authority Expired.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-AUTHORITY_REVOKED",
+      "reason_key": "AUTHORITY_REVOKED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Authority Revoked.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-COMMAND_EXPIRED",
+      "reason_key": "COMMAND_EXPIRED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Command Expired.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-DATA_REDACTED",
+      "reason_key": "DATA_REDACTED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Data Redacted.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-DELEGATION_INVALID",
+      "reason_key": "DELEGATION_INVALID",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Delegation Invalid.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-GOVERNANCE_PACKAGE_UNAUTHORIZED",
+      "reason_key": "GOVERNANCE_PACKAGE_UNAUTHORIZED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Governance Package Unauthorized.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-NOT_AUTHORIZED_IN_CURRENT_ROUND",
+      "reason_key": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Not Authorized In Current Round.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-NO_EFFECTIVE_AUTHORITY",
+      "reason_key": "AUTHORITY_MISSING",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Authority Missing.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-NO_EFFECTIVE_LOCAL_AUTHORITY",
+      "reason_key": "NO_EFFECTIVE_LOCAL_AUTHORITY",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "No Effective Local Authority.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-TRUST_ROOT_MUTATION_PROHIBITED",
+      "reason_key": "TRUST_ROOT_MUTATION_PROHIBITED",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Trust Root Mutation Prohibited.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-AUTH-403-UNASSIGNED_PROFILE",
+      "reason_key": "UNASSIGNED_PROFILE",
+      "domain": "AUTH",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Unassigned Profile.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3"
+      ]
+    },
+    {
+      "code": "EW-AUTH-409-AMBIGUOUS_SUPERSESSION",
+      "reason_key": "AMBIGUOUS_SUPERSESSION",
+      "domain": "AUTH",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Ambiguous Supersession.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3"
+      ]
+    },
+    {
+      "code": "EW-AUTH-409-EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+      "reason_key": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+      "domain": "AUTH",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "External Authority Reconciliation Required.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-CANON-422-BINDING_MISMATCH",
+      "reason_key": "CANON_BINDING_MISMATCH",
+      "domain": "CANON",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Canon Binding Mismatch.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-CANON-422-BINDING_MISSING",
+      "reason_key": "CANON_BINDING_MISSING",
+      "domain": "CANON",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Canon Binding Missing.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-CAP-403-EHS_COMMAND_PROHIBITED",
+      "reason_key": "EHS_COMMAND_PROHIBITED",
+      "domain": "CAP",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Ehs Command Prohibited.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-CAP-503-COMMAND_GATEWAY_UNAVAILABLE",
+      "reason_key": "COMMAND_GATEWAY_UNAVAILABLE",
+      "domain": "CAP",
+      "http_status": 503,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Command Gateway Unavailable.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-CAP-503-GATEWAY_NOT_CONFIGURED",
+      "reason_key": "GATEWAY_NOT_CONFIGURED",
+      "domain": "CAP",
+      "http_status": 503,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Gateway Not Configured.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-CLAIM-422-CEILING_EXCEEDED",
+      "reason_key": "CLAIM_CEILING_EXCEEDED",
+      "domain": "CLAIM",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Claim Ceiling Exceeded.",
+      "authority_basis": [
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-CLAIM-422-EVIDENCE_CEILING",
+      "reason_key": "CLAIM_EVIDENCE_CEILING",
+      "domain": "CLAIM",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Claim Evidence Ceiling.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3"
+      ]
+    },
+    {
+      "code": "EW-CMD-409-CONFLICT",
+      "reason_key": "IDEMPOTENCY_CONFLICT",
+      "domain": "CMD",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Idempotency Conflict.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-CMD-422-COMMAND_REJECTED",
+      "reason_key": "COMMAND_REJECTED",
+      "domain": "CMD",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Command Rejected.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-COMP-503-CONTROL_PLANE_UNAVAILABLE",
+      "reason_key": "CONTROL_PLANE_UNAVAILABLE",
+      "domain": "COMP",
+      "http_status": 503,
+      "severity": "WARNING",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Control Plane Unavailable.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-COMP-503-HWS_UNAVAILABLE",
+      "reason_key": "HWS_UNAVAILABLE",
+      "domain": "COMP",
+      "http_status": 503,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Hws Unavailable.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-COMP-503-PARTIAL",
+      "reason_key": "PARTIAL_DATA",
+      "domain": "COMP",
+      "http_status": 503,
+      "severity": "WARNING",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Partial Data.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-COMP-503-PROJECT_ROOT_UNAVAILABLE",
+      "reason_key": "PROJECT_ROOT_UNAVAILABLE",
+      "domain": "COMP",
+      "http_status": 503,
+      "severity": "WARNING",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Project Root Unavailable.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-COMP-503-SERVICE_UNAVAILABLE",
+      "reason_key": "SERVICE_UNAVAILABLE",
+      "domain": "COMP",
+      "http_status": 503,
+      "severity": "WARNING",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Service Unavailable.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-COMP-503-SUCCESSOR_RUNTIME_UNAVAILABLE",
+      "reason_key": "SUCCESSOR_RUNTIME_UNAVAILABLE",
+      "domain": "COMP",
+      "http_status": 503,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Successor Runtime Unavailable.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-COVER-422-SILENT_BOUNDARY",
+      "reason_key": "SILENT_BOUNDARY",
+      "domain": "COVER",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Silent Boundary.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-EHS-409-DEPENDENCY_STALE",
+      "reason_key": "DEPENDENCY_DIRTY",
+      "domain": "EHS",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Dependency Dirty.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-EHS-422-AGENT_PROVENANCE_INCOMPLETE",
+      "reason_key": "AGENT_PROVENANCE_INCOMPLETE",
+      "domain": "EHS",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Agent Provenance Incomplete.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-EHS-500-DEPENDENCY_FOR_EXECUTION_PROHIBITED",
+      "reason_key": "EHS_DEPENDENCY_FOR_EXECUTION_PROHIBITED",
+      "domain": "EHS",
+      "http_status": 500,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Ehs Dependency For Execution Prohibited.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-EVIDENCE-422-CITATION_BROKEN",
+      "reason_key": "CITATION_BROKEN",
+      "domain": "EVIDENCE",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Citation Broken.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-EVIDENCE-422-SPAN_REQUIRED",
+      "reason_key": "EVIDENCE_SPAN_REQUIRED",
+      "domain": "EVIDENCE",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Evidence Span Required.",
+      "authority_basis": [
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-EVIDENCE-503-EVIDENCE_UNAVAILABLE",
+      "reason_key": "EVIDENCE_UNAVAILABLE",
+      "domain": "EVIDENCE",
+      "http_status": 503,
+      "severity": "WARNING",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_DEPENDENCY_RECOVERY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Evidence Unavailable.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-EXEC-403-ADMISSION_DENIED",
+      "reason_key": "ADMISSION_DENIED",
+      "domain": "EXEC",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Admission Denied.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-EXEC-409-STOPPED_NO_RETRY",
+      "reason_key": "EXECUTION_STOPPED_NO_RETRY",
+      "domain": "EXEC",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Execution Stopped No Retry.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-GUI-500-QUERY_FAILED",
+      "reason_key": "QUERY_FAILED",
+      "domain": "GUI",
+      "http_status": 500,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Query Failed.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-HARM-403-POLICY_UNASSIGNED",
+      "reason_key": "HARM_POLICY_UNASSIGNED",
+      "domain": "HARM",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Harm Policy Unassigned.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-HARM-422-REVIEW_REQUIRED",
+      "reason_key": "HARM_REVIEW_REQUIRED",
+      "domain": "HARM",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Harm Review Required.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-HASH-422-CONTENT_MISMATCH",
+      "reason_key": "HASH_MISMATCH",
+      "domain": "HASH",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Hash Mismatch.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-409-MODULE_ORIGIN_DRIFT",
+      "reason_key": "MODULE_ORIGIN_DRIFT",
+      "domain": "INTEGRITY",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Module Origin Drift.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-409-RUNTIME_IDENTITY_DRIFT",
+      "reason_key": "RUNTIME_IDENTITY_DRIFT",
+      "domain": "INTEGRITY",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Runtime Identity Drift.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-422-EXPORT_HASH_MISMATCH",
+      "reason_key": "EXPORT_HASH_MISMATCH",
+      "domain": "INTEGRITY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Export Hash Mismatch.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-422-MANIFEST_MISMATCH",
+      "reason_key": "MANIFEST_MISMATCH",
+      "domain": "INTEGRITY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Manifest Mismatch.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-422-MEMBER_HASH_MISMATCH",
+      "reason_key": "MEMBER_HASH_MISMATCH",
+      "domain": "INTEGRITY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Member Hash Mismatch.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-422-PARAMETERS_HASH_MISMATCH",
+      "reason_key": "PARAMETERS_HASH_MISMATCH",
+      "domain": "INTEGRITY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Parameters Hash Mismatch.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-422-REFERENCE_BROKEN",
+      "reason_key": "REFERENCE_BROKEN",
+      "domain": "INTEGRITY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Reference Broken.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-INTEGRITY-422-SCHEMA_CATALOG_INVALID",
+      "reason_key": "SCHEMA_CATALOG_INVALID",
+      "domain": "INTEGRITY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Schema Catalog Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-LIFE-422-INCOMPLETE_ALLOCATION",
+      "reason_key": "INCOMPLETE_ALLOCATION",
+      "domain": "LIFE",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Incomplete Allocation.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-OBS-403-TRUTH_ACCESS_DENIED",
+      "reason_key": "TRUTH_ACCESS_DENIED",
+      "domain": "OBS",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Truth Access Denied.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-PKG-422-MANIFEST_INVALID",
+      "reason_key": "MANIFEST_INVALID",
+      "domain": "PKG",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Manifest Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PKG-422-PACKAGE_KEY_NOT_ALLOWED",
+      "reason_key": "PACKAGE_KEY_NOT_ALLOWED",
+      "domain": "PKG",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Package Key Not Allowed.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PKG-422-PACKAGE_MEMBER_NOT_ALLOWED",
+      "reason_key": "PACKAGE_MEMBER_NOT_ALLOWED",
+      "domain": "PKG",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Package Member Not Allowed.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-400-COMMAND_FIELDS_MISSING",
+      "reason_key": "COMMAND_FIELDS_MISSING",
+      "domain": "PROTO",
+      "http_status": 400,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Command Fields Missing.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-400-FRAME_INVALID",
+      "reason_key": "FRAME_INVALID",
+      "domain": "PROTO",
+      "http_status": 400,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Frame Invalid.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-PROTO-400-MALFORMED_FRAME",
+      "reason_key": "MALFORMED_FRAME",
+      "domain": "PROTO",
+      "http_status": 400,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Malformed Frame.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-400-MESSAGE_TYPE_INVALID",
+      "reason_key": "MESSAGE_TYPE_INVALID",
+      "domain": "PROTO",
+      "http_status": 400,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Message Type Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-400-PAYLOAD_INVALID",
+      "reason_key": "PAYLOAD_INVALID",
+      "domain": "PROTO",
+      "http_status": 400,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Payload Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-404-ROUTE_NOT_FOUND",
+      "reason_key": "ROUTE_NOT_FOUND",
+      "domain": "PROTO",
+      "http_status": 404,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Route Not Found.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-409-HANDSHAKE_INCOMPATIBLE",
+      "reason_key": "HANDSHAKE_INCOMPATIBLE",
+      "domain": "PROTO",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Handshake Incompatible.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-409-HANDSHAKE_REQUIRED",
+      "reason_key": "HANDSHAKE_REQUIRED",
+      "domain": "PROTO",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Handshake Required.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-409-PROTOCOL_INCOMPATIBLE",
+      "reason_key": "PROTOCOL_INCOMPATIBLE",
+      "domain": "PROTO",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Protocol Incompatible.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-PROTO-413-FRAME_TOO_LARGE",
+      "reason_key": "FRAME_TOO_LARGE",
+      "domain": "PROTO",
+      "http_status": 413,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Frame Too Large.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-422-ALIAS_ROUTE_INVALID",
+      "reason_key": "ALIAS_ROUTE_INVALID",
+      "domain": "PROTO",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Alias Route Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-422-COMMAND_ROUTE_MISMATCH",
+      "reason_key": "COMMAND_ROUTE_MISMATCH",
+      "domain": "PROTO",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Command Route Mismatch.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-422-RESPONSE_INVALID",
+      "reason_key": "RESPONSE_INVALID",
+      "domain": "PROTO",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Response Invalid.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-PROTO-422-ROUTE_CATALOG_INVALID",
+      "reason_key": "ROUTE_CATALOG_INVALID",
+      "domain": "PROTO",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Route Catalog Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-PROTO-500-ALIAS_HANDLER_MISSING",
+      "reason_key": "ALIAS_HANDLER_MISSING",
+      "domain": "PROTO",
+      "http_status": 500,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Alias Handler Missing.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-QUAL-403-QUALIFICATION_EXPIRED",
+      "reason_key": "QUALIFICATION_EXPIRED",
+      "domain": "QUAL",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Qualification Expired.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-QUAL-403-QUALIFICATION_MISSING",
+      "reason_key": "QUALIFICATION_MISSING",
+      "domain": "QUAL",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Qualification Missing.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-QUAL-409-SUBJECT_DRIFT",
+      "reason_key": "QUALIFICATION_DRIFTED",
+      "domain": "QUAL",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Qualification Drifted.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-QUAL-422-QUALIFICATION_PROFILE_MISMATCH",
+      "reason_key": "QUALIFICATION_PROFILE_MISMATCH",
+      "domain": "QUAL",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Qualification Profile Mismatch.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-QUAL-422-SUBJECT_MISMATCH",
+      "reason_key": "QUALIFICATION_SUBJECT_MISMATCH",
+      "domain": "QUAL",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Qualification Subject Mismatch.",
+      "authority_basis": [
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-QUERY-422-PAGE_LIMIT_INVALID",
+      "reason_key": "PAGE_LIMIT_INVALID",
+      "domain": "QUERY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Page Limit Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-QUERY-422-SNAPSHOT_REQUIRED",
+      "reason_key": "SNAPSHOT_REQUIRED",
+      "domain": "QUERY",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Snapshot Required.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-RES-422-EVIDENCE_CEILING",
+      "reason_key": "RESOLUTION_EVIDENCE_CEILING",
+      "domain": "RES",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Resolution Evidence Ceiling.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-RES-422-LOSS_BUDGET_EXCEEDED",
+      "reason_key": "LOSS_BUDGET_EXCEEDED",
+      "domain": "RES",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Loss Budget Exceeded.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-REVIEW-403-INDEPENDENCE_PROFILE_UNASSIGNED",
+      "reason_key": "INDEPENDENCE_PROFILE_UNASSIGNED",
+      "domain": "REVIEW",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Independence Profile Unassigned.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-REVIEW-409-REVIEWER_CONFLICT",
+      "reason_key": "REVIEWER_CONFLICT",
+      "domain": "REVIEW",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Reviewer Conflict.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-REVIEW-422-INDEPENDENCE_FAILED",
+      "reason_key": "INDEPENDENCE_FAILED",
+      "domain": "REVIEW",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Independence Failed.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-RUNTIME-500-FAILED_ROLLED_BACK",
+      "reason_key": "FAILED_ROLLED_BACK",
+      "domain": "RUNTIME",
+      "http_status": 500,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Failed Rolled Back.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHED-403-UNDECLARED_READ",
+      "reason_key": "UNDECLARED_READ",
+      "domain": "SCHED",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Undeclared Read.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHED-403-UNDECLARED_WRITE",
+      "reason_key": "UNDECLARED_WRITE",
+      "domain": "SCHED",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Undeclared Write.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHED-409-WRITE_CONFLICT",
+      "reason_key": "WRITE_CONFLICT",
+      "domain": "SCHED",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Write Conflict.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-SCHED-422-FEEDBACK_NONCONVERGENCE",
+      "reason_key": "FEEDBACK_NONCONVERGENCE",
+      "domain": "SCHED",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Feedback Nonconvergence.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHED-422-ORDER_DEPENDENCE",
+      "reason_key": "ORDER_DEPENDENCE",
+      "domain": "SCHED",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Order Dependence.",
+      "authority_basis": [
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-SCHEMA-422-EHS_OBJECT_INVALID",
+      "reason_key": "EHS_OBJECT_INVALID",
+      "domain": "SCHEMA",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Ehs Object Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHEMA-422-INCOMPATIBLE_REVISION",
+      "reason_key": "SCHEMA_UNSUPPORTED",
+      "domain": "SCHEMA",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Schema Unsupported.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-SCHEMA-422-PROPOSAL_CREATE_INVALID",
+      "reason_key": "PROPOSAL_CREATE_INVALID",
+      "domain": "SCHEMA",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Proposal Create Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHEMA-422-PROPOSAL_INVALID",
+      "reason_key": "PROPOSAL_INVALID",
+      "domain": "SCHEMA",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Proposal Invalid.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-SCHEMA-422-PROPOSAL_KIND_MISMATCH",
+      "reason_key": "PROPOSAL_KIND_MISMATCH",
+      "domain": "SCHEMA",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Proposal Kind Mismatch.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-SCHEMA-422-PROPOSAL_PREDECESSOR_REQUIRED",
+      "reason_key": "PROPOSAL_PREDECESSOR_REQUIRED",
+      "domain": "SCHEMA",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Proposal Predecessor Required.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-BRANCH_BINDING_MISMATCH",
+      "reason_key": "BRANCH_BINDING_MISMATCH",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Branch Binding Mismatch.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-CANON_TARGET_EXISTS",
+      "reason_key": "CANON_TARGET_EXISTS",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Canon Target Exists.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-CONFIRMATION_STALE",
+      "reason_key": "CONFIRMATION_STALE",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_REFRESH",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Confirmation Stale.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-FRONTIER_INCONSISTENT",
+      "reason_key": "FRONTIER_INCONSISTENT",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Frontier Inconsistent.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-IMMUTABLE_REVISION_EXISTS",
+      "reason_key": "IMMUTABLE_REVISION_EXISTS",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Immutable Revision Exists.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-LANE_CONFLICT",
+      "reason_key": "LANE_CONFLICT",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Lane Conflict.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-PARENT_CHANGED",
+      "reason_key": "PARENT_CHANGED",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Parent Changed.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-PROPOSAL_PREDECESSOR_STALE",
+      "reason_key": "PROPOSAL_PREDECESSOR_STALE",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Proposal Predecessor Stale.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-REVISION_CONFLICT",
+      "reason_key": "REVISION_CONFLICT",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_REFRESH",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Revision Conflict.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-SNAPSHOT_STALE",
+      "reason_key": "SNAPSHOT_STALE",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_REFRESH",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Snapshot Stale.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-STATE-409-SUBMISSION_CHANGED",
+      "reason_key": "SUBMISSION_CHANGED",
+      "domain": "STATE",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_REFRESH",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Submission Changed.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-STATE-422-UNKNOWN_STATE",
+      "reason_key": "UNKNOWN_STATE",
+      "domain": "STATE",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Unknown State.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-TRUST-403-SIGNER_UNTRUSTED",
+      "reason_key": "SIGNER_UNTRUSTED",
+      "domain": "TRUST",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Signer Untrusted.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-TRUST-422-SIGNATURE_INVALID",
+      "reason_key": "SIGNATURE_INVALID",
+      "domain": "TRUST",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "GOVERNANCE",
+      "summary_template": "Signature Invalid.",
+      "authority_basis": [
+        "FINAL_ENGINEERING_SPEC_20.3",
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "V3_INVARIANT_BINDING"
+      ]
+    },
+    {
+      "code": "EW-WB-403-PROTECTED_EXPORT_TARGET",
+      "reason_key": "PROTECTED_EXPORT_TARGET",
+      "domain": "WB",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Protected Export Target.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-WB-403-WRITE_BOUNDARY_DENIED",
+      "reason_key": "WRITE_BOUNDARY_VIOLATION",
+      "domain": "WB",
+      "http_status": 403,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Write Boundary Violation.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2",
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-WB-409-WRITE_PLAN_CHANGED",
+      "reason_key": "WRITE_PLAN_CHANGED",
+      "domain": "WB",
+      "http_status": 409,
+      "severity": "ERROR",
+      "retryable": true,
+      "retry_policy": "RETRY_AFTER_REFRESH",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Write Plan Changed.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    },
+    {
+      "code": "EW-WB-422-EXPORT_DESTINATION_REQUIRED",
+      "reason_key": "EXPORT_DESTINATION_REQUIRED",
+      "domain": "WB",
+      "http_status": 422,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Export Destination Required.",
+      "authority_basis": [
+        "PRODUCTION_EMISSION_RECONCILIATION"
+      ]
+    },
+    {
+      "code": "EW-WB-500-ATOMIC_COMMIT_FAILED",
+      "reason_key": "ATOMIC_COMMIT_FAILED",
+      "domain": "WB",
+      "http_status": 500,
+      "severity": "ERROR",
+      "retryable": false,
+      "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+      "remediation_authority_class": "OPERATOR",
+      "summary_template": "Atomic Commit Failed.",
+      "authority_basis": [
+        "GUI_CONTROL_CENTER_SPEC_15.2"
+      ]
+    }
+  ]
+}

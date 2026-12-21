@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Models.Generated;
+namespace ElbaWorld.ControlCenter.Services.Contracts;
+public interface IEntityReadService : IQueryService { Task<ControlResponseEnvelope> QueryEntities(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetEntity(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetLifecycle(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetLineage(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetAgencyEpisodes(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetPoliticalFacets(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetRelationships(QueryRequest r,CancellationToken c); }

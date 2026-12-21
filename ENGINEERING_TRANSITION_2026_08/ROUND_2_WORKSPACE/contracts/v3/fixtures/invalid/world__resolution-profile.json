@@ -1,0 +1,54 @@
+{
+  "revision_id": "fixture",
+  "target_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "current_vector": {
+    "temporal": "AGGREGATE",
+    "spatial": "AGGREGATE",
+    "actor": "AGGREGATE",
+    "institutional": "AGGREGATE",
+    "material": "AGGREGATE",
+    "informational": "AGGREGATE",
+    "causal": "AGGREGATE",
+    "observational": "AGGREGATE"
+  },
+  "evidence_ceiling": {
+    "temporal": "AGGREGATE",
+    "spatial": "AGGREGATE",
+    "actor": "AGGREGATE",
+    "institutional": "AGGREGATE",
+    "material": "AGGREGATE",
+    "informational": "AGGREGATE",
+    "causal": "AGGREGATE",
+    "observational": "AGGREGATE"
+  },
+  "causal_floor": {
+    "temporal": "AGGREGATE",
+    "spatial": "AGGREGATE",
+    "actor": "AGGREGATE",
+    "institutional": "AGGREGATE",
+    "material": "AGGREGATE",
+    "informational": "AGGREGATE",
+    "causal": "AGGREGATE",
+    "observational": "AGGREGATE"
+  },
+  "latent_backing_refs": [],
+  "promotion_rules": [],
+  "demotion_rules": [],
+  "minimum_dwell": 0,
+  "promotion_threshold": 0,
+  "demotion_threshold": 0,
+  "retained_invariants": [],
+  "conservation_rules": [],
+  "information_loss_budget": {},
+  "reversibility": false,
+  "qualification_scope": {}
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "ELBA-EHS-AUTHORITY-ACTIVATION-1",
+  "artifact_id": "ELBA_HISTORIOGRAPHICAL_SYSTEM",
+  "version": "1.0.0",
+  "status": "ACTIVE_CURRENT_METHODOLOGY_AUTHORITY",
+  "effective_time": "2026-08-18T10:12:45+08:00",
+  "grantor": "PROJECT_AUTHOR",
+  "delegate_for_routine_operation": "MAIN_GOVERNANCE",
+  "author_instruction": "Project Author instruction at 2026-08-18T10:12+08:00: 调用所有能力...建立 Elba Historiographical System v1.0",
+  "accepted_methodological_basis": "史学体系对话记录.txt — entire conversation content explicitly accepted by Project Author",
+  "core_doctrine": "Evidence-constrained historical realism + situated perspectivism + non-teleological retrospective explanation + multi-temporal process history + revisable narrative synthesis",
+  "activates": [
+    "EHS Constitution v1.0",
+    "Source Ecology/Evidence Horizon Standard v1.0",
+    "Historical Research Workflow v1.0",
+    "Retrospective Horizon Protocol v1.0",
+    "Causal/Scale/Periodization Protocol v1.0",
+    "Historian-Analyst/Red-Team Protocol v1.0",
+    "Historical Prose and Literary Standard v2.0",
+    "Monthly Canonical Production Loop v2.0",
+    "Architecture Addendum v3.0"
+  ],
+  "reserved_author_scope": [
+    "material project constitution change",
+    "Foundational Canon change",
+    "material HWS Core/official realization/seed/model-form change",
+    "major competing macro-historiographical interpretations shaping the whole General History",
+    "reroll/replacement"
+  ],
+  "does_not_modify": [
+    "HWS Core 3.5.0",
+    "Europe-1890 Capability Pack v1.3.1",
+    "January Canon",
+    "February Canon",
+    "official realization",
+    "seed/draws/model forms",
+    "hwsctl/controller qualification"
+  ],
+  "simulation_pause": "CONTINUE_PAUSE_UNTIL_PROJECT_AUTHOR_EXPLICITLY_RESUMES",
+  "march_authority": "NOT_GRANTED"
+}

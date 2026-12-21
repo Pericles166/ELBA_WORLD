@@ -1,0 +1,151 @@
+{
+  "artifact_id": "EUROPE1890-RUN001-ATTEMPT3-RESULT-VALIDATION",
+  "artifact_version": "1.0.0",
+  "attempt": 3,
+  "check_count": 10,
+  "checks": [
+    {
+      "check_id": "JSON_PARSE",
+      "evidence": {
+        "failures": [],
+        "json_file_count": 31
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "FIXED_IDENTITY_AND_RAW_HASHES",
+      "evidence": {
+        "files": {
+          "00_AUTHORITY/ELBA_WORLD_PRE_SIMULATION_BASELINE_CORRECTIVE_ADDENDUM_v1.0.1.json": {
+            "expected_sha256": "81c4312664a1bd91831b0246b1d9be86a9b103b6aa2bc07d433e053b8cf25a27",
+            "match": true,
+            "observed_sha256": "81c4312664a1bd91831b0246b1d9be86a9b103b6aa2bc07d433e053b8cf25a27"
+          },
+          "00_AUTHORITY/EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_3_AUTHORIZATION.md": {
+            "expected_sha256": "28540993203bdbfebf56fb3bbbbd5affa5f876a8e92065d6fc732de445450227",
+            "match": true,
+            "observed_sha256": "28540993203bdbfebf56fb3bbbbd5affa5f876a8e92065d6fc732de445450227"
+          },
+          "00_AUTHORITY/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.1.json": {
+            "expected_sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b",
+            "match": true,
+            "observed_sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b"
+          },
+          "00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_AUTHORITY_v1.0.2.json": {
+            "expected_sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a",
+            "match": true,
+            "observed_sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a"
+          },
+          "01_IDENTITIES/EUROPE1890_DAY1_LAUNCH_CONFIG.json": {
+            "expected_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f",
+            "match": true,
+            "observed_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+          },
+          "02_PREFLIGHT/AUTHORITY_ADMISSION_TARGETED_REGRESSION_v1.3.1_FRESH.json": {
+            "expected_sha256": "ee91a2486331bfd43ec2ac9b772b42c65e3159d7999a09402dd6421314f48200",
+            "match": true,
+            "observed_sha256": "ee91a2486331bfd43ec2ac9b772b42c65e3159d7999a09402dd6421314f48200"
+          },
+          "03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json": {
+            "expected_sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af",
+            "match": true,
+            "observed_sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af"
+          },
+          "03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_EVENTS.json": {
+            "expected_sha256": "711542537891908d900db1039533466ac3531bbf4859b0d1f81adf327214e3a3",
+            "match": true,
+            "observed_sha256": "711542537891908d900db1039533466ac3531bbf4859b0d1f81adf327214e3a3"
+          },
+          "03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_STATE.json": {
+            "expected_sha256": "27325d3450d635adfd363b2578381899e40f4dd6705e7cca4555b674288d48e3",
+            "match": true,
+            "observed_sha256": "27325d3450d635adfd363b2578381899e40f4dd6705e7cca4555b674288d48e3"
+          }
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "CHECKPOINT_INTERNAL_INTEGRITY",
+      "evidence": {
+        "checkpoint_payload_sha256": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717",
+        "genesis_state_sha256": "af5a229edc74e82ce2391e43e10b5b080a4cf2bae082164cc3e7e0a9ffdbeff7",
+        "state_sha256": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "EVENT_TRACE_INTEGRITY",
+      "evidence": {
+        "event_count": 22,
+        "event_hash_chain": true,
+        "event_record_hashes": true,
+        "final_links": true,
+        "sequence_contiguous": true,
+        "state_hash_chain": true
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "ONE_MONTH_BOUNDARY",
+      "evidence": {
+        "committed_event_count": 22,
+        "committed_tick_count": 1,
+        "contribution_count": 21,
+        "postbatch_time": "1891-01-31T24:00:00",
+        "raw_runtime_actual_project_tick_count": 0,
+        "raw_runtime_launch_authorization": "NOT_GRANTED",
+        "start_time": "1890-12-31T23:59:59"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "DETAILED_TRACE_AND_CONTRIBUTIONS",
+      "evidence": {
+        "contribution_count": 21,
+        "event_count": 22,
+        "trace_link_checks": {
+          "checkpoint_events_equal_raw_events": true,
+          "checkpoint_final_event_matches": true,
+          "checkpoint_state_equals_raw_state": true,
+          "contributions_link_to_transition_events": true,
+          "event_hash_chain_complete": true,
+          "event_sequence_contiguous": true
+        }
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "PREFLIGHT_EVIDENCE",
+      "evidence": {
+        "targeted": "11/11"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "INVOCATION_AND_STATUS",
+      "evidence": {},
+      "status": "PASS"
+    },
+    {
+      "check_id": "INPUT_HASH_TREE",
+      "evidence": {
+        "leaf_count": 14,
+        "root_sha256": "b4acb219aece9d7213b3065292db52a606bdd0fbfd534bb468a5e12d9469676a"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "OUTPUT_HASH_TREE",
+      "evidence": {
+        "leaf_count": 7,
+        "root_sha256": "40f61c08d0f079bf3b75b26ba1f3266821cf4b00458fab587ad8a1310166ec28"
+      },
+      "status": "PASS"
+    }
+  ],
+  "pass_count": 10,
+  "run_id": "EUROPE1890-ACTUAL-RUN-001",
+  "schema": "EUROPE1890-RUN001-ATTEMPT3-RESULT-VALIDATION-1",
+  "status": "PASS"
+}

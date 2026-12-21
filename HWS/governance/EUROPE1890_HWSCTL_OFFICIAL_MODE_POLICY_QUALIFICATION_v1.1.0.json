@@ -1,0 +1,121 @@
+{
+  "schema": "EUROPE1890-HWSCTL-OFFICIAL-MODE-POLICY-QUALIFICATION-1",
+  "artifact_version": "1.0.0",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "controller_version": "1.1.0",
+  "classification": "QUALIFIED_POLICY_ONLY_ZERO_TICK",
+  "method": "CONTROLLER_POLICY_ONLY_ZERO_FUTURE_PEEK_QUALIFICATION",
+  "prerequisites": {
+    "standing_delegation": {
+      "path": "D:\\HWS\\governance\\ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+      "sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+      "status": "ACTIVE_CURRENT_AUTHORITY"
+    },
+    "continuation_qualification": {
+      "path": "D:\\HWS\\governance\\ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION_v1.0.json",
+      "sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+      "classification": "GOVERNANCE_CONTINUATION_QUALIFIED_RUNTIME_ACTIVATION_PENDING"
+    },
+    "january_canon_decision": {
+      "path": "D:\\HWS\\governance\\ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+      "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859",
+      "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE"
+    },
+    "base_controller_qualification": {
+      "path": "D:\\HWS\\governance\\EUROPE1890_HWSCTL_CONTROLLER_QUALIFICATION_v1.0.0.json",
+      "sha256": "1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+      "classification": "QUALIFIED"
+    },
+    "official_mode_activation_authority": {
+      "path": "D:\\HWS\\governance\\ELBA_WORLD_HWSCTL_V1_1_OFFICIAL_MODE_POLICY_ACTIVATION_AUTHORITY_v1.0.json",
+      "sha256": "ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8",
+      "status": "CURRENT_SCOPED_CONTROLLER_CHANGE_AUTHORITY"
+    }
+  },
+  "policy_module_sha256": "2e7679566b1deedd7aeb53cd1433bf5057b35aa9ae543f0f8f641ef4903509db",
+  "selftest": {
+    "schema": "HWSCTL-OFFICIAL-POLICY-SELFTEST-1",
+    "passed": true,
+    "positive_control": "PASS",
+    "negative_controls": [
+      {
+        "case": "wrong_standing_delegation",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "wrong_continuation_qualification",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "wrong_checkpoint_sha",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "wrong_checkpoint_payload",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "automatic_retry_true",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "reroll_true",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "outcome_selection_true",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "canon_authority_true",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "job_id_mismatch",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "months_two",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "wrong_canonical_head",
+        "rejected": true,
+        "error_count": 1
+      },
+      {
+        "case": "direct_author_signature_required",
+        "rejected": true,
+        "error_count": 1
+      }
+    ],
+    "negative_control_count": 12,
+    "post_january_ticks_executed": 0,
+    "future_outcomes_inspected": false
+  },
+  "execution_invocations": 0,
+  "post_january_ticks_executed": 0,
+  "february_executed": false,
+  "future_outcomes_inspected": false,
+  "reuses_frozen_execution_semantics_from_base_controller_qualification": true,
+  "base_controller_qualification_sha256": "1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+  "activation_authority_sha256": "ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8",
+  "capabilities_granted": {
+    "official_month_run_under_exact_single_use_scoped_authority": true,
+    "automatic_future_run": false,
+    "automatic_retry": false,
+    "reroll": false,
+    "outcome_selection": false,
+    "self_grant_canon": false
+  }
+}

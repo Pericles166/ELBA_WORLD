@@ -1,0 +1,10 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Controls.LaneRibbon"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Name="Root">
+  <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Disabled" Background="#243844">
+    <ItemsControl ItemsSource="{Binding ItemsSource, ElementName=Root}"><ItemsControl.ItemsPanel><ItemsPanelTemplate><StackPanel Orientation="Horizontal"/></ItemsPanelTemplate></ItemsControl.ItemsPanel><ItemsControl.ItemTemplate><DataTemplate>
+      <Border BorderBrush="#9CB8C6" BorderThickness="2" Margin="4" Padding="7" MinWidth="185" AutomationProperties.Name="{Binding AccessibleName}">
+        <StackPanel><TextBlock FontWeight="Bold" Text="{Binding Kind}"/><TextBlock Text="{Binding Value, TargetNullValue=No value}"/><TextBlock Text="{Binding Status, StringFormat=Status: {0}}"/><TextBlock Text="{Binding Precision, StringFormat=Precision: {0}}"/><TextBlock FontSize="10" Text="{Binding Source}" TextWrapping="Wrap"/><TextBlock FontSize="10" Text="{Binding Authority}" TextWrapping="Wrap"/><TextBlock FontSize="10" Text="{Binding ReasonKey, TargetNullValue=No unresolved reason}" TextWrapping="Wrap"/></StackPanel>
+      </Border>
+    </DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+  </ScrollViewer>
+</UserControl>

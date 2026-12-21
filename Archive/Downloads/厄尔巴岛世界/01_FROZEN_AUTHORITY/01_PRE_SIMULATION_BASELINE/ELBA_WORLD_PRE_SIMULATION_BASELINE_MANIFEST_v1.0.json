@@ -1,0 +1,254 @@
+{
+  "schema": "ELBA-WORLD-PRE-SIMULATION-BASELINE-DETACHED-MANIFEST-1",
+  "artifact_id": "ELBA-WORLD-PRE-SIMULATION-BASELINE-DETACHED-MANIFEST",
+  "artifact_version": "1.0",
+  "generated_on": "2026-08-14",
+  "status": "DETERMINISTIC_INVENTORY",
+  "package_filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0.zip",
+  "manifest_role": "DETACHED_TO_AVOID_SELF_REFERENTIAL_ARCHIVE_CHECKSUM",
+  "package_root_policy": "ARCHIVE_PATHS_RELATIVE_TO_BASELINE_ROOT_NO_WRAPPER",
+  "staging_policy": "REGULAR_FILES_ONLY; MODE_0644; MTIME_1980-01-01_UTC; UNICODE_CODEPOINT_SORTED; DEFLATE_LEVEL_9",
+  "file_count": 46,
+  "total_uncompressed_bytes": 22251695,
+  "files": [
+    {
+      "path": "00_PROJECT_CONSTITUTION/ELBA_WORLD_PROJECT_CONSTITUTION_v1.0.md",
+      "bytes": 6988,
+      "sha256": "5e92fc367167defc5ec2b096e661cb8c60bc3658e5af26457df83ead9ef35d52"
+    },
+    {
+      "path": "01_PRE_SIMULATION_BASELINE/ELBA_WORLD_PRE_SIMULATION_BASELINE_DOSSIER_v1.0.md",
+      "bytes": 9265,
+      "sha256": "5a026e980b62d4f850b613c0e63968e9111e34fdb583f27b4b96d77020f951a3"
+    },
+    {
+      "path": "02_SYSTEM_ARCHITECTURE/ELBA_WORLD_SYSTEM_ARCHITECTURE_v1.0.md",
+      "bytes": 4046,
+      "sha256": "ec95fbef8f9f32a3d6f9148a9763529ad051673492d8b50a465c529451cd2eef"
+    },
+    {
+      "path": "03_ENGINEERING_HISTORY/ELBA_WORLD_ENGINEERING_HISTORY_AND_METHODOLOGY_v1.0.md",
+      "bytes": 7357,
+      "sha256": "2d7a9d112af047980b5fc852edad2280fc460e7d826d735fcfa417d15d58c4d1"
+    },
+    {
+      "path": "04_ARCHIVAL_GOVERNANCE/ELBA_WORLD_ARCHIVAL_CANON_POLICY_v1.0.md",
+      "bytes": 1947,
+      "sha256": "bd3372ec5e52a697e29fab397540a9a07c3c65ad025126893430984f41e0d955"
+    },
+    {
+      "path": "05_ADR/ADR-001_1890-12-31作为人工Canon最终边界.md",
+      "bytes": 539,
+      "sha256": "5a1be18dcc162840a9b656833043dcb5c780f57ef45d8daee2fb6f7876ad7dac"
+    },
+    {
+      "path": "05_ADR/ADR-002_旧1891—1918世界线降为Archive.md",
+      "bytes": 483,
+      "sha256": "a913bd9c129bf2946cd219a0aaabbad6a26ebf92146cbb57cf0718a680cf0639"
+    },
+    {
+      "path": "05_ADR/ADR-003_采用Reality Inheritance而非现实历史默认继承.md",
+      "bytes": 526,
+      "sha256": "c346c20d188ca6d7a1422b382320a29f8042a1e65ba6506049dc729ae4358858"
+    },
+    {
+      "path": "05_ADR/ADR-004_UNKNOWN与fail-closed.md",
+      "bytes": 504,
+      "sha256": "a506d390a4f55d71d5530d2b64c732511691defb30bea8f0e88012c46bccdf89"
+    },
+    {
+      "path": "05_ADR/ADR-005_HWS Core与Europe Capability Pack分离.md",
+      "bytes": 520,
+      "sha256": "875c2539e4afde00f36f02e08cb1ba441b0b7fcca5ee106eeb4441e509768863"
+    },
+    {
+      "path": "05_ADR/ADR-006_Authorial Decision与Historical Evidence分离.md",
+      "bytes": 516,
+      "sha256": "cbac030f2b1477fabfe1b9b9e7128345fdcfee38136a522741001e278a4e811d"
+    },
+    {
+      "path": "05_ADR/ADR-007_HWS 3.5.0升级以支持compound institution semantics.md",
+      "bytes": 582,
+      "sha256": "5d0f06ca5e1f9783c9c6ad94ce6ec6e97d714c5cca7587bc86cd7ef38a2f4b4a"
+    },
+    {
+      "path": "05_ADR/ADR-008_Sealed bytes与Governance Acceptance分离.md",
+      "bytes": 517,
+      "sha256": "1e1b311e364976576817f8552877c889e081f0b74edf28840e67b905bcdb9390"
+    },
+    {
+      "path": "05_ADR/ADR-009_Campaign Qualification不是EP-10完成的同义词.md",
+      "bytes": 581,
+      "sha256": "b12a27f90cf455a1acd69310b6072093d4e888b616d3a60f7d5756f6233d37fd"
+    },
+    {
+      "path": "05_ADR/ADR-010_Actor Perception与True State分离.md",
+      "bytes": 521,
+      "sha256": "b1b1e65d326d126864d457f0853260ec006b12f49fc8650b8b0d5db1b91afbfa"
+    },
+    {
+      "path": "05_ADR/ADR-011_禁止Seed Shopping与Future Peek.md",
+      "bytes": 505,
+      "sha256": "773f5c2d07d5bfa34659f9d56067fbc2fab2dfdbad32dd9838c74219f83b9574"
+    },
+    {
+      "path": "05_ADR/ADR-012_Actual Realization与Benchmark_Ensemble分离.md",
+      "bytes": 531,
+      "sha256": "8a52c5be4d3e97b35e9523a8763337e652977c44e7594d112f2929a1967aa00a"
+    },
+    {
+      "path": "05_ADR/ADR-013_Pre-Launch Freeze Point与独立Day-1授权.md",
+      "bytes": 530,
+      "sha256": "7ce69726c5f7db241965779ea19c60681cd4c7398d57c2640ae624d8c6946d6f"
+    },
+    {
+      "path": "05_ADR/ADR-014_模拟输出需Freeze Gate后才成为Canon.md",
+      "bytes": 505,
+      "sha256": "de8ec4c93fb226476cfe5db4cdb3c8f03c91e4383368e731e371beb978824ce6"
+    },
+    {
+      "path": "05_ADR/ADR-015_Deprecated不删除，Archive不等于Authority.md",
+      "bytes": 553,
+      "sha256": "2ae9d607d13fc0b598a7ee0e3706ded4711d5ff7afdcd1311d1a127e0fd25492"
+    },
+    {
+      "path": "06_REGISTRY/ELBA_WORLD_ARTIFACT_AUTHORITY_REGISTRY_v1.0.json",
+      "bytes": 4471,
+      "sha256": "262271d4adaa015952ce14c32e34ce74361e51e7579a93ec0fbcd07dd7e7ffe8"
+    },
+    {
+      "path": "06_REGISTRY/ELBA_WORLD_AUTHORITY_CHAIN_v1.0.json",
+      "bytes": 1636,
+      "sha256": "7b78cd54d8969b7472ed4f53a7a1887df5e16cab5acefc5bf44651a335b2bd89"
+    },
+    {
+      "path": "06_REGISTRY/ELBA_WORLD_PRE_SIMULATION_STATE_SNAPSHOT_v1.0.json",
+      "bytes": 1319,
+      "sha256": "0ff6455322d073f56a234634c3a6376fc9f0313981dc7fc508364a13e0b5227b"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/AUTHORIAL_WORLD_STRUCTURE_RESOLUTION_1890_v1.0.md",
+      "bytes": 17283,
+      "sha256": "8abc8698be3a341a2c6ca3f5674fa27f34fff4c243b4849b73de270aed1377b6"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/CHANGELOG.md",
+      "bytes": 4220,
+      "sha256": "baa6644b85eb3749f1adc4b93ce410399184a99de1f81ac288a9324f8c74a95b"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/DYNAMIC_CAMPAIGN_QUALIFICATION_REPORT.md",
+      "bytes": 3402,
+      "sha256": "6a411ecd4ce03fdd134d71b7adf8d7d6cb153adf1146eab5c857eb345e95da16"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_1814_1890_v1.0.md",
+      "bytes": 42031,
+      "sha256": "be8da5b16524a3fc4da8a4d1fbb7c69218a97903049bc0e4e4afa33db55303e6"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.json",
+      "bytes": 12166,
+      "sha256": "f1f8c840843ca1e25ae7531ae6e59b4b0f188d749d258ebe74e8f2ba961144e1"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.md",
+      "bytes": 37102,
+      "sha256": "f0ad1a9f9b9a1b46b65bf51ff5a030d7aa6183afabf75ec466f4a26df235427c"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_EXTRACTION_ADJUDICATION_v1.0.md",
+      "bytes": 19657,
+      "sha256": "2ae766b2549ed5e311a85dd124d0f473dd0a974c3ba029bf4abf4c0155d82257"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/HWS_3.5.0_GOVERNANCE_ACCEPTANCE.json",
+      "bytes": 3712,
+      "sha256": "792ee6e0a2f62d664be36b469c304c3ffd1683acc9f27d3ed9b2eddca7eb091c"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/PROJECT_CANON_CONTEXT_CURRENT_v2.3.md",
+      "bytes": 3225,
+      "sha256": "859f3688d2110acc28a24cdd573db01f59461627c7805ce62a5decd541589a73"
+    },
+    {
+      "path": "07_SOURCE_AUTHORITY/PROJECT_STATE_2026-08-14_v2.3.md",
+      "bytes": 2125,
+      "sha256": "1dd2c0f7e859b64d418594837d43ab3a10219e0866fa1c5ed0843f5aed38cd21"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip",
+      "bytes": 21957367,
+      "sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_ACTUAL_REALIZATION_SEED.json",
+      "bytes": 1066,
+      "sha256": "ce75955b65d265332ae0b52f87fd1213b04113e9bd6d48a4baebe3a585cdb662"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_DAY1_LAUNCH_READINESS_REPORT.md",
+      "bytes": 1007,
+      "sha256": "aae87e540decc528e1f9b0126aa37d0fa49b032a3d754837546d8b7f16f21fb0"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_EXECUTION_IDENTITY.json",
+      "bytes": 2467,
+      "sha256": "45c973dc467405b6a95ff78dc40c879f7afa616d747f1fd038f2565826c64f59"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_NO_FUTURE_PEEK_ATTESTATION.json",
+      "bytes": 938,
+      "sha256": "8d2447728e080dea0ac437ab52406c8b0638948dc9e9a903a419c75efd95df44"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json",
+      "bytes": 3420,
+      "sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+    },
+    {
+      "path": "08_LAUNCH_AND_ACCEPTANCE/EUROPE_1890_DAY1_LAUNCH_PACKAGE_MAIN_GOVERNANCE_REVIEW_v1.0.0.json",
+      "bytes": 3308,
+      "sha256": "745272f90fa0bdf33437cfcae2e97f6b96bb34da2b3577b900210fe18da5bc3d"
+    },
+    {
+      "path": "BASELINE_ACCEPTANCE_CANDIDATE.json",
+      "bytes": 617,
+      "sha256": "930848051e36b4a0bd7a858e28fba169f673590b2ff466ffe57b69c89ee2959a"
+    },
+    {
+      "path": "MASTER/ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0_MASTER_DOSSIER.docx",
+      "bytes": 56762,
+      "sha256": "6d27a37cb645e6b872b1cfd14501b5b470d372dadff5f24919e19df6dc0a1b2a"
+    },
+    {
+      "path": "MASTER/ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0_MASTER_DOSSIER.md",
+      "bytes": 33169,
+      "sha256": "768fc648870e90fa29a5f0411e09a4c77d2c0c6a46c4ea9668346e185a4bf41b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1203,
+      "sha256": "10b42ec9325c3e23a8ab1ee3a8ea74a91cabc7ee3d6a319328942a42ff939bff"
+    },
+    {
+      "path": "STATUS.json",
+      "bytes": 502,
+      "sha256": "39a3f52b1a71e7f0829ec0c93db7cb109fd9553be6e800bb1e7e2358bf3a5365"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 4,
+      "sha256": "5717e7c840171019a4eeab5b79a7f894a4986eaff93d04ec5b12c9a189f594bf"
+    }
+  ],
+  "boundary": {
+    "world_time": "1890-12-31T23:59:59",
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "simulation_1891_plus": "NOT_STARTED",
+    "day1_launch_authorization": "NOT_GRANTED",
+    "canonical_freeze": "DISABLED"
+  },
+  "author_acceptance_status": "PENDING_PROJECT_AUTHOR_ACCEPTANCE"
+}

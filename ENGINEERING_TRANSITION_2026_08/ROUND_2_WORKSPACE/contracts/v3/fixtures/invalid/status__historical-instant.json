@@ -1,0 +1,8 @@
+{
+  "original_label": "fixture",
+  "normalized_ordinal": 0,
+  "subday_fraction": 0,
+  "precision": "INSTANT",
+  "boundary_convention": "START_INCLUSIVE",
+  "uncertainty": {}
+}

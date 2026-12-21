@@ -1,0 +1,19 @@
+{
+  "schema": "ELBA-EHS-CURRENT-STATE-RESEARCH-AGENDA-2",
+  "status": "CURRENT_STATE_DELTA_AFTER_EHRP",
+  "ehs_version": "1.0.0",
+  "canonical_frontier": "1891-02-28T24:00:00",
+  "simulation_pause": "PROJECT_AUTHOR_PAUSE_ACTIVE",
+  "source_ecology_baseline_status": "ACTIVE_QUALIFIED_EUROPE1890_V1",
+  "evidence_horizon_pilot_status": "COMPLETE_QUALIFIED_PENDING_LOCAL_ACTIVATION",
+  "mature_general_history_status": "NONE_NO_MATURE_SYNTHESIS",
+  "current_product_permissions": {
+    "author_canon_brief": true,
+    "canonical_timeline": true,
+    "chronicle_reconstruction": "EVIDENCE_HORIZON_DEPENDENT",
+    "analytical_history": "NOT_READY_FOR_JAN_FEB",
+    "general_history": "NOT_YET_MATURE"
+  },
+  "research_agenda_delta_ref": "12_RESEARCH_AGENDA_DELTA_AFTER_PILOT_v1.0.json",
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED"
+}

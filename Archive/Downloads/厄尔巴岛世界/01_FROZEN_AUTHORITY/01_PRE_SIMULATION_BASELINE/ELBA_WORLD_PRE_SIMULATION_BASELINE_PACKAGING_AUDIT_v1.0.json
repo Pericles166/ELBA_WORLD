@@ -1,0 +1,36 @@
+{
+  "schema": "ELBA-WORLD-PRE-SIMULATION-BASELINE-PACKAGING-AUDIT-1",
+  "artifact_id": "ELBA-WORLD-PRE-SIMULATION-BASELINE-PACKAGING-AUDIT",
+  "artifact_version": "1.0",
+  "generated_on": "2026-08-14",
+  "status": "PASS_PACKAGE_CONFORMANT_PENDING_AUTHOR_ACCEPTANCE",
+  "package": {
+    "filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0.zip",
+    "bytes": 21653336,
+    "sha256": "d65c1a4ede3b1f52cd1e84616dd2d36455a3fc692c0dc49ddeca4df2abca838d"
+  },
+  "manifest": {
+    "filename": "ELBA_WORLD_PRE_SIMULATION_BASELINE_MANIFEST_v1.0.json",
+    "bytes": 9886,
+    "sha256": "7ed209cc19ca065c5929979a59fb7bf51072f333ae66dd25d6e9de7960a5bad1",
+    "file_count": 46
+  },
+  "checks": {
+    "deterministic_dual_build": "PASS_BYTE_IDENTICAL",
+    "archive_path_set_match": true,
+    "archive_member_bytes_sha256": "46/46 PASS",
+    "source_launch_package_sha256_match": true,
+    "main_governance_review_sha256_match": true,
+    "master_docx_render_qa": "PASS_21_PAGES_VISUALLY_INSPECTED",
+    "baseline_contains_day1_launch_authorization": false,
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "canonical_freeze": "DISABLED"
+  },
+  "preserved_external_identities": {
+    "HWS_3.5.0_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "Europe_1890_Capability_Pack_v1.3.0_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "Day1_Launch_Package_v1.0.0_sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b"
+  },
+  "failures": []
+}

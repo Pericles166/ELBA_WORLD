@@ -1,0 +1,21 @@
+{
+  "registry_id": "urn:elba:registry:institutions:v1",
+  "version": "1.0.0",
+  "institutions": [
+    {
+      "institution_id": "institution:global-diplomacy-boundary",
+      "kind": "transnational-interface",
+      "representation_class": "ADAPTER"
+    },
+    {
+      "institution_id": "institution:global-finance-boundary",
+      "kind": "financial-interface",
+      "representation_class": "ADAPTER"
+    },
+    {
+      "institution_id": "institution:global-information-boundary",
+      "kind": "information-interface",
+      "representation_class": "ADAPTER"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Models.Generated;
+namespace ElbaWorld.ControlCenter.Services.Contracts;
+public interface ITimelineCausalReadService : IQueryService { Task<ControlResponseEnvelope> QueryTimeline(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetEvent(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetProcess(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> QueryCausalEdges(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> TraceCause(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> TraceEffect(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetExecutionOrder(QueryRequest r,CancellationToken c); }

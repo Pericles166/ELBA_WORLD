@@ -1,0 +1,43 @@
+{
+  "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+  "evidence_id": "EHRP-EV-001",
+  "trace_id": "EHRP-TR-001",
+  "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+  "source_family": "PARLIAMENTARY_POLITICAL",
+  "origin_route_ids": [
+    "ROUTE-INST-INS_ELB_CHAMBER"
+  ],
+  "production_period": "1891-01",
+  "time_precision": "MONTH",
+  "access_state": "INSTITUTIONAL_CONTEMPORARY",
+  "public_horizon_admissible": false,
+  "institutional_envelope_admissible": true,
+  "institution_id": "INS_ELB_CHAMBER",
+  "institution_display_name": "Elban Representative Chamber",
+  "procedure_id": "ELB::procedure::parliament",
+  "authority_scope": "legislation",
+  "procedural_outcome": "REJECTED",
+  "historian_claim_ceiling": "During January 1891, a proposal within the legislation scope reached the qualified formal procedure associated with Elban Representative Chamber and was rejected.",
+  "epistemic_class": "DOCUMENTED_DIRECT",
+  "model_only_input": true,
+  "synthetic_primary_source": false,
+  "record_title": null,
+  "document_text": null,
+  "internal_occurrence_provenance": {
+    "proposal_id": "77e761eb903362d1e4d9997b5bfc8c6257656403e78d65409caea23e2c716576",
+    "model_action_type": "challenge",
+    "model_target": "ELB",
+    "model_intensity": 0.7
+  },
+  "forbidden_historian_export": [
+    "model_action_type",
+    "model_target",
+    "model_intensity",
+    "effect_patch",
+    "perceived_state",
+    "ballot_sha256",
+    "HWS event/trace identifiers as narrative evidence"
+  ],
+  "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+  "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+}

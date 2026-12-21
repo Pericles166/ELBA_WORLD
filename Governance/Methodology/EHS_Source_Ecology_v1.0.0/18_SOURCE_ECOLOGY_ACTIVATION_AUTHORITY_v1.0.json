@@ -1,0 +1,24 @@
+{
+  "schema": "ELBA-SEB-ACTIVATION-AUTHORITY-1",
+  "artifact_id": "EUROPE1890_SOURCE_ECOLOGY_BASELINE_ACTIVATION_AUTHORITY",
+  "version": "1.0.0",
+  "issued_by": "MAIN_GOVERNANCE",
+  "basis": "Project Author explicit instruction on 2026-08-18 to build and implement the Europe-1890 Source Ecology Baseline under EHS v1.0.",
+  "authorized_action": "INSTALL_AND_ACTIVATE_DOWNSTREAM_EHS_SOURCE_ECOLOGY_BASELINE_ONLY",
+  "installation_target": "D:\\ELBA_WORLD\\EHS\\baselines\\source_ecology\\Europe-1890\\v1.0.0",
+  "required_parent_ehs": {
+    "version": "1.0.0",
+    "status": "ACTIVE_CURRENT_HISTORIOGRAPHICAL_SYSTEM",
+    "release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740"
+  },
+  "non_authorizations": [
+    "HWS_CORE_CHANGE",
+    "CAPABILITY_PACK_CHANGE",
+    "CANON_CHANGE",
+    "SIMULATION_EXECUTION",
+    "MARCH_1891_AUTHORIZATION",
+    "GENERAL_HISTORY_GENERATION",
+    "SYNTHETIC_DOCUMENT_GENERATION"
+  ],
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED"
+}

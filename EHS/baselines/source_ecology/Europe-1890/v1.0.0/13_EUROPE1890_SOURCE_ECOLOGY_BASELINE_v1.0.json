@@ -1,0 +1,58 @@
+{
+  "schema": "ELBA-EUROPE1890-SOURCE-ECOLOGY-BASELINE-1",
+  "artifact_id": "EUROPE1890_SOURCE_ECOLOGY_BASELINE",
+  "version": "1.0.0",
+  "status": "QUALIFIED_BASELINE_RELEASE_CANDIDATE",
+  "anchor": "1890-12-31T23:59:59",
+  "current_project_frontier_context": "1891-02-28T24:00:00",
+  "parameterization_cutoff": "1890-12-31T23:59:59",
+  "epistemic_nature": "NONCANONICAL_HISTORIOGRAPHICAL_BASELINE",
+  "parent_system": "EHS 1.0.0",
+  "world_inputs": {
+    "hws_core": "3.5.0_UNCHANGED",
+    "capability_pack": "1.3.1_UNCHANGED",
+    "capability_pack_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "actor_registry_sha256": "ef01b2ef0c7e43dbaf83b5c95fd752106fe0a35e39be92faf586e10581a2dd96",
+    "institution_registry_sha256": "ba820edc8f43e5f568a61e54fcfbb1aace3dd1d6394562c1cbe50eaf39449ed3",
+    "source_registry_sha256": "ca7c1eab28bd236de8d46aa0165bc97e411b73dc754ea9754e6634d858424dff",
+    "claim_ledger_sha256": "2ab1af6c54176fac9f84396c4733e808156901d27813f3d1c8ca5145c7a96e7c",
+    "day0_state_sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+  },
+  "coverage": {
+    "source_families": 13,
+    "actor_profiles": 68,
+    "structural_country_profiles": 64,
+    "qualified_institution_trace_profiles": 45,
+    "pre1891_source_calibration_records": 67
+  },
+  "domain_separation": [
+    "O_DOMAIN_CANON_TRUTH",
+    "T_DOMAIN_TRACE_EXPECTATION",
+    "E_DOMAIN_HISTORIAN_EVIDENCE"
+  ],
+  "critical_rules": [
+    "CANON_IS_NOT_HISTORIAN_EVIDENCE",
+    "TRACE_EXPECTATION_IS_NOT_EVIDENCE",
+    "SYNTHETIC_PRIMARY_SOURCE_SELF_CORROBORATION_PROHIBITED",
+    "MODEL_ONLY_PRIORS_NOT_ADMISSIBLE_AS_HISTORIAN_EVIDENCE",
+    "CORROBORATION_COUNTS_ORIGIN_ROUTES_NOT_DOCUMENT_COUNT",
+    "RECORD_PRODUCTION_DOES_NOT_IMPLY_PRESERVATION",
+    "PRESERVATION_DOES_NOT_IMPLY_ACCESS",
+    "ACCESS_DOES_NOT_IMPLY_RELIABILITY",
+    "SILENCE_REQUIRES_EXPECTED_RECORD_AND_SURVIVAL_ACCESS_SEARCH_CONDITIONS",
+    "REALITY_INHERITANCE_REVIEW_REQUIRED_FOR_CONCRETE_REAL_WORLD_INSTITUTION_COPYING"
+  ],
+  "future_source_production": {
+    "endogenous_record_simulation": "NOT_IMPLEMENTED_IN_V1",
+    "synthetic_document_factory": "PROHIBITED",
+    "trace_expectation_engine": "SPECIFIED",
+    "institutionally_entailed_record_admission": "ALLOWED_WITH_QUALIFIED_PROCEDURAL_BASIS",
+    "retrospective_indirect_reconstruction": "ALLOWED_WITH_MULTI_ROUTE_EVIDENCE"
+  },
+  "simulation_effect": {
+    "ticks_executed": 0,
+    "march_1891_authorized": false,
+    "march_1891_executed": false,
+    "canon_modified": false
+  }
+}

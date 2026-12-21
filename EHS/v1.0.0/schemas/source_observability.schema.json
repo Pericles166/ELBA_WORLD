@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Source Observability Record",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "source_class",
+    "recording_basis",
+    "availability",
+    "epistemic_ceiling"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-SOURCE-OBSERVABILITY-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "source_class": {
+      "type": "string"
+    },
+    "recording_basis": {
+      "type": "string"
+    },
+    "availability": {
+      "enum": [
+        "PUBLIC_CONTEMPORARY",
+        "INSTITUTIONAL_CONTEMPORARY",
+        "RESTRICTED",
+        "LATER_OPEN",
+        "RECONSTRUCTIBLE",
+        "UNKNOWN",
+        "UNMODELED"
+      ]
+    },
+    "preservation": {
+      "enum": [
+        "HIGH",
+        "MEDIUM",
+        "LOW",
+        "UNKNOWN",
+        "UNMODELED"
+      ]
+    },
+    "epistemic_ceiling": {
+      "enum": [
+        "DOCUMENTED",
+        "CORROBORATED",
+        "STRONGLY_INFERRED",
+        "PROVISIONAL_INFERENCE",
+        "UNAVAILABLE"
+      ]
+    },
+    "distortions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "opening_condition": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

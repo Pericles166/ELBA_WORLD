@@ -1,0 +1,41 @@
+{
+  "schema": "ELBA-EHS-RESEARCH-AGENDA-DELTA-1",
+  "pilot": "EHRP-1891-01-02",
+  "canonical_frontier": "1891-02-28T24:00:00",
+  "source_ecology_status": "ACTIVE_QUALIFIED_EUROPE1890_V1",
+  "evidence_horizon_pilot_status": "COMPLETE_PENDING_LOCAL_ACTIVATION",
+  "research_agenda": [
+    {
+      "id": "RQ-EHS-001",
+      "status": "WATCHING",
+      "pilot_effect": "NO_EVIDENTIAL_ADVANCE",
+      "reason": "January-February Central European process traces are not E-domain evidence under H0/H1."
+    },
+    {
+      "id": "RQ-EHS-002",
+      "status": "WATCHING",
+      "pilot_effect": "NO_POSITIVE_EVIDENTIAL_ADVANCE",
+      "reason": "Hungarian external-force non-admission is O-domain anti-error information; no institutionally entailed record is admitted."
+    },
+    {
+      "id": "RQ-EHS-003",
+      "status": "WATCHING",
+      "pilot_effect": "NO_EVIDENTIAL_ADVANCE",
+      "reason": "Target-specific FRA_2E action concentration is excluded; no independent diplomatic evidence corpus exists at current horizon."
+    },
+    {
+      "id": "RQ-EHS-004",
+      "status": "WATCHING_WITH_PROVISIONAL_PROCESS_SIGNAL",
+      "pilot_effect": "H1_ONLY_INSTITUTIONAL_PROCESS_EVIDENCE",
+      "reason": "Four Elban formal procedure episodes are admissible to the distributed institutional envelope, but not H0 public horizon and not yet sufficient to define a neutrality process."
+    }
+  ],
+  "new_methodological_issue": {
+    "id": "EHRP-METHOD-001",
+    "title": "Foundational alternate-world public evidence bridge remains only partially instantiated",
+    "status": "NONBLOCKING_FOLLOWUP",
+    "finding": "Author-locked Foundational Canon facts are project ontology, not automatically in-world historian evidence. Source Ecology permits MATERIAL_OR_PUBLIC_TRACE, but a future baseline refinement may need an explicit registry for coarse public/performance facts (institution existence, publicly operative legal order) without fabricating documents."
+  },
+  "mature_general_history_status": "NONE_NO_MATURE_SYNTHESIS",
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED"
+}

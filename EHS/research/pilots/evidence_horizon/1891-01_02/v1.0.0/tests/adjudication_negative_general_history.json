@@ -1,0 +1,30 @@
+{
+  "schema": "ELBA-EHRP-ADJUDICATION-1",
+  "pilot": "EHRP-1891-01-02",
+  "status": "COMPLETE",
+  "classification": "PASS_EHRP_1891_01_02_EVIDENCE_HORIZON_RECONSTRUCTION",
+  "horizon_results": {
+    "EHRP-H0": {
+      "admitted_new_event_level_evidence_count": 0,
+      "product": "NO_HISTORICAL_PRODUCT_NEEDED",
+      "reason": "No current 1891 public evidence corpus / publicity-entailment is sufficiently instantiated."
+    },
+    "EHRP-H1": {
+      "admitted_abstract_evidence_episode_count": 8,
+      "product": "CHRONICLE_READY",
+      "restriction": "INTERNAL_EVIDENCE_RECONSTRUCTION_ONLY_NOT_GENERAL_HISTORY"
+    },
+    "EHRP-H2": {
+      "status": "PENDING_FUTURE_CANON_NOT_INSTANTIATED"
+    }
+  },
+  "writer_packet_generated": false,
+  "general_history_triggered": true,
+  "analytical_history_triggered": false,
+  "research_agenda_material_change": false,
+  "methodological_followup": "EHRP-METHOD-001 foundational public/performance trace bridge — nonblocking, future refinement.",
+  "canon_effect": "NONE",
+  "hws_effect": "NONE",
+  "march_1891_authorized": false,
+  "march_1891_executed": false
+}

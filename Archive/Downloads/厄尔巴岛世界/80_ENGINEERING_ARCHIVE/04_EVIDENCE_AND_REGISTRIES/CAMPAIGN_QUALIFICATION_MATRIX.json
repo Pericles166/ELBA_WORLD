@@ -1,0 +1,112 @@
+{
+  "artifact_id": "EUROPE1890-CAMPAIGN-QUALIFICATION-MATRIX",
+  "artifact_version": "1.1.0",
+  "generated_on": "2026-08-13",
+  "status": "EUROPE_1890_CAMPAIGN_QUALIFICATION_CANDIDATE",
+  "dimensions": [
+    {
+      "dimension": "UPSTREAM_SCOPE_AND_GOVERNANCE",
+      "result": "PASS",
+      "evidence": "Current v2.1 governance names HWS 3.5.0 as frozen Core, 3.4.1 as superseded, and this artifact as a non-self-granting Candidate."
+    },
+    {
+      "dimension": "CANON_FIDELITY",
+      "result": "PASS",
+      "evidence": "Zero hard Canon conflicts; Foundational Canon and Day-0 hard state remain unchanged."
+    },
+    {
+      "dimension": "EVIDENCE_TRACEABILITY",
+      "result": "PASS",
+      "evidence": "67 sources, 641 claims, 742 provenance records, 248 entities and 641 uncertainty records close."
+    },
+    {
+      "dimension": "PROJECT_AUTHORITY_HISTORY_SEPARATION",
+      "result": "PASS",
+      "evidence": "275 project-authority claims and 462 historical-evidence claims remain separate axes; 96 mixed records are disclosed."
+    },
+    {
+      "dimension": "UNCERTAINTY_HONESTY",
+      "result": "PASS",
+      "evidence": "21 UNKNOWN records remain explicit; intervals and model realizations are never relabeled as historical exact values."
+    },
+    {
+      "dimension": "REALITY_INHERITANCE",
+      "result": "PASS",
+      "evidence": "451 reviews close every KEEP/MODIFY/REJECT/UNKNOWN inheritance candidate."
+    },
+    {
+      "dimension": "DAY0_FIELD_COVERAGE",
+      "result": "PASS",
+      "evidence": "6336 campaign-required fields; zero blocked and zero hidden defaults."
+    },
+    {
+      "dimension": "CORRELATION_AND_CONSERVATION",
+      "result": "PASS",
+      "evidence": "47/47 named calibration checks pass; actor-addressed and partition correlations are registered."
+    },
+    {
+      "dimension": "COMPOSITE_ACTOR_INTEGRITY",
+      "result": "PASS",
+      "evidence": "GER_CONF and ITA_CONF remain procedure-only composites and cannot double-count structural country state."
+    },
+    {
+      "dimension": "DIPLOMACY_EXECUTABILITY",
+      "result": "PASS",
+      "evidence": "8 campaign objects execute as authority-bounded effects; no treaty wording or obligation is invented."
+    },
+    {
+      "dimension": "TRANSPORT_AND_SUPPLY",
+      "result": "PASS",
+      "evidence": "64 nodes/105 candidate edges, 102 open, one connected component and 9 route tests; supply remains relative, not exact tonnage."
+    },
+    {
+      "dimension": "HWS35_STATIC_EXECUTABILITY",
+      "result": "PASS",
+      "evidence": "HWS 3.5.0 static audit passes for 64 countries and 230 actors with runtime month/event zero."
+    },
+    {
+      "dimension": "OPEN_EVIDENCE_CLASSIFICATION",
+      "result": "PASS",
+      "evidence": "12 OPEN_EVIDENCE items and 2 unresolved conflicts retain explicit executable/nonblocking semantics."
+    },
+    {
+      "dimension": "PRIMARY_VALIDATION",
+      "result": "PASS",
+      "evidence": "90/90 checks pass, including 46 schema and 44 semantic checks."
+    },
+    {
+      "dimension": "ADVERSARIAL_REVIEW",
+      "result": "PASS",
+      "evidence": "35/35 closure mutations detected from a valid baseline."
+    },
+    {
+      "dimension": "INDEPENDENT_SECOND_PASS",
+      "result": "PASS",
+      "evidence": "39/39 stdlib-only Python checks pass without importing the primary validator."
+    },
+    {
+      "dimension": "AUTHORIAL_DOCKET",
+      "result": "PASS_NONE",
+      "evidence": "No irreducible authorial completion item remains."
+    },
+    {
+      "dimension": "HWS_CORE_CHANGE",
+      "result": "PASS_NONE",
+      "evidence": "No HWS Core change is required."
+    },
+    {
+      "dimension": "1891_PLUS_SIMULATION",
+      "result": "PROHIBITED_NOT_RUN",
+      "evidence": "No scheduler or post-1890 step was invoked."
+    },
+    {
+      "dimension": "CANONICAL_FREEZE",
+      "result": "DISABLED",
+      "evidence": "The Candidate does not open Canonical Freeze."
+    }
+  ],
+  "candidate_recommendation": "CAMPAIGN_QUALIFIED",
+  "candidate_may_recommend_campaign_qualified": true,
+  "candidate_may_self_grant": false,
+  "campaign_qualified": false
+}

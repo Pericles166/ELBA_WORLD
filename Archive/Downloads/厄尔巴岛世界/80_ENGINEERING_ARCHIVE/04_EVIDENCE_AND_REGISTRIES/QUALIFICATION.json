@@ -1,0 +1,141 @@
+{
+  "artifact_id": "EUROPE1890-CAPABILITY-PACK-RC-QUALIFICATION",
+  "artifact_version": "1.0.0",
+  "generated_on": "2026-08-13",
+  "status": "RELEASE_CANDIDATE",
+  "stop_condition": "EUROPE-1890 CAPABILITY PACK RELEASE CANDIDATE",
+  "roadmap_release_level": "AUTHOR_GOVERNANCE_REVIEW_REQUIRED_BEFORE_CAMPAIGN_QUALIFIED",
+  "mandatory_rc_dimensions_pass_or_explicitly_blocked": true,
+  "campaign_qualified": false,
+  "canonical_campaign_authority": false,
+  "day1_preparation_authorized": false,
+  "dimensions": [
+    {
+      "dimension": "CANON_FIDELITY",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "0 hard Canon conflicts; byte-identical authority inputs; no Canon/Day-0 mutation."
+    },
+    {
+      "dimension": "SOURCE_PROVENANCE",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "58 sources and 724 provenance records close."
+    },
+    {
+      "dimension": "CLAIM_TRACEABILITY",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "623 claims cross-reference sources, provenance and uncertainty."
+    },
+    {
+      "dimension": "CONFLICT_PRESERVATION",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "22 groups retained; 2 remain explicitly unresolved."
+    },
+    {
+      "dimension": "UNCERTAINTY_PRESERVATION",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "20 UNKNOWN and 2 provisional quantitative claims remain labeled."
+    },
+    {
+      "dimension": "REALITY_INHERITANCE_VALIDATION",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "408 reviews with KEEP/MODIFY/REJECT/UNKNOWN preserved."
+    },
+    {
+      "dimension": "SCHEMA_VALIDATION",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "Evidence, ontology, diplomacy, economic, military, spatial and calibration schemas are included and validated."
+    },
+    {
+      "dimension": "IDENTITY_INTEGRITY",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "Actor/person/office/institution identities remain distinct; prohibited reality templates fail closed."
+    },
+    {
+      "dimension": "AUTHORITY_INTEGRITY",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "Legal authority is separated from behavioral influence; HWS procedures use exact compound semantics."
+    },
+    {
+      "dimension": "TREATY_COMMITMENT_INTEGRITY",
+      "mandatory_for_rc": true,
+      "result": "PASS_WITH_REQUIRED_UNKNOWNS_BLOCKED",
+      "evidence": "Treaty/commitment structures exist; incomplete HWS diplomacy objects are not emitted."
+    },
+    {
+      "dimension": "QUANTITATIVE_UNIT_CONSISTENCY",
+      "mandatory_for_rc": true,
+      "result": "PASS_FOR_AVAILABLE_COMPARATORS_NOT_DAY0_NUMERIC_QUALIFICATION",
+      "evidence": "Available comparator units conserve; no UNKNOWN/interval becomes scalar."
+    },
+    {
+      "dimension": "CROSS_DOMAIN_CONSERVATION",
+      "mandatory_for_rc": true,
+      "result": "PASS_FAIL_CLOSED",
+      "evidence": "EP8 enumerates all 66×7 interfaces and declares all untestable scope."
+    },
+    {
+      "dimension": "HWS_ADAPTER_CONTRACT",
+      "mandatory_for_rc": true,
+      "result": "PASS_PROCEDURAL_AND_FAIL_CLOSED_QUANTITATIVE",
+      "evidence": "HWS 3.5.0 procedural integration passes; quantitative initialization remains blocked."
+    },
+    {
+      "dimension": "DETERMINISTIC_BUILD_MANIFEST",
+      "mandatory_for_rc": true,
+      "result": "PASS_READY_FOR_PACKAGE_TOOL_ENFORCEMENT",
+      "evidence": "EP10 validators pass; package tool must still prove clean staging, byte-identical dual build, extraction, clean-copy validation and member checksums."
+    },
+    {
+      "dimension": "REPLAY_CHECKPOINT_COMPATIBILITY",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "HWS checkpoint/event/replay attacks pass within 1890."
+    },
+    {
+      "dimension": "INDEPENDENT_AUDIT",
+      "mandatory_for_rc": true,
+      "result": "PASS_WITH_DECLARED_SINGLE_ENVIRONMENT_LIMITATION",
+      "evidence": "EP9 uses new detectors and independent local extractions; no external second OS node is claimed."
+    },
+    {
+      "dimension": "RED_TEAM_CLOSURE",
+      "mandatory_for_rc": true,
+      "result": "PASS",
+      "evidence": "EP9 detects 43/43 mandatory attacks; EP10 adds release-assembly attacks."
+    },
+    {
+      "dimension": "CAMPAIGN_AUTHORITY",
+      "mandatory_for_rc": true,
+      "result": "NOT_GRANTED_PENDING_AUTHOR_GOVERNANCE_REVIEW",
+      "evidence": "The RC cannot self-open Canonical Freeze or authorize Day-1."
+    },
+    {
+      "dimension": "DAY0_NUMERIC_INITIALIZATION",
+      "mandatory_for_rc": true,
+      "result": "NOT_READY_FAIL_CLOSED",
+      "evidence": "No Europe-wide executable numeric initialization is qualified."
+    },
+    {
+      "dimension": "POST_1890_EXECUTION",
+      "mandatory_for_rc": true,
+      "result": "PROHIBITED_AND_NOT_RUN",
+      "evidence": "No 1891+ simulation or trajectory fit is present."
+    }
+  ],
+  "ep10_validation": {
+    "status": "PASS",
+    "check_total": 147,
+    "attack_count": 22,
+    "detected_attack_count": 22,
+    "release_gate_status": "RELEASE_CANDIDATE"
+  }
+}

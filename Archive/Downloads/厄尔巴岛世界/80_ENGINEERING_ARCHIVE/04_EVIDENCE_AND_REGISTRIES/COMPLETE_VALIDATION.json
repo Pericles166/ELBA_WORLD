@@ -1,0 +1,50 @@
+{
+  "artifact_id": "EUROPE1890-EP10-COMPLETE-VALIDATION",
+  "artifact_version": "1.0.0",
+  "generated_on": "2026-08-13",
+  "status": "PASS",
+  "component_baseline": {
+    "validation_run_count": 45,
+    "check_total": 43348,
+    "pass_count": 43348
+  },
+  "ep10_release_candidate": {
+    "validator_run_count": 4,
+    "check_total": 147,
+    "pass_count": 147,
+    "release_attack_count": 22,
+    "detected_release_attack_count": 22,
+    "primary_schema_checks": 46,
+    "validators": [
+      {
+        "artifact": "EUROPE1890-EP10-RELEASE-ATTACK-RESULTS",
+        "status": "PASS",
+        "check_total": 27,
+        "pass_count": 27
+      },
+      {
+        "artifact": "EUROPE1890-EP10-VALIDATION",
+        "status": "PASS",
+        "check_total": 81,
+        "pass_count": 81
+      },
+      {
+        "artifact": "EUROPE1890-EP10-INDEPENDENT-SECOND-PASS-VALIDATION",
+        "status": "PASS",
+        "check_total": 31,
+        "pass_count": 31
+      },
+      {
+        "artifact": "EUROPE1890-EP10-RELEASE-GATE-VALIDATION",
+        "status": "RELEASE_CANDIDATE",
+        "check_total": 8,
+        "pass_count": 8
+      }
+    ]
+  },
+  "combined_bound_observations": {
+    "check_total": 43495,
+    "pass_count": 43495
+  },
+  "interpretation": "Component totals come from deterministic component release audits. EP10 totals count four unique RC validators once; repeated clean-copy runs prove reproducibility and are not added again."
+}

@@ -1,0 +1,31 @@
+{
+  "claim_policy_id": "fixture",
+  "revision_id": "fixture",
+  "target_level": "fixture",
+  "rules": [],
+  "evidence_ceiling_rules": {},
+  "uncertainty_language_rules": {},
+  "downgrade_rules": {},
+  "abstention_rules": {},
+  "override_policy_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "status": "CANDIDATE",
+  "authority_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  }
+}

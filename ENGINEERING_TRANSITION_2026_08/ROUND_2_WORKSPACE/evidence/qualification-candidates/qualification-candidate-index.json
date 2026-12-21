@@ -1,0 +1,3924 @@
+{
+  "architecture_conformance_ref": {
+    "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+    "object_id": "urn:elba:v3:evidence:wp18:architecture-conformance",
+    "ref_type": "artifact",
+    "revision_id": "0eed385dd4eb66aa6e2e598c556984b8dca2be267997b67d1c8c6aae755a41e6",
+    "schema_sha256": null,
+    "selector": null,
+    "sha256": "0eed385dd4eb66aa6e2e598c556984b8dca2be267997b67d1c8c6aae755a41e6",
+    "valid_time": null
+  },
+  "authority_gate": {
+    "activation": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+    "canon": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+    "deployment_ready": false,
+    "external_authority_reconciliation": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+    "official_execution": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+    "publication": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+    "q0_qualification_ready": "QUALIFICATION_CANDIDATE_PACKAGE_COMPLETE",
+    "q1_qualification_granted": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+    "qualification_performed": false,
+    "release_acceptance": "BLOCKED_EXTERNAL_SIGNING_IDENTITY_AND_TOOL_REQUIRED",
+    "requalification_performed": false,
+    "signed_qualification_envelope_issued": false,
+    "signed_release_candidate_available": false
+  },
+  "candidate_only": true,
+  "candidates": [
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-simulation-runtime-kernel-54847f784ca6d364.json",
+        "sha256": "54847f784ca6d36421861928a3ceed020e9e5edb3499c1c057f8db755b20006a"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:simulation.runtime-kernel:05447b2dad77fb6bdd88b45756889ed8243f68f3c60ee39b70a6920dc258851d",
+      "family_id": "simulation",
+      "primary_family": "Simulation Qualification",
+      "scope_id": "simulation.runtime-kernel",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-simulation-scheduler-composition-implementation-conformance-569234e0469e86a6.json",
+        "sha256": "569234e0469e86a646b4593fa5c6eddd806bb795148f5e8ad6ac4758681d1f17"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:simulation.scheduler-composition-implementation-conformance:b3d2dbd725e8ab4731b00021e901b07e0ff36fc59361efb365c58f5e64a392fc",
+      "family_id": "simulation",
+      "primary_family": "Simulation Qualification",
+      "scope_id": "simulation.scheduler-composition-implementation-conformance",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-simulation-control-plane-gui-live-conformance-0a9c32d631e50f80.json",
+        "sha256": "0a9c32d631e50f8091b387139a653c01733b1a9440236794b8aa4fe7cd8c0f81"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:simulation.control-plane-gui-live-conformance:821ababd941acd864da11e2edac4f89017951c98aaa93b3f6a3ff6f8c5a5919d",
+      "family_id": "simulation",
+      "primary_family": "Simulation Qualification",
+      "scope_id": "simulation.control-plane-gui-live-conformance",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historical-world-global-causal-coverage-50451f57afc793c1.json",
+        "sha256": "50451f57afc793c1889b29db12c1434ebe6af6d6060857dbfd5e234766a28b1d"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historical-world.global-causal-coverage:f2237f78457f0c07b6d29e9ee2945a4b552a809c39d0a1447dd4aa2e4bf5438a",
+      "family_id": "historical-world",
+      "primary_family": "Historical World Qualification",
+      "scope_id": "historical-world.global-causal-coverage",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historical-world-dynamic-resolution-dbfa87f2871a9973.json",
+        "sha256": "dbfa87f2871a997345a03511713626270e3773a27cf2cbdb2e49b30f9eadb2fd"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historical-world.dynamic-resolution:318ca267a4bec2be7a88e8733731d8a6e25d8ef252e2df6c0fc347f6bc5e433a",
+      "family_id": "historical-world",
+      "primary_family": "Historical World Qualification",
+      "scope_id": "historical-world.dynamic-resolution",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historical-world-entity-lifecycle-lineage-50942e4c653b92f9.json",
+        "sha256": "50942e4c653b92f93b3230720e77ec5dc966b80e7db0512fd253fe2057f9faf8"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historical-world.entity-lifecycle-lineage:b3323d334f55fa82b855bad26d8e6c535c662e29b6be4c5b6a63afdb511342ce",
+      "family_id": "historical-world",
+      "primary_family": "Historical World Qualification",
+      "scope_id": "historical-world.entity-lifecycle-lineage",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historical-world-semantic-continuity-a7efe89da50e8962.json",
+        "sha256": "a7efe89da50e896233539c2e45a2046ccee7a9bed970f32aad23951de8765a82"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historical-world.semantic-continuity:4cbebed7427bcbffab9bea42cbbe5c2d35e0f942e89b11fb0e8a2d536b1de811",
+      "family_id": "historical-world",
+      "primary_family": "Historical World Qualification",
+      "scope_id": "historical-world.semantic-continuity",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historical-world-long-horizon-evolution-626812547aeac7cc.json",
+        "sha256": "626812547aeac7cc0af0a0f8b7f1195661724d99da857f86f9937f5b89a31fba"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historical-world.long-horizon-evolution:29ec21613e4d0d756825da63f8131ce1dfdb7da5d074ff453f7e360ce1498b51",
+      "family_id": "historical-world",
+      "primary_family": "Historical World Qualification",
+      "scope_id": "historical-world.long-horizon-evolution",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historical-world-harm-preserving-retention-355db9863a1e143b.json",
+        "sha256": "355db9863a1e143b9e11381151e416bee95365dddbb133696d3a4c64c7a44b0c"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historical-world.harm-preserving-retention:9e56d322faffeabba37fc25b5f818b2b18148a5b08f3fddf27f153e817dbd012",
+      "family_id": "historical-world",
+      "primary_family": "Historical World Qualification",
+      "scope_id": "historical-world.harm-preserving-retention",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-causal-model-cross-model-composition-7bb928b6acaa79d0.json",
+        "sha256": "7bb928b6acaa79d075510952b8c95d8f62573de2e605fe0ca2b0c12117bd5e33"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:causal-model.cross-model-composition:a6a958eee419b0bf8438dde2b5a47fa50e43da54d6d9ba8872dcb969a53415a6",
+      "family_id": "causal-model",
+      "primary_family": "Causal Model Qualification",
+      "scope_id": "causal-model.cross-model-composition",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-causal-model-global-boundary-closure-0d127a65f4ad4733.json",
+        "sha256": "0d127a65f4ad4733f95d361843f05fadf26263dc6e813fb96d8368da872e68ab"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:causal-model.global-boundary-closure:ab3cb8afadb289fc1769ade65970cfd17ddbfff2fcec9e22fdfce437526dfa96",
+      "family_id": "causal-model",
+      "primary_family": "Causal Model Qualification",
+      "scope_id": "causal-model.global-boundary-closure",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-causal-model-uncertainty-sensitivity-a61f0f39f15d980d.json",
+        "sha256": "a61f0f39f15d980d8fe9228b254953c937a470e03c79ded2c3a7c004ad97a704"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:causal-model.uncertainty-sensitivity:8ecdb66488087fb62f6d8761908072fb6d3dc96390cf552bac9158c7bf3993ff",
+      "family_id": "causal-model",
+      "primary_family": "Causal Model Qualification",
+      "scope_id": "causal-model.uncertainty-sensitivity",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-causal-model-resolution-dependent-causal-validity-fa7d5ad2f3933d65.json",
+        "sha256": "fa7d5ad2f3933d65329024830a82124edcd25cef11514bc7aca7d16858c22828"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:causal-model.resolution-dependent-causal-validity:8fb5ea76ea6d71373fa78d4801499a3186864ecea1de1d9e2767ccf8e9e3b4ad",
+      "family_id": "causal-model",
+      "primary_family": "Causal Model Qualification",
+      "scope_id": "causal-model.resolution-dependent-causal-validity",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-causal-model-branch-comparability-eda4209a4ab8ad9e.json",
+        "sha256": "eda4209a4ab8ad9ec9481b948a943604ab83564a40de0d20e1cc080770e919b8"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:causal-model.branch-comparability:4b6d152aa35ca0e594901d8183fc67f789634aaf73ff37ec61df49b0bc962c5c",
+      "family_id": "causal-model",
+      "primary_family": "Causal Model Qualification",
+      "scope_id": "causal-model.branch-comparability",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-ehs-evidence-integrity-c45a85ce068fc94e.json",
+        "sha256": "c45a85ce068fc94e045513923eae3191f29febf37684324e47a27f0c16ddb9a1"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:ehs.evidence-integrity:3746ee085b9f171315c1ffa20a10940122e157cd7e8aa178397547976a58f1ea",
+      "family_id": "ehs",
+      "primary_family": "EHS Qualification",
+      "scope_id": "ehs.evidence-integrity",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-ehs-structural-independent-review-546eafeede1dcaac.json",
+        "sha256": "546eafeede1dcaac3783276a0c88443ae625960ac13256ed6cc02e7bc4084f1b"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:ehs.structural-independent-review:09fe9ed6aaa5883b2b0f8b90c8d79e8555857b215086f05dd9a55833ed71d221",
+      "family_id": "ehs",
+      "primary_family": "EHS Qualification",
+      "scope_id": "ehs.structural-independent-review",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-ehs-agent-model-tool-assurance-232af3882338c6e5.json",
+        "sha256": "232af3882338c6e5fd2d508e218e5839aa1cf0f4ccbd7261acd89b0fe9333c61"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:ehs.agent-model-tool-assurance:45f5d19ca406b770fd37342fb5c5b7b4344435d1496a0ac737b9f8b3cf579c27",
+      "family_id": "ehs",
+      "primary_family": "EHS Qualification",
+      "scope_id": "ehs.agent-model-tool-assurance",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-ehs-incident-suspend-correct-propagation-2c3df64408c74dcf.json",
+        "sha256": "2c3df64408c74dcf67bd4fd9a69d5831ee6f308b5b494bcac838add00c53023b"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:ehs.incident-suspend-correct-propagation:294b361db7b7836d43a68f7fcd4604f7588f750c0f6920ed69c04cb5baf5ffa0",
+      "family_id": "ehs",
+      "primary_family": "EHS Qualification",
+      "scope_id": "ehs.incident-suspend-correct-propagation",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historiographical-product-claim-evidence-uncertainty-language-7f44625645f4a7de.json",
+        "sha256": "7f44625645f4a7dec0520b151aba5252094d7948127ec0a97ffc6a4b0def13c4"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.claim-evidence-uncertainty-language:d98a94c2227924e396df3e719f0059fbca7848bfc1f85dc3448a479fbc47a46a",
+      "family_id": "historiographical-product",
+      "primary_family": "Historiographical Product Qualification",
+      "scope_id": "historiographical-product.claim-evidence-uncertainty-language",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historiographical-product-citation-rendering-78ea4965b3e3c548.json",
+        "sha256": "78ea4965b3e3c548aa5fc46fe19d55b9a589f90d9ef3d98b41e78b484db116a5"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.citation-rendering:d61035d5dc2d7620c127ec12b464c4df62c7492d0a4b5619a127ba7f187d136e",
+      "family_id": "historiographical-product",
+      "primary_family": "Historiographical Product Qualification",
+      "scope_id": "historiographical-product.citation-rendering",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historiographical-product-independent-harm-review-6f0e02ae15fcab1a.json",
+        "sha256": "6f0e02ae15fcab1a1ee3b3dd43a7b0b42c95d3746660b72c9169bc6512423e94"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.independent-harm-review:55c97e672bdbe777e1af49bd518f38f3bbe4da4a011ccfc0593f0b65fcbde34e",
+      "family_id": "historiographical-product",
+      "primary_family": "Historiographical Product Qualification",
+      "scope_id": "historiographical-product.independent-harm-review",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historiographical-product-revision-status-b9a9c3fda99ee675.json",
+        "sha256": "b9a9c3fda99ee675bc65e8fccfd7a38c175acc868499c7355527f21c85690811"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.revision-status:9b5f08a58e8a077e9611c91f4caeb703d72eaf977373234e2b9cd77b3e2ae631",
+      "family_id": "historiographical-product",
+      "primary_family": "Historiographical Product Qualification",
+      "scope_id": "historiographical-product.revision-status",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/candidate-historiographical-product-publication-canon-separation-9b9961b2f9c64650.json",
+        "sha256": "9b9961b2f9c6465085a3192c5ddee11c9162f4d7703ed66873d6b4d169840d61"
+      },
+      "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.publication-canon-separation:deea278bcb3a7927b8ddefe59ee76bcef2b1158bf1e0d56bfd516547186c7c4f",
+      "family_id": "historiographical-product",
+      "primary_family": "Historiographical Product Qualification",
+      "scope_id": "historiographical-product.publication-canon-separation",
+      "status": "CANDIDATE"
+    }
+  ],
+  "deployment_ready": false,
+  "external_authority_reconciliation": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+  "invalidation_graph": {
+    "path": "evidence/qualification-candidates/qualification-invalidation-graph.json",
+    "sha256": "bbaebf9b15193c959f4ae359a5e3f74b3cfdb66cacc7d6ccd56705fa200dc582"
+  },
+  "primary_profiles": [
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/profiles/profile-simulation-3baaa39f237cf3d4.json",
+        "sha256": "3baaa39f237cf3d481b6d2cc796ded2a7e2ded61a92accc81b88a5acc4e5d8f5"
+      },
+      "primary_family": "Simulation Qualification",
+      "profile_id": "urn:elba:v3:qualification-profile:simulation",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/profiles/profile-historical-world-f5fe9e5d5880cbae.json",
+        "sha256": "f5fe9e5d5880cbae60545180e71274a6c35633cee320efd0ad373550fcb4c192"
+      },
+      "primary_family": "Historical World Qualification",
+      "profile_id": "urn:elba:v3:qualification-profile:historical-world",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/profiles/profile-causal-model-be4751d1ef19a324.json",
+        "sha256": "be4751d1ef19a324b4356e09d7750d2d3e68103ab2b924fd2ce6c672f8fbeb2c"
+      },
+      "primary_family": "Causal Model Qualification",
+      "profile_id": "urn:elba:v3:qualification-profile:causal-model",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/profiles/profile-ehs-317b9e293e76d895.json",
+        "sha256": "317b9e293e76d8950c8103562efd838904132d26ddc4477485b0fb48a8cb1df8"
+      },
+      "primary_family": "EHS Qualification",
+      "profile_id": "urn:elba:v3:qualification-profile:ehs",
+      "status": "CANDIDATE"
+    },
+    {
+      "artifact": {
+        "path": "evidence/qualification-candidates/profiles/profile-historiographical-product-f5c519a00da85bd2.json",
+        "sha256": "f5c519a00da85bd2357429bcacc23fac719f2811e41d9266ebde47afad3de9f0"
+      },
+      "primary_family": "Historiographical Product Qualification",
+      "profile_id": "urn:elba:v3:qualification-profile:historiographical-product",
+      "status": "CANDIDATE"
+    }
+  ],
+  "qualification_authority_inference": "NONE",
+  "qualification_performed": false,
+  "qualification_scope_reconciliation": {
+    "authority_inference": "NONE",
+    "blueprint_named_scope_count": 22,
+    "blueprint_named_scope_ids": [
+      "causal-model.branch-comparability",
+      "causal-model.cross-model-composition",
+      "causal-model.global-boundary-closure",
+      "causal-model.resolution-dependent-causal-validity",
+      "causal-model.uncertainty-sensitivity",
+      "ehs.agent-model-tool-assurance",
+      "ehs.evidence-integrity",
+      "ehs.structural-independent-review",
+      "historical-world.dynamic-resolution",
+      "historical-world.entity-lifecycle-lineage",
+      "historical-world.global-causal-coverage",
+      "historical-world.harm-preserving-retention",
+      "historical-world.long-horizon-evolution",
+      "historical-world.semantic-continuity",
+      "historiographical-product.citation-rendering",
+      "historiographical-product.claim-evidence-uncertainty-language",
+      "historiographical-product.independent-harm-review",
+      "historiographical-product.publication-canon-separation",
+      "historiographical-product.revision-status",
+      "simulation.control-plane-gui-live-conformance",
+      "simulation.runtime-kernel",
+      "simulation.scheduler-composition-implementation-conformance"
+    ],
+    "blueprint_only_scope_ids": [
+      "historical-world.long-horizon-evolution"
+    ],
+    "blueprint_source": {
+      "bytes": 114605,
+      "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+      "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+    },
+    "final_spec_named_scope_count": 22,
+    "final_spec_named_scope_ids": [
+      "causal-model.branch-comparability",
+      "causal-model.cross-model-composition",
+      "causal-model.global-boundary-closure",
+      "causal-model.resolution-dependent-causal-validity",
+      "causal-model.uncertainty-sensitivity",
+      "ehs.agent-model-tool-assurance",
+      "ehs.evidence-integrity",
+      "ehs.incident-suspend-correct-propagation",
+      "ehs.structural-independent-review",
+      "historical-world.dynamic-resolution",
+      "historical-world.entity-lifecycle-lineage",
+      "historical-world.global-causal-coverage",
+      "historical-world.harm-preserving-retention",
+      "historical-world.semantic-continuity",
+      "historiographical-product.citation-rendering",
+      "historiographical-product.claim-evidence-uncertainty-language",
+      "historiographical-product.independent-harm-review",
+      "historiographical-product.publication-canon-separation",
+      "historiographical-product.revision-status",
+      "simulation.control-plane-gui-live-conformance",
+      "simulation.runtime-kernel",
+      "simulation.scheduler-composition-implementation-conformance"
+    ],
+    "final_spec_only_scope_ids": [
+      "ehs.incident-suspend-correct-propagation"
+    ],
+    "final_spec_source": {
+      "bytes": 86803,
+      "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+      "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+    },
+    "new_primary_family_created": false,
+    "reconciled_scope_count": 23,
+    "reconciled_scope_ids": [
+      "causal-model.branch-comparability",
+      "causal-model.cross-model-composition",
+      "causal-model.global-boundary-closure",
+      "causal-model.resolution-dependent-causal-validity",
+      "causal-model.uncertainty-sensitivity",
+      "ehs.agent-model-tool-assurance",
+      "ehs.evidence-integrity",
+      "ehs.incident-suspend-correct-propagation",
+      "ehs.structural-independent-review",
+      "historical-world.dynamic-resolution",
+      "historical-world.entity-lifecycle-lineage",
+      "historical-world.global-causal-coverage",
+      "historical-world.harm-preserving-retention",
+      "historical-world.long-horizon-evolution",
+      "historical-world.semantic-continuity",
+      "historiographical-product.citation-rendering",
+      "historiographical-product.claim-evidence-uncertainty-language",
+      "historiographical-product.independent-harm-review",
+      "historiographical-product.publication-canon-separation",
+      "historiographical-product.revision-status",
+      "simulation.control-plane-gui-live-conformance",
+      "simulation.runtime-kernel",
+      "simulation.scheduler-composition-implementation-conformance"
+    ],
+    "reconciliation_rule": "STRICT_UNION_NO_SCOPE_COLLAPSED_NO_NEW_PRIMARY_FAMILY",
+    "status": "SOURCE_LEVEL_SCOPE_RECONCILIATION_EXPLICIT"
+  },
+  "release_acceptance": "BLOCKED_EXTERNAL_SIGNING_IDENTITY_AND_TOOL_REQUIRED",
+  "requalification_performed": false,
+  "schema": "ELBA-V3-WP18-QUALIFICATION-CANDIDATE-INDEX-1",
+  "signed_release_candidate_available": false,
+  "status": "Q0_QUALIFICATION_READY_CANDIDATE_ONLY",
+  "subject_manifest": {
+    "path": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "sha256": "cc72ab5006896d66c199d5e014db20a97641ae336f9f2ad4d1e97e35450a6045"
+  },
+  "transitivity": "PROHIBITED",
+  "version": "1.0.0",
+  "wp19_release_handoff": {
+    "authority_effect": "NONE",
+    "binding_roots": {
+      "configuration_root": {
+        "artifact_count": 5,
+        "artifact_manifest": [
+          {
+            "bytes": 1079,
+            "path": "Directory.Build.props",
+            "sha256": "e31845d01d07447544a9452ba9ab3ff9d58b7f5655bba4695895fcbb45cba2bd"
+          },
+          {
+            "bytes": 239,
+            "path": "Directory.Packages.props",
+            "sha256": "dec98c24a542e5443014038bee8748a04e69fd876c570053da47e1eb07e87972"
+          },
+          {
+            "bytes": 110,
+            "path": "global.json",
+            "sha256": "361c2cdfdaf6f3dc337abf6b617a53d768b5f6f6001d0152ba6e9187e09dfe26"
+          },
+          {
+            "bytes": 1167,
+            "path": "pyproject.toml",
+            "sha256": "4813f3d189f6ec5c393365fb9594fe70ea7e408e10d66ebbeb10f965994b5a0b"
+          },
+          {
+            "bytes": 2554,
+            "path": "WORKSPACE_POLICY.md",
+            "sha256": "1dd8c20c11062ed98548eaad3137aefda09ec31fe9b061303380bc3a905dfc55"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:configuration",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "cb59fa3734cb667a50fa1a14ad863264d14f020790e8d0e0e43440c685376fb0",
+        "selectors": [
+          "WORKSPACE_POLICY.md",
+          "pyproject.toml",
+          "global.json",
+          "Directory.Build.props",
+          "Directory.Packages.props"
+        ]
+      },
+      "contract_root": {
+        "artifact_count": 357,
+        "artifact_manifest": [
+          {
+            "bytes": 2180,
+            "path": "contracts/v3/authority/authority-envelope.schema.json",
+            "sha256": "1695ff3e8ade873b185d4ee35562b4d74c76c96fc5a19d67acf5638fb3f82ebf"
+          },
+          {
+            "bytes": 1756,
+            "path": "contracts/v3/authority/authority-resolution-result.schema.json",
+            "sha256": "832307652bec1d47d6b8d2efddd228d9337ef1f941b8228f83f5b5b4d58f49d8"
+          },
+          {
+            "bytes": 1737,
+            "path": "contracts/v3/authority/authorization-decision.schema.json",
+            "sha256": "ea55454cd270975b0db62808eca7f294991f21295889c9123659076ccbd9e5b9"
+          },
+          {
+            "bytes": 1922,
+            "path": "contracts/v3/authority/capability-grant.schema.json",
+            "sha256": "2b47cd33c5ffaefdc604d5b6e28c9db1681c0dc72c3dc5778e1b647de75d115b"
+          },
+          {
+            "bytes": 1720,
+            "path": "contracts/v3/authority/permission-decision.schema.json",
+            "sha256": "3a4b24428dd02022be77a0735fbf1aea97e2c68aa6c110dcec952984856fe915"
+          },
+          {
+            "bytes": 1226,
+            "path": "contracts/v3/authority/signature-envelope.schema.json",
+            "sha256": "bddd310f1b0649f8a8fb8f9c7eb232c446fdb7d4aa1fd02b6c4c07a3f5b76e7a"
+          },
+          {
+            "bytes": 4070,
+            "path": "contracts/v3/authority/signature-test-vectors.json",
+            "sha256": "dc5fc8656934283fdbc019f57b6fb255c8f765e2719c299ccb3d5994fc96ee0c"
+          },
+          {
+            "bytes": 1311,
+            "path": "contracts/v3/authority/signed-envelope.schema.json",
+            "sha256": "f3268b18dc76424c5fb19f0319e8491f04f4f2557e1eace643d657d02a8dd0f8"
+          },
+          {
+            "bytes": 1580,
+            "path": "contracts/v3/authority/supersession-edge.schema.json",
+            "sha256": "dadc50c25a3d17ee1eedf8d285275f67c89a4668fa98ea81e9fcbff370a3df0c"
+          },
+          {
+            "bytes": 1904,
+            "path": "contracts/v3/authority/trust-binding.schema.json",
+            "sha256": "a30c26019827b8e3c5d45c89b71c915a27ec7ce3e35d55c9a011ae881fffbf68"
+          },
+          {
+            "bytes": 2411,
+            "path": "contracts/v3/authority/trust-policy.schema.json",
+            "sha256": "2ecdfe0ab74f7ff0aab00bbeb33d452a772a24007d5baf111bd5f5df56652a29"
+          },
+          {
+            "bytes": 1682,
+            "path": "contracts/v3/authority/trust-root-update-envelope.schema.json",
+            "sha256": "66d6f9aaa70520a372c43d096bc0f324154cd9f4be737f37ce0f9ebc320f36a8"
+          },
+          {
+            "bytes": 1571,
+            "path": "contracts/v3/authority/write-boundary.schema.json",
+            "sha256": "52121c7370529d7b14f2a61b0ee4ec0839a2860544903782f84c5055929afb77"
+          },
+          {
+            "bytes": 1832,
+            "path": "contracts/v3/canon/canon-admission-record.schema.json",
+            "sha256": "906a545427422936c165c3a0082ca5c0da2458705a6c835f7248017b4d00d8c8"
+          },
+          {
+            "bytes": 2303,
+            "path": "contracts/v3/canon/canon-decision.schema.json",
+            "sha256": "2c378bfc14f5183edf998e047c7642ccdc2baf335c360c4dddf2252510af6367"
+          },
+          {
+            "bytes": 2466,
+            "path": "contracts/v3/ehs/activity-plan.schema.json",
+            "sha256": "7c331c2a904a4013360c509b16329f9b2fe5add0f59ae704e47e571c636c16e6"
+          },
+          {
+            "bytes": 1933,
+            "path": "contracts/v3/ehs/adjudication.schema.json",
+            "sha256": "bdfc6265398797ee4f498af92c2d4a34ec1a3381ac37bf67e7bf92854121675d"
+          },
+          {
+            "bytes": 1882,
+            "path": "contracts/v3/ehs/agent-identity.schema.json",
+            "sha256": "ae5e48f34703e2775a09e821156c29be3fd1ba52111eb52a4b52b076e634f201"
+          },
+          {
+            "bytes": 3887,
+            "path": "contracts/v3/ehs/agent-run.schema.json",
+            "sha256": "0678cd4eef875e27fde6ede1a0687f55d967d92349679bd974276431f91f7677"
+          },
+          {
+            "bytes": 1570,
+            "path": "contracts/v3/ehs/ai-provider-identity.schema.json",
+            "sha256": "aaf95f6cc6fac5406adf30644a449499a648a704108ed9085e2f0e06c675f804"
+          },
+          {
+            "bytes": 3424,
+            "path": "contracts/v3/ehs/causal-explanation.schema.json",
+            "sha256": "59450b1f4ffe7cb14018741adedd65be6a87e6f0aaecfc846b9559b9d268bd5f"
+          },
+          {
+            "bytes": 1948,
+            "path": "contracts/v3/ehs/citation.schema.json",
+            "sha256": "e16b8edd998d8c75f63cc8a7a9b9f8db044045b2a3e685fdc1e639e577fb9a34"
+          },
+          {
+            "bytes": 1476,
+            "path": "contracts/v3/ehs/claim-dependency.schema.json",
+            "sha256": "b5e6b9f940fdf62b1ef146f588d746b6f3fcb5f943162a24e98e88081389fa12"
+          },
+          {
+            "bytes": 2247,
+            "path": "contracts/v3/ehs/claim-evidence-link.schema.json",
+            "sha256": "ff9b13b95013e8345292535097a876ba0f9b017faeb28bf9965d0e02185e7962"
+          },
+          {
+            "bytes": 1790,
+            "path": "contracts/v3/ehs/claim-policy.schema.json",
+            "sha256": "917d901caf8bc613c1442a3baa2084d8053fb55084b4961e0a98b12c87235b48"
+          },
+          {
+            "bytes": 3072,
+            "path": "contracts/v3/ehs/claim.schema.json",
+            "sha256": "273fec4c19fff235eb4b1e77fe24dad9b8f896781ff99aea95cec7bb5289880a"
+          },
+          {
+            "bytes": 2384,
+            "path": "contracts/v3/ehs/counterfactual-comparison.schema.json",
+            "sha256": "587085008b4d6ebf9722399c7f0af94cedc96f57df1b6aa8224bcbacefd8d32c"
+          },
+          {
+            "bytes": 2499,
+            "path": "contracts/v3/ehs/evidence-admission.schema.json",
+            "sha256": "7950d578eca7a9f77699eca03ed4da4d6f0c8995a397df8c4cdbc316a1d81287"
+          },
+          {
+            "bytes": 2284,
+            "path": "contracts/v3/ehs/evidence-item.schema.json",
+            "sha256": "c21c3a99c3fec7ab27da699a3fa4b1fc0c35145cb1495a0147977ed67e40f4b8"
+          },
+          {
+            "bytes": 2344,
+            "path": "contracts/v3/ehs/harm-representation.schema.json",
+            "sha256": "461e59a469cb618091aa9f7f0f0d5143ae90cfc756c21826ff516d12b8c00ffe"
+          },
+          {
+            "bytes": 2324,
+            "path": "contracts/v3/ehs/harm-review.schema.json",
+            "sha256": "9b79f8e39e4045122b0533184bf3de6749f944ae7356ae7e873d4448e22a7a81"
+          },
+          {
+            "bytes": 2319,
+            "path": "contracts/v3/ehs/hypothesis.schema.json",
+            "sha256": "cac682e7dbc7c497c702dcd980867c75c7030e00692264edcda7995a2dcc7c4d"
+          },
+          {
+            "bytes": 2110,
+            "path": "contracts/v3/ehs/independence-assessment.schema.json",
+            "sha256": "9c45edf7452011d021b43021d2dd81d34f81d322e916653806f3c8c6e2b82c68"
+          },
+          {
+            "bytes": 3587,
+            "path": "contracts/v3/ehs/product.schema.json",
+            "sha256": "7b7646a2405c6c031bd8d0ee0436cd0b7df2436bef16c16e851d9fee6470376a"
+          },
+          {
+            "bytes": 3448,
+            "path": "contracts/v3/ehs/research-charter.schema.json",
+            "sha256": "3cf51e554626396b7c8fe89af85b74887fbb9b2073ca45c496638789884e2725"
+          },
+          {
+            "bytes": 2519,
+            "path": "contracts/v3/ehs/research-question.schema.json",
+            "sha256": "8a2b6a8fc79987679f7e82fbf5c6d379e40af8da92111b795362e6bc637c4f0d"
+          },
+          {
+            "bytes": 2027,
+            "path": "contracts/v3/ehs/review-assignment.schema.json",
+            "sha256": "8fa52918e7eef9658b51869bbfcd0657b0a54088815c4b8d6d7ece6dadcd8de1"
+          },
+          {
+            "bytes": 1764,
+            "path": "contracts/v3/ehs/review-record.schema.json",
+            "sha256": "1171dee386a615bfa92ac85fd3780f60551ac3996071c4b101c00d832247c933"
+          },
+          {
+            "bytes": 2308,
+            "path": "contracts/v3/ehs/review-report.schema.json",
+            "sha256": "d9580e36477755065525220714b9227e1c746cec80148f16ce4b8581e0f93679"
+          },
+          {
+            "bytes": 1673,
+            "path": "contracts/v3/ehs/review-submission.schema.json",
+            "sha256": "55763d05b455b7b38a1052d0c3e3561dd3bf9a8041f7f892e9370a251c5e4518"
+          },
+          {
+            "bytes": 1886,
+            "path": "contracts/v3/ehs/revision-impact.schema.json",
+            "sha256": "f42992c523d4fe033405a5ba9e1b07acd12e920c41b35f1061560df681828ba7"
+          },
+          {
+            "bytes": 1949,
+            "path": "contracts/v3/ehs/revision.schema.json",
+            "sha256": "ad447b49839c6e4bc28e12cda05cc4f50ba890a9f84c8bdf353e61cee9e9a1e5"
+          },
+          {
+            "bytes": 1639,
+            "path": "contracts/v3/ehs/source-family.schema.json",
+            "sha256": "98ed689e7a3779b606f54bb6404dddc4df39e898068ed5a5bfe4771a96e263d1"
+          },
+          {
+            "bytes": 2259,
+            "path": "contracts/v3/ehs/source-instance.schema.json",
+            "sha256": "094281248e94b641fb47045a4ba7ded30e9f4d17e2e2f219afd199b4fd089d32"
+          },
+          {
+            "bytes": 2408,
+            "path": "contracts/v3/ehs/synthesis.schema.json",
+            "sha256": "96f793a9d76b524f93e5cfb583f9d99a529e94c0d0de627eb8cc11cf49786202"
+          },
+          {
+            "bytes": 2096,
+            "path": "contracts/v3/ehs/tool-invocation.schema.json",
+            "sha256": "a841fed1be0fefccf551cc47f5ed2a6fb1d243c9e3f70c0a8ff6985ebd40324d"
+          },
+          {
+            "bytes": 1610,
+            "path": "contracts/v3/fixtures/invalid/authority__authority-envelope.json",
+            "sha256": "9be4bb7ce884040420836c9f135ed7704ab9196ca97089c8ed6360e77da68b7d"
+          },
+          {
+            "bytes": 731,
+            "path": "contracts/v3/fixtures/invalid/authority__authority-resolution-result.json",
+            "sha256": "54e26973b31d674bbfacf7e22abc1d225811ab6b9c9f67b84cbd33b7a2dc2490"
+          },
+          {
+            "bytes": 501,
+            "path": "contracts/v3/fixtures/invalid/authority__authorization-decision.json",
+            "sha256": "0d7351bd9f7a5e9e04dcce79289a88acc0458ef80c2ad01e904d5af0c806e6f2"
+          },
+          {
+            "bytes": 1828,
+            "path": "contracts/v3/fixtures/invalid/authority__capability-grant.json",
+            "sha256": "2539728b040ea41e54879fc45b74c4f71e7990fc47af8c650b47e528a8e16a00"
+          },
+          {
+            "bytes": 1133,
+            "path": "contracts/v3/fixtures/invalid/authority__permission-decision.json",
+            "sha256": "870eea65db93125eb1ae28ac623966da01c30c55b45d5afc213d1beab56478cb"
+          },
+          {
+            "bytes": 467,
+            "path": "contracts/v3/fixtures/invalid/authority__signature-envelope.json",
+            "sha256": "4c1af31ee203db499ad45f574f2cf94fff9294566c5ec954513f11a1cae0f64a"
+          },
+          {
+            "bytes": 1124,
+            "path": "contracts/v3/fixtures/invalid/authority__signed-envelope.json",
+            "sha256": "652fd46f49bcfeb4e3585a352d8706c92f162a62eb5fd4f8da8196b8aa9b9ac3"
+          },
+          {
+            "bytes": 1623,
+            "path": "contracts/v3/fixtures/invalid/authority__supersession-edge.json",
+            "sha256": "629c9fa460f1a13250cf342850b35953dcdafcc7afadf4faad562861d81b5517"
+          },
+          {
+            "bytes": 1146,
+            "path": "contracts/v3/fixtures/invalid/authority__trust-binding.json",
+            "sha256": "3db3969884db491e14952c1a8019a7619d96467d55e8e64be9d9e1a250e6b224"
+          },
+          {
+            "bytes": 1596,
+            "path": "contracts/v3/fixtures/invalid/authority__trust-policy.json",
+            "sha256": "529290dc40ecf9e154f57c73c7fc2bfd567ce0b3eb78dd3ffc739e5503c27365"
+          },
+          {
+            "bytes": 2076,
+            "path": "contracts/v3/fixtures/invalid/authority__trust-root-update-envelope.json",
+            "sha256": "d7d1c9ea1cfd3682bf1b7a9f7a6fa4ebf1c3db6c540a8133c485cc1a85da58b3"
+          },
+          {
+            "bytes": 514,
+            "path": "contracts/v3/fixtures/invalid/authority__write-boundary.json",
+            "sha256": "584f7de92e3ace7a1e1365cfd442c2e85d8354ea0ea170d411e3de7d5a52d39c"
+          },
+          {
+            "bytes": 1155,
+            "path": "contracts/v3/fixtures/invalid/canon__canon-admission-record.json",
+            "sha256": "f3a578048c0a9ee519a57e07b882122013988fdfe5427224624ba7c6b0bebf2b"
+          },
+          {
+            "bytes": 3040,
+            "path": "contracts/v3/fixtures/invalid/canon__canon-decision.json",
+            "sha256": "992871bcc1fc144e02d1b37c4c72fccbd0462204f2f1cb5a6d11b28155712ea9"
+          },
+          {
+            "bytes": 1256,
+            "path": "contracts/v3/fixtures/invalid/ehs__activity-plan.json",
+            "sha256": "a851ca9b13d71b241bed7ca47459eec85f1102018a8e3734a3d243861856e9d1"
+          },
+          {
+            "bytes": 1406,
+            "path": "contracts/v3/fixtures/invalid/ehs__adjudication.json",
+            "sha256": "2816dc4813a749c75bddd1edfb3cd0770298824ded9bc64072fb0ad19d9334f0"
+          },
+          {
+            "bytes": 1451,
+            "path": "contracts/v3/fixtures/invalid/ehs__agent-identity.json",
+            "sha256": "f980c19334eaece2525bc942e7ed6a125962bf178c199d78944932c7b4f11519"
+          },
+          {
+            "bytes": 2179,
+            "path": "contracts/v3/fixtures/invalid/ehs__agent-run.json",
+            "sha256": "87e4696b8e22f1bec6a473cff499fa0681c6793c4fa8a475faf716f66901b564"
+          },
+          {
+            "bytes": 809,
+            "path": "contracts/v3/fixtures/invalid/ehs__ai-provider-identity.json",
+            "sha256": "ff3ee0b93a5b72b58b3c460876b276245c2b1311a5f022954d0fe8acd03109a7"
+          },
+          {
+            "bytes": 734,
+            "path": "contracts/v3/fixtures/invalid/ehs__causal-explanation.json",
+            "sha256": "f0d32af9fd6fae80127b905ea5abf8d73e3dcda80043d8890e280a7b6fd8ec1a"
+          },
+          {
+            "bytes": 975,
+            "path": "contracts/v3/fixtures/invalid/ehs__citation.json",
+            "sha256": "279ac5e236a39d91b68a11d3730c41e048f3b852e6c8b84b3ee80a06b46dd994"
+          },
+          {
+            "bytes": 771,
+            "path": "contracts/v3/fixtures/invalid/ehs__claim-dependency.json",
+            "sha256": "afeb8c3f407897269841eba3d5d75e33532e2a29280d8e65030c37b3fc5c5ab9"
+          },
+          {
+            "bytes": 1223,
+            "path": "contracts/v3/fixtures/invalid/ehs__claim-evidence-link.json",
+            "sha256": "4e879b08c727025bc4fd15c0669b5463df094e3f0c55ad4eba05f051410183fc"
+          },
+          {
+            "bytes": 889,
+            "path": "contracts/v3/fixtures/invalid/ehs__claim-policy.json",
+            "sha256": "c64ca3f5edf76fba7f80eca4c678aee57551c20cd83bc177aeb5283915e73ad0"
+          },
+          {
+            "bytes": 1373,
+            "path": "contracts/v3/fixtures/invalid/ehs__claim.json",
+            "sha256": "6a57b843499fe6c981819eae2a6f7c12121363f3c0dead447652a97293bec9e2"
+          },
+          {
+            "bytes": 1561,
+            "path": "contracts/v3/fixtures/invalid/ehs__counterfactual-comparison.json",
+            "sha256": "daa0a27131d995fb5da1cd76a2ed9d06599c155c0c0452d247212e1aec933c42"
+          },
+          {
+            "bytes": 2128,
+            "path": "contracts/v3/fixtures/invalid/ehs__evidence-admission.json",
+            "sha256": "24259c172cb089387dbce299623df535d1ee0efd4eda18ccc0d38be1b795c805"
+          },
+          {
+            "bytes": 1252,
+            "path": "contracts/v3/fixtures/invalid/ehs__evidence-item.json",
+            "sha256": "8880f263e24f2ffcacb12551944f080ea2129147f52eb52bd49430660abbac11"
+          },
+          {
+            "bytes": 599,
+            "path": "contracts/v3/fixtures/invalid/ehs__harm-representation.json",
+            "sha256": "3928692bb4ea55a6192c648047c573c6a48d07e535433b37a7c8c7de3ff5e177"
+          },
+          {
+            "bytes": 1213,
+            "path": "contracts/v3/fixtures/invalid/ehs__harm-review.json",
+            "sha256": "cdd7f64a43ae4c04415b0494c88c1acea11f25cd894de304837a7c0ca6716208"
+          },
+          {
+            "bytes": 596,
+            "path": "contracts/v3/fixtures/invalid/ehs__hypothesis.json",
+            "sha256": "e91720262fde0a8ca61f74b8db3b0868172cd90df61231826b59495028409447"
+          },
+          {
+            "bytes": 1497,
+            "path": "contracts/v3/fixtures/invalid/ehs__independence-assessment.json",
+            "sha256": "9e65a680e2e2f74e11c93dfb1a3b54ad6150bd94f5b39d32a1becfabb2928e0d"
+          },
+          {
+            "bytes": 2349,
+            "path": "contracts/v3/fixtures/invalid/ehs__product.json",
+            "sha256": "a6e3423e9edd77758154d4560cedeb91ef5cdba7f3a05e4ac64ee57aeac39d1a"
+          },
+          {
+            "bytes": 2419,
+            "path": "contracts/v3/fixtures/invalid/ehs__research-charter.json",
+            "sha256": "b2feef3fabb1ea4593e4434824292d536379b6cbd0b617e65ed828778b403a31"
+          },
+          {
+            "bytes": 933,
+            "path": "contracts/v3/fixtures/invalid/ehs__research-question.json",
+            "sha256": "299611e41f26278dad338bd628fece05687ddea8038b76e4e91d9ca0ce308636"
+          },
+          {
+            "bytes": 2122,
+            "path": "contracts/v3/fixtures/invalid/ehs__review-assignment.json",
+            "sha256": "fd83990ee754e61489057392bb418621563afc648d82c3da5b9ad54bbb21df33"
+          },
+          {
+            "bytes": 1406,
+            "path": "contracts/v3/fixtures/invalid/ehs__review-record.json",
+            "sha256": "8b6e67789faf4bae12c317c89128cd06122503c78992dba330e0285011cd3a68"
+          },
+          {
+            "bytes": 1373,
+            "path": "contracts/v3/fixtures/invalid/ehs__review-report.json",
+            "sha256": "f5cdaf25c2e0fc2dd8921b8920bb56e6f991707ff8db41f83f6948e2009baa1d"
+          },
+          {
+            "bytes": 573,
+            "path": "contracts/v3/fixtures/invalid/ehs__review-submission.json",
+            "sha256": "ed79df9d002ec4a326fafb3b543bec54cdf1b4e2ca88c52c6d5c143b31a7d2f7"
+          },
+          {
+            "bytes": 561,
+            "path": "contracts/v3/fixtures/invalid/ehs__revision-impact.json",
+            "sha256": "3b3f22eba717afd47e42e6375f099f8a563d044af7293595d15aad6855657e79"
+          },
+          {
+            "bytes": 833,
+            "path": "contracts/v3/fixtures/invalid/ehs__revision.json",
+            "sha256": "cd82aa248c47d33921abefc37805dee6bf48073c771a3701fb3cf8519e28c953"
+          },
+          {
+            "bytes": 819,
+            "path": "contracts/v3/fixtures/invalid/ehs__source-family.json",
+            "sha256": "04ba1142b9d7ba8310ad63c9a378a092fbf0eb6d0e43f3c56437914967f007e4"
+          },
+          {
+            "bytes": 2143,
+            "path": "contracts/v3/fixtures/invalid/ehs__source-instance.json",
+            "sha256": "cc3727e67c6ac5404f1f8bc452ec40bc6051e839aa94492a40db2d4311d54d4f"
+          },
+          {
+            "bytes": 585,
+            "path": "contracts/v3/fixtures/invalid/ehs__synthesis.json",
+            "sha256": "b8088ec466ce7cb42b6e30d65803db114c82a61b6a4d9661a1d87943edf04e4b"
+          },
+          {
+            "bytes": 1352,
+            "path": "contracts/v3/fixtures/invalid/ehs__tool-invocation.json",
+            "sha256": "254a08bcaa483e967443329e0140e2dd29126b25097ddcdd3a5335ad9def7d40"
+          },
+          {
+            "bytes": 468,
+            "path": "contracts/v3/fixtures/invalid/identity__branch-identity.json",
+            "sha256": "cae585da71839160f0a41844a8afed235e4508bee877ec249247bb8a32410c9c"
+          },
+          {
+            "bytes": 1544,
+            "path": "contracts/v3/fixtures/invalid/identity__component-identity.json",
+            "sha256": "bed3b45899d829a58fb7ae2e3892b0e89a616ca51ca7f064484caddf1dfe75dc"
+          },
+          {
+            "bytes": 163,
+            "path": "contracts/v3/fixtures/invalid/identity__principal-identity.json",
+            "sha256": "75ed993fc42bf910247e4a43a7bbcb4ae7a15a26db146698ff2b619d88947e96"
+          },
+          {
+            "bytes": 602,
+            "path": "contracts/v3/fixtures/invalid/identity__typed-ref.json",
+            "sha256": "aec871497cff8833037308375ef623518001ef3303ca0753d7a84612ba0865d0"
+          },
+          {
+            "bytes": 3165,
+            "path": "contracts/v3/fixtures/invalid/integrated_baseline_manifest.json",
+            "sha256": "192cf5a03b9e5fdb7edf564c8a150be99e42cb7d97902a03b1967fdc865f2405"
+          },
+          {
+            "bytes": 2261,
+            "path": "contracts/v3/fixtures/invalid/object-envelope.json",
+            "sha256": "f0212fdabae791b361d429236fee861935f714b3f192102bcbec4820698d8a0b"
+          },
+          {
+            "bytes": 1359,
+            "path": "contracts/v3/fixtures/invalid/operation__audit-receipt.json",
+            "sha256": "c5710e49c09aceee5e28d0f2c51a16c0d5f03a5bfa6771370ccce369f86be89c"
+          },
+          {
+            "bytes": 3306,
+            "path": "contracts/v3/fixtures/invalid/operation__command-envelope.json",
+            "sha256": "d3475f9ae6d6dac5e91f71af247ff2f34ce1103d16c46615558701b7acbb284c"
+          },
+          {
+            "bytes": 2643,
+            "path": "contracts/v3/fixtures/invalid/operation__command-result.json",
+            "sha256": "a88f7f196bc64d1692c43ba6c8efb9e7176f1558f3ea60da27d46894aa824513"
+          },
+          {
+            "bytes": 911,
+            "path": "contracts/v3/fixtures/invalid/operation__write-plan.json",
+            "sha256": "9896be990c66548da6bb5edbfd0af7945e1685993803024577d9a46fd82a21ad"
+          },
+          {
+            "bytes": 1166,
+            "path": "contracts/v3/fixtures/invalid/proposal__branch-intervention-proposal.json",
+            "sha256": "eaef6a7ffd7c98ab675cc4fab91675e3437c3c9c5ffd91b7b22208271dd491e4"
+          },
+          {
+            "bytes": 518,
+            "path": "contracts/v3/fixtures/invalid/proposal__entity-change-proposal.json",
+            "sha256": "4c015f7fb0dd78c35e4c5ed8546806d8bec9dde12286291f7270d7f38a3e0227"
+          },
+          {
+            "bytes": 3011,
+            "path": "contracts/v3/fixtures/invalid/proposal__proposal-envelope.json",
+            "sha256": "438c63a9af4446dab2df4ae79786fad652f1290a3a7c80b176f8b3c0bb69aee6"
+          },
+          {
+            "bytes": 593,
+            "path": "contracts/v3/fixtures/invalid/proposal__resolution-change-proposal.json",
+            "sha256": "5466aa678ac1e646835375e7a47c5b2edd6ba20e8f31f40ad7a637028d4c51d3"
+          },
+          {
+            "bytes": 614,
+            "path": "contracts/v3/fixtures/invalid/protocol__client-hello.json",
+            "sha256": "247af2ab3f47bd621b6c8994b149809b8d7ea432c72a46679f338ea1966daf1b"
+          },
+          {
+            "bytes": 343,
+            "path": "contracts/v3/fixtures/invalid/protocol__error-descriptor.json",
+            "sha256": "cf56efccbe1a34f5b0fb3c2eaaef24cc16b9163410a792e898d4df911ab5cadd"
+          },
+          {
+            "bytes": 465,
+            "path": "contracts/v3/fixtures/invalid/protocol__event-notification.json",
+            "sha256": "c7add9744af36b59274b6dc73109899ad19e4b557bd089fd921ad80b755e3dd2"
+          },
+          {
+            "bytes": 503,
+            "path": "contracts/v3/fixtures/invalid/protocol__request.json",
+            "sha256": "81096a65a1152e0aaf37b29d430abf0849fc7d02e8ea416e38a070200862b840"
+          },
+          {
+            "bytes": 475,
+            "path": "contracts/v3/fixtures/invalid/protocol__response.json",
+            "sha256": "7597494f87a344fd376c160839cfe35d2f2c841942ceb168aa5f7d9c7917197c"
+          },
+          {
+            "bytes": 664,
+            "path": "contracts/v3/fixtures/invalid/protocol__server-hello.json",
+            "sha256": "2199dbf0f9550f888d567e2810968f506c41e3f4929c218fa12fddb6d3ab44cc"
+          },
+          {
+            "bytes": 4627,
+            "path": "contracts/v3/fixtures/invalid/qualification__qualification-candidate.json",
+            "sha256": "f897091099bd84d50e84965e59af32b8890297446117c4e724589f6994c349f4"
+          },
+          {
+            "bytes": 5761,
+            "path": "contracts/v3/fixtures/invalid/qualification__qualification-envelope.json",
+            "sha256": "e11d8ea64932da603647aed6042e7ce236ab4500aed11fec828208e8ae169d2a"
+          },
+          {
+            "bytes": 602,
+            "path": "contracts/v3/fixtures/invalid/qualification__qualification-profile.json",
+            "sha256": "b4c625234b2c9b2607a6e43fc5e6d9b39bc5b4fe9bbd9ba531433152ea4da696"
+          },
+          {
+            "bytes": 176,
+            "path": "contracts/v3/fixtures/invalid/status__historical-instant.json",
+            "sha256": "069c0931ddd0553b86253bc88c379f88ec72e5b7cd289727a9282ec9b84c3d80"
+          },
+          {
+            "bytes": 407,
+            "path": "contracts/v3/fixtures/invalid/status__lane-frontier.json",
+            "sha256": "849d64e5a64a3c879f9ca5ef40d53637637820e7864c2edba37d5f08b76fcd11"
+          },
+          {
+            "bytes": 1961,
+            "path": "contracts/v3/fixtures/invalid/status__multi-clock-set.json",
+            "sha256": "a00cedb9ea51a7faff90b4441ea43a505427d115209607ab49581a1970c61b3b"
+          },
+          {
+            "bytes": 3981,
+            "path": "contracts/v3/fixtures/invalid/status__project-status-snapshot.json",
+            "sha256": "1d9b9e49330196b27c4b356c58b2f4c5abd20aebaa3b6c0de4187f03ced3d3a6"
+          },
+          {
+            "bytes": 510,
+            "path": "contracts/v3/fixtures/invalid/status__stale-declaration.json",
+            "sha256": "4777092a973b6eace371d1b45b88d4a0c0b252a6f1352503b90fbc9e4d4e8d98"
+          },
+          {
+            "bytes": 452,
+            "path": "contracts/v3/fixtures/invalid/status__staleness-assessment.json",
+            "sha256": "94c3171990f6454453ab10d12530d9acf6428a96a126198e1368ea21e321c4ab"
+          },
+          {
+            "bytes": 1449,
+            "path": "contracts/v3/fixtures/invalid/world__access-event.json",
+            "sha256": "5567eef61fdc744840a80bd1507769b78848d62b5a20de1e2c36d01ec06e64c6"
+          },
+          {
+            "bytes": 3265,
+            "path": "contracts/v3/fixtures/invalid/world__agency-episode.json",
+            "sha256": "390af6dcec96068a6b45a8c8f0477d292323825c50c9ad0d7e31846cdc5c9eca"
+          },
+          {
+            "bytes": 1358,
+            "path": "contracts/v3/fixtures/invalid/world__belief-state.json",
+            "sha256": "9bd36089519605d9f34e159eb18bb468fd56e093d38f3eb172791341dd5b234d"
+          },
+          {
+            "bytes": 1956,
+            "path": "contracts/v3/fixtures/invalid/world__branch-manifest.json",
+            "sha256": "0e6d603e086c4c8de826ba85a53c73ce9a3d1f69fa9b0b985f31e9f9313feeb9"
+          },
+          {
+            "bytes": 1425,
+            "path": "contracts/v3/fixtures/invalid/world__branch-summary.json",
+            "sha256": "1a5593a77187748578c43840e1b1903d9170bd88624b7aeb18a2c64997708352"
+          },
+          {
+            "bytes": 1140,
+            "path": "contracts/v3/fixtures/invalid/world__causal-edge.json",
+            "sha256": "a838ccb33e98afdbdb09d8fcb270d2aa17e2bef7ca983921943717a9c07339ed"
+          },
+          {
+            "bytes": 2277,
+            "path": "contracts/v3/fixtures/invalid/world__causal-effect.json",
+            "sha256": "47fd4b3d1946212e66095503f19cb9b3b84b8cb9cff8858854329a3e053e527c"
+          },
+          {
+            "bytes": 474,
+            "path": "contracts/v3/fixtures/invalid/world__causal-event.json",
+            "sha256": "9b2527f221889b05a436dabde87a6d1bec90cda2550b1e465a8e13a4684ff40c"
+          },
+          {
+            "bytes": 870,
+            "path": "contracts/v3/fixtures/invalid/world__causal-process.json",
+            "sha256": "0ee63e0193830fbd12425ca275e62f1e2fc4d9c95209beeeeea2f7a8237e0dca"
+          },
+          {
+            "bytes": 3951,
+            "path": "contracts/v3/fixtures/invalid/world__checkpoint-manifest.json",
+            "sha256": "30b8fa0a0999c9fad1f487ee917b0aac645505935a142fbca70d827d935763c2"
+          },
+          {
+            "bytes": 925,
+            "path": "contracts/v3/fixtures/invalid/world__coverage-manifest.json",
+            "sha256": "5494fe58c6c7a9c99ccecdfb6a9212287a50febb7795c00f6eac18be0681acf4"
+          },
+          {
+            "bytes": 1125,
+            "path": "contracts/v3/fixtures/invalid/world__decision-policy.json",
+            "sha256": "74b0dc2d93dcdc36d53f77d48911bad2c7cacb12f5702095334ec5a149e45946"
+          },
+          {
+            "bytes": 2124,
+            "path": "contracts/v3/fixtures/invalid/world__decision-trace.json",
+            "sha256": "202446758c4aaea058176bd48116515cacc8bfb34d90f00b722be31161301d0e"
+          },
+          {
+            "bytes": 1705,
+            "path": "contracts/v3/fixtures/invalid/world__entity-assertion.json",
+            "sha256": "57239e6473f04b4b1af19946fcbfa7961f39a8f2d3e7b5b6b3d7155b1b5b9e78"
+          },
+          {
+            "bytes": 852,
+            "path": "contracts/v3/fixtures/invalid/world__entity-detail.json",
+            "sha256": "f6ae3626efde4bb265ed19b55024f38a17990ff1312ae3f70184771ae7a78f2a"
+          },
+          {
+            "bytes": 804,
+            "path": "contracts/v3/fixtures/invalid/world__entity-summary.json",
+            "sha256": "c92ed321460d9ca205eb86ec6d449df851bc8cd32e2cb2c27e0455c8f3611405"
+          },
+          {
+            "bytes": 1410,
+            "path": "contracts/v3/fixtures/invalid/world__entity.json",
+            "sha256": "0aae6e1811da86ad954c93443241e4d7acabf2538e3e7cdc6188cd8c95582796"
+          },
+          {
+            "bytes": 1661,
+            "path": "contracts/v3/fixtures/invalid/world__federate-contract.json",
+            "sha256": "5b90788f551a00698ddc7e7fd5221faf5607ba65579ee8442c521691e005e401"
+          },
+          {
+            "bytes": 1340,
+            "path": "contracts/v3/fixtures/invalid/world__frontier-contract.json",
+            "sha256": "7457a6b82e5f7060f547144211ee9947aea4ae784738c3201b48ed9dbc0f0077"
+          },
+          {
+            "bytes": 2277,
+            "path": "contracts/v3/fixtures/invalid/world__generated-source.json",
+            "sha256": "3ea9d680361f6837bddf026f030ee0f20ce123d148ba98056bf26711e7131f70"
+          },
+          {
+            "bytes": 1654,
+            "path": "contracts/v3/fixtures/invalid/world__harm-process.json",
+            "sha256": "5e63dfebad12bbc637513ea7834a9e36497f92b9e258bf83abab1a420de763e7"
+          },
+          {
+            "bytes": 1483,
+            "path": "contracts/v3/fixtures/invalid/world__lifecycle-event.json",
+            "sha256": "d8b5ab61d9759dcf1a9944e3e5ee1d68b6e6d6a2fdb060e9ce41a17aff89aa1c"
+          },
+          {
+            "bytes": 527,
+            "path": "contracts/v3/fixtures/invalid/world__lifecycle-lineage.json",
+            "sha256": "0c6329464cc80a0423de2bc549ec287977668ef349275b3eb048a818147e8536"
+          },
+          {
+            "bytes": 807,
+            "path": "contracts/v3/fixtures/invalid/world__lineage-allocation.json",
+            "sha256": "a90793c7439c023289ce40ecedc2020990150ed0d043e7c90e8482bd542e4708"
+          },
+          {
+            "bytes": 871,
+            "path": "contracts/v3/fixtures/invalid/world__memory-state.json",
+            "sha256": "d4398be148ae7748ecefa3e8f0b9171bec7e93e07ea575e53656c0331e1e6df4"
+          },
+          {
+            "bytes": 1684,
+            "path": "contracts/v3/fixtures/invalid/world__observation.json",
+            "sha256": "f16d9835810df219acbcc84fd51f41340b61b5ce6ddad662f3a7f68198323208"
+          },
+          {
+            "bytes": 1892,
+            "path": "contracts/v3/fixtures/invalid/world__path-dependence-carrier.json",
+            "sha256": "05a8a8d54701cfb7c1b84b5904c0f4a8fbea3a69092b021b5d757f9fb465e45b"
+          },
+          {
+            "bytes": 982,
+            "path": "contracts/v3/fixtures/invalid/world__political-facets.json",
+            "sha256": "6c1b54c03ac956022be4756e217d4a667fbfca3ddb8394a4e2a5830eca3d4702"
+          },
+          {
+            "bytes": 824,
+            "path": "contracts/v3/fixtures/invalid/world__region-resolution.json",
+            "sha256": "5a7998200dc0bd10bd5349dce897a0eee3be488114df0a815edcee7d2513e9df"
+          },
+          {
+            "bytes": 1477,
+            "path": "contracts/v3/fixtures/invalid/world__relation.json",
+            "sha256": "32c32acad4304403bad54e0ca6ee737419fadf35d1c93f3fe83460fc466d2ec2"
+          },
+          {
+            "bytes": 1093,
+            "path": "contracts/v3/fixtures/invalid/world__relationship-view.json",
+            "sha256": "23daceabeadd1e76a62beb3b67cd63d41735254240d5f858c1be291de5620ee9"
+          },
+          {
+            "bytes": 1461,
+            "path": "contracts/v3/fixtures/invalid/world__resolution-profile.json",
+            "sha256": "26de0361c936d77149bde477ca4f4a9d95072d2e2bc21a3faf413db6284bf479"
+          },
+          {
+            "bytes": 1668,
+            "path": "contracts/v3/fixtures/invalid/world__resolution-transition.json",
+            "sha256": "5addc7aee30567a4e92a525d970c908275cf89a7aba16cb568a1f79c019f3a24"
+          },
+          {
+            "bytes": 2062,
+            "path": "contracts/v3/fixtures/invalid/world__scheduler-manifest.json",
+            "sha256": "5b3cd61338129416a12a619301107179447179a2fc86fd1ebb6bdf7592cf7841"
+          },
+          {
+            "bytes": 1787,
+            "path": "contracts/v3/fixtures/invalid/world__semantic-assertion.json",
+            "sha256": "a323bdb3cc23564a96416320203ca2689cd3cef6f93d73ca112d1239f853eb79"
+          },
+          {
+            "bytes": 1108,
+            "path": "contracts/v3/fixtures/invalid/world__semantic-mapping.json",
+            "sha256": "debf1c43e8c03bc4bf641ed7b817227ec5aafc630f4f5f61b33d062fac820f45"
+          },
+          {
+            "bytes": 862,
+            "path": "contracts/v3/fixtures/invalid/world__semantic-vocabulary.json",
+            "sha256": "45c98761284b6b5fb2b13fd27729298853ecf6b4716432e7c2e21208f78e9656"
+          },
+          {
+            "bytes": 2201,
+            "path": "contracts/v3/fixtures/invalid/world__state-fact.json",
+            "sha256": "ace75b1c043fc9bc37611425f6640c63a2ab57bd7046353111ee472556bd8345"
+          },
+          {
+            "bytes": 1245,
+            "path": "contracts/v3/fixtures/invalid/world__timeline-event.json",
+            "sha256": "042e1a096c36b95556e316190f399409fbc1eb521551cd7d44a3511e8caedfad"
+          },
+          {
+            "bytes": 1222,
+            "path": "contracts/v3/fixtures/invalid/world__uncertainty.json",
+            "sha256": "8329a7319a8f167a3aced0b0a518333e9bb8588f23f93e2dc89ed77986a7a216"
+          },
+          {
+            "bytes": 4145,
+            "path": "contracts/v3/fixtures/invalid/world__world-state.json",
+            "sha256": "cfbbe20f821a710143f974fce92c0d709f9a4ed09555e7eb35fec6d3051a8647"
+          },
+          {
+            "bytes": 1379,
+            "path": "contracts/v3/fixtures/invalid/world__world-summary.json",
+            "sha256": "c2fd3fd4a1029dbddb1ea0b5bbcf5d341757e86f166ce29c38d4edbaa8603252"
+          },
+          {
+            "bytes": 1156,
+            "path": "contracts/v3/fixtures/invalid/world__world-trace.json",
+            "sha256": "4b88ec29ae87800b41d798cb6528e0bbb648359c84bf5f31f70133550fe17ed1"
+          },
+          {
+            "bytes": 1639,
+            "path": "contracts/v3/fixtures/valid/authority__authority-envelope.json",
+            "sha256": "6b9da0e8be58c0ede8223d286046eeb794bfe2240ab83679fe82aff09177a06c"
+          },
+          {
+            "bytes": 761,
+            "path": "contracts/v3/fixtures/valid/authority__authority-resolution-result.json",
+            "sha256": "323f84162495d0096ae9c58b44e8d9f4fc0a025bffb6ca0cfb1d771ca224d59d"
+          },
+          {
+            "bytes": 529,
+            "path": "contracts/v3/fixtures/valid/authority__authorization-decision.json",
+            "sha256": "6618489ee9a82dfeb2223c0d8bf20ba84aee124eccaf0b17edb27b75e3d6a911"
+          },
+          {
+            "bytes": 1853,
+            "path": "contracts/v3/fixtures/valid/authority__capability-grant.json",
+            "sha256": "044ddfacaa9cf70b8e8b1154a8d1b394bfe4a6a77fc0a5acacfd71f3bf7e7795"
+          },
+          {
+            "bytes": 1161,
+            "path": "contracts/v3/fixtures/valid/authority__permission-decision.json",
+            "sha256": "96aa812c668c8e343bffd6661949e96efda6ccbbdf08df9d03200e479380a3f7"
+          },
+          {
+            "bytes": 505,
+            "path": "contracts/v3/fixtures/valid/authority__signature-envelope.json",
+            "sha256": "954550e5aa9182da274585d303ad33de63bd4f405d62e4ddee358edd029c4bb8"
+          },
+          {
+            "bytes": 1455,
+            "path": "contracts/v3/fixtures/valid/authority__signed-envelope.json",
+            "sha256": "cd31f6b2c976a84ce882e8dfa59b9b9fa671a81d6ad3be9b8f28686a66e7916b"
+          },
+          {
+            "bytes": 1647,
+            "path": "contracts/v3/fixtures/valid/authority__supersession-edge.json",
+            "sha256": "7f1d5fb4aae710cd2cc88d8a8ce2624f54f1ca7016d0e5b87dbf4c95ebfbec54"
+          },
+          {
+            "bytes": 1173,
+            "path": "contracts/v3/fixtures/valid/authority__trust-binding.json",
+            "sha256": "860b78bce6157a51ba91f6dec464a1950d27a7bfcffe85ecd265fd888acf8e6d"
+          },
+          {
+            "bytes": 1628,
+            "path": "contracts/v3/fixtures/valid/authority__trust-policy.json",
+            "sha256": "eed7af46f083b7c42a454087fd9ada549269c2643957e1c4e9798bd05af0b09e"
+          },
+          {
+            "bytes": 2102,
+            "path": "contracts/v3/fixtures/valid/authority__trust-root-update-envelope.json",
+            "sha256": "f54e833cccf45c223f87e0ac8124f9af6a857094e5ec189c25c3755fc9fa3023"
+          },
+          {
+            "bytes": 542,
+            "path": "contracts/v3/fixtures/valid/authority__write-boundary.json",
+            "sha256": "f7e6fbdf03ad488c4ff9c1f99f861c0e144e7463366b87635b64c4e46e8821e9"
+          },
+          {
+            "bytes": 1184,
+            "path": "contracts/v3/fixtures/valid/canon__canon-admission-record.json",
+            "sha256": "6f40da39dba27af31d3af8891518ae23b539ed2b46ea3772ad9e639f3b5ff6e1"
+          },
+          {
+            "bytes": 3074,
+            "path": "contracts/v3/fixtures/valid/canon__canon-decision.json",
+            "sha256": "631ce2b897b50b8c0a63157520a8630e331a929c80766ab865dd311f07241501"
+          },
+          {
+            "bytes": 1289,
+            "path": "contracts/v3/fixtures/valid/ehs__activity-plan.json",
+            "sha256": "cf3a95e1cdee2114b489a4347ba9fdf4822e8939b6246af8b27a8cc6d4650672"
+          },
+          {
+            "bytes": 1438,
+            "path": "contracts/v3/fixtures/valid/ehs__adjudication.json",
+            "sha256": "6dea0af6f8283c6a9c6e3c506c40c936f8c287ff6b29b1a011c57179e49d4035"
+          },
+          {
+            "bytes": 1476,
+            "path": "contracts/v3/fixtures/valid/ehs__agent-identity.json",
+            "sha256": "c9b39b459340ec50be8d0be4b125cf97513b897050f8500b4b4ab3d4943ec6e5"
+          },
+          {
+            "bytes": 2208,
+            "path": "contracts/v3/fixtures/valid/ehs__agent-run.json",
+            "sha256": "18e95bcdfc9b78300ad0d0573950324622f610df386f0c3531cb6c974c89e265"
+          },
+          {
+            "bytes": 837,
+            "path": "contracts/v3/fixtures/valid/ehs__ai-provider-identity.json",
+            "sha256": "cc319ae9a14107693106bbefb52147c3de395add0554bc7515f8bf1443c663c5"
+          },
+          {
+            "bytes": 765,
+            "path": "contracts/v3/fixtures/valid/ehs__causal-explanation.json",
+            "sha256": "4742473a682f1c6a3f83f1779c9615d42344087646c5310575694469349cbe3f"
+          },
+          {
+            "bytes": 1003,
+            "path": "contracts/v3/fixtures/valid/ehs__citation.json",
+            "sha256": "30348f7dd6c4e211b8a834c78dcd8cc5eaf5851e36a22231a3eee66c33c173e7"
+          },
+          {
+            "bytes": 807,
+            "path": "contracts/v3/fixtures/valid/ehs__claim-dependency.json",
+            "sha256": "3b57c525bf4542bfc1606dcb467c0b466e1acf1725b482cbdfe6ba071e453fce"
+          },
+          {
+            "bytes": 1262,
+            "path": "contracts/v3/fixtures/valid/ehs__claim-evidence-link.json",
+            "sha256": "cd3af1d6b13a76a74d509c23a51f09e68c8bd5e3e1c3fd28aeb4ab6a30fa6986"
+          },
+          {
+            "bytes": 921,
+            "path": "contracts/v3/fixtures/valid/ehs__claim-policy.json",
+            "sha256": "46eea1a0a4698f20d4ed2a65c09514fda87ea1cb3177cad8672f527d1d9747a6"
+          },
+          {
+            "bytes": 1398,
+            "path": "contracts/v3/fixtures/valid/ehs__claim.json",
+            "sha256": "f486b4c4b07aa7f88847407c0834d6845114e37da78a5639e5fed765671a3d2f"
+          },
+          {
+            "bytes": 1591,
+            "path": "contracts/v3/fixtures/valid/ehs__counterfactual-comparison.json",
+            "sha256": "d6548f80838b5ba9be33e1d7d0f55f08759e20b50f686a43d4c1158b9af0e1b8"
+          },
+          {
+            "bytes": 2166,
+            "path": "contracts/v3/fixtures/valid/ehs__evidence-admission.json",
+            "sha256": "298d198e8f638e7b2547a55c70fc54f77e9ca252c5a745bb4a45b4fde3a87c15"
+          },
+          {
+            "bytes": 1285,
+            "path": "contracts/v3/fixtures/valid/ehs__evidence-item.json",
+            "sha256": "6e92c9708d10d64fd4da69a84e2097a93e86d3e694f53ada662e20a895a03b84"
+          },
+          {
+            "bytes": 638,
+            "path": "contracts/v3/fixtures/valid/ehs__harm-representation.json",
+            "sha256": "461b0ff47ad3622fac8d84b314169a2cc58922c9f6fd2a00786361947492f9ab"
+          },
+          {
+            "bytes": 1244,
+            "path": "contracts/v3/fixtures/valid/ehs__harm-review.json",
+            "sha256": "4480cf335334fd8ada9e1e4ab82d32a47455f82c472d95064436cef4133d964a"
+          },
+          {
+            "bytes": 626,
+            "path": "contracts/v3/fixtures/valid/ehs__hypothesis.json",
+            "sha256": "9ee3f019af84ec7f0a885b681d40c851178c2a7a59143d123187893eba9dcc47"
+          },
+          {
+            "bytes": 1540,
+            "path": "contracts/v3/fixtures/valid/ehs__independence-assessment.json",
+            "sha256": "7ab8bfcf159dfd1bd4cf3132151e809844fa706301dbec3a3c0ebb18e682bc8a"
+          },
+          {
+            "bytes": 2376,
+            "path": "contracts/v3/fixtures/valid/ehs__product.json",
+            "sha256": "5abe5a5210074fc6ff62ae900d783eb1bf0b9ab0b85d5a1c8495b388ed1a2734"
+          },
+          {
+            "bytes": 2446,
+            "path": "contracts/v3/fixtures/valid/ehs__research-charter.json",
+            "sha256": "67084057da946df21dab8da0482e7c009d32f78908a1d0ff92426f6237905275"
+          },
+          {
+            "bytes": 961,
+            "path": "contracts/v3/fixtures/valid/ehs__research-question.json",
+            "sha256": "d78b3626b632571daad52f3fffb1ec7e4b5845226650d963b2106ef1bc7d7678"
+          },
+          {
+            "bytes": 2152,
+            "path": "contracts/v3/fixtures/valid/ehs__review-assignment.json",
+            "sha256": "8d2d04870f792560a76b8b5e0e86d075c845897324f95de06c448bcb026be90a"
+          },
+          {
+            "bytes": 1439,
+            "path": "contracts/v3/fixtures/valid/ehs__review-record.json",
+            "sha256": "502692383aab94b2108fa18a45626546bc9ad7140ae8e8ae0da32321a2f1dddc"
+          },
+          {
+            "bytes": 1406,
+            "path": "contracts/v3/fixtures/valid/ehs__review-report.json",
+            "sha256": "9cef526a5b2bb4507f2180f1dce8cfdbffad5f03dbee6a6ea8472011fd3b9f04"
+          },
+          {
+            "bytes": 603,
+            "path": "contracts/v3/fixtures/valid/ehs__review-submission.json",
+            "sha256": "5c3a2d4fa3e0caeb89b9a496bfa83208b1e1a0db770b24fb911e3a46759bfc87"
+          },
+          {
+            "bytes": 596,
+            "path": "contracts/v3/fixtures/valid/ehs__revision-impact.json",
+            "sha256": "07705165b61ee88f32aedb58c81eb276a2fb7fb2c28d95fffad702bae4490985"
+          },
+          {
+            "bytes": 861,
+            "path": "contracts/v3/fixtures/valid/ehs__revision.json",
+            "sha256": "1fe6d56951734e74e442dc9a29507899d3e4cb4f8e44b020083462eeecee03da"
+          },
+          {
+            "bytes": 852,
+            "path": "contracts/v3/fixtures/valid/ehs__source-family.json",
+            "sha256": "499d6bf72142e3fc52d44e917ccc9229b329961f0d93b67c7b577f5b40ca8d69"
+          },
+          {
+            "bytes": 2178,
+            "path": "contracts/v3/fixtures/valid/ehs__source-instance.json",
+            "sha256": "c952bcb6630c40804ad884e866e4058e56f10f93c7fa166d51afec83c7594070"
+          },
+          {
+            "bytes": 614,
+            "path": "contracts/v3/fixtures/valid/ehs__synthesis.json",
+            "sha256": "3eaff02e3a46bf623da6898d6c2f111fd02812a3ad978a1a399bdd14264f3cdd"
+          },
+          {
+            "bytes": 1387,
+            "path": "contracts/v3/fixtures/valid/ehs__tool-invocation.json",
+            "sha256": "409922b6d9ab3bdb6926bb15362be27041617c4bd17a11b7152cbefec979d0bc"
+          },
+          {
+            "bytes": 494,
+            "path": "contracts/v3/fixtures/valid/identity__branch-identity.json",
+            "sha256": "08a1e5692f391bb1a3e323906e1c1626309388cb2a78298ff6b26ff6c6c620fa"
+          },
+          {
+            "bytes": 1573,
+            "path": "contracts/v3/fixtures/valid/identity__component-identity.json",
+            "sha256": "95d50a82ab9bbca49bd5a9413b97472f7bb4bbad84ae9ecdae58f46ac1b34bb6"
+          },
+          {
+            "bytes": 192,
+            "path": "contracts/v3/fixtures/valid/identity__principal-identity.json",
+            "sha256": "989fcfe336637ad7e03a44c592c089fc3fb7ce80cd43084493c4d465743046e3"
+          },
+          {
+            "bytes": 626,
+            "path": "contracts/v3/fixtures/valid/identity__typed-ref.json",
+            "sha256": "a964fccb4fc691308e5e5981eb7117a0c0afe76ba5c9136b591c14fa4be54d59"
+          },
+          {
+            "bytes": 3193,
+            "path": "contracts/v3/fixtures/valid/integrated_baseline_manifest.json",
+            "sha256": "4ce753f732b60b94401ab20545bc10d2ab49952597c3d0639a4217fe84592d08"
+          },
+          {
+            "bytes": 2288,
+            "path": "contracts/v3/fixtures/valid/object-envelope.json",
+            "sha256": "efcc9d80a6bec3a672cb5ed4f836b5395ea0b9471fa0b95140b8db58cff9296c"
+          },
+          {
+            "bytes": 1386,
+            "path": "contracts/v3/fixtures/valid/operation__audit-receipt.json",
+            "sha256": "d1cac89fb825befeb02e86093dcc39ce6b0b7cc05437ecdeb7b55739c4f99ef7"
+          },
+          {
+            "bytes": 3333,
+            "path": "contracts/v3/fixtures/valid/operation__command-envelope.json",
+            "sha256": "d89082caa6c137bf78283a41a685e3ec7f53df705840b4214ae87da480ac579d"
+          },
+          {
+            "bytes": 2670,
+            "path": "contracts/v3/fixtures/valid/operation__command-result.json",
+            "sha256": "10915ef60f7eae12c96c84777f46d068b70f2bba18aacb871283e4e98e29656a"
+          },
+          {
+            "bytes": 941,
+            "path": "contracts/v3/fixtures/valid/operation__write-plan.json",
+            "sha256": "b3e9693eb0ec55dff19295c35865aa5f810d5e3df21d71bd0b981d6db39e26b1"
+          },
+          {
+            "bytes": 1565,
+            "path": "contracts/v3/fixtures/valid/proposal__branch-intervention-proposal.json",
+            "sha256": "9338cdc04518e277d301ffa30db8569cba5d3504edeb2da24116683fc5b1c094"
+          },
+          {
+            "bytes": 847,
+            "path": "contracts/v3/fixtures/valid/proposal__entity-change-proposal.json",
+            "sha256": "82e96517ef7cc4ff95aa381da98e59afe7ac8020f99d4d90c59e6000e52c76b9"
+          },
+          {
+            "bytes": 3015,
+            "path": "contracts/v3/fixtures/valid/proposal__proposal-envelope.json",
+            "sha256": "da43d966e7f386884e2441f45d49ce50f4e8ba88bed3e6e11e1def31adf6ca32"
+          },
+          {
+            "bytes": 922,
+            "path": "contracts/v3/fixtures/valid/proposal__resolution-change-proposal.json",
+            "sha256": "bd9901bbc146e15b2d935ce38f4670cd2520b9f0fc8e5d48d7eceb29dda50967"
+          },
+          {
+            "bytes": 647,
+            "path": "contracts/v3/fixtures/valid/protocol__client-hello.json",
+            "sha256": "295627833515b25630396db4447afe944f5768bea16632f333156325d67d9b8b"
+          },
+          {
+            "bytes": 339,
+            "path": "contracts/v3/fixtures/valid/protocol__error-descriptor.json",
+            "sha256": "e9cf29a7c77d885f4fe09cc5f5e83586b73a652d5ce5c5f02eceb47a0dc40ae7"
+          },
+          {
+            "bytes": 497,
+            "path": "contracts/v3/fixtures/valid/protocol__event-notification.json",
+            "sha256": "a627dbd0010031ecc42e969856e60c450cfa77025f6e4261ca3037e4771fd6aa"
+          },
+          {
+            "bytes": 530,
+            "path": "contracts/v3/fixtures/valid/protocol__request.json",
+            "sha256": "838b8f4f86018709b5b19234af824e708b6e322012eb6ec5381a970558715fc1"
+          },
+          {
+            "bytes": 502,
+            "path": "contracts/v3/fixtures/valid/protocol__response.json",
+            "sha256": "33fd04669cce5acb809bdfc187a0fcb7e21a911ed9e58454344d66255ce5b6e2"
+          },
+          {
+            "bytes": 697,
+            "path": "contracts/v3/fixtures/valid/protocol__server-hello.json",
+            "sha256": "aa256f0c5d2da92dbe525f70fd705c803f25cefb30a716454fa8677506654d9a"
+          },
+          {
+            "bytes": 4656,
+            "path": "contracts/v3/fixtures/valid/qualification__qualification-candidate.json",
+            "sha256": "8875fd213292c7c84edd7806d5ba117103745d24cd5c9d9b6d8d49c75c49ff4c"
+          },
+          {
+            "bytes": 5794,
+            "path": "contracts/v3/fixtures/valid/qualification__qualification-envelope.json",
+            "sha256": "f47bda567c2a997c9cd6ff6bff1ac338072dc43a6d5646cab859968cf97b3ec5"
+          },
+          {
+            "bytes": 629,
+            "path": "contracts/v3/fixtures/valid/qualification__qualification-profile.json",
+            "sha256": "a45b92c6089d9ba0e23ab86d7078b16e895f05376c05cd0f2691efb5f1d7fa65"
+          },
+          {
+            "bytes": 204,
+            "path": "contracts/v3/fixtures/valid/status__historical-instant.json",
+            "sha256": "375529275fa49ba4eccb9c142aa91355d2a5394044f0e5dbcead74734390d73e"
+          },
+          {
+            "bytes": 435,
+            "path": "contracts/v3/fixtures/valid/status__lane-frontier.json",
+            "sha256": "f2eed9c636d0ca876fe950d79b92eaed797a52cab11109fc3212b7ae388744b1"
+          },
+          {
+            "bytes": 2232,
+            "path": "contracts/v3/fixtures/valid/status__multi-clock-set.json",
+            "sha256": "587ebe65a456e37f4572a3dc200a801d0c7072816f21c57176e75645a9214e6d"
+          },
+          {
+            "bytes": 4009,
+            "path": "contracts/v3/fixtures/valid/status__project-status-snapshot.json",
+            "sha256": "d1c5fe9d8d12de734940195fe82e9238fc8a927c583f8aa0b07077ae663f2386"
+          },
+          {
+            "bytes": 541,
+            "path": "contracts/v3/fixtures/valid/status__stale-declaration.json",
+            "sha256": "eb3bf490a75fd71245caf9d1509f5d3cefaf6c1af98f36c042d9290b06ebdd04"
+          },
+          {
+            "bytes": 482,
+            "path": "contracts/v3/fixtures/valid/status__staleness-assessment.json",
+            "sha256": "2c234e2734d7cb3b79b74dced41c69f86be75ac28fd3c1512eb2635f715516bd"
+          },
+          {
+            "bytes": 1481,
+            "path": "contracts/v3/fixtures/valid/world__access-event.json",
+            "sha256": "e1edf48f4dbbb0b4555f1231ea090c5be8118f6ed1cf14445476a9d4f4a83790"
+          },
+          {
+            "bytes": 3299,
+            "path": "contracts/v3/fixtures/valid/world__agency-episode.json",
+            "sha256": "dd91a5aad9e4a54a6a19e11517f4e9068ac003c476afae2bcfa266c4118b36fd"
+          },
+          {
+            "bytes": 1390,
+            "path": "contracts/v3/fixtures/valid/world__belief-state.json",
+            "sha256": "42628a69f9cdd7044ed42ef31257b79e49701afca4cc9777d2e3affef8416697"
+          },
+          {
+            "bytes": 1982,
+            "path": "contracts/v3/fixtures/valid/world__branch-manifest.json",
+            "sha256": "0209c4d5271ee3ee645c92e89c7e49a299bb71ea995af987183fbb5a2554a34b"
+          },
+          {
+            "bytes": 1451,
+            "path": "contracts/v3/fixtures/valid/world__branch-summary.json",
+            "sha256": "f2dd55c008441a6aceeda7c4ccf4c096f4f19fe4a6ccf49c1693f498f5c58cee"
+          },
+          {
+            "bytes": 1171,
+            "path": "contracts/v3/fixtures/valid/world__causal-edge.json",
+            "sha256": "35bece20c894bace676ff017d5dae824e34e547f250784bfd3f8c0ff26c3ecab"
+          },
+          {
+            "bytes": 2310,
+            "path": "contracts/v3/fixtures/valid/world__causal-effect.json",
+            "sha256": "f924464b90132e3739e486bf3107865974ea3902c21ca70e2f74696128e1646e"
+          },
+          {
+            "bytes": 499,
+            "path": "contracts/v3/fixtures/valid/world__causal-event.json",
+            "sha256": "065b30fe6fd3878b78e20b98f11219c8ae7389e82790c4fcb8d5860cc3e94cfb"
+          },
+          {
+            "bytes": 897,
+            "path": "contracts/v3/fixtures/valid/world__causal-process.json",
+            "sha256": "852a463a12f153f51571c33398f74cfc829332dbafcb1e7630603cd868053ac7"
+          },
+          {
+            "bytes": 3981,
+            "path": "contracts/v3/fixtures/valid/world__checkpoint-manifest.json",
+            "sha256": "de247781d5250aa8f3399d9ab4f874813defd67f581e1370064e88ef16e53550"
+          },
+          {
+            "bytes": 962,
+            "path": "contracts/v3/fixtures/valid/world__coverage-manifest.json",
+            "sha256": "637e6411810a0269007e9d775249596427de7621068e918607ce33dc26bb8bce"
+          },
+          {
+            "bytes": 1160,
+            "path": "contracts/v3/fixtures/valid/world__decision-policy.json",
+            "sha256": "58fe7f20be7921356d3abbb20f072f5cb7ce670335089d528c5293b344315c3a"
+          },
+          {
+            "bytes": 2152,
+            "path": "contracts/v3/fixtures/valid/world__decision-trace.json",
+            "sha256": "8250b6c1e1f07e7d67502dff06534737abb2ce384317e85cb6d1b2c3d2327e15"
+          },
+          {
+            "bytes": 1734,
+            "path": "contracts/v3/fixtures/valid/world__entity-assertion.json",
+            "sha256": "99b2e8f4f9eaeb0f16f1e15b84f7972d5e50ce03a3bd65fe94487026f049cc07"
+          },
+          {
+            "bytes": 878,
+            "path": "contracts/v3/fixtures/valid/world__entity-detail.json",
+            "sha256": "4cbbcc0e78a711cb48d73ad41535c01bf4b49bad8a1e4a3d002998cc0bdf9735"
+          },
+          {
+            "bytes": 830,
+            "path": "contracts/v3/fixtures/valid/world__entity-summary.json",
+            "sha256": "ee8c7d9648ccca53ca16d6bfd6b9c47dc5ae3b734dcb2e62be718a2924edad02"
+          },
+          {
+            "bytes": 1436,
+            "path": "contracts/v3/fixtures/valid/world__entity.json",
+            "sha256": "801b854e2dac7ed8be23c2c58b1f9804470a82a8d2dc349084ecdf7e96f9c35c"
+          },
+          {
+            "bytes": 1690,
+            "path": "contracts/v3/fixtures/valid/world__federate-contract.json",
+            "sha256": "d480837cc5c14908c22b168a9c288186e5b762e2768b99a969f0de2b84633aa6"
+          },
+          {
+            "bytes": 1368,
+            "path": "contracts/v3/fixtures/valid/world__frontier-contract.json",
+            "sha256": "d110bb84c0cf0637dd7fac433fe3b4dd37ca60d23f3ffb2c4e895d1d200b8e44"
+          },
+          {
+            "bytes": 2303,
+            "path": "contracts/v3/fixtures/valid/world__generated-source.json",
+            "sha256": "48afa11799284675991280ed4e1db1e552c6cd0972367a4531684042120446bb"
+          },
+          {
+            "bytes": 1686,
+            "path": "contracts/v3/fixtures/valid/world__harm-process.json",
+            "sha256": "96444ae746051714273a0166b513e8c7a9ca961eab0ecd76e2f5502dbcdbb94a"
+          },
+          {
+            "bytes": 1518,
+            "path": "contracts/v3/fixtures/valid/world__lifecycle-event.json",
+            "sha256": "5b146e532cebab176e7ca832c2a3b894fc2912d2e0ac234f0fe0d57da9ee6c9c"
+          },
+          {
+            "bytes": 554,
+            "path": "contracts/v3/fixtures/valid/world__lifecycle-lineage.json",
+            "sha256": "b0efc9cafe8c177088a0fba3fb18448cf7e2ed11aa51bd78300db20effb45701"
+          },
+          {
+            "bytes": 837,
+            "path": "contracts/v3/fixtures/valid/world__lineage-allocation.json",
+            "sha256": "b68a85c6ac045beae73d1eee21a9d6cd38d8ddca388a4da52a767f5d085f4b5b"
+          },
+          {
+            "bytes": 903,
+            "path": "contracts/v3/fixtures/valid/world__memory-state.json",
+            "sha256": "1d8d81d0e3a04db75935490563f23953a69850beaf8dfd023695f231a3b1c3db"
+          },
+          {
+            "bytes": 1715,
+            "path": "contracts/v3/fixtures/valid/world__observation.json",
+            "sha256": "4cd6086001dd2836e4f03d16d5d25e3818133c380759d4b418b400d339adc644"
+          },
+          {
+            "bytes": 1935,
+            "path": "contracts/v3/fixtures/valid/world__path-dependence-carrier.json",
+            "sha256": "2eb6e93689318804e313d2d3e72d71c3c6a44790bad234785258426b6d7cf062"
+          },
+          {
+            "bytes": 1018,
+            "path": "contracts/v3/fixtures/valid/world__political-facets.json",
+            "sha256": "d5787ecfba1fe454f36cb1dc8bea79f552bd8512200189197055cc2834e79730"
+          },
+          {
+            "bytes": 861,
+            "path": "contracts/v3/fixtures/valid/world__region-resolution.json",
+            "sha256": "bec78f71f67e4b9eb3f4a00c0f7f16daad1f15b6c98fc3e46ef2f0d1a60adb43"
+          },
+          {
+            "bytes": 1505,
+            "path": "contracts/v3/fixtures/valid/world__relation.json",
+            "sha256": "c574d76aab78b22fda5b4acef8a4d3aca5e0b169ba8a2974639a8cf19b8a5cc2"
+          },
+          {
+            "bytes": 1130,
+            "path": "contracts/v3/fixtures/valid/world__relationship-view.json",
+            "sha256": "86184890540ed7b5c73a257f936d72798de90a9ce577e4961747dc0a0d363eec"
+          },
+          {
+            "bytes": 1499,
+            "path": "contracts/v3/fixtures/valid/world__resolution-profile.json",
+            "sha256": "e5d45b3f67ff5f469fcac1a64f4c9a3651d585f9f3e2fce520e1e5912b80374f"
+          },
+          {
+            "bytes": 1698,
+            "path": "contracts/v3/fixtures/valid/world__resolution-transition.json",
+            "sha256": "ab0a92da528f3c4ae5ec5b010d4e3aa5e27db69e1d0bdc203b9e327227c04a96"
+          },
+          {
+            "bytes": 2100,
+            "path": "contracts/v3/fixtures/valid/world__scheduler-manifest.json",
+            "sha256": "9c88627de5958af778ad43e4fb6c8e8ff786678ba9c6a657f043f93b815bcd15"
+          },
+          {
+            "bytes": 1816,
+            "path": "contracts/v3/fixtures/valid/world__semantic-assertion.json",
+            "sha256": "c706a665cdd99f4423b1ff0bd1cd98bc9cc80318b882691f2e726c5c801fcf14"
+          },
+          {
+            "bytes": 1135,
+            "path": "contracts/v3/fixtures/valid/world__semantic-mapping.json",
+            "sha256": "2980425e5ba822c9ae9f88c858c4d2a40e36bc0d9cba74bc8d9a07a20eb27076"
+          },
+          {
+            "bytes": 892,
+            "path": "contracts/v3/fixtures/valid/world__semantic-vocabulary.json",
+            "sha256": "24daf21a27cbcf065025f396a47b43ac26eac9d0feafc3ab9fba93dd09b048e0"
+          },
+          {
+            "bytes": 2225,
+            "path": "contracts/v3/fixtures/valid/world__state-fact.json",
+            "sha256": "5459c6ab76fd48dcef42a1e5ef6d6b1a1b09d7b8d4d3c4af023f3196a9e06073"
+          },
+          {
+            "bytes": 1279,
+            "path": "contracts/v3/fixtures/valid/world__timeline-event.json",
+            "sha256": "7279bb44b3d4ba8e05e2dc33ceb851fcca05371f85790ad975009d6f36d40d47"
+          },
+          {
+            "bytes": 1253,
+            "path": "contracts/v3/fixtures/valid/world__uncertainty.json",
+            "sha256": "2355d109290015585420ea782085fdabdfd39a501bd1cd4fdff011b37fe8cca4"
+          },
+          {
+            "bytes": 4170,
+            "path": "contracts/v3/fixtures/valid/world__world-state.json",
+            "sha256": "9845758b6d7e369005f8dec240d9673bf1ce201965ee85eb731474b617e7bbfd"
+          },
+          {
+            "bytes": 1404,
+            "path": "contracts/v3/fixtures/valid/world__world-summary.json",
+            "sha256": "e2459adbfb5b0505fcec3f661fd8bc2d2a9ee4c76eea3a07fd940d2a250bc27f"
+          },
+          {
+            "bytes": 1181,
+            "path": "contracts/v3/fixtures/valid/world__world-trace.json",
+            "sha256": "8005a0a56545ea82d1f8ac17bdbade2eeac978c8474f06de507240480d9762b6"
+          },
+          {
+            "bytes": 1756,
+            "path": "contracts/v3/identity/branch-identity.schema.json",
+            "sha256": "45977ea9f148007dd5a4f6c34368ea6d76bd22e3423caf7d606e203749ecc0d3"
+          },
+          {
+            "bytes": 1902,
+            "path": "contracts/v3/identity/component-identity.schema.json",
+            "sha256": "3ee2e821f7838d501b79d3869e8e12ba12ad8f65b2f79f5332dcdf103530d345"
+          },
+          {
+            "bytes": 1507,
+            "path": "contracts/v3/identity/principal-identity.schema.json",
+            "sha256": "16da691b71a8844e6bfa492387c16acac02dc9476174c0269852c0adab585d32"
+          },
+          {
+            "bytes": 3409,
+            "path": "contracts/v3/identity/typed-ref.schema.json",
+            "sha256": "d540b1bcc6d6807bd4a80a87bcc09fe265a7dabadc909b7e119ceac9377e7d58"
+          },
+          {
+            "bytes": 3913,
+            "path": "contracts/v3/integrated_baseline_manifest.schema.json",
+            "sha256": "67f5129f5bfa2d047a8eb464be2d870cc383617b359c2c257dec29823ab1f91c"
+          },
+          {
+            "bytes": 6114,
+            "path": "contracts/v3/invariant_catalog.json",
+            "sha256": "fc5a29b3df414cabfaf0e14c612b61eb2a15c041fddba80e263bfcfa30562dbe"
+          },
+          {
+            "bytes": 4389,
+            "path": "contracts/v3/object-envelope.schema.json",
+            "sha256": "3b41b5efd6d94cc3f789722b2f39c0f35ac79be5e5a15476314a0473356b17e4"
+          },
+          {
+            "bytes": 14231,
+            "path": "contracts/v3/operation/audit-receipt.schema.json",
+            "sha256": "306a5c8f10818bdc9f760628c46452e03ce5364334ac3dfac7945e309aaa9cff"
+          },
+          {
+            "bytes": 3899,
+            "path": "contracts/v3/operation/command-envelope.schema.json",
+            "sha256": "2c7ad43e8472ab28c9bf58a7780a00c0db99064ac3fceec6c4f7d1314da92621"
+          },
+          {
+            "bytes": 17888,
+            "path": "contracts/v3/operation/command-result.schema.json",
+            "sha256": "42d88f05b96ef2a2e451c106407e1f5f2815cfe7530d11141a14561e02f59230"
+          },
+          {
+            "bytes": 1656,
+            "path": "contracts/v3/operation/write-plan.schema.json",
+            "sha256": "77dadbfc57514ff4e0396867506bb149e03240ff1568387799280fd920d4d45c"
+          },
+          {
+            "bytes": 2063,
+            "path": "contracts/v3/proposal/branch-intervention-proposal.schema.json",
+            "sha256": "543d95cbf0eaba3c2a5c69d9e91c43163751e05276d5b0d615563f5b4f84bfbc"
+          },
+          {
+            "bytes": 2101,
+            "path": "contracts/v3/proposal/entity-change-proposal.schema.json",
+            "sha256": "819cec9156934743649094f0862680684bc9948c16b9850fc9c456981ed69f3e"
+          },
+          {
+            "bytes": 4533,
+            "path": "contracts/v3/proposal/proposal-envelope.schema.json",
+            "sha256": "99fef01540f893bc6acc43844c816bd7e732acd22ae73b63c2ab6d40d68038c1"
+          },
+          {
+            "bytes": 1775,
+            "path": "contracts/v3/proposal/resolution-change-proposal.schema.json",
+            "sha256": "9ce18d8fdbdefbe10f5a20efc980b6ff05d2196eb8fd6101ccb97eba20eb22bb"
+          },
+          {
+            "bytes": 1313,
+            "path": "contracts/v3/protocol/client-hello.schema.json",
+            "sha256": "42c158318dabf6527fb5a60f21bd1d650f053cc31787afe4c36d0ccd46d3f08d"
+          },
+          {
+            "bytes": 51965,
+            "path": "contracts/v3/protocol/error-code-catalog.json",
+            "sha256": "be1847e1f51d9e817eee35bbbb08922b9c7045c61a99fa51eb0beca4e767f011"
+          },
+          {
+            "bytes": 73260,
+            "path": "contracts/v3/protocol/error-descriptor.schema.json",
+            "sha256": "ef28c0cfaba004d142666f2d0419846f039a73bf8473e8b8f2fb704404a18c51"
+          },
+          {
+            "bytes": 1527,
+            "path": "contracts/v3/protocol/event-notification.schema.json",
+            "sha256": "658e66ed5fccc757d574671813811f8ea634aa239e727c96f0c7698f264fc319"
+          },
+          {
+            "bytes": 1329,
+            "path": "contracts/v3/protocol/request.schema.json",
+            "sha256": "2f138f0ad2f072bb53322f6f6646902e51da6a66243933724a2de9495328999a"
+          },
+          {
+            "bytes": 1731,
+            "path": "contracts/v3/protocol/response.schema.json",
+            "sha256": "b3113497bbd82945286a6720b9b5bcc39f25eb3bd781f6e18a80becbe0c2fcb1"
+          },
+          {
+            "bytes": 46346,
+            "path": "contracts/v3/protocol/route-catalog.json",
+            "sha256": "da8fe377e3664f2a9912552b5ad27d9d2cfff4a101a6ce6e71cdabe0e67d0e22"
+          },
+          {
+            "bytes": 1549,
+            "path": "contracts/v3/protocol/server-hello.schema.json",
+            "sha256": "179698d3faa0fa76ff6e4bbbcf13b69d50bed950214ecfbaa39a8bb0b94aec26"
+          },
+          {
+            "bytes": 6079,
+            "path": "contracts/v3/qualification/qualification-candidate.schema.json",
+            "sha256": "f443f0975fde6ba9bb40b2fc45def43c64e6b27f3e5c902db6f7480602210583"
+          },
+          {
+            "bytes": 1182,
+            "path": "contracts/v3/qualification/qualification-envelope.schema.json",
+            "sha256": "6490b3e02aaf9122138ef9be7dce96ff02cdd7f9b6e19f6b34e9112b6c8304f5"
+          },
+          {
+            "bytes": 2108,
+            "path": "contracts/v3/qualification/qualification-profile.schema.json",
+            "sha256": "7ded19c93fb224ef3dd4745899ccaa811520a28a0f48b6db79b7be627e2412ad"
+          },
+          {
+            "bytes": 2799,
+            "path": "contracts/v3/README.md",
+            "sha256": "9c52242ae9a9c6be66469e37d2a7ab83cff0bd2525c2a35ff73ae6e125968d01"
+          },
+          {
+            "bytes": 98095,
+            "path": "contracts/v3/schema_catalog.json",
+            "sha256": "079631b8d0179c1fdd40580ef2f5f2fa3eb867bf4690a37ec18536432f0d99bd"
+          },
+          {
+            "bytes": 1475,
+            "path": "contracts/v3/status/historical-instant.schema.json",
+            "sha256": "b1b35e888819443900071704e5ea2cbcfc6da8fb9d222912f4c4fb13693594db"
+          },
+          {
+            "bytes": 1759,
+            "path": "contracts/v3/status/lane-frontier.schema.json",
+            "sha256": "934dc2de5026f09739bcb111f105635d6a0f5e2a7a5cf9a68fe4df47fb8ae958"
+          },
+          {
+            "bytes": 1815,
+            "path": "contracts/v3/status/multi-clock-set.schema.json",
+            "sha256": "0d79dfe0520cf978f782f6ce8fd374a23f6277c1c65ea75b23c0698bf3c0a3c4"
+          },
+          {
+            "bytes": 2340,
+            "path": "contracts/v3/status/project-status-snapshot.schema.json",
+            "sha256": "81104eec3f4d31c91414aabf2e020c67544b161911780f8f44057d098c8b6e58"
+          },
+          {
+            "bytes": 1805,
+            "path": "contracts/v3/status/stale-declaration.schema.json",
+            "sha256": "1ecf925277c83955f63b06d419390e305993b10e8821a225a8506ab4c8c7173f"
+          },
+          {
+            "bytes": 1354,
+            "path": "contracts/v3/status/staleness-assessment.schema.json",
+            "sha256": "4f556cef93b17354db8f90f021fef3ecb969c0bee7c868f6812344c7a7b5b017"
+          },
+          {
+            "bytes": 1794,
+            "path": "contracts/v3/world/access-event.schema.json",
+            "sha256": "b819b5817f92672292f2c89f4be59ed69edd0c8009f37802f32f00afbf97a322"
+          },
+          {
+            "bytes": 3851,
+            "path": "contracts/v3/world/agency-episode.schema.json",
+            "sha256": "7e08913f6ee8f32973efbe02cea234b50e5d222292aff36839e26ed3bd5fefc2"
+          },
+          {
+            "bytes": 2338,
+            "path": "contracts/v3/world/belief-state.schema.json",
+            "sha256": "e33d746243029ed86faf7f5d67553a577f972c85f5060373eb9603dd62ecad2c"
+          },
+          {
+            "bytes": 2661,
+            "path": "contracts/v3/world/branch-manifest.schema.json",
+            "sha256": "ff5bb697c4a4810a43af5ec212b4ee8597eef1b09d0f100b933b037227e9ae52"
+          },
+          {
+            "bytes": 2078,
+            "path": "contracts/v3/world/branch-summary.schema.json",
+            "sha256": "411f1f44d24e5e511032fadc7560ce33b17aed937e1030e1bc41eb848f9953f9"
+          },
+          {
+            "bytes": 1948,
+            "path": "contracts/v3/world/causal-edge.schema.json",
+            "sha256": "21f6299775c938bdb420a700b044ed3ca0a6b81f981dd80f8ff6bc0df18397d0"
+          },
+          {
+            "bytes": 3563,
+            "path": "contracts/v3/world/causal-effect.schema.json",
+            "sha256": "76f6066ee550ac8f0bb8082ff3e9635632f46246126fb518aa1ac26e32005c78"
+          },
+          {
+            "bytes": 2496,
+            "path": "contracts/v3/world/causal-event.schema.json",
+            "sha256": "70ad459cc14a18e07e164820b6e4ec939fe097267f50a767716bf215047f03f8"
+          },
+          {
+            "bytes": 2661,
+            "path": "contracts/v3/world/causal-process.schema.json",
+            "sha256": "03ff6d537688db35f057e1cb41e3e1200c56f55c5548c114fab647cf99dea6d4"
+          },
+          {
+            "bytes": 3302,
+            "path": "contracts/v3/world/checkpoint-manifest.schema.json",
+            "sha256": "3f481fb5e7af6b28ffc84eda3e137d9f0ef16cea3b99ce08f159e90c1ff11166"
+          },
+          {
+            "bytes": 3051,
+            "path": "contracts/v3/world/coverage-manifest.schema.json",
+            "sha256": "31ad5672ff30b211967e1dfa3c0adc4d66240e1c022b79f7075dba35ebef46b8"
+          },
+          {
+            "bytes": 2142,
+            "path": "contracts/v3/world/decision-policy.schema.json",
+            "sha256": "e3392a8866e65486646d01502850fb7e453729116aef6c637a43377a2f4a4166"
+          },
+          {
+            "bytes": 3018,
+            "path": "contracts/v3/world/decision-trace.schema.json",
+            "sha256": "40200536d23a54770c572dd2fff51126890a82160a1bf3a522399a9d25a10adc"
+          },
+          {
+            "bytes": 2683,
+            "path": "contracts/v3/world/entity-assertion.schema.json",
+            "sha256": "04f618b0436d72c57b1485ae5604d6bddc231fb6e3f6593fa6fb0d306d8434af"
+          },
+          {
+            "bytes": 2262,
+            "path": "contracts/v3/world/entity-detail.schema.json",
+            "sha256": "97d9c6f7c8433e01345e320b6eadd3c2f0ac0fda7b981e92985120ee5432f40f"
+          },
+          {
+            "bytes": 2079,
+            "path": "contracts/v3/world/entity-summary.schema.json",
+            "sha256": "8996dd6396ac59aa0722283f69f9d6c0d20dc8ed7ba70dfd50008a47153112b1"
+          },
+          {
+            "bytes": 4250,
+            "path": "contracts/v3/world/entity.schema.json",
+            "sha256": "cd9a1830a8b67c11f328a291246fecdce09d28bfa3b9a9461480d0aed53eb1fc"
+          },
+          {
+            "bytes": 3167,
+            "path": "contracts/v3/world/federate-contract.schema.json",
+            "sha256": "f2db2fc7ef5de8ad2fb267bda0aecb77fbec8d8390d6ba3bf92cd3a7370b80fa"
+          },
+          {
+            "bytes": 1831,
+            "path": "contracts/v3/world/frontier-contract.schema.json",
+            "sha256": "412bd5e7a0a70b3ca5559e3147582cde104c94c6113b5ccfb7c277e1149b8c28"
+          },
+          {
+            "bytes": 2717,
+            "path": "contracts/v3/world/generated-source.schema.json",
+            "sha256": "4f0b08d8302b01f91aee3501ad4607c821b00095e9ea5245a5e794444ba20ad8"
+          },
+          {
+            "bytes": 4849,
+            "path": "contracts/v3/world/harm-process.schema.json",
+            "sha256": "1f0de5927157cfeb912d7f071faf4dc82590f02ccdb6cffe2f6ebfb1eeb3d7da"
+          },
+          {
+            "bytes": 3196,
+            "path": "contracts/v3/world/lifecycle-event.schema.json",
+            "sha256": "5ece0e4e5cef34bf6e3c81ab2e5fd164186393d691fbcb8c9f97762ce02dffde"
+          },
+          {
+            "bytes": 1649,
+            "path": "contracts/v3/world/lifecycle-lineage.schema.json",
+            "sha256": "a3568fac8942d238fabbc9f67cb1044bfee7b6adc26fcfc6a4ecc15ae9134787"
+          },
+          {
+            "bytes": 1829,
+            "path": "contracts/v3/world/lineage-allocation.schema.json",
+            "sha256": "accc09d701ac5f93c2eb6891931c22cf882d7ff33ea9ab6da6495c98117c1150"
+          },
+          {
+            "bytes": 2660,
+            "path": "contracts/v3/world/memory-state.schema.json",
+            "sha256": "ea1162b95e8ff9f77b3874700a9b995c892a850a6475b7a8b5f4f994cbf8f8f7"
+          },
+          {
+            "bytes": 2214,
+            "path": "contracts/v3/world/observation.schema.json",
+            "sha256": "ff1072732695214b8e9e94a6108672f4dc6874fcadaed8c555ad55aa42c98e27"
+          },
+          {
+            "bytes": 2704,
+            "path": "contracts/v3/world/path-dependence-carrier.schema.json",
+            "sha256": "4935c61bfd0b09c1e691a6d9a4e8a6a8d7c9ed86e44577951cbe33a7a261c02a"
+          },
+          {
+            "bytes": 3755,
+            "path": "contracts/v3/world/political-facets.schema.json",
+            "sha256": "c7d905623f6e172f3b2ec79fbba8c1b9d4cd15ad6695cea809b718a08063d903"
+          },
+          {
+            "bytes": 2434,
+            "path": "contracts/v3/world/region-resolution.schema.json",
+            "sha256": "903740b0eee7e1c4390ac90064adbd0edad5b081defc8459b64546d465529698"
+          },
+          {
+            "bytes": 2675,
+            "path": "contracts/v3/world/relation.schema.json",
+            "sha256": "3a723a33fa3dc8da73ef9a0d459c10ae97d03b1714f25d7e79621245a1403517"
+          },
+          {
+            "bytes": 2257,
+            "path": "contracts/v3/world/relationship-view.schema.json",
+            "sha256": "9b1aaa4b983dc9358c1555ef19000a964392242479bf05a516a809beb3cd437f"
+          },
+          {
+            "bytes": 5377,
+            "path": "contracts/v3/world/resolution-profile.schema.json",
+            "sha256": "d7d9779efc95a80b1bddd7ee1f04a510003a7964e10d4866f8c0acf1d80d82a6"
+          },
+          {
+            "bytes": 3021,
+            "path": "contracts/v3/world/resolution-transition.schema.json",
+            "sha256": "1c795ec3a13243fabfa9cedcc72f59116b5adef14bc2fb87abc3d6b59ea113b5"
+          },
+          {
+            "bytes": 2262,
+            "path": "contracts/v3/world/scheduler-manifest.schema.json",
+            "sha256": "784e4d506d37042e7da13525f9ebdc252b8f264077516c190f632b6bb1cb6365"
+          },
+          {
+            "bytes": 2866,
+            "path": "contracts/v3/world/semantic-assertion.schema.json",
+            "sha256": "26f71f90bab7fa481ff5896eb95d3aec3e1037f75f261bd939f393cee64a0f24"
+          },
+          {
+            "bytes": 2138,
+            "path": "contracts/v3/world/semantic-mapping.schema.json",
+            "sha256": "b779c7bf85b867456639392ffb2b612dfb71573291d2362a0d23375371291a82"
+          },
+          {
+            "bytes": 2025,
+            "path": "contracts/v3/world/semantic-vocabulary.schema.json",
+            "sha256": "292e5434183aded9a4db1d2ddc0172d41fefce8e1d8e2b51b582581707eaa47d"
+          },
+          {
+            "bytes": 3874,
+            "path": "contracts/v3/world/state-fact.schema.json",
+            "sha256": "6016874c9502aaf5385e720fd890a7e558c4c89b5ad1af136b9f0189bf614bc4"
+          },
+          {
+            "bytes": 1557,
+            "path": "contracts/v3/world/timeline-event.schema.json",
+            "sha256": "71dcd14d5513839b2f4d5b5291226833c813bfbb8b485bb8a2a2d4295fa8986a"
+          },
+          {
+            "bytes": 2473,
+            "path": "contracts/v3/world/uncertainty.schema.json",
+            "sha256": "8af333482342850245901d430e09ceec2ff7b121dc3e8b6ceb372b0e658d833d"
+          },
+          {
+            "bytes": 3755,
+            "path": "contracts/v3/world/world-state.schema.json",
+            "sha256": "6b486942f8d282a29045775edb8edf46a1809ebfde5a0d73eddcec63160705eb"
+          },
+          {
+            "bytes": 2017,
+            "path": "contracts/v3/world/world-summary.schema.json",
+            "sha256": "d8437ebd0cbff78432ea596f89af8211cfe0b135d340b9fbf740d4487791b255"
+          },
+          {
+            "bytes": 1634,
+            "path": "contracts/v3/world/world-trace.schema.json",
+            "sha256": "95a253f6e634236f57030faeb3d5125c9d44c19318e9fd346da0e4e4cc6b6563"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:contracts",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "543673033c7b91a49e627630335efde0b3bcd7252d0488a99829b85795fc9c5b",
+        "selectors": [
+          "contracts/v3"
+        ]
+      },
+      "dependency_root": {
+        "artifact_count": 10,
+        "artifact_manifest": [
+          {
+            "bytes": 1079,
+            "path": "Directory.Build.props",
+            "sha256": "e31845d01d07447544a9452ba9ab3ff9d58b7f5655bba4695895fcbb45cba2bd"
+          },
+          {
+            "bytes": 239,
+            "path": "Directory.Packages.props",
+            "sha256": "dec98c24a542e5443014038bee8748a04e69fd876c570053da47e1eb07e87972"
+          },
+          {
+            "bytes": 110,
+            "path": "global.json",
+            "sha256": "361c2cdfdaf6f3dc337abf6b617a53d768b5f6f6001d0152ba6e9187e09dfe26"
+          },
+          {
+            "bytes": 1167,
+            "path": "pyproject.toml",
+            "sha256": "4813f3d189f6ec5c393365fb9594fe70ea7e408e10d66ebbeb10f965994b5a0b"
+          },
+          {
+            "bytes": 72,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/packages.lock.json",
+            "sha256": "f41632af8219dafb29467f732cadc0f71e810ca29374fbd3ffaa8bb02d02260e"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 4771,
+            "path": "uv.lock",
+            "sha256": "c164f7f0cf874bcf191bcd1de36a6e59d318c9a99043533fb25136a070a39f30"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:dependencies",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "4cebae6360a25e0b322e6d4f0a02220ac60fb44913295a3b911ef787c3dab620",
+        "selectors": [
+          "uv.lock",
+          "pyproject.toml",
+          "global.json",
+          "Directory.Packages.props",
+          "Directory.Build.props",
+          "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/packages.lock.json",
+          "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/packages.lock.json",
+          "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/packages.lock.json",
+          "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/packages.lock.json",
+          "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/packages.lock.json"
+        ]
+      },
+      "dotnet_test_root": {
+        "artifact_count": 33,
+        "binding_id": "urn:elba:v3:release-input-root:dotnet-tests",
+        "manifest_path": "evidence/conformance/architecture-conformance-index.json",
+        "manifest_selector": "/dotnet_test_suite/source_artifacts",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "5624be28b8641ca1c0437bbf1083c57e8fc95cd752a6fc12383c8a06eba601b7"
+      },
+      "environment_root": {
+        "artifact_count": 13,
+        "binding_id": "urn:elba:v3:release-input-root:environment",
+        "environment_identity_sha256": "f840a9f301bc7e2fa2c67835d4c78a07c1c0b16034aa2165379cbd3393363daf",
+        "manifest_path": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "manifest_selector": "/environment",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "ed36a78d93d73770bc1d30a74950742b45a1818a38ed15db49cb93de519f360b"
+      },
+      "gui_root": {
+        "artifact_count": 175,
+        "artifact_manifest": [
+          {
+            "bytes": 85400,
+            "path": "packaging/windows/build_installer.ps1",
+            "sha256": "dc6217e71a5e2419924856b57331c5beb483052148b218d6ce1a1e3fce8b76d4"
+          },
+          {
+            "bytes": 837,
+            "path": "packaging/windows/ElbaWorld.ControlCenter.Installer.wixproj",
+            "sha256": "ea3aa783d38008c15161ca0192a61e4c6bbe9614939dbb6df37adadb7a3d46af"
+          },
+          {
+            "bytes": 1516,
+            "path": "packaging/windows/Package.wxs",
+            "sha256": "4996da2b37425d1a2656341212a46198435991c58462d32543cef10082d41899"
+          },
+          {
+            "bytes": 2229,
+            "path": "packaging/windows/README.md",
+            "sha256": "e959471eb4436e6f24499f91a8d361db89a7cde032f99030ee97ff4ca31d8d90"
+          },
+          {
+            "bytes": 2184,
+            "path": "packaging/windows/rehearse_installer.ps1",
+            "sha256": "612aa29c9a852f26a9729805911b64f7777db314ab1157bd331e68173d6747f4"
+          },
+          {
+            "bytes": 528,
+            "path": "packaging/windows/release-signing-trust-policy.json",
+            "sha256": "69e3254e4e9fb7c805decafaa50136737b234f8c6c633e95de07515e52c6cd23"
+          },
+          {
+            "bytes": 22717,
+            "path": "packaging/windows/test_installer_security.ps1",
+            "sha256": "83dc9d5d5ce410f204fb00433d4578d5070351c59cf89bab3682fe2810989ba5"
+          },
+          {
+            "bytes": 781,
+            "path": "packaging/windows/THIRD_PARTY_NOTICES.md",
+            "sha256": "48ccb3285f2de4d9c01a19e4f0ebf07a5e673b916daf7b0f2ed26006a87d1f00"
+          },
+          {
+            "bytes": 78839,
+            "path": "packaging/windows/verify_installer.ps1",
+            "sha256": "ade676aa69a884eb86d82b2259f8a212c732705ab28eebd0b7adb15409eb155c"
+          },
+          {
+            "bytes": 3201,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/ElbaWorld.ControlCenter.sln",
+            "sha256": "e7b71699f780175eb90c913db11b27d926bb1748eca7989176cb2df33e45e559"
+          },
+          {
+            "bytes": 684,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Accessibility/AccessibilityPolicy.cs",
+            "sha256": "9d84cf1c07ea2fa8d2e107d641e350cf1f3945a878c350582d59640b9491a5f1"
+          },
+          {
+            "bytes": 590,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/app.manifest",
+            "sha256": "65d3bbf8f9ab95964687f83b88de5d12506caed3a0d39d0da1cb333c5d51f655"
+          },
+          {
+            "bytes": 3050,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/App.xaml",
+            "sha256": "e4008be7155ebfa05559922265bc2cee84e29e5eeda36d2d37c657f932c74c36"
+          },
+          {
+            "bytes": 1808,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/App.xaml.cs",
+            "sha256": "9fd78174f6c8f1a9343acda0e4b367cae294656ca3ece20b2a1e6e2c755063e9"
+          },
+          {
+            "bytes": 369,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/ArtifactRefLink.xaml",
+            "sha256": "816fd6d31685fd9e995fd8a7f67eb16492c1a5ab7c89c101b4240e2f3c4ed1eb"
+          },
+          {
+            "bytes": 522,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/CausalGraph.xaml",
+            "sha256": "bb4e23519df81b66a15539e3895015051acc72a99e6322540475497f29c17681"
+          },
+          {
+            "bytes": 7937,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/CommandBoundaryPanel.xaml",
+            "sha256": "541fa6dcb83e0d4ab221e3a2004db1ef34948bec1b475bdbd27372459316263f"
+          },
+          {
+            "bytes": 927,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/ControlInitializers.xaml.cs",
+            "sha256": "48e1790589a7ac6f66318b32e9f3857a96b1b387e41b70c53952b82d790ae763"
+          },
+          {
+            "bytes": 8076,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/DomainPageHeader.xaml",
+            "sha256": "bd9cb475fd7f2ef0ebe14649e95db27f89d55b7a7c69b7ed39a8a5d0f664fad9"
+          },
+          {
+            "bytes": 353,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/IntegrityBadge.xaml",
+            "sha256": "cb139bf3637848f5d0e7d19d909cd0c86825629f2fc8965307117099f9713f69"
+          },
+          {
+            "bytes": 1353,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/LaneRibbon.xaml",
+            "sha256": "77342fee2a99f07df6db60fcde86e179ac2f73cf2ae748cbb6b07893a9cbfdd0"
+          },
+          {
+            "bytes": 519,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/LaneRibbon.xaml.cs",
+            "sha256": "55498dca365ba56ec013a59e55a7277269dcd91e08ccf74167d13d0012c8cdee"
+          },
+          {
+            "bytes": 596,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/LoadStatePanel.xaml",
+            "sha256": "b1bd0798b7719d00dd9be76ce1653726c463ad4fa5945c58a00035e8ccc38be7"
+          },
+          {
+            "bytes": 2552,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/OperationalPage.xaml",
+            "sha256": "36bc99ed94db31aace95e4ed2cd9fa8d29cd2d035c2669f9ab3e2ad7266ba5a9"
+          },
+          {
+            "bytes": 185,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/OperationalPage.xaml.cs",
+            "sha256": "40dae47c58c831247a814e87fc7916b740d7aa19214fa022888d6b7665ab5659"
+          },
+          {
+            "bytes": 512,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/PermissionBadge.xaml",
+            "sha256": "0aa9c47a3bf7f88e70e4591631a887a0f9868c376be7a1563f9d9ab66cc320a0"
+          },
+          {
+            "bytes": 525,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/ResolutionMatrix.xaml",
+            "sha256": "cf85c1fdb249832b52653f2a25b885dae9212d2522302cd8913db7eaa87a0949"
+          },
+          {
+            "bytes": 4480,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/StructuredQueryWorkbench.xaml",
+            "sha256": "8e4170cfa661f10be68bd0dbe3d5e528ac833602f4f7e03f3abf95527461dde4"
+          },
+          {
+            "bytes": 205,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/StructuredQueryWorkbench.xaml.cs",
+            "sha256": "acdcc29b3981f00ab836b860343fe386a145616b7e9bfb47811810ee2fac7a9b"
+          },
+          {
+            "bytes": 1390,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ElbaWorld.ControlCenter.csproj",
+            "sha256": "d16c4ae5584101f6a2f84e7de9b7fd2a5cf7e647dc417ece13c2d49eb2e7b27f"
+          },
+          {
+            "bytes": 54,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/GlobalUsings.cs",
+            "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+          },
+          {
+            "bytes": 1589,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/LocalizationCatalog.cs",
+            "sha256": "ed765f33c3faa53681901597386bbfbecf1787620fbbe592db95421655b9bae3"
+          },
+          {
+            "bytes": 338,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/LocExtension.cs",
+            "sha256": "0421a43928d45e6c585bd8a7f33c2eb87b5a3a7881a74bb9732cdb666c77c1a2"
+          },
+          {
+            "bytes": 3106,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/Strings.en-US.resx",
+            "sha256": "e1a2d8fa5e905eb237e7bdcf9d828d1a400d499de4f972ee25cb4ccb03244b70"
+          },
+          {
+            "bytes": 3106,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/Strings.resx",
+            "sha256": "e1a2d8fa5e905eb237e7bdcf9d828d1a400d499de4f972ee25cb4ccb03244b70"
+          },
+          {
+            "bytes": 3041,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/Strings.zh-CN.resx",
+            "sha256": "87d597eb9a15043e1b7478afde84636413855e3cdf08ad4e89163e381533c5d4"
+          },
+          {
+            "bytes": 77987,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Generated/ContractCatalog.g.cs",
+            "sha256": "0e5184832ba3793783fe22222f73a3db3621884b51470a73af525caead03738c"
+          },
+          {
+            "bytes": 3312,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Presentation/ControlCenterPresentationModels.cs",
+            "sha256": "8b5d759a0cf700ccfaa82ca6005725feadb105644f9d1680d0ac642e5f74453c"
+          },
+          {
+            "bytes": 10078,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Protocol/ProtocolModels.cs",
+            "sha256": "4684d8f1613657914bc3b9021be6b042d5d17f5506a531f1a2beadccc18fe1c4"
+          },
+          {
+            "bytes": 72,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/packages.lock.json",
+            "sha256": "f41632af8219dafb29467f732cadc0f71e810ca29374fbd3ffaa8bb02d02260e"
+          },
+          {
+            "bytes": 116,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IArtifactExportService.cs",
+            "sha256": "2fe5ff7e579da64baeb26271352d955121fa2f4b2558a4891f9105648969df88"
+          },
+          {
+            "bytes": 249,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IAuditReceiptService.cs",
+            "sha256": "bb2d2da19dcecb93107480bf480c6dd1834a7e0a9e37852809ad58f14817304e"
+          },
+          {
+            "bytes": 218,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IAuthorizationEvaluator.cs",
+            "sha256": "d82542f702c62503f6716103905a03839020e64a83f01abccc702034824f3317"
+          },
+          {
+            "bytes": 480,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IBranchReadService.cs",
+            "sha256": "fe956b03242d8a240fc5da6b5d204803baa6c774f5bc1c0c2cae8bbc5893308e"
+          },
+          {
+            "bytes": 115,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ICanonDeliveryGateway.cs",
+            "sha256": "e7d6f3a3ca618c844c2a27d6e73757764084b80a5cb8e1ae2c419d9f87767139"
+          },
+          {
+            "bytes": 1260,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ICommandDraftProvider.cs",
+            "sha256": "06c20012bc49b1db77bb0c4d3ab9c94c82d3956c4a3ac14ea22f7a461678ad51"
+          },
+          {
+            "bytes": 508,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IComponentIdentityService.cs",
+            "sha256": "c62f340969fb997334ba5ab015761cbf4d91ba490a96df5ad8c1ca64d984a09d"
+          },
+          {
+            "bytes": 712,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IControlPlaneClient.cs",
+            "sha256": "17da31325bc5821c135668522bc415337437db6f63d832e5117e107fb04029c7"
+          },
+          {
+            "bytes": 225,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IDialogService.cs",
+            "sha256": "f61758b4e82476debae73d0b566349e1fb8eba222dca641a026d418c99f8c996"
+          },
+          {
+            "bytes": 112,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IEhsCommandGateway.cs",
+            "sha256": "0d851002a10ac49a522ae5d64d93ed3ad7dbae51501e2038f39a963f250ce436"
+          },
+          {
+            "bytes": 2215,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IEhsQueryService.cs",
+            "sha256": "281e22c4f34909481ff0f20b9c1e8a38dc823122a8c444839a1cb63a4fd0fa75"
+          },
+          {
+            "bytes": 729,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IEntityReadService.cs",
+            "sha256": "2425a2847ced0935476d3a7a16a019980f629adaa6fcaf97fcd19f2e3ff5198e"
+          },
+          {
+            "bytes": 119,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IGovernancePackageGateway.cs",
+            "sha256": "22293244d138e28e21f74d0884f7c2c208f80788390f51067dae91dc3e23b8ff"
+          },
+          {
+            "bytes": 594,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IGovernanceReadService.cs",
+            "sha256": "5165d1884f18359d039ebbe7773d8a35208657a740fd8e4d5ef904aea5e0bbdc"
+          },
+          {
+            "bytes": 643,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IHwsReadService.cs",
+            "sha256": "5d8db43c5bd2ca35121e2e96463b84badab364bcb21e189a4264684e580e3e90"
+          },
+          {
+            "bytes": 198,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IIndependenceEvaluator.cs",
+            "sha256": "ef24aed32e1e69d602d6ea9e2f567f6b8760e5d98c4f201e21684eb1ab90ac3f"
+          },
+          {
+            "bytes": 233,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IIntegrityVerifier.cs",
+            "sha256": "a469a9419da305a710634b4d845b8f2856772c89134dae50ca6b222a10f530eb"
+          },
+          {
+            "bytes": 180,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/INavigationService.cs",
+            "sha256": "f22ce2c75c3cd7fa3feddc9f6c85e3d15c10c4b52acf3b60cf4a2b6f07bb50c1"
+          },
+          {
+            "bytes": 119,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IOperationsCommandGateway.cs",
+            "sha256": "d8e9a5248a93fd88858f61c3a2d97048c695097c37282ca3780df9713a570a26"
+          },
+          {
+            "bytes": 409,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProjectStatusAggregator.cs",
+            "sha256": "86e314db227982a4e06cf5209e428ea5caceee4ea6293050f97039284d35e32f"
+          },
+          {
+            "bytes": 117,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProposalCommandGateway.cs",
+            "sha256": "f7d0d9018c51951d4649b795c99e8671fec4a6e465559f05309e08e8238b36ac"
+          },
+          {
+            "bytes": 408,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProposalQueryService.cs",
+            "sha256": "63921ca31f8540c649739fedbf0aaa7c172238d97287dd62cb6eb485cdbdebe6"
+          },
+          {
+            "bytes": 922,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProvenanceGraphService.cs",
+            "sha256": "69c683b16cda9994c409a5be0cb5e9d00294162dec1137e472b4a9bce7f2e502"
+          },
+          {
+            "bytes": 497,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IQualificationReadService.cs",
+            "sha256": "edd8f9208e5a0616cb703f69c01da98bd99e8e7586b69a6a957968a4d871f335"
+          },
+          {
+            "bytes": 198,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IStalenessEvaluator.cs",
+            "sha256": "2354946dc6f2d6fb6f3962f6e004ce387e2b024b6ea9ba18ecd6cbb3eca04d61"
+          },
+          {
+            "bytes": 727,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ITimelineCausalReadService.cs",
+            "sha256": "e2e847e51f1595401bb10921230c7136b0dfc5fd75c9ce29ff078f5a5152d782"
+          },
+          {
+            "bytes": 569,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IWorldReadService.cs",
+            "sha256": "b1ccd8ffcfcc2f87e0ef51e83fa3984b785b5c8d08e27d2cdde00ad52a0ecf0b"
+          },
+          {
+            "bytes": 153,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IWriteBoundaryPolicy.cs",
+            "sha256": "a2ab9c1a1233b0c0d17988f3869b55ec90c021c3c5489e48734075ee9c545494"
+          },
+          {
+            "bytes": 18351,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/SchemaBoundCommandIntentProvider.cs",
+            "sha256": "aaf5d4f75ec8c357f0515c4f13376fb030e269f96e2e2ecaa455ea77791b76c7"
+          },
+          {
+            "bytes": 420,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ServicePrimitives.cs",
+            "sha256": "fd0bef69dee23536cbbacd1245827ed87c9779520cab99daf407164703dd459f"
+          },
+          {
+            "bytes": 25871,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/ControlPlaneBootstrap.cs",
+            "sha256": "abcd11d1fcf6e802ea2da6b49508b93a4deb10c1453bb331fdea4123a1ab2bb4"
+          },
+          {
+            "bytes": 19371,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/ControlPlaneFacade.cs",
+            "sha256": "681ee3dce715d23f0226294275bbb8b39a7c896c54a94399c069439c81a9a0f2"
+          },
+          {
+            "bytes": 16874,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Diagnostics/PrincipalViewCaptureRunner.cs",
+            "sha256": "5e8fbefb5aff0762b1ffa7e9cf10164e6cfd92fb00bac5a03ab4f2dbcb8b39d1"
+          },
+          {
+            "bytes": 1232,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/IControlPlaneFacade.cs",
+            "sha256": "498f58cdc8690c8b9af12658185e1506ad9e20dce41801ac2e662caf7b4b598b"
+          },
+          {
+            "bytes": 1400,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Navigation/InAppNavigationSession.cs",
+            "sha256": "22fa8417271b344b493b8f603b9d0b3cd926a637a5f5025821e7be1cc9c2b851"
+          },
+          {
+            "bytes": 2814,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Navigation/NavigationService.cs",
+            "sha256": "4f5d85d9d80d07b71931907deddb6977d5c1430d97caa9507aa572f6764d7226"
+          },
+          {
+            "bytes": 16846,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/PackagedControlBindingValidator.cs",
+            "sha256": "b7a1f680794da66e68d038957e2fad8f39865fc8148c565a1c86d3015bc00099"
+          },
+          {
+            "bytes": 10008,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/PackageSmokeVerifier.cs",
+            "sha256": "c878b8edaac41ba8500b54bbd6722be59fabee63478a0c996b5ed0aeef303754"
+          },
+          {
+            "bytes": 627,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/ArtifactNavigationService.cs",
+            "sha256": "21477defbfa0048551606eca5d85641bdc15b44e51104e09e7d0c8780f754f06"
+          },
+          {
+            "bytes": 377,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/CommandConfirmationService.cs",
+            "sha256": "8fcee710053364dbd577f3c00758b09118050096d48d97fb94f9e53d9750bcc7"
+          },
+          {
+            "bytes": 1248,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/StatusPresentationPolicy.cs",
+            "sha256": "4f3eec2454076cca1c29791205646572c1e70fa3d51b685a9eefdf6101957663"
+          },
+          {
+            "bytes": 10625,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/StructuredProjectionFactory.cs",
+            "sha256": "7e2fef8aba6d8664491361b9b714adaf83055eea60f16e7c2c3b3669a39f64c4"
+          },
+          {
+            "bytes": 5805,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/CanonicalJson.cs",
+            "sha256": "2825da7fc1e40e92cf312c0121e4f15de179cee1a63e7c88cec025d80c2913cf"
+          },
+          {
+            "bytes": 4198,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ClientRouteCatalog.cs",
+            "sha256": "0b763e607a8654d3c1f9baf6a2623bed8dbcf646b39e58d3124c71e7679e4e30"
+          },
+          {
+            "bytes": 6854,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ControlPlaneClient.cs",
+            "sha256": "29c40fb527babea2e6205328a5157c30afa07f127b5fecd1a1026d48466d7d85"
+          },
+          {
+            "bytes": 17019,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ControlPlaneProcessHost.cs",
+            "sha256": "19f0d1c780fc78f5432c82a524065c3104c0fd27f70f5463834fe81b46d3e507"
+          },
+          {
+            "bytes": 10968,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ExternalCommandDraftProvider.cs",
+            "sha256": "ceb7f19e583f4456e8bf14c8b4a0f02a5c1530407d26e7934a29398e10cecb5e"
+          },
+          {
+            "bytes": 2370,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/FrameCodec.cs",
+            "sha256": "f6ed6de5c01b995010bde1ef66c8b82a85aa21a6faa7a89f0f0838ec5db2bc6b"
+          },
+          {
+            "bytes": 2609,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ProtocolHandshake.cs",
+            "sha256": "0fccfad61483947c260694319b636dc1667dae8e96599a6947054a677dea58e2"
+          },
+          {
+            "bytes": 2254,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/NavigationRegistry.cs",
+            "sha256": "28749ba62e4d0c1899c68b06f838f891167a326cc732c03dc78720d5e37c1d95"
+          },
+          {
+            "bytes": 8802,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/ShellViewModel.cs",
+            "sha256": "a350d4a3d8b972094aebfd35eaea30a04cbb1e6404b25aed1bae85a5c9f5730d"
+          },
+          {
+            "bytes": 7713,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/ShellWindow.xaml",
+            "sha256": "c640a15b127d0dd532dd327b276f8c78353faa68b68a1907f93d308efb4616d9"
+          },
+          {
+            "bytes": 497,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/ShellWindow.xaml.cs",
+            "sha256": "052b8c0863d0afeb1ac2e9d392bcd46b6b4c3ad98e24e3841779cdd8b38ceb2f"
+          },
+          {
+            "bytes": 560,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Themes/HighContrast.xaml",
+            "sha256": "9e93c13f5bb9606cba660de1a40394aa0fee25f5ba8e7d6e30d6897cd3e4dff1"
+          },
+          {
+            "bytes": 713,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/BranchUncertaintyViewModel.cs",
+            "sha256": "8e7cc3a297d7a73e546665a7714a239bd9d3ecff109f3e44fdd412e9f3047141"
+          },
+          {
+            "bytes": 18496,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ControlCenterQueryMap.cs",
+            "sha256": "dfad8e26306ce8c47e1dac04d97401c6178a7619959ae8d489b0c4dc334dd136"
+          },
+          {
+            "bytes": 722,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/DiagnosticsSettingsViewModel.cs",
+            "sha256": "513f59a0423a5f7072a8f04b876e6037fe77304507dbb3afdb581fb473568a8d"
+          },
+          {
+            "bytes": 290,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ActivityPlanViewModel.cs",
+            "sha256": "178876f2da9076ca005797004a3cf0fb2dcb4b4a54b860bba5c1a4b11efca217"
+          },
+          {
+            "bytes": 306,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/AdjudicationViewModel.cs",
+            "sha256": "f772ebbdb202b71d6eaf99d69e46ad640f30ccca5c5d58a2497e80bfa43d50eb"
+          },
+          {
+            "bytes": 346,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/AgentRunProvenanceViewModel.cs",
+            "sha256": "95d55a6e96c9f3756cc9282b8d53f6e2c04989207c3797bca9931880a82f19be"
+          },
+          {
+            "bytes": 344,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ArtifactVerificationViewModel.cs",
+            "sha256": "06f8f8711c6ec7621f3342113e081be19f0305222da607943b596d04d6ebdb11"
+          },
+          {
+            "bytes": 298,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CausalExplanationViewModel.cs",
+            "sha256": "4037481d2b2b2e50604b2911c417739c0d26e3366f3497a5f54d8c096b6338d3"
+          },
+          {
+            "bytes": 295,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CitationBindingViewModel.cs",
+            "sha256": "1d29e68227fc762ae47edc746fdc8b5ff10d048838ad54582e77a156068de3cd"
+          },
+          {
+            "bytes": 624,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CommandConfirmationViewModel.cs",
+            "sha256": "d96cb2d48bb51295593adef8a357e86bebda6a5ac381b4f5c93e32c7dfc6c558"
+          },
+          {
+            "bytes": 315,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CounterfactualComparisonViewModel.cs",
+            "sha256": "1c9ae5e0083b4a41e766e8f30ccbd79dcdf6f38fb9817168f3e59aa80505ffa5"
+          },
+          {
+            "bytes": 4888,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/DetailWorkbenchRegistry.cs",
+            "sha256": "d77cc6dbf26d6adc7c704e27a0b1bf1da5b4414dd6e788860267235741c820b6"
+          },
+          {
+            "bytes": 3157,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/DialogViewModelBase.cs",
+            "sha256": "0d1f2b0e85d8b71bba4777cc2a8aec0243b46f75d1fe99ece1ac469e5826b451"
+          },
+          {
+            "bytes": 350,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ErrorDetailViewModel.cs",
+            "sha256": "3626c059f399dc60da1867fd226f5f5df529bd901b5ec7fd577136580e03cc0c"
+          },
+          {
+            "bytes": 310,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/EvidenceAdmissionViewModel.cs",
+            "sha256": "04b47128c8d1002398a683ed2a54aee634109da7df004e5e66c1e70650884589"
+          },
+          {
+            "bytes": 292,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/EvidenceItemViewModel.cs",
+            "sha256": "daeb642eb88ff35b446ed29146d3823c24f66191c3a1de94c237248fff1154dd"
+          },
+          {
+            "bytes": 324,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/IndependenceAssessmentViewModel.cs",
+            "sha256": "4e0357a84c9949e149859869a1c8a6190cbec34c0865e46b530fe845a03f1160"
+          },
+          {
+            "bytes": 290,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/PackageValidationViewModel.cs",
+            "sha256": "e34c1da4f2cf5278d054504d0a1105334ab22805c9dbafb1cc92720463ebaee6"
+          },
+          {
+            "bytes": 368,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/PermissionDecisionViewModel.cs",
+            "sha256": "cf5796fecaede82d147d6335a476853e058f8fcec7015324a0adcdc878d78597"
+          },
+          {
+            "bytes": 331,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ProposalDetailViewModel.cs",
+            "sha256": "9b8693fe79e2092df0574afd5b52babd8a81bcbf68caa2b33d78143c7d23b607"
+          },
+          {
+            "bytes": 312,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ResearchQuestionViewModel.cs",
+            "sha256": "277e6699f107f54c2bb58b7a746017bca349ad746a318cff1b825701c9a218c0"
+          },
+          {
+            "bytes": 304,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ReviewAssignmentViewModel.cs",
+            "sha256": "1d8b80e5894618db03a46e840e59a45f87f30758543a3f879be8bd6376f746bf"
+          },
+          {
+            "bytes": 300,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ReviewReportViewModel.cs",
+            "sha256": "86a7ef2a871037b14ac1af70d818a21a24b0370973e1659c3ceba026b6fa109e"
+          },
+          {
+            "bytes": 288,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/RevisionImpactViewModel.cs",
+            "sha256": "aecf21593167d7b1632be5a3e06abf1ec92fd5c10bb7d3ede4e756c74d43b2d6"
+          },
+          {
+            "bytes": 312,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/RevisionWorkbenchViewModel.cs",
+            "sha256": "ce940e2d853225ead12524d4b94ec059ea20475d64551db315b6d4879b859eb0"
+          },
+          {
+            "bytes": 297,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/SynthesisWorkbenchViewModel.cs",
+            "sha256": "ccb74c044fae6364118f9f556fff3dbe419c958a9bf34bbb086b84966f1ec5c8"
+          },
+          {
+            "bytes": 709,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/EntityExplorerViewModel.cs",
+            "sha256": "61ba04bf92c46b2e836d6bdd46e278da5386c01230677b773e18155c56faac97"
+          },
+          {
+            "bytes": 737,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/GovernanceQualificationViewModel.cs",
+            "sha256": "c21e458b34f946cc358ed12fe94e2828cd2dfc70a412bf0dec765d0b06289256"
+          },
+          {
+            "bytes": 888,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/OperationsViewModel.cs",
+            "sha256": "5be12fbc6030e907d527bf0d8d502ab90c09b7b74fab512c16b9426951c0469e"
+          },
+          {
+            "bytes": 732,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/OverviewViewModel.cs",
+            "sha256": "5c40531c8667f13f3bddc66edf4ad408d9a70f8c31ed642abb712ea25685511c"
+          },
+          {
+            "bytes": 689,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ProvenanceIntegrityViewModel.cs",
+            "sha256": "037ed755dc83118b7004b4a8fa980443879ef2bf92c1a199de8b835299ebb104"
+          },
+          {
+            "bytes": 1358,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ResearchClaimsViewModel.cs",
+            "sha256": "621f566ee64fb15ffb6f698216d80a60551cfe71c154f743f533f1d496ab4540"
+          },
+          {
+            "bytes": 1038,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ReviewProductsViewModel.cs",
+            "sha256": "e6f98a852f8712cf96fef6eaaaa34fa9b65298aa9655662245b5c4b00aebebcc"
+          },
+          {
+            "bytes": 691,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/SourcesObservationsViewModel.cs",
+            "sha256": "257fa65da1f8b60d0264e8110de1383094b3eebcbf44185a8362d65d10047946"
+          },
+          {
+            "bytes": 632,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/TimelineCausalityViewModel.cs",
+            "sha256": "fc10f90cd0e21c339f2b56f0f19a250fa3ba57d9395e9cfc9735cec21b1fd479"
+          },
+          {
+            "bytes": 60178,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ViewModelBase.cs",
+            "sha256": "309d7fff6b25b9182498ece4535574ddc7e1ab300e90c9d46081379f8b07ff6c"
+          },
+          {
+            "bytes": 596,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/WorldExplorerViewModel.cs",
+            "sha256": "57111529d6c921f1d11b01043bcef47d8bb48d5a589f8e6996ef1c0a04ef4251"
+          },
+          {
+            "bytes": 1463,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/BranchUncertaintyView.xaml",
+            "sha256": "f972a9c6565db4e1b9854dff9384e972192ba88cfbc60632ebfbc0cfbe0350b8"
+          },
+          {
+            "bytes": 1711,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/DiagnosticsSettingsView.xaml",
+            "sha256": "9eaef1c300d80ca9406795832456fc88bc5f6832cce90fe64b503ea83a309615"
+          },
+          {
+            "bytes": 1564,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/EntityExplorerView.xaml",
+            "sha256": "0f69f54c681dfed2730f2b5348cacb2b8d32ec1fca6058b1bfb2df23bb881b97"
+          },
+          {
+            "bytes": 1543,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/GovernanceQualificationView.xaml",
+            "sha256": "d7af0ae5f10737f5faef8a51fbb6159f5f788c19e541af6de4f4ec248b8212d9"
+          },
+          {
+            "bytes": 1774,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/OperationsView.xaml",
+            "sha256": "e1135a55af58b6b57425d258bbff08253507b9164f2998c3fe8f58de0e6e9c17"
+          },
+          {
+            "bytes": 1465,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/OverviewView.xaml",
+            "sha256": "c37e03f49301ee891d69c8fa6e04b8679a61f81cae48d4a66e5e2c766df17546"
+          },
+          {
+            "bytes": 1456,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/PrincipalViewInitializers.xaml.cs",
+            "sha256": "e0facad7e322397b99c4f486c33f56fc279a4ad9325c0b166e259664e61b8682"
+          },
+          {
+            "bytes": 1244,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/ProvenanceIntegrityView.xaml",
+            "sha256": "ae5056da318288a56a5d3d6866d174a501d973d2010490f32d6f34aefcd682ba"
+          },
+          {
+            "bytes": 1386,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/ResearchClaimsView.xaml",
+            "sha256": "f7a8e641f9e5bd69d453250a0d8ee90065580187c387cc6bc7b8f49f86171926"
+          },
+          {
+            "bytes": 1509,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/ReviewProductsView.xaml",
+            "sha256": "19fe672e822404dbd8adcbd209111a67129ca41e3467703c6b90188781445afc"
+          },
+          {
+            "bytes": 1508,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/SourcesObservationsView.xaml",
+            "sha256": "5f19254c447d54376f70823b5ee8a4f361fe043c9324107b75d2280be1d5e0f3"
+          },
+          {
+            "bytes": 1266,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/TimelineCausalityView.xaml",
+            "sha256": "08d67c048fe06574e713b1b02ad93e3c4e249b4f5b9d6fd6e1b7b6e1b0185c1f"
+          },
+          {
+            "bytes": 1341,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/WorldExplorerView.xaml",
+            "sha256": "dd7f2aba8057bd3e191914e33d0e885086bca055ed908fa245169290ed8cb74e"
+          },
+          {
+            "bytes": 4156,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/AccessibilityTests.cs",
+            "sha256": "caef3ab7ac380b0234957e2c52ece62930f1808dbf1c4d3087751da56b42a55e"
+          },
+          {
+            "bytes": 639,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/ElbaWorld.ControlCenter.AccessibilityTests.csproj",
+            "sha256": "0e0af7cf8abc9dfdee18fb44d07cbee9769f7ff6685a1401fb761942049590ef"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 1998,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/Program.cs",
+            "sha256": "a7bc3744df62594cf0e332a88735548bdb2670bb123cdf9bfca1ae0b68b4282d"
+          },
+          {
+            "bytes": 6533,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/CommandIntentContractTests.cs",
+            "sha256": "4cef2788143d3a13083189fd5ebb2a872930e957f142a719da789e44e6a545c8"
+          },
+          {
+            "bytes": 634,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/ElbaWorld.ControlCenter.ContractTests.csproj",
+            "sha256": "ee81979fa3b41483e48edc081bf5a5af35e6280debba00b0d03740d587b4bac7"
+          },
+          {
+            "bytes": 2243,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/GeneratedContractTests.cs",
+            "sha256": "26772d548e356afb34efa779b89fa2633e8edd3764ef7a08cfac123e89fb9251"
+          },
+          {
+            "bytes": 54,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/GlobalUsings.cs",
+            "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+          },
+          {
+            "bytes": 12017,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/PackagedBootstrapSecurityTests.cs",
+            "sha256": "e37177b00739db02b51d189f781298252ff2e609850ec5ba839f2cf08caae278"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 1820,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/Program.cs",
+            "sha256": "d890b938893e589ef2385ec6f9b42e5194c653a8ddb3101f811b1db2db963ed9"
+          },
+          {
+            "bytes": 8525,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/TransportProtocolTests.cs",
+            "sha256": "9475825a5d8ffb101331e541630e58a41916ec19fc1abe4ee74f3dabb089fa71"
+          },
+          {
+            "bytes": 2854,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/CommandBrokerFixture.cs",
+            "sha256": "7065b44558a6a8ba1227f66044814899d6846ebbdd8f521eb13366dc8be335f7"
+          },
+          {
+            "bytes": 7437,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/CommandSignatureIntegrationTests.cs",
+            "sha256": "6d4e7355205ab559ea9a7ec8a74dccbeb676ff80b6f2a8ca361ab20a4374f4db"
+          },
+          {
+            "bytes": 441,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ControlPlaneIntegrationTests.cs",
+            "sha256": "b75bf692b0b8f5808003b283ec598dc31b6ed696a7dce9901d8b3d00302a5fe2"
+          },
+          {
+            "bytes": 637,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ElbaWorld.ControlCenter.IntegrationTests.csproj",
+            "sha256": "12e267a2216b6975388763e8c0c91432e778857a146706d5a49ee7414529a05e"
+          },
+          {
+            "bytes": 54,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/GlobalUsings.cs",
+            "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+          },
+          {
+            "bytes": 4193,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/LifecycleIntegrationTests.cs",
+            "sha256": "3fe5bfb7c606bd8266082eca7be247831b729aa31c49471df4567850ade42ab4"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 11577,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/Program.cs",
+            "sha256": "866441a54d09a29516831abc821398857862cdf4ea332472283de63b7a2fa35c"
+          },
+          {
+            "bytes": 437,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CanonBindingTests.cs",
+            "sha256": "8d50752c40eb4aff6d7a50ad464b065172db3ba47e78fd593415e92fd39c2f23"
+          },
+          {
+            "bytes": 412,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CommandGateTests.cs",
+            "sha256": "e2b9a4aed858129e971ebc29f21415a2fd25356d21e7f6d8ece2db5a67d16eef"
+          },
+          {
+            "bytes": 19675,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CommandWorkflowTests.cs",
+            "sha256": "852ffdab355bc3e1b5f0ca966d11b6590af32fbb52f05f456e7b6ad3784ef6d9"
+          },
+          {
+            "bytes": 630,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ElbaWorld.ControlCenter.UnitTests.csproj",
+            "sha256": "bceacee934aed3f15f054cf01e881fca41e2452dd81fb7a40fd2f4e92c97432f"
+          },
+          {
+            "bytes": 12102,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/FunctionalGuiWorkflowTests.cs",
+            "sha256": "71bc3275ee208618d354fa01b0129222b897031ebac980e4a25251a989c2e140"
+          },
+          {
+            "bytes": 54,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/GlobalUsings.cs",
+            "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+          },
+          {
+            "bytes": 488,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/LaneSeparationTests.cs",
+            "sha256": "d5d3a0dc0cd327dcd6fe0cbc52242d5a60be305ce2c59483d55ace08770a93d7"
+          },
+          {
+            "bytes": 149,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/packages.lock.json",
+            "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+          },
+          {
+            "bytes": 1964,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/Program.cs",
+            "sha256": "a99ecf14bcc39f91f32829a000ad45df545641784af9e62619c47d7dbfcd49d6"
+          },
+          {
+            "bytes": 402,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/StatusPresentationTests.cs",
+            "sha256": "91b6ada8fa66b98694f4577e5846eb013385662a629d0a81745de1786deb8365"
+          },
+          {
+            "bytes": 1714,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ViewModelStateTests.cs",
+            "sha256": "dfbd797b1fe36f5daf26a847f7dadcf241bac4734ffa583493e529ed6f42e5f1"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:gui",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "8906b7f60359faa51b2c1a5d4c589c77dd68f9fe8d618e910003389efb565c7a",
+        "selectors": [
+          "src/dotnet/ElbaWorld.ControlCenter",
+          "packaging/windows"
+        ]
+      },
+      "migration_root": {
+        "artifact_count": 48,
+        "artifact_manifest": [
+          {
+            "bytes": 1656,
+            "path": "migrations/import-manifests/active-controller-config.json",
+            "sha256": "6799c6129c4c9999848748291c6473a214e50a0362962d32c5ece70df920b14d"
+          },
+          {
+            "bytes": 1904,
+            "path": "migrations/import-manifests/campaign-governance-review.json",
+            "sha256": "2eebbfa50703381f8d4436066904cc5ed317dd05d31221ce37de1c46668ba227"
+          },
+          {
+            "bytes": 1843,
+            "path": "migrations/import-manifests/campaign-qualification-acceptance.json",
+            "sha256": "c2bb25463d034bb511b4ff579cbd9ab04dcb6e2045bca53d7054b5b880cfae11"
+          },
+          {
+            "bytes": 1831,
+            "path": "migrations/import-manifests/continuation-qualification.json",
+            "sha256": "c4f9c4fb807bac7ea10fabf44988c169d3a800fd7760ce3b0391f679d2e6c55f"
+          },
+          {
+            "bytes": 4913,
+            "path": "migrations/import-manifests/control-center-v1.2-source.json",
+            "sha256": "7e5acaa8fd0052308ce6d3871994997ead3d92f5d293f35bf8fb147d734a3440"
+          },
+          {
+            "bytes": 1842,
+            "path": "migrations/import-manifests/controller-activation-authority.json",
+            "sha256": "d2d220fa4cd360b437d5821b17aa80c7aadbae03fde211584d6524770e496195"
+          },
+          {
+            "bytes": 1798,
+            "path": "migrations/import-manifests/controller-activation-evidence.json",
+            "sha256": "1af788ed20e864f35ba6d09b1b3f42dcd52dd21109d9921b35fe93754fe8c3ca"
+          },
+          {
+            "bytes": 1778,
+            "path": "migrations/import-manifests/controller-base-qualification.json",
+            "sha256": "246819aa22d0c02843cdbd9b5f835435adc55e979132173717bcec9155a742d5"
+          },
+          {
+            "bytes": 1818,
+            "path": "migrations/import-manifests/controller-policy-qualification.json",
+            "sha256": "8c6b8583a9cc97f864a175c3af03c38a005368089cdf2b5ce396c602dd8d6d1c"
+          },
+          {
+            "bytes": 1792,
+            "path": "migrations/import-manifests/controller-qualification-latch.json",
+            "sha256": "0bed5108be5e4551a92573fe3b4eff02921d9c81b0a917c700c2202f3771d58b"
+          },
+          {
+            "bytes": 8156,
+            "path": "migrations/import-manifests/current-controller-source.json",
+            "sha256": "0c3138a1d89726aa55a7c800caf39eef5af85ae10e86f6476598687efdc24ff9"
+          },
+          {
+            "bytes": 1766,
+            "path": "migrations/import-manifests/day0-realization.json",
+            "sha256": "69c1b78455d96421279edf0377d961a5978960a7cb197205323f9ba5305fe322"
+          },
+          {
+            "bytes": 1848,
+            "path": "migrations/import-manifests/day1-governance-review.json",
+            "sha256": "18b383398ee1673b6430fb2678e6caafa84c56abb8910be4cb177468136f1c73"
+          },
+          {
+            "bytes": 1774,
+            "path": "migrations/import-manifests/day1-launch-archive.json",
+            "sha256": "77c838123c7b8093d8a9ba66f565865a5895739a267c31b5b7b36e5424ebc44e"
+          },
+          {
+            "bytes": 1784,
+            "path": "migrations/import-manifests/day1-launch-authority.json",
+            "sha256": "02a2a70016655697b040cf2798a822814d7464bdb57077d173b810e71b75e0da"
+          },
+          {
+            "bytes": 7360,
+            "path": "migrations/import-manifests/ehrp-v1.json",
+            "sha256": "f80800e429c13356011d2000eb472aa143591fc82df35b9af8e2a529ea98c53f"
+          },
+          {
+            "bytes": 7769,
+            "path": "migrations/import-manifests/ehs-v1.json",
+            "sha256": "02d9c9d017a735dbc73dfcdc2b8de3ee5fc0580de9b5f6b68708be7404786fa4"
+          },
+          {
+            "bytes": 1907,
+            "path": "migrations/import-manifests/europe1890-capability.json",
+            "sha256": "50fa229e1ce98e60c14ba4e7c6a390bf8671b30f096e8e346b06adc707d649cc"
+          },
+          {
+            "bytes": 1773,
+            "path": "migrations/import-manifests/february-canon-checkpoint.json",
+            "sha256": "8c25e1dcc98dc5574c5a8327a362def2771c51d7d1138ffeeca98cfc37a4fd9f"
+          },
+          {
+            "bytes": 1839,
+            "path": "migrations/import-manifests/february-canon-decision.json",
+            "sha256": "812be05b6f07114b416a4b95b64bcb000ebb0a761ed6eccc4bac5fba61e85ca8"
+          },
+          {
+            "bytes": 1800,
+            "path": "migrations/import-manifests/february-canon-publication.json",
+            "sha256": "e542860079f0ad3e87288dfb77df537cf9a74dc180ca530ee036facba95c6f78"
+          },
+          {
+            "bytes": 1768,
+            "path": "migrations/import-manifests/february-canonical-timeline.json",
+            "sha256": "26d4c7ea1a48701b575646eae0f6ed0d470365dde697b9f0f1dc1409f4165941"
+          },
+          {
+            "bytes": 1665,
+            "path": "migrations/import-manifests/hws-3.5-release.json",
+            "sha256": "d541a73627730a45866ccfef40e810e0d5835e8a3c9c96049404a4f8dbfe9311"
+          },
+          {
+            "bytes": 1729,
+            "path": "migrations/import-manifests/hws-3.5-wheel.json",
+            "sha256": "1849b7cfffa1b42371a77c4f5d4f64ad6eb327c92e142995d4db1f61a96c89a1"
+          },
+          {
+            "bytes": 1763,
+            "path": "migrations/import-manifests/hws-governance-acceptance.json",
+            "sha256": "0c171efa8fe1cb62cc28de07c77eba8675f1c1ef4a70caee287d356287c05494"
+          },
+          {
+            "bytes": 9585,
+            "path": "migrations/import-manifests/import-subjects.json",
+            "sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316"
+          },
+          {
+            "bytes": 1857,
+            "path": "migrations/import-manifests/latest-actual-checkpoint.json",
+            "sha256": "bd1e5cbda203ec08bbeb9b3dcb7677457489fa91ba855af12822cbca237d9201"
+          },
+          {
+            "bytes": 1889,
+            "path": "migrations/import-manifests/latest-actual-state.json",
+            "sha256": "d64cc611fc9b9776767443da0748efe0c537a5d7644578f103c5deb771d27ca1"
+          },
+          {
+            "bytes": 1671,
+            "path": "migrations/import-manifests/legacy-tranchectl.json",
+            "sha256": "0df3166c7910b3eb1a8aba396d4c3295960c8ee2561fd638dc2e143389af2b83"
+          },
+          {
+            "bytes": 1782,
+            "path": "migrations/import-manifests/parent-tranche-authority.json",
+            "sha256": "890ee0709f5d6b2364f47d4c1aec2133af3677d658a8e765fb1a332de9824063"
+          },
+          {
+            "bytes": 1757,
+            "path": "migrations/import-manifests/parent-tranche-state.json",
+            "sha256": "8f48385803373f5e2c2427ca3b80b66d5fc46a4bac2a3ea357f6610f642d553d"
+          },
+          {
+            "bytes": 1706,
+            "path": "migrations/import-manifests/production-python-identity.json",
+            "sha256": "9f431f2eb9544da8c56ed8c76f829af2f89844722676c69f474105d0def8f21d"
+          },
+          {
+            "bytes": 8190,
+            "path": "migrations/import-manifests/source-ecology-v1.json",
+            "sha256": "aada7b9891904b41182fbdbd9780ab528943575cbed8415e9f81d78997975644"
+          },
+          {
+            "bytes": 1762,
+            "path": "migrations/import-manifests/standing-delegation.json",
+            "sha256": "8215c0e0647639ee53382878df5f5aa20ad7d659ddce21ba56a515ce9cdb6641"
+          },
+          {
+            "bytes": 1838,
+            "path": "migrations/import-manifests/tranche-delegation-addendum.json",
+            "sha256": "aca2b139df8de70397b75dddbbe473aee49bf9d0cebab8efedd3543b581ea030"
+          },
+          {
+            "bytes": 1820,
+            "path": "migrations/import-manifests/tranche-workflow-decision.json",
+            "sha256": "22358b2cea88acdb8de5dc94ffa602e999859a798cd6da01827ef8f8ed10e1f6"
+          },
+          {
+            "bytes": 1804,
+            "path": "migrations/import-manifests/windows-platform-qualification.json",
+            "sha256": "2c02f35821ed19cd5b9e6448d9ad169e86f58fb516dcfa48a8ccfbb2243d1a37"
+          },
+          {
+            "bytes": 15540,
+            "path": "migrations/mappings/ehs-v1-object-map.json",
+            "sha256": "c4e63a335bf926b5e568490f99066fff6804820072f970947b68945265950e3a"
+          },
+          {
+            "bytes": 104004,
+            "path": "migrations/mappings/europe1890-actor-agency-map.json",
+            "sha256": "8ad14c5d62fbac165751fe06236a165545ee51bda6c26757d3a65a807b899273"
+          },
+          {
+            "bytes": 27112,
+            "path": "migrations/mappings/europe1890-country-entity-facets.json",
+            "sha256": "60a9576700d0684d99519b3c89d916e16d566ef22102d0494746ec125d01be04"
+          },
+          {
+            "bytes": 221473,
+            "path": "migrations/mappings/europe1890-legacy-id-map.json",
+            "sha256": "bf1d9114b954c8c29b9e5decf21e4896a21c949c5c8a5f34d67e9264b81e5a1d"
+          },
+          {
+            "bytes": 3988,
+            "path": "migrations/mappings/europe1890-relation-map.json",
+            "sha256": "c55aeb8f5ec116ec48e6946f0dc74e29934ab8adabc9bad5fa12a7b3a454172b"
+          },
+          {
+            "bytes": 495,
+            "path": "migrations/plans/control-center-v1.2-to-v3.json",
+            "sha256": "1ab19201f713a613e3786fcd84143c25011aa55f06e6288b666c8069ff9c3b38"
+          },
+          {
+            "bytes": 461,
+            "path": "migrations/plans/ehs-v1-to-ehs-v3.json",
+            "sha256": "4a6f3e227ba0493e3df044a66fcde372b95a0c4658dba81655a5a1a0904cc1f7"
+          },
+          {
+            "bytes": 584,
+            "path": "migrations/plans/europe1890-hws35-to-world-v3.json",
+            "sha256": "64376f84661c22b3be79000a9bfb7e2e2968c96c82f0212a1f451f233baaf382"
+          },
+          {
+            "bytes": 14664,
+            "path": "tools/generate_legacy_preflight_evidence.py",
+            "sha256": "9284b96560a5c09906d35505768ea14f40a0a1a0f87dca17ab85827d18606a99"
+          },
+          {
+            "bytes": 4866,
+            "path": "tools/migrate_ehs_v1_to_v3.py",
+            "sha256": "1e4d1b2a6c22ee934bd94390e539343195b0c52dcd4da5a96c794dc5c9e15aca"
+          },
+          {
+            "bytes": 10059,
+            "path": "tools/migrate_europe1890_hws35_to_v3.py",
+            "sha256": "ed6218178c80b10796773f070f668ff503f5fae4c83bcc854e6fca29ad932368"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:migration",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "9a2e591460091cb56a6981dd9f6689f310027639aa5ca47348b8d51a77066017",
+        "selectors": [
+          "migrations",
+          "tools/generate_legacy_preflight_evidence.py",
+          "tools/migrate_ehs_v1_to_v3.py",
+          "tools/migrate_europe1890_hws35_to_v3.py"
+        ]
+      },
+      "model_root": {
+        "artifact_count": 26,
+        "artifact_manifest": [
+          {
+            "bytes": 98095,
+            "path": "contracts/v3/schema_catalog.json",
+            "sha256": "079631b8d0179c1fdd40580ef2f5f2fa3eb867bf4690a37ec18536432f0d99bd"
+          },
+          {
+            "bytes": 77987,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Generated/ContractCatalog.g.cs",
+            "sha256": "0e5184832ba3793783fe22222f73a3db3621884b51470a73af525caead03738c"
+          },
+          {
+            "bytes": 3312,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Presentation/ControlCenterPresentationModels.cs",
+            "sha256": "8b5d759a0cf700ccfaa82ca6005725feadb105644f9d1680d0ac642e5f74453c"
+          },
+          {
+            "bytes": 10078,
+            "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Protocol/ProtocolModels.cs",
+            "sha256": "4684d8f1613657914bc3b9021be6b042d5d17f5506a531f1a2beadccc18fe1c4"
+          },
+          {
+            "bytes": 801,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/baseline-uncertainty.json",
+            "sha256": "39131afe7a1c35c5365ebb6d68e097ecbb7887740f02d886b3fa8822d2900d8a"
+          },
+          {
+            "bytes": 799,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/capability_manifest.json",
+            "sha256": "bd192f528e430ac503f0033d64fccd3dc07a194f0728828b5d53ac47d6bc9b37"
+          },
+          {
+            "bytes": 6951,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/diplomacy.json",
+            "sha256": "4e747c5e23c391e976472ca4260bdbb994bd12ed0e84ae22dac282c1b795e864"
+          },
+          {
+            "bytes": 6895,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/disease.json",
+            "sha256": "f2313f100ba1f64e173616cdc08978423735e4c980cc5934996455742dcedef6"
+          },
+          {
+            "bytes": 7007,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/environment.json",
+            "sha256": "788f811d17df2043b2f5ea3bba239cfe657fa4ae11e884777d7abe2d181fc78f"
+          },
+          {
+            "bytes": 6895,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/finance.json",
+            "sha256": "80e704d54f0adf8ed8652ccc429f9c1b852e166cf30849800fed92cd4e67aa3b"
+          },
+          {
+            "bytes": 7175,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/information-media.json",
+            "sha256": "fa903afd9a68eee1388eeb0aa21702ae3346bfd64edf5615573bb15a79c98a59"
+          },
+          {
+            "bytes": 7399,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/infrastructure-technology.json",
+            "sha256": "7293fbb8f690af7a4e992ea107ced14e52a8bbd7955861daa39e277c3b13a244"
+          },
+          {
+            "bytes": 6951,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/migration.json",
+            "sha256": "e61be5199136aee610a12078830296f56f77da8138628fb3c45cc54dec13b4df"
+          },
+          {
+            "bytes": 6951,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/resources.json",
+            "sha256": "2b9841bacfdaa8c6fa97f4eadd2c5ce83196a25d9949ac4ad96c18e61fa73638"
+          },
+          {
+            "bytes": 6923,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/security.json",
+            "sha256": "740d8db1eddc2bc3c1bd9aadbe418f31efc4ff546816ff918fe0a45e8939117c"
+          },
+          {
+            "bytes": 6839,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/trade.json",
+            "sha256": "69095cff24d7151c33ae59055112a16bb3e465b3880ae89a695037bd1954cd0c"
+          },
+          {
+            "bytes": 7063,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/transnational.json",
+            "sha256": "830a147dbc6a1beaf68fb3654d3931c3d9fa5fcef305500fd0a17f220f292f9b"
+          },
+          {
+            "bytes": 1993,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/default-resolution-profiles.json",
+            "sha256": "1d05fbbe79618dae23267dc18ebd4b790d624099d406ba99f304f755ba685caf"
+          },
+          {
+            "bytes": 6585,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/entity_registry.json",
+            "sha256": "fe36749fc4f543db122a4178199bdc1772e04d6d8974df729fccc837e747e9d6"
+          },
+          {
+            "bytes": 574,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/institution-registry.json",
+            "sha256": "9b67676ee125f7aea732ee8fe2cf7e1cb90cc895fca1c1adedfb7985b30d6b62"
+          },
+          {
+            "bytes": 907,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/network-registry.json",
+            "sha256": "610048ce1c49b4059bf0c7b7f5ea097a94d7ce22971752c17c9d08abc6bb3571"
+          },
+          {
+            "bytes": 3707,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/polity-state-government-registry.json",
+            "sha256": "e3ff11d9f2cf61b200ef5a9299e6cf4a4694f338d6fe0817628bdfa558246804"
+          },
+          {
+            "bytes": 6872,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/population-registry.json",
+            "sha256": "ef65ffd82b57e30cf8056a8c78179a888fd7fd378d7d95fa269da8d353a8971f"
+          },
+          {
+            "bytes": 735,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/semantic-vocabulary-registry.json",
+            "sha256": "16c9efbc0d23f94461ac5cf7ac3aef1bbf9866ff2eadeb0da7e5c4533f846ce3"
+          },
+          {
+            "bytes": 470,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/source-ecology.json",
+            "sha256": "c3055ec21b4e90565788a4a30899bad165eee0e2363db654220b1a485f5dfe42"
+          },
+          {
+            "bytes": 5103,
+            "path": "src/python/elba_world_runtime/resources/global_world_v1/territory-registry.json",
+            "sha256": "4acd057fb3a732e64d8f52bee5843029bbea218ab139d5ead723b886dbcc5038"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:models",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "13b33191cc692beab434a379dcd206f534a6d0d0939d145e302460fb16fa89ec",
+        "selectors": [
+          "contracts/v3/schema_catalog.json",
+          "src/python/elba_world_runtime/resources/global_world_v1",
+          "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models"
+        ]
+      },
+      "python_test_root": {
+        "artifact_count": 126,
+        "binding_id": "urn:elba:v3:release-input-root:python-tests",
+        "manifest_path": "evidence/conformance/architecture-conformance-index.json",
+        "manifest_selector": "/complete_python_test_suite/source_artifacts",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "5903d227184f362845d0d1cc4bef05967963ef481425522acd9bfc149a42ca88"
+      },
+      "source_root": {
+        "artifact_count": 827,
+        "binding_id": "urn:elba:v3:release-input-root:source",
+        "manifest_path": "evidence/conformance/architecture-conformance-index.json",
+        "manifest_selector": "/complete_implementation_source/artifacts",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "6c7adc43bd2e3f3a1294e04001173caf0877468f25ee59fed00aeed8f44ab1a0"
+      },
+      "validated_input_evidence_root": {
+        "artifact_count": 31,
+        "artifact_manifest": [
+          {
+            "bytes": 5954,
+            "path": "evidence/builds/control-center-build.json",
+            "sha256": "f59eb4652112b84d7fb63cb065ce8e8830016c6d70d46ff68f1d01eb9e3be7f1"
+          },
+          {
+            "bytes": 7357,
+            "path": "evidence/builds/control-center-gui-protocol-conformance.json",
+            "sha256": "4e4872cc8cebc56cdcf068bc5f8375526333e63b89eb068726c844153b906f6a"
+          },
+          {
+            "bytes": 2199,
+            "path": "evidence/builds/control-center-install-rehearsal.json",
+            "sha256": "b3926a905077dea028826830c566842d93f25e9d2e4c4713445b38b1644e3bd4"
+          },
+          {
+            "bytes": 7608,
+            "path": "evidence/builds/control-center-principal-view-captures.json",
+            "sha256": "8496269ac70df0bd9e9d20f9b57d8a2aba5b5b517a85837d8ca3c1d5a8aa6059"
+          },
+          {
+            "bytes": 48178,
+            "path": "evidence/builds/control-center-ui-test-summary.json",
+            "sha256": "35af87d988ee1423f4f0361c473933bceebf846a8397908f2971e2aa851427ec"
+          },
+          {
+            "bytes": 5081,
+            "path": "evidence/builds/control-center-wp16-evidence-manifest.json",
+            "sha256": "a75cdef2303a5980e135c6b1b7b129efe50a136ab18c3b19477e92846b9bcf87"
+          },
+          {
+            "bytes": 17753,
+            "path": "evidence/conformance/causal-scheduler.json",
+            "sha256": "7b994b758222c086d8cc9ba93422d6e704ff1aa64ce1c074d407a35ef5c7fed7"
+          },
+          {
+            "bytes": 45603,
+            "path": "evidence/conformance/control-command-permission-matrix.json",
+            "sha256": "c8621ecebb2bb6c22d68244750eb4c10e8092f9badbb1ed95558cc1154007f28"
+          },
+          {
+            "bytes": 5850,
+            "path": "evidence/conformance/control-plane-authority.json",
+            "sha256": "2446c4495215a5a90b1aea753ce33976bc48999fcccf80e3eb20b77f4881619b"
+          },
+          {
+            "bytes": 8253,
+            "path": "evidence/conformance/control-rejection-receipts.json",
+            "sha256": "a878c538f6b59ca01cde219f04fd0f9f902d46375fee1cac05459a076b450b63"
+          },
+          {
+            "bytes": 7068,
+            "path": "evidence/conformance/dynamic-resolution.json",
+            "sha256": "bbb0de06ff1ecbceca1075428a1fbe060e0c0d311a30a0b8a56276ad52e5aae9"
+          },
+          {
+            "bytes": 24412,
+            "path": "evidence/conformance/ehs-agent-provenance-sample.json",
+            "sha256": "08fc59b5fc3dbe3cc7eca428bb0bd9c6d1c58ac2b0ce9af038be04f77435ea02"
+          },
+          {
+            "bytes": 24787,
+            "path": "evidence/conformance/ehs-dependency-propagation-graph.json",
+            "sha256": "9b8b0d665e77a7956e055283148d7e8ca045d0ab4b8b17fac06c68a1d98cd649"
+          },
+          {
+            "bytes": 24339,
+            "path": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+            "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49"
+          },
+          {
+            "bytes": 24900,
+            "path": "evidence/conformance/ehs-workflow.json",
+            "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995"
+          },
+          {
+            "bytes": 7348,
+            "path": "evidence/conformance/entity-lifecycle-lineage.json",
+            "sha256": "55601c5b7963275c8af0f0501bc8023d8a6ed05e3ade2811c6f5750f371fa240"
+          },
+          {
+            "bytes": 7048,
+            "path": "evidence/conformance/evolving-historical-agency.json",
+            "sha256": "d34b7f78314ddd605b8652932ccf87d411cb49cd412b68eb2b93abce41f648f5"
+          },
+          {
+            "bytes": 26639,
+            "path": "evidence/conformance/global-causal-presence.json",
+            "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8"
+          },
+          {
+            "bytes": 6098,
+            "path": "evidence/conformance/legacy-tranche-hash-projection.json",
+            "sha256": "fcaa84061e9af8866078f2332c95a2e3dcd18494834f7d5abe567bbf6dc31d6d"
+          },
+          {
+            "bytes": 13334,
+            "path": "evidence/conformance/meta-authority-state-conformance.json",
+            "sha256": "3a8fb383c7caa7bbd8e70bed758f94f3fa989d33deec879a5239c033515bfa51"
+          },
+          {
+            "bytes": 7663,
+            "path": "evidence/conformance/minimum-historical-world.json",
+            "sha256": "e08f0d12e34b606308eda7b8c21077860366b4f037fba56cd5ef44152efbc4fa"
+          },
+          {
+            "bytes": 5437,
+            "path": "evidence/conformance/political-order-continuity.json",
+            "sha256": "638ee32a8ea5b6ddbd4ca4b1ed5885db5179322fae18920318bf169b09313803"
+          },
+          {
+            "bytes": 5599,
+            "path": "evidence/conformance/population-identity-language.json",
+            "sha256": "85bc8cdb3d1c5266b6841589cbf912a0d721cc054a57c609a122a1c68e074ea7"
+          },
+          {
+            "bytes": 8334,
+            "path": "evidence/conformance/successor-tranche-admission.json",
+            "sha256": "ec5ea0f33ba67b4dbb96606105100b6509b9124a2f2f613a427f0844623e32ac"
+          },
+          {
+            "bytes": 8604,
+            "path": "evidence/conformance/trace-source-observation-evidence.json",
+            "sha256": "9f3325791aa4995a07f0a51d8c155633057ddfb651d752e2a63e3c0e983ee817"
+          },
+          {
+            "bytes": 7776,
+            "path": "evidence/conformance/uncertainty-branches.json",
+            "sha256": "c2a7fc3274f4b29620e3469255b26068380a3d4b308eb97a6721f27f76ceac16"
+          },
+          {
+            "bytes": 2508380,
+            "path": "evidence/imports/protected-input-baseline.json",
+            "sha256": "14e3814a841ffbda84d398052eab8cb6ce171eb865b82fa2d54ab7433796b2ce"
+          },
+          {
+            "bytes": 20866,
+            "path": "evidence/migrations/controller-drift-binding.json",
+            "sha256": "d20eded9be5b3597fb73e212d9f0cf6c2cb7764ee7c15935499e04b42a5c3e8b"
+          },
+          {
+            "bytes": 6807,
+            "path": "evidence/migrations/europe1890-hws35-mapping-preflight.json",
+            "sha256": "a346c908d6e4f59d3d12b051868709f067522d259d47c19927638ed5b6143930"
+          },
+          {
+            "bytes": 530,
+            "path": "evidence/migrations/legacy-replay-regression.json",
+            "sha256": "413ea0493731ad5bfe9190c33a1814c83a1e7537c51a6e7f7aad7b2499a2108b"
+          },
+          {
+            "bytes": 556113,
+            "path": "evidence/tests/nonofficial-e2e-summary.json",
+            "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f"
+          }
+        ],
+        "binding_id": "urn:elba:v3:release-input-root:validated-evidence",
+        "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+        "root_sha256": "b5f3774b70a5d8267ce4f0890943e87ed0870fda34d11598dd1c4ee61a4ebecf"
+      }
+    },
+    "expected_wp19_outputs": {
+      "activation_gate_matrix": {
+        "creation_authority": "WP19_ONLY",
+        "path": "evidence/release/ELBA_WORLD_V3_ACTIVATION_GATE_MATRIX.json",
+        "status": "EXPECTED_WP19_OUTPUT_NOT_CREATED_BY_WP18"
+      },
+      "clean_build_receipt": {
+        "creation_authority": "WP19_ONLY",
+        "path": "evidence/release/ELBA_WORLD_V3_CLEAN_BUILD_RECEIPT.json",
+        "status": "EXPECTED_WP19_OUTPUT_NOT_CREATED_BY_WP18"
+      },
+      "release_candidate_manifest": {
+        "creation_authority": "WP19_ONLY",
+        "path": "evidence/release/ELBA_WORLD_V3_RELEASE_CANDIDATE_MANIFEST.json",
+        "status": "EXPECTED_WP19_OUTPUT_NOT_CREATED_BY_WP18"
+      },
+      "rollback_rehearsal": {
+        "creation_authority": "WP19_ONLY",
+        "path": "evidence/release/ELBA_WORLD_V3_ROLLBACK_REHEARSAL.json",
+        "status": "EXPECTED_WP19_OUTPUT_NOT_CREATED_BY_WP18"
+      },
+      "sbom": {
+        "creation_authority": "WP19_ONLY",
+        "path": "evidence/release/ELBA_WORLD_V3_SBOM.spdx.json",
+        "status": "EXPECTED_WP19_OUTPUT_NOT_CREATED_BY_WP18"
+      }
+    },
+    "external_gates": {
+      "a0_activation_gate": "A0_ACTIVATION_AUTHORIZED",
+      "a0_activation_status": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+      "activation_authorized": false,
+      "deployment_ready": false,
+      "external_authority_reconciliation": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+      "external_signing_identity_status": "NOT_AVAILABLE",
+      "external_signing_tool_status": "NOT_AVAILABLE",
+      "production_install_authorized": false,
+      "production_pointer_switch_authorized": false,
+      "release_acceptance": "BLOCKED_EXTERNAL_SIGNING_IDENTITY_AND_TOOL_REQUIRED",
+      "signed_build_release_provenance_complete": false,
+      "signed_release_candidate_available": false,
+      "signing_implementation_status": "IMPLEMENTED"
+    },
+    "final_evidence_index_contract": {
+      "generation_phase": "WP19",
+      "path": "evidence/EVIDENCE_INDEX.json",
+      "preterminal_root_excludes": [
+        "evidence/EVIDENCE_INDEX.json",
+        "evidence/release/ELBA_WORLD_V3_RELEASE_CANDIDATE_MANIFEST.json"
+      ],
+      "release_manifest_binding_field": "evidence_preterminal_content_root_sha256",
+      "required_status": "COMPLETE",
+      "terminal_layer_includes": [
+        "evidence/release/ELBA_WORLD_V3_RELEASE_CANDIDATE_MANIFEST.json"
+      ],
+      "wp19_must_bind_preterminal_root": true
+    },
+    "handoff_status": "WP19_INPUT_CONTRACT_READY_RELEASE_BLOCKED_EXTERNAL_SIGNER_AND_A0",
+    "official_execution_effect": "NONE",
+    "qualification_effect": "NONE",
+    "release_acceptance_contract": {
+      "activation_requires_exact_a0": true,
+      "deployment_ready_requires_signed_release_candidate": true,
+      "engineering_completion_is_release_acceptance": false,
+      "isolated_rehearsal_is_activation_authority": false,
+      "production_install_requires_exact_a0": true,
+      "production_pointer_switch_requires_exact_a0": true,
+      "signed_build_release_provenance_required": true,
+      "signing_pipeline_implementation_is_signed_provenance": false
+    },
+    "required_wp19_verifications": [
+      "CLEAN_CHECKOUT_BUILD_AND_TEST",
+      "SOURCE_CONTRACT_MODEL_CONFIGURATION_ENVIRONMENT_DEPENDENCY_GUI_MIGRATION_ROOT_MATCH",
+      "SBOM_CONTENT_AND_DEPENDENCY_CLOSURE_MATCH",
+      "CONTROL_CENTER_CANDIDATE_AND_INSTALLER_HASH_MATCH",
+      "ISOLATED_INSTALL_UNINSTALL_ROLLBACK_REHEARSAL_MATCH",
+      "COMPLETE_EVIDENCE_INDEX_ROOT_MATCH",
+      "EXTERNAL_SIGNER_AND_A0_GATES_REMAIN_FAIL_CLOSED"
+    ],
+    "schema": "ELBA-V3-WP18-TO-WP19-RELEASE-HANDOFF-1",
+    "wp18_expected_checkpoint": {
+      "commit_subject": "test(conformance): complete architecture and qualification evidence",
+      "tag": "round2/wp18-conformance-complete",
+      "tag_type": "annotated"
+    }
+  }
+}

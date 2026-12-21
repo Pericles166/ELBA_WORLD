@@ -1,0 +1,70 @@
+{
+  "schema": "ELBA-EHRP-OTE-CROSSWALK-1",
+  "pilot": "EHRP-1891-01-02",
+  "records": [
+    {
+      "canon_class": "ACTOR_DECISIONS / latent perceptions",
+      "o_domain": "KNOWN_TO_HWS",
+      "t_domain": "possible private/official traces contingent",
+      "e_domain_h0": "MODEL_ONLY / UNAVAILABLE",
+      "e_domain_h1": "MODEL_ONLY unless independently recorded",
+      "historian_treatment": "Anti-anachronism veto only; never positive evidence by itself."
+    },
+    {
+      "canon_class": "REGISTERED PROPOSALS at generic runtime institutions",
+      "o_domain": 145,
+      "t_domain": "generic administrative expectation",
+      "e_domain_h0": "UNAVAILABLE",
+      "e_domain_h1": "UNAVAILABLE",
+      "historian_treatment": "No explicit qualified institutional provenance; do not convert to institutional history."
+    },
+    {
+      "canon_class": "FORMAL CLOSED PROCEDURES at qualified explicit institutions",
+      "o_domain": 8,
+      "t_domain": "ENTAILED abstract record route",
+      "e_domain_h0": 0,
+      "e_domain_h1": 8,
+      "historian_treatment": "Only month, institution, broad scope and closed outcome; no invented document or model content."
+    },
+    {
+      "canon_class": "PRE-REGISTRATION FAIL-CLOSED WARNINGS",
+      "o_domain": 23,
+      "t_domain": "possible actor/internal trace only",
+      "e_domain_h0": "UNAVAILABLE",
+      "e_domain_h1": "UNAVAILABLE unless separately recorded",
+      "historian_treatment": "Not a completed historical act; HUN/ELB warnings remain non-evidence."
+    },
+    {
+      "canon_class": "EXACT POPULATION/GDP/MILITARY STOCKS",
+      "o_domain": "exact model values exist",
+      "t_domain": "statistical/administrative routes expected",
+      "e_domain_h0": "NO 1891 statistical source instantiated",
+      "e_domain_h1": "NO 1891 statistical source instantiated",
+      "historian_treatment": "Exact model numbers prohibited as historian evidence."
+    },
+    {
+      "canon_class": "TARGET-SPECIFIC EXTERNAL ACTION CONCENTRATION",
+      "o_domain": "actual realization + known model-target artifact",
+      "t_domain": "diplomatic/military record routes possible",
+      "e_domain_h0": "NOT ADMITTED",
+      "e_domain_h1": "target stripped from admitted procedural episodes",
+      "historian_treatment": "MODEL-TARGET-001 blocks target-specific history."
+    },
+    {
+      "canon_class": "NO WAR / NO TREATY / NO POLITICAL TRANSITION",
+      "o_domain": "Canon negative boundary fact",
+      "t_domain": "would be highly observable if positive",
+      "e_domain_h0": "SILENCE_NOT_DIAGNOSTIC",
+      "e_domain_h1": "SILENCE_NOT_DIAGNOSTIC",
+      "historian_treatment": "Cannot use Canon absence as source silence; actual public corpus/search needed."
+    },
+    {
+      "canon_class": "101 latent conflict records",
+      "o_domain": "latent model ledger",
+      "t_domain": "no necessary public trace",
+      "e_domain_h0": "MODEL_ONLY",
+      "e_domain_h1": "MODEL_ONLY",
+      "historian_treatment": "Not historical conflicts."
+    }
+  ]
+}

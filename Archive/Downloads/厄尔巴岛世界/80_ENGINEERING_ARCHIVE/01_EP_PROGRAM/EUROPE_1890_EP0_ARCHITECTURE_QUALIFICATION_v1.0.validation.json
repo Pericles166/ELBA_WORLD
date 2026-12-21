@@ -1,0 +1,10 @@
+{
+  "ep0_pass": true,
+  "pack_not_qualified": true,
+  "simulation_prohibited": true,
+  "freeze_gate_disabled": true,
+  "vs1_defined": true,
+  "vs2_defined": true,
+  "all_ep0_exit_checks": true,
+  "all_pass": true
+}

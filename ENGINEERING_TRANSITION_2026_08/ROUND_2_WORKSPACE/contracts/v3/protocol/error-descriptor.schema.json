@@ -1,0 +1,2837 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/protocol/error-descriptor.schema.json",
+  "title": "ELBA WORLD V3 Error Descriptor",
+  "type": "object",
+  "required": [
+    "code",
+    "reason_key",
+    "correlation_id",
+    "domain",
+    "severity",
+    "retryable",
+    "human_summary",
+    "machine_details",
+    "evidence_refs",
+    "remediation_authority_class"
+  ],
+  "properties": {
+    "code": {
+      "type": "string",
+      "enum": [
+        "EW-AUTH-403-ACCESS_DENIED",
+        "EW-AUTH-403-AUTHORITY_EXPIRED",
+        "EW-AUTH-403-AUTHORITY_REVOKED",
+        "EW-AUTH-403-COMMAND_EXPIRED",
+        "EW-AUTH-403-DATA_REDACTED",
+        "EW-AUTH-403-DELEGATION_INVALID",
+        "EW-AUTH-403-GOVERNANCE_PACKAGE_UNAUTHORIZED",
+        "EW-AUTH-403-NOT_AUTHORIZED_IN_CURRENT_ROUND",
+        "EW-AUTH-403-NO_EFFECTIVE_AUTHORITY",
+        "EW-AUTH-403-NO_EFFECTIVE_LOCAL_AUTHORITY",
+        "EW-AUTH-403-TRUST_ROOT_MUTATION_PROHIBITED",
+        "EW-AUTH-403-UNASSIGNED_PROFILE",
+        "EW-AUTH-409-AMBIGUOUS_SUPERSESSION",
+        "EW-AUTH-409-EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+        "EW-CANON-422-BINDING_MISMATCH",
+        "EW-CANON-422-BINDING_MISSING",
+        "EW-CAP-403-EHS_COMMAND_PROHIBITED",
+        "EW-CAP-503-COMMAND_GATEWAY_UNAVAILABLE",
+        "EW-CAP-503-GATEWAY_NOT_CONFIGURED",
+        "EW-CLAIM-422-CEILING_EXCEEDED",
+        "EW-CLAIM-422-EVIDENCE_CEILING",
+        "EW-CMD-409-CONFLICT",
+        "EW-CMD-422-COMMAND_REJECTED",
+        "EW-COMP-503-CONTROL_PLANE_UNAVAILABLE",
+        "EW-COMP-503-HWS_UNAVAILABLE",
+        "EW-COMP-503-PARTIAL",
+        "EW-COMP-503-PROJECT_ROOT_UNAVAILABLE",
+        "EW-COMP-503-SERVICE_UNAVAILABLE",
+        "EW-COMP-503-SUCCESSOR_RUNTIME_UNAVAILABLE",
+        "EW-COVER-422-SILENT_BOUNDARY",
+        "EW-EHS-409-DEPENDENCY_STALE",
+        "EW-EHS-422-AGENT_PROVENANCE_INCOMPLETE",
+        "EW-EHS-500-DEPENDENCY_FOR_EXECUTION_PROHIBITED",
+        "EW-EVIDENCE-422-CITATION_BROKEN",
+        "EW-EVIDENCE-422-SPAN_REQUIRED",
+        "EW-EVIDENCE-503-EVIDENCE_UNAVAILABLE",
+        "EW-EXEC-403-ADMISSION_DENIED",
+        "EW-EXEC-409-STOPPED_NO_RETRY",
+        "EW-GUI-500-QUERY_FAILED",
+        "EW-HARM-403-POLICY_UNASSIGNED",
+        "EW-HARM-422-REVIEW_REQUIRED",
+        "EW-HASH-422-CONTENT_MISMATCH",
+        "EW-INTEGRITY-409-MODULE_ORIGIN_DRIFT",
+        "EW-INTEGRITY-409-RUNTIME_IDENTITY_DRIFT",
+        "EW-INTEGRITY-422-EXPORT_HASH_MISMATCH",
+        "EW-INTEGRITY-422-MANIFEST_MISMATCH",
+        "EW-INTEGRITY-422-MEMBER_HASH_MISMATCH",
+        "EW-INTEGRITY-422-PARAMETERS_HASH_MISMATCH",
+        "EW-INTEGRITY-422-REFERENCE_BROKEN",
+        "EW-INTEGRITY-422-SCHEMA_CATALOG_INVALID",
+        "EW-LIFE-422-INCOMPLETE_ALLOCATION",
+        "EW-OBS-403-TRUTH_ACCESS_DENIED",
+        "EW-PKG-422-MANIFEST_INVALID",
+        "EW-PKG-422-PACKAGE_KEY_NOT_ALLOWED",
+        "EW-PKG-422-PACKAGE_MEMBER_NOT_ALLOWED",
+        "EW-PROTO-400-COMMAND_FIELDS_MISSING",
+        "EW-PROTO-400-FRAME_INVALID",
+        "EW-PROTO-400-MALFORMED_FRAME",
+        "EW-PROTO-400-MESSAGE_TYPE_INVALID",
+        "EW-PROTO-400-PAYLOAD_INVALID",
+        "EW-PROTO-404-ROUTE_NOT_FOUND",
+        "EW-PROTO-409-HANDSHAKE_INCOMPATIBLE",
+        "EW-PROTO-409-HANDSHAKE_REQUIRED",
+        "EW-PROTO-409-PROTOCOL_INCOMPATIBLE",
+        "EW-PROTO-413-FRAME_TOO_LARGE",
+        "EW-PROTO-422-ALIAS_ROUTE_INVALID",
+        "EW-PROTO-422-COMMAND_ROUTE_MISMATCH",
+        "EW-PROTO-422-RESPONSE_INVALID",
+        "EW-PROTO-422-ROUTE_CATALOG_INVALID",
+        "EW-PROTO-500-ALIAS_HANDLER_MISSING",
+        "EW-QUAL-403-QUALIFICATION_EXPIRED",
+        "EW-QUAL-403-QUALIFICATION_MISSING",
+        "EW-QUAL-409-SUBJECT_DRIFT",
+        "EW-QUAL-422-QUALIFICATION_PROFILE_MISMATCH",
+        "EW-QUAL-422-SUBJECT_MISMATCH",
+        "EW-QUERY-422-PAGE_LIMIT_INVALID",
+        "EW-QUERY-422-SNAPSHOT_REQUIRED",
+        "EW-RES-422-EVIDENCE_CEILING",
+        "EW-RES-422-LOSS_BUDGET_EXCEEDED",
+        "EW-REVIEW-403-INDEPENDENCE_PROFILE_UNASSIGNED",
+        "EW-REVIEW-409-REVIEWER_CONFLICT",
+        "EW-REVIEW-422-INDEPENDENCE_FAILED",
+        "EW-RUNTIME-500-FAILED_ROLLED_BACK",
+        "EW-SCHED-403-UNDECLARED_READ",
+        "EW-SCHED-403-UNDECLARED_WRITE",
+        "EW-SCHED-409-WRITE_CONFLICT",
+        "EW-SCHED-422-FEEDBACK_NONCONVERGENCE",
+        "EW-SCHED-422-ORDER_DEPENDENCE",
+        "EW-SCHEMA-422-EHS_OBJECT_INVALID",
+        "EW-SCHEMA-422-INCOMPATIBLE_REVISION",
+        "EW-SCHEMA-422-PROPOSAL_CREATE_INVALID",
+        "EW-SCHEMA-422-PROPOSAL_INVALID",
+        "EW-SCHEMA-422-PROPOSAL_KIND_MISMATCH",
+        "EW-SCHEMA-422-PROPOSAL_PREDECESSOR_REQUIRED",
+        "EW-STATE-409-BRANCH_BINDING_MISMATCH",
+        "EW-STATE-409-CANON_TARGET_EXISTS",
+        "EW-STATE-409-CONFIRMATION_STALE",
+        "EW-STATE-409-FRONTIER_INCONSISTENT",
+        "EW-STATE-409-IMMUTABLE_REVISION_EXISTS",
+        "EW-STATE-409-LANE_CONFLICT",
+        "EW-STATE-409-PARENT_CHANGED",
+        "EW-STATE-409-PROPOSAL_PREDECESSOR_STALE",
+        "EW-STATE-409-REVISION_CONFLICT",
+        "EW-STATE-409-SNAPSHOT_STALE",
+        "EW-STATE-409-SUBMISSION_CHANGED",
+        "EW-STATE-422-UNKNOWN_STATE",
+        "EW-TRUST-403-SIGNER_UNTRUSTED",
+        "EW-TRUST-422-SIGNATURE_INVALID",
+        "EW-WB-403-PROTECTED_EXPORT_TARGET",
+        "EW-WB-403-WRITE_BOUNDARY_DENIED",
+        "EW-WB-409-WRITE_PLAN_CHANGED",
+        "EW-WB-422-EXPORT_DESTINATION_REQUIRED",
+        "EW-WB-500-ATOMIC_COMMIT_FAILED"
+      ]
+    },
+    "reason_key": {
+      "type": "string",
+      "enum": [
+        "ACCESS_DENIED",
+        "AUTHORITY_EXPIRED",
+        "AUTHORITY_REVOKED",
+        "COMMAND_EXPIRED",
+        "DATA_REDACTED",
+        "DELEGATION_INVALID",
+        "GOVERNANCE_PACKAGE_UNAUTHORIZED",
+        "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+        "AUTHORITY_MISSING",
+        "NO_EFFECTIVE_LOCAL_AUTHORITY",
+        "TRUST_ROOT_MUTATION_PROHIBITED",
+        "UNASSIGNED_PROFILE",
+        "AMBIGUOUS_SUPERSESSION",
+        "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+        "CANON_BINDING_MISMATCH",
+        "CANON_BINDING_MISSING",
+        "EHS_COMMAND_PROHIBITED",
+        "COMMAND_GATEWAY_UNAVAILABLE",
+        "GATEWAY_NOT_CONFIGURED",
+        "CLAIM_CEILING_EXCEEDED",
+        "CLAIM_EVIDENCE_CEILING",
+        "IDEMPOTENCY_CONFLICT",
+        "COMMAND_REJECTED",
+        "CONTROL_PLANE_UNAVAILABLE",
+        "HWS_UNAVAILABLE",
+        "PARTIAL_DATA",
+        "PROJECT_ROOT_UNAVAILABLE",
+        "SERVICE_UNAVAILABLE",
+        "SUCCESSOR_RUNTIME_UNAVAILABLE",
+        "SILENT_BOUNDARY",
+        "DEPENDENCY_DIRTY",
+        "AGENT_PROVENANCE_INCOMPLETE",
+        "EHS_DEPENDENCY_FOR_EXECUTION_PROHIBITED",
+        "CITATION_BROKEN",
+        "EVIDENCE_SPAN_REQUIRED",
+        "EVIDENCE_UNAVAILABLE",
+        "ADMISSION_DENIED",
+        "EXECUTION_STOPPED_NO_RETRY",
+        "QUERY_FAILED",
+        "HARM_POLICY_UNASSIGNED",
+        "HARM_REVIEW_REQUIRED",
+        "HASH_MISMATCH",
+        "MODULE_ORIGIN_DRIFT",
+        "RUNTIME_IDENTITY_DRIFT",
+        "EXPORT_HASH_MISMATCH",
+        "MANIFEST_MISMATCH",
+        "MEMBER_HASH_MISMATCH",
+        "PARAMETERS_HASH_MISMATCH",
+        "REFERENCE_BROKEN",
+        "SCHEMA_CATALOG_INVALID",
+        "INCOMPLETE_ALLOCATION",
+        "TRUTH_ACCESS_DENIED",
+        "MANIFEST_INVALID",
+        "PACKAGE_KEY_NOT_ALLOWED",
+        "PACKAGE_MEMBER_NOT_ALLOWED",
+        "COMMAND_FIELDS_MISSING",
+        "FRAME_INVALID",
+        "MALFORMED_FRAME",
+        "MESSAGE_TYPE_INVALID",
+        "PAYLOAD_INVALID",
+        "ROUTE_NOT_FOUND",
+        "HANDSHAKE_INCOMPATIBLE",
+        "HANDSHAKE_REQUIRED",
+        "PROTOCOL_INCOMPATIBLE",
+        "FRAME_TOO_LARGE",
+        "ALIAS_ROUTE_INVALID",
+        "COMMAND_ROUTE_MISMATCH",
+        "RESPONSE_INVALID",
+        "ROUTE_CATALOG_INVALID",
+        "ALIAS_HANDLER_MISSING",
+        "QUALIFICATION_EXPIRED",
+        "QUALIFICATION_MISSING",
+        "QUALIFICATION_DRIFTED",
+        "QUALIFICATION_PROFILE_MISMATCH",
+        "QUALIFICATION_SUBJECT_MISMATCH",
+        "PAGE_LIMIT_INVALID",
+        "SNAPSHOT_REQUIRED",
+        "RESOLUTION_EVIDENCE_CEILING",
+        "LOSS_BUDGET_EXCEEDED",
+        "INDEPENDENCE_PROFILE_UNASSIGNED",
+        "REVIEWER_CONFLICT",
+        "INDEPENDENCE_FAILED",
+        "FAILED_ROLLED_BACK",
+        "UNDECLARED_READ",
+        "UNDECLARED_WRITE",
+        "WRITE_CONFLICT",
+        "FEEDBACK_NONCONVERGENCE",
+        "ORDER_DEPENDENCE",
+        "EHS_OBJECT_INVALID",
+        "SCHEMA_UNSUPPORTED",
+        "PROPOSAL_CREATE_INVALID",
+        "PROPOSAL_INVALID",
+        "PROPOSAL_KIND_MISMATCH",
+        "PROPOSAL_PREDECESSOR_REQUIRED",
+        "BRANCH_BINDING_MISMATCH",
+        "CANON_TARGET_EXISTS",
+        "CONFIRMATION_STALE",
+        "FRONTIER_INCONSISTENT",
+        "IMMUTABLE_REVISION_EXISTS",
+        "LANE_CONFLICT",
+        "PARENT_CHANGED",
+        "PROPOSAL_PREDECESSOR_STALE",
+        "REVISION_CONFLICT",
+        "SNAPSHOT_STALE",
+        "SUBMISSION_CHANGED",
+        "UNKNOWN_STATE",
+        "SIGNER_UNTRUSTED",
+        "SIGNATURE_INVALID",
+        "PROTECTED_EXPORT_TARGET",
+        "WRITE_BOUNDARY_VIOLATION",
+        "WRITE_PLAN_CHANGED",
+        "EXPORT_DESTINATION_REQUIRED",
+        "ATOMIC_COMMIT_FAILED"
+      ]
+    },
+    "correlation_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._:-]{0,127}$"
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "AUTH",
+        "CANON",
+        "CAP",
+        "CLAIM",
+        "CMD",
+        "COMP",
+        "COVER",
+        "EHS",
+        "EVIDENCE",
+        "EXEC",
+        "GUI",
+        "HARM",
+        "HASH",
+        "INTEGRITY",
+        "LIFE",
+        "OBS",
+        "PKG",
+        "PROTO",
+        "QUAL",
+        "QUERY",
+        "RES",
+        "REVIEW",
+        "RUNTIME",
+        "SCHED",
+        "SCHEMA",
+        "STATE",
+        "TRUST",
+        "WB"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "WARNING",
+        "ERROR"
+      ]
+    },
+    "retryable": {
+      "type": "boolean"
+    },
+    "human_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 512
+    },
+    "machine_details": {
+      "type": "object",
+      "maxProperties": 64
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "remediation_authority_class": {
+      "type": "string",
+      "enum": [
+        "GOVERNANCE",
+        "OPERATOR"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  },
+  "allOf": [
+    {
+      "oneOf": [
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-ACCESS_DENIED"
+            },
+            "reason_key": {
+              "const": "ACCESS_DENIED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-AUTHORITY_EXPIRED"
+            },
+            "reason_key": {
+              "const": "AUTHORITY_EXPIRED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-AUTHORITY_REVOKED"
+            },
+            "reason_key": {
+              "const": "AUTHORITY_REVOKED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-COMMAND_EXPIRED"
+            },
+            "reason_key": {
+              "const": "COMMAND_EXPIRED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-DATA_REDACTED"
+            },
+            "reason_key": {
+              "const": "DATA_REDACTED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-DELEGATION_INVALID"
+            },
+            "reason_key": {
+              "const": "DELEGATION_INVALID"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-GOVERNANCE_PACKAGE_UNAUTHORIZED"
+            },
+            "reason_key": {
+              "const": "GOVERNANCE_PACKAGE_UNAUTHORIZED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-NOT_AUTHORIZED_IN_CURRENT_ROUND"
+            },
+            "reason_key": {
+              "const": "NOT_AUTHORIZED_IN_CURRENT_ROUND"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-NO_EFFECTIVE_AUTHORITY"
+            },
+            "reason_key": {
+              "const": "AUTHORITY_MISSING"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-NO_EFFECTIVE_LOCAL_AUTHORITY"
+            },
+            "reason_key": {
+              "const": "NO_EFFECTIVE_LOCAL_AUTHORITY"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-TRUST_ROOT_MUTATION_PROHIBITED"
+            },
+            "reason_key": {
+              "const": "TRUST_ROOT_MUTATION_PROHIBITED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-403-UNASSIGNED_PROFILE"
+            },
+            "reason_key": {
+              "const": "UNASSIGNED_PROFILE"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-409-AMBIGUOUS_SUPERSESSION"
+            },
+            "reason_key": {
+              "const": "AMBIGUOUS_SUPERSESSION"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-AUTH-409-EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED"
+            },
+            "reason_key": {
+              "const": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED"
+            },
+            "domain": {
+              "const": "AUTH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CANON-422-BINDING_MISMATCH"
+            },
+            "reason_key": {
+              "const": "CANON_BINDING_MISMATCH"
+            },
+            "domain": {
+              "const": "CANON"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CANON-422-BINDING_MISSING"
+            },
+            "reason_key": {
+              "const": "CANON_BINDING_MISSING"
+            },
+            "domain": {
+              "const": "CANON"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CAP-403-EHS_COMMAND_PROHIBITED"
+            },
+            "reason_key": {
+              "const": "EHS_COMMAND_PROHIBITED"
+            },
+            "domain": {
+              "const": "CAP"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CAP-503-COMMAND_GATEWAY_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "COMMAND_GATEWAY_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "CAP"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CAP-503-GATEWAY_NOT_CONFIGURED"
+            },
+            "reason_key": {
+              "const": "GATEWAY_NOT_CONFIGURED"
+            },
+            "domain": {
+              "const": "CAP"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CLAIM-422-CEILING_EXCEEDED"
+            },
+            "reason_key": {
+              "const": "CLAIM_CEILING_EXCEEDED"
+            },
+            "domain": {
+              "const": "CLAIM"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CLAIM-422-EVIDENCE_CEILING"
+            },
+            "reason_key": {
+              "const": "CLAIM_EVIDENCE_CEILING"
+            },
+            "domain": {
+              "const": "CLAIM"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CMD-409-CONFLICT"
+            },
+            "reason_key": {
+              "const": "IDEMPOTENCY_CONFLICT"
+            },
+            "domain": {
+              "const": "CMD"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-CMD-422-COMMAND_REJECTED"
+            },
+            "reason_key": {
+              "const": "COMMAND_REJECTED"
+            },
+            "domain": {
+              "const": "CMD"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COMP-503-CONTROL_PLANE_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "CONTROL_PLANE_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "COMP"
+            },
+            "severity": {
+              "const": "WARNING"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COMP-503-HWS_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "HWS_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "COMP"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COMP-503-PARTIAL"
+            },
+            "reason_key": {
+              "const": "PARTIAL_DATA"
+            },
+            "domain": {
+              "const": "COMP"
+            },
+            "severity": {
+              "const": "WARNING"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COMP-503-PROJECT_ROOT_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "PROJECT_ROOT_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "COMP"
+            },
+            "severity": {
+              "const": "WARNING"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COMP-503-SERVICE_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "SERVICE_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "COMP"
+            },
+            "severity": {
+              "const": "WARNING"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COMP-503-SUCCESSOR_RUNTIME_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "SUCCESSOR_RUNTIME_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "COMP"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-COVER-422-SILENT_BOUNDARY"
+            },
+            "reason_key": {
+              "const": "SILENT_BOUNDARY"
+            },
+            "domain": {
+              "const": "COVER"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EHS-409-DEPENDENCY_STALE"
+            },
+            "reason_key": {
+              "const": "DEPENDENCY_DIRTY"
+            },
+            "domain": {
+              "const": "EHS"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EHS-422-AGENT_PROVENANCE_INCOMPLETE"
+            },
+            "reason_key": {
+              "const": "AGENT_PROVENANCE_INCOMPLETE"
+            },
+            "domain": {
+              "const": "EHS"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EHS-500-DEPENDENCY_FOR_EXECUTION_PROHIBITED"
+            },
+            "reason_key": {
+              "const": "EHS_DEPENDENCY_FOR_EXECUTION_PROHIBITED"
+            },
+            "domain": {
+              "const": "EHS"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EVIDENCE-422-CITATION_BROKEN"
+            },
+            "reason_key": {
+              "const": "CITATION_BROKEN"
+            },
+            "domain": {
+              "const": "EVIDENCE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EVIDENCE-422-SPAN_REQUIRED"
+            },
+            "reason_key": {
+              "const": "EVIDENCE_SPAN_REQUIRED"
+            },
+            "domain": {
+              "const": "EVIDENCE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EVIDENCE-503-EVIDENCE_UNAVAILABLE"
+            },
+            "reason_key": {
+              "const": "EVIDENCE_UNAVAILABLE"
+            },
+            "domain": {
+              "const": "EVIDENCE"
+            },
+            "severity": {
+              "const": "WARNING"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EXEC-403-ADMISSION_DENIED"
+            },
+            "reason_key": {
+              "const": "ADMISSION_DENIED"
+            },
+            "domain": {
+              "const": "EXEC"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-EXEC-409-STOPPED_NO_RETRY"
+            },
+            "reason_key": {
+              "const": "EXECUTION_STOPPED_NO_RETRY"
+            },
+            "domain": {
+              "const": "EXEC"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-GUI-500-QUERY_FAILED"
+            },
+            "reason_key": {
+              "const": "QUERY_FAILED"
+            },
+            "domain": {
+              "const": "GUI"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-HARM-403-POLICY_UNASSIGNED"
+            },
+            "reason_key": {
+              "const": "HARM_POLICY_UNASSIGNED"
+            },
+            "domain": {
+              "const": "HARM"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-HARM-422-REVIEW_REQUIRED"
+            },
+            "reason_key": {
+              "const": "HARM_REVIEW_REQUIRED"
+            },
+            "domain": {
+              "const": "HARM"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-HASH-422-CONTENT_MISMATCH"
+            },
+            "reason_key": {
+              "const": "HASH_MISMATCH"
+            },
+            "domain": {
+              "const": "HASH"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-409-MODULE_ORIGIN_DRIFT"
+            },
+            "reason_key": {
+              "const": "MODULE_ORIGIN_DRIFT"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-409-RUNTIME_IDENTITY_DRIFT"
+            },
+            "reason_key": {
+              "const": "RUNTIME_IDENTITY_DRIFT"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-422-EXPORT_HASH_MISMATCH"
+            },
+            "reason_key": {
+              "const": "EXPORT_HASH_MISMATCH"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-422-MANIFEST_MISMATCH"
+            },
+            "reason_key": {
+              "const": "MANIFEST_MISMATCH"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-422-MEMBER_HASH_MISMATCH"
+            },
+            "reason_key": {
+              "const": "MEMBER_HASH_MISMATCH"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-422-PARAMETERS_HASH_MISMATCH"
+            },
+            "reason_key": {
+              "const": "PARAMETERS_HASH_MISMATCH"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-422-REFERENCE_BROKEN"
+            },
+            "reason_key": {
+              "const": "REFERENCE_BROKEN"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-INTEGRITY-422-SCHEMA_CATALOG_INVALID"
+            },
+            "reason_key": {
+              "const": "SCHEMA_CATALOG_INVALID"
+            },
+            "domain": {
+              "const": "INTEGRITY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-LIFE-422-INCOMPLETE_ALLOCATION"
+            },
+            "reason_key": {
+              "const": "INCOMPLETE_ALLOCATION"
+            },
+            "domain": {
+              "const": "LIFE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-OBS-403-TRUTH_ACCESS_DENIED"
+            },
+            "reason_key": {
+              "const": "TRUTH_ACCESS_DENIED"
+            },
+            "domain": {
+              "const": "OBS"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PKG-422-MANIFEST_INVALID"
+            },
+            "reason_key": {
+              "const": "MANIFEST_INVALID"
+            },
+            "domain": {
+              "const": "PKG"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PKG-422-PACKAGE_KEY_NOT_ALLOWED"
+            },
+            "reason_key": {
+              "const": "PACKAGE_KEY_NOT_ALLOWED"
+            },
+            "domain": {
+              "const": "PKG"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PKG-422-PACKAGE_MEMBER_NOT_ALLOWED"
+            },
+            "reason_key": {
+              "const": "PACKAGE_MEMBER_NOT_ALLOWED"
+            },
+            "domain": {
+              "const": "PKG"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-400-COMMAND_FIELDS_MISSING"
+            },
+            "reason_key": {
+              "const": "COMMAND_FIELDS_MISSING"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-400-FRAME_INVALID"
+            },
+            "reason_key": {
+              "const": "FRAME_INVALID"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-400-MALFORMED_FRAME"
+            },
+            "reason_key": {
+              "const": "MALFORMED_FRAME"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-400-MESSAGE_TYPE_INVALID"
+            },
+            "reason_key": {
+              "const": "MESSAGE_TYPE_INVALID"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-400-PAYLOAD_INVALID"
+            },
+            "reason_key": {
+              "const": "PAYLOAD_INVALID"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-404-ROUTE_NOT_FOUND"
+            },
+            "reason_key": {
+              "const": "ROUTE_NOT_FOUND"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-409-HANDSHAKE_INCOMPATIBLE"
+            },
+            "reason_key": {
+              "const": "HANDSHAKE_INCOMPATIBLE"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-409-HANDSHAKE_REQUIRED"
+            },
+            "reason_key": {
+              "const": "HANDSHAKE_REQUIRED"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-409-PROTOCOL_INCOMPATIBLE"
+            },
+            "reason_key": {
+              "const": "PROTOCOL_INCOMPATIBLE"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-413-FRAME_TOO_LARGE"
+            },
+            "reason_key": {
+              "const": "FRAME_TOO_LARGE"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-422-ALIAS_ROUTE_INVALID"
+            },
+            "reason_key": {
+              "const": "ALIAS_ROUTE_INVALID"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-422-COMMAND_ROUTE_MISMATCH"
+            },
+            "reason_key": {
+              "const": "COMMAND_ROUTE_MISMATCH"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-422-RESPONSE_INVALID"
+            },
+            "reason_key": {
+              "const": "RESPONSE_INVALID"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-422-ROUTE_CATALOG_INVALID"
+            },
+            "reason_key": {
+              "const": "ROUTE_CATALOG_INVALID"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-PROTO-500-ALIAS_HANDLER_MISSING"
+            },
+            "reason_key": {
+              "const": "ALIAS_HANDLER_MISSING"
+            },
+            "domain": {
+              "const": "PROTO"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUAL-403-QUALIFICATION_EXPIRED"
+            },
+            "reason_key": {
+              "const": "QUALIFICATION_EXPIRED"
+            },
+            "domain": {
+              "const": "QUAL"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUAL-403-QUALIFICATION_MISSING"
+            },
+            "reason_key": {
+              "const": "QUALIFICATION_MISSING"
+            },
+            "domain": {
+              "const": "QUAL"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUAL-409-SUBJECT_DRIFT"
+            },
+            "reason_key": {
+              "const": "QUALIFICATION_DRIFTED"
+            },
+            "domain": {
+              "const": "QUAL"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUAL-422-QUALIFICATION_PROFILE_MISMATCH"
+            },
+            "reason_key": {
+              "const": "QUALIFICATION_PROFILE_MISMATCH"
+            },
+            "domain": {
+              "const": "QUAL"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUAL-422-SUBJECT_MISMATCH"
+            },
+            "reason_key": {
+              "const": "QUALIFICATION_SUBJECT_MISMATCH"
+            },
+            "domain": {
+              "const": "QUAL"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUERY-422-PAGE_LIMIT_INVALID"
+            },
+            "reason_key": {
+              "const": "PAGE_LIMIT_INVALID"
+            },
+            "domain": {
+              "const": "QUERY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-QUERY-422-SNAPSHOT_REQUIRED"
+            },
+            "reason_key": {
+              "const": "SNAPSHOT_REQUIRED"
+            },
+            "domain": {
+              "const": "QUERY"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-RES-422-EVIDENCE_CEILING"
+            },
+            "reason_key": {
+              "const": "RESOLUTION_EVIDENCE_CEILING"
+            },
+            "domain": {
+              "const": "RES"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-RES-422-LOSS_BUDGET_EXCEEDED"
+            },
+            "reason_key": {
+              "const": "LOSS_BUDGET_EXCEEDED"
+            },
+            "domain": {
+              "const": "RES"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-REVIEW-403-INDEPENDENCE_PROFILE_UNASSIGNED"
+            },
+            "reason_key": {
+              "const": "INDEPENDENCE_PROFILE_UNASSIGNED"
+            },
+            "domain": {
+              "const": "REVIEW"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-REVIEW-409-REVIEWER_CONFLICT"
+            },
+            "reason_key": {
+              "const": "REVIEWER_CONFLICT"
+            },
+            "domain": {
+              "const": "REVIEW"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-REVIEW-422-INDEPENDENCE_FAILED"
+            },
+            "reason_key": {
+              "const": "INDEPENDENCE_FAILED"
+            },
+            "domain": {
+              "const": "REVIEW"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-RUNTIME-500-FAILED_ROLLED_BACK"
+            },
+            "reason_key": {
+              "const": "FAILED_ROLLED_BACK"
+            },
+            "domain": {
+              "const": "RUNTIME"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHED-403-UNDECLARED_READ"
+            },
+            "reason_key": {
+              "const": "UNDECLARED_READ"
+            },
+            "domain": {
+              "const": "SCHED"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHED-403-UNDECLARED_WRITE"
+            },
+            "reason_key": {
+              "const": "UNDECLARED_WRITE"
+            },
+            "domain": {
+              "const": "SCHED"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHED-409-WRITE_CONFLICT"
+            },
+            "reason_key": {
+              "const": "WRITE_CONFLICT"
+            },
+            "domain": {
+              "const": "SCHED"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHED-422-FEEDBACK_NONCONVERGENCE"
+            },
+            "reason_key": {
+              "const": "FEEDBACK_NONCONVERGENCE"
+            },
+            "domain": {
+              "const": "SCHED"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHED-422-ORDER_DEPENDENCE"
+            },
+            "reason_key": {
+              "const": "ORDER_DEPENDENCE"
+            },
+            "domain": {
+              "const": "SCHED"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHEMA-422-EHS_OBJECT_INVALID"
+            },
+            "reason_key": {
+              "const": "EHS_OBJECT_INVALID"
+            },
+            "domain": {
+              "const": "SCHEMA"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHEMA-422-INCOMPATIBLE_REVISION"
+            },
+            "reason_key": {
+              "const": "SCHEMA_UNSUPPORTED"
+            },
+            "domain": {
+              "const": "SCHEMA"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHEMA-422-PROPOSAL_CREATE_INVALID"
+            },
+            "reason_key": {
+              "const": "PROPOSAL_CREATE_INVALID"
+            },
+            "domain": {
+              "const": "SCHEMA"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHEMA-422-PROPOSAL_INVALID"
+            },
+            "reason_key": {
+              "const": "PROPOSAL_INVALID"
+            },
+            "domain": {
+              "const": "SCHEMA"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHEMA-422-PROPOSAL_KIND_MISMATCH"
+            },
+            "reason_key": {
+              "const": "PROPOSAL_KIND_MISMATCH"
+            },
+            "domain": {
+              "const": "SCHEMA"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-SCHEMA-422-PROPOSAL_PREDECESSOR_REQUIRED"
+            },
+            "reason_key": {
+              "const": "PROPOSAL_PREDECESSOR_REQUIRED"
+            },
+            "domain": {
+              "const": "SCHEMA"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-BRANCH_BINDING_MISMATCH"
+            },
+            "reason_key": {
+              "const": "BRANCH_BINDING_MISMATCH"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-CANON_TARGET_EXISTS"
+            },
+            "reason_key": {
+              "const": "CANON_TARGET_EXISTS"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-CONFIRMATION_STALE"
+            },
+            "reason_key": {
+              "const": "CONFIRMATION_STALE"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-FRONTIER_INCONSISTENT"
+            },
+            "reason_key": {
+              "const": "FRONTIER_INCONSISTENT"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-IMMUTABLE_REVISION_EXISTS"
+            },
+            "reason_key": {
+              "const": "IMMUTABLE_REVISION_EXISTS"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-LANE_CONFLICT"
+            },
+            "reason_key": {
+              "const": "LANE_CONFLICT"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-PARENT_CHANGED"
+            },
+            "reason_key": {
+              "const": "PARENT_CHANGED"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-PROPOSAL_PREDECESSOR_STALE"
+            },
+            "reason_key": {
+              "const": "PROPOSAL_PREDECESSOR_STALE"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-REVISION_CONFLICT"
+            },
+            "reason_key": {
+              "const": "REVISION_CONFLICT"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-SNAPSHOT_STALE"
+            },
+            "reason_key": {
+              "const": "SNAPSHOT_STALE"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-409-SUBMISSION_CHANGED"
+            },
+            "reason_key": {
+              "const": "SUBMISSION_CHANGED"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-STATE-422-UNKNOWN_STATE"
+            },
+            "reason_key": {
+              "const": "UNKNOWN_STATE"
+            },
+            "domain": {
+              "const": "STATE"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-TRUST-403-SIGNER_UNTRUSTED"
+            },
+            "reason_key": {
+              "const": "SIGNER_UNTRUSTED"
+            },
+            "domain": {
+              "const": "TRUST"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-TRUST-422-SIGNATURE_INVALID"
+            },
+            "reason_key": {
+              "const": "SIGNATURE_INVALID"
+            },
+            "domain": {
+              "const": "TRUST"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "GOVERNANCE"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-WB-403-PROTECTED_EXPORT_TARGET"
+            },
+            "reason_key": {
+              "const": "PROTECTED_EXPORT_TARGET"
+            },
+            "domain": {
+              "const": "WB"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-WB-403-WRITE_BOUNDARY_DENIED"
+            },
+            "reason_key": {
+              "const": "WRITE_BOUNDARY_VIOLATION"
+            },
+            "domain": {
+              "const": "WB"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-WB-409-WRITE_PLAN_CHANGED"
+            },
+            "reason_key": {
+              "const": "WRITE_PLAN_CHANGED"
+            },
+            "domain": {
+              "const": "WB"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": true
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-WB-422-EXPORT_DESTINATION_REQUIRED"
+            },
+            "reason_key": {
+              "const": "EXPORT_DESTINATION_REQUIRED"
+            },
+            "domain": {
+              "const": "WB"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        },
+        {
+          "properties": {
+            "code": {
+              "const": "EW-WB-500-ATOMIC_COMMIT_FAILED"
+            },
+            "reason_key": {
+              "const": "ATOMIC_COMMIT_FAILED"
+            },
+            "domain": {
+              "const": "WB"
+            },
+            "severity": {
+              "const": "ERROR"
+            },
+            "retryable": {
+              "const": false
+            },
+            "remediation_authority_class": {
+              "const": "OPERATOR"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "x-elba-error-code-catalog": {
+    "path": "protocol/error-code-catalog.json",
+    "schema_version": "1.1.0",
+    "entry_count": 113,
+    "sha256": "be1847e1f51d9e817eee35bbbb08922b9c7045c61a99fa51eb0beca4e767f011"
+  }
+}

@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class GovernanceQualificationViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Governance & Qualification", "governance-read-service", "QueryAuthorities", ["governance_package.validate", "governance_package.commit", "authority_evidence.export"], "elba://governance", "Authority lineage, supersession, assignments, unresolved dockets, and non-transitive qualification by exact subject/profile.", ["Authority envelopes and trust bindings", "Delegation and capability grants", "Supersession lineage", "Qualification by exact subject/profile", "Drift, expiry, and suspension", "Unassigned/external reconciliation docket"]);

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/semantic-vocabulary.schema.json",
+  "title": "ELBA WORLD V3 Semantic Vocabulary",
+  "type": "object",
+  "required": [
+    "vocabulary_id",
+    "revision_id",
+    "terms",
+    "valid_from",
+    "valid_until",
+    "predecessor_ref",
+    "compatibility_mappings",
+    "status",
+    "authority_ref",
+    "provenance_refs"
+  ],
+  "properties": {
+    "vocabulary_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "terms": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "valid_from": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "valid_until": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "predecessor_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "compatibility_mappings": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "CANDIDATE",
+        "ACTIVE",
+        "DEPRECATED",
+        "SUPERSEDED"
+      ]
+    },
+    "authority_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

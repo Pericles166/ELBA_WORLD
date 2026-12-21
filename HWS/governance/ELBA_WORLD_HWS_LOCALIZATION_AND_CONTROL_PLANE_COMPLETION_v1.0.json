@@ -1,0 +1,90 @@
+{
+  "schema": "ELBA-WORLD-HWS-LOCALIZATION-AND-CONTROL-PLANE-COMPLETION-1",
+  "artifact_id": "ELBA_WORLD_HWS_LOCALIZATION_AND_CONTROL_PLANE_COMPLETION",
+  "artifact_version": "1.0",
+  "project": "厄尔巴岛世界 / ELBA_WORLD_EUROPE_1890",
+  "status": "CURRENT_LIVE_RUNTIME_AUTHORITY",
+  "classification": "HWS_LOCALIZATION_AND_LONG_TERM_LOCAL_CONTROL_PLANE_COMPLETE",
+  "issued_by": "MAIN_GOVERNANCE",
+  "issuer_basis": {
+    "standing_delegation": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0",
+    "standing_delegation_sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6"
+  },
+  "completion_scope": {
+    "hws_windows_localization": "COMPLETE",
+    "windows_execution_platform": "QUALIFIED_PERSISTENT",
+    "hwsctl_controller": "v1.1.0",
+    "hwsctl_base_execution_qualification": "QUALIFIED",
+    "hwsctl_official_mode_policy": "QUALIFIED_POLICY_ONLY_ZERO_TICK",
+    "official_execution_capability": "ENABLED_REQUIRES_SINGLE_USE_SCOPED_AUTHORITY",
+    "monthly_requalification_required": false
+  },
+  "bound_activation_evidence": {
+    "artifact": "HWSCTL_V1_1_OFFICIAL_MODE_ACTIVATION_EVIDENCE.zip",
+    "sha256": "69432ca2740ac31b724390938117013f5f98e90c50554d5f52ea2c3ec348f014",
+    "zip_crc": "PASS",
+    "internal_sha256_ledger": "35/35 PASS"
+  },
+  "official_mode_qualification": {
+    "artifact": "EUROPE1890_HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_v1.1.0.json",
+    "sha256": "babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75",
+    "classification": "QUALIFIED_POLICY_ONLY_ZERO_TICK",
+    "positive_control": "PASS",
+    "negative_controls": "12/12 REJECTED",
+    "execution_invocations": 0,
+    "post_january_ticks_executed": 0,
+    "future_outcomes_inspected": false,
+    "february_executed": false
+  },
+  "post_activation_integrity": {
+    "doctor": "PASS",
+    "failed_doctor_checks": 0,
+    "january_replay": "PASS",
+    "january_event_count": 22,
+    "january_final_state_sha256": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0",
+    "january_final_event_sha256": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a",
+    "qualified_environment_integrity": "PASS",
+    "protected_artifacts": "UNCHANGED"
+  },
+  "current_world_and_governance_state": {
+    "canonical_boundary": "1891-01-31T24:00:00",
+    "january_1891": "CANON_FROZEN",
+    "canonical_freeze": "SCOPED_ACTIVE_THROUGH_1891-01-31T24:00:00",
+    "standing_delegation": "ACTIVE_CURRENT_AUTHORITY",
+    "february_1891": "NOT_YET_EXECUTED",
+    "automatic_future_execution": false
+  },
+  "normal_future_monthly_mode": {
+    "infrastructure_model": "PERSISTENT_QUALIFIED_INFRASTRUCTURE_PLUS_PER_RUN_IDENTITY_PREFLIGHT",
+    "run_authority": "SINGLE_MONTH_SINGLE_USE_SCOPED_AUTHORITY",
+    "routine_issuer": "MAIN_GOVERNANCE_UNDER_STANDING_DELEGATION",
+    "author_local_action": "AT_MOST_ONE_STABLE_HWSCTL_OFFICIAL_COMMAND_WHEN_LOCAL_EXECUTION_IS_REQUIRED",
+    "automatic_retry": false,
+    "reroll": false,
+    "outcome_selection": false,
+    "post_run_status": "VALID_ACTUAL_OUTPUT_PENDING_FREEZE_CANON_PIPELINE",
+    "downstream_required_products": [
+      "replay/audit/semantic/quantitative/authority/robustness processing",
+      "Freeze/Canon decision",
+      "Canonical Timeline",
+      "formal historical prose under HISTORICAL_PROSE_STYLE_STANDARD_v1.0",
+      "lightweight live-state/registry update",
+      "next-month readiness"
+    ]
+  },
+  "requalification_triggers_only": [
+    "material HWS Core change",
+    "material Capability Pack change",
+    "material hwsctl/controller or execution-profile change",
+    "qualified environment integrity break",
+    "regression",
+    "semantic divergence",
+    "explicit governance requirement"
+  ],
+  "branch_disposition": {
+    "hws_localization_technical_branch": "CLOSED_COMPLETE",
+    "long_term_local_control_system_build_branch": "CLOSED_COMPLETE",
+    "future_focus": "MONTHLY_CANONICAL_HISTORY_PRODUCTION",
+    "large_checkpoint_rebuild_required": false
+  }
+}

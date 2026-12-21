@@ -1,0 +1,1167 @@
+{
+  "artifact_id": "EUROPE1890-CAPABILITY-PACK-RELEASE-CANDIDATE",
+  "artifact_version": "1.0.0",
+  "phase": "EP10",
+  "generated_on": "2026-08-13",
+  "status": "RELEASE_CANDIDATE",
+  "deterministic_order": "UNICODE_CODEPOINT_ASCENDING",
+  "manifest_scope": "ALL_REGULAR_RELEASE_FILES_EXCEPT_DETACHED_MANIFEST_AND_SHA256_INVENTORY",
+  "file_count": 213,
+  "counts": {
+    "sources": 58,
+    "claims": 623,
+    "provenance": 724,
+    "entities": 245,
+    "uncertainties": 623,
+    "inheritance_reviews": 408,
+    "conflict_groups": 22,
+    "unresolved_conflicts": 2,
+    "open_evidence": 12,
+    "explicit_unknown_uncertainties": 20,
+    "provisional_quantitative_claims": 2,
+    "hard_canon_conflicts": 0,
+    "actors_total": 68,
+    "mandatory_actors": 66,
+    "calibration_interfaces": 462,
+    "blocked_calibration_interfaces": 402,
+    "day0_numeric_qualified_interfaces": 0,
+    "day0_procedural_qualified_interfaces": 1,
+    "ep9_red_team_attacks": 43,
+    "ep9_detected_attacks": 43,
+    "component_validation_checks": 43348,
+    "ep10_release_checks": 147,
+    "ep10_release_attacks": 22,
+    "ep10_detected_release_attacks": 22,
+    "combined_bound_and_ep10_checks": 43495
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 599,
+      "sha256": "65cd82a6ef15df427bf2915a2afc57bd93dd833134367e8c0682bf8c2816842d"
+    },
+    {
+      "path": "EP10_RELEASE_ATTACK_RESULTS.json",
+      "bytes": 8972,
+      "sha256": "8721dfed0bd4ce061b91c7830ca15dc4f7181864900aedb7ce3c2a7ab2e761ef"
+    },
+    {
+      "path": "EP10_RELEASE_GATE_VALIDATION.json",
+      "bytes": 1265,
+      "sha256": "ea12f9c2c6c43e6fa0b6392d9ddbe792e709842975d805e5781fc5a7335fc05f"
+    },
+    {
+      "path": "EP10_SECOND_PASS_VALIDATION.json",
+      "bytes": 4650,
+      "sha256": "1fd7e10b42fec1dbde3eb34559b6c67a54069bb18113e370f153a48ce4bb1b04"
+    },
+    {
+      "path": "EP10_STATUS.json",
+      "bytes": 1749,
+      "sha256": "6448681f6671a0877021d831d12667c6d4e03137329aa477cee6888a38ec6990"
+    },
+    {
+      "path": "EP10_VALIDATION.json",
+      "bytes": 13764,
+      "sha256": "98b48e1b15a47f01b7697cb301de3e75ba87c1aca510e6b29e6885f25c85880d"
+    },
+    {
+      "path": "QUALIFICATION.json",
+      "bytes": 5206,
+      "sha256": "82ccdc29f11934de3657c6298cdb406821ccde84719af6bcaf30d6a6833448e1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 520,
+      "sha256": "cb126571575d6d75f324457890fe8c24f86b1a9bf1fe2a1acd895740b819103c"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "adapters/europe1890_hws35_adapter.py",
+      "bytes": 5796,
+      "sha256": "d10d3a47a2586fc13bc1b9fa36bff166c6334a3ab3a0d03b33468923d572503e"
+    },
+    {
+      "path": "audit/EP10_MULTI_PASS_AUDIT.json",
+      "bytes": 1216,
+      "sha256": "f431fce9055682a618970688a30c0d866f0b057376e30f5c462c49a362833ece"
+    },
+    {
+      "path": "audit/calibration/EP8_EXECUTABLE_VALIDATION.json",
+      "bytes": 6089,
+      "sha256": "c8bac92249f262e63bdb446d8979d84bc68d3ca40da2f641c42bae542edaa1aa"
+    },
+    {
+      "path": "audit/cross_ep/EP7_CROSS_EP_COVERAGE_REPAIR_v1.0.1.json",
+      "bytes": 2963,
+      "sha256": "ce4c93d11cfdba37c347d6e724b6a8ef6195c9b9817b736bc300d6ec008377f1"
+    },
+    {
+      "path": "audit/cross_ep/EP8_UPSTREAM_REBIND_REPAIR_v1.0.1.json",
+      "bytes": 2347,
+      "sha256": "6c149152b072ff37ecbf534ed3ac4214212f272749ca9c5aa18dae191c242218"
+    },
+    {
+      "path": "audit/cross_ep/EP9_CROSS_EP_REBIND_v1.0.1.json",
+      "bytes": 814,
+      "sha256": "9c2986b65e74dc464abdc14e4f9ec506579c4f8fcc1f03e2dd12a1cb227287c0"
+    },
+    {
+      "path": "audit/hws/EP7_HWS35_INTEGRATION_TEST_RESULTS.json",
+      "bytes": 6849,
+      "sha256": "bf7744795781637ab6fe0a57f1346ea8233711fb9eeeef7362bb2f6be1acecfc"
+    },
+    {
+      "path": "audit/red_team/ATTACK_CATALOG.json",
+      "bytes": 10094,
+      "sha256": "945f82fad49005114b0edbda3ac26d21e4857ff1eb087875ce89bef9f806d9a6"
+    },
+    {
+      "path": "audit/red_team/EP9_ARCHIVE_AUDIT_RESULTS.json",
+      "bytes": 7779,
+      "sha256": "d9279f4d0787f9023f2eb80bc77b7f36fa74c99a4a2fb6081fe17e8fb5413f57"
+    },
+    {
+      "path": "audit/red_team/EP9_HWS_RED_TEAM_RESULTS.json",
+      "bytes": 3549,
+      "sha256": "4ae706162807ece7ab986524447d0ba797c00c44518ac08219124a795b00a69f"
+    },
+    {
+      "path": "audit/red_team/EP9_INDEPENDENT_AUDIT_REPORT.json",
+      "bytes": 1281,
+      "sha256": "650f75f7b30d70e289899779707de73e3e06954ec0a7d6548005328fd404f241"
+    },
+    {
+      "path": "audit/red_team/EP9_SEMANTIC_RED_TEAM_RESULTS.json",
+      "bytes": 14278,
+      "sha256": "8c4c55febd6a1af9e7c8abd296b05b349ce7ec7beb276584f23fb3f680eeea43"
+    },
+    {
+      "path": "audit/red_team/EP9_UPSTREAM_SCOPE_AUDIT.json",
+      "bytes": 1512,
+      "sha256": "32b20cc96596e6ac261b04733e29d3f19947dbc6961111240dc1839c198bdfd5"
+    },
+    {
+      "path": "calibration/DAY0_CROSS_DOMAIN_CONSISTENCY.json",
+      "bytes": 1316,
+      "sha256": "813a18e6b351ba784c515d7061602d1ba153472796b177c26295542825e1e641"
+    },
+    {
+      "path": "calibration/EP8_COVERAGE_ANALYSIS.json",
+      "bytes": 2006,
+      "sha256": "03e6d89e2a0af86b4d7d47c3e8d7c2dadcc68954d3c0d26a586ebddc080a2fb3"
+    },
+    {
+      "path": "calibration/HISTORICAL_PLAUSIBILITY_CALIBRATION.json",
+      "bytes": 1247,
+      "sha256": "5e453e6dcd7034fca8ef01e072cc5f4bfe4aa1c3dcecf17ebf154332670ca094"
+    },
+    {
+      "path": "calibration/calibration_interfaces.json",
+      "bytes": 466200,
+      "sha256": "fe6b07d834f00d0246d1f6ed4c0538d5c6278e73a978aa43f618fcd01dd0aa97"
+    },
+    {
+      "path": "calibration/comparator_calibrations.json",
+      "bytes": 43974,
+      "sha256": "7a3c5604c8d3b7b0fb3e8a8e6dc3eee70d3cc209fc06d02f0c36c56af55117d1"
+    },
+    {
+      "path": "components/COMPONENT_RELEASE_INDEX.json",
+      "bytes": 10282,
+      "sha256": "edb1428216f00faa72e8e3a6784cdd0fb24d890a0fdba582b16cd1cfc7979994"
+    },
+    {
+      "path": "components/audit_capsule/ELBA_WORLD_EUROPE_1890_EP9_RED_TEAM_INDEPENDENT_AUDIT_v1.0.1.zip",
+      "bytes": 15088219,
+      "sha256": "d68a7b34de42d15ce8725e625d865a028becef39a4c9c991987bded3637e9577"
+    },
+    {
+      "path": "components/qualification/EP1_QUALIFICATION.json",
+      "bytes": 3864,
+      "sha256": "5f02d0eeab3b7cf5c7b458f1f9947646d79950a7f4c216bb2d18d8918eb50e49"
+    },
+    {
+      "path": "components/qualification/EP2_QUALIFICATION.json",
+      "bytes": 2447,
+      "sha256": "6a810b895b581f09f0c7a5dd5e27f6558ccb8a7cb032270572319ad5aacfe598"
+    },
+    {
+      "path": "components/qualification/EP3_QUALIFICATION.json",
+      "bytes": 2511,
+      "sha256": "95e0772fe7f89b7cb3694de8f8220f61448db38432712effa15758986134a648"
+    },
+    {
+      "path": "components/qualification/EP4_QUALIFICATION.json",
+      "bytes": 1873,
+      "sha256": "504863148d56f9f7ba3896d542027e739af729803e35c973c9d824a430385e26"
+    },
+    {
+      "path": "components/qualification/EP5_QUALIFICATION.json",
+      "bytes": 2038,
+      "sha256": "582eee8a2d04ef84fdf38c5112af4431243a618e5633498c151a5dd133682f1a"
+    },
+    {
+      "path": "components/qualification/EP6_QUALIFICATION.json",
+      "bytes": 2158,
+      "sha256": "bbed86d25fe0aa48f4338217e7115dadeda19f91d50a4c8efb9caf70360e142a"
+    },
+    {
+      "path": "components/qualification/EP7_QUALIFICATION.json",
+      "bytes": 1914,
+      "sha256": "5834d2e4d2be72abe4105e207d1ff384064955ba632cf3f3589b8cad2cddde99"
+    },
+    {
+      "path": "components/qualification/EP8_QUALIFICATION.json",
+      "bytes": 2195,
+      "sha256": "f594f4b8a4725680538a890b535c24ae4d8514c0add3258e99d315b38d7bb7df"
+    },
+    {
+      "path": "components/qualification/EP9_QUALIFICATION.json",
+      "bytes": 1901,
+      "sha256": "04bc2d6cd5f47caa4c63d356622b6e82991966996f8b1a08c1de335820ba368b"
+    },
+    {
+      "path": "components/release_evidence/EP1_PERSISTENT_EVIDENCE_LAYER_MANIFEST_3.7.0.json",
+      "bytes": 21052,
+      "sha256": "07ff6fb27daf9fd64e2732d101bd9482568d4ebd7262d5ab8610cf851114c116"
+    },
+    {
+      "path": "components/release_evidence/EP1_PERSISTENT_EVIDENCE_LAYER_RELEASE_AUDIT_3.7.0.json",
+      "bytes": 2344,
+      "sha256": "a086fd38ca3975f0adb56d31526cf71c0103f41fd1c4413c372f96c6e09759b0"
+    },
+    {
+      "path": "components/release_evidence/EP2_POLITICAL_INSTITUTIONAL_ONTOLOGY_MANIFEST_1.3.0.json",
+      "bytes": 12536,
+      "sha256": "2247e22e49a212e0e0122e1787f139d128b87901fbae36efc7a5a38c162b7f6c"
+    },
+    {
+      "path": "components/release_evidence/EP2_POLITICAL_INSTITUTIONAL_ONTOLOGY_RELEASE_AUDIT_1.3.0.json",
+      "bytes": 1874,
+      "sha256": "cf8cdd7edcbcf1c6471aa13ccbf5309196e2a205cf0143e5d953bb815e62fa6f"
+    },
+    {
+      "path": "components/release_evidence/EP3_MANIFEST_1.1.0.json",
+      "bytes": 8943,
+      "sha256": "d71515d9d694da7c9d51b7cc9aa7a014f8be39f0e4ff8cebd19449d5749cb229"
+    },
+    {
+      "path": "components/release_evidence/EP3_RELEASE_AUDIT_1.1.0.json",
+      "bytes": 1200,
+      "sha256": "7f41b7b8a61734ca7d6e83690f487d86e1de675d346f5d5529d27ce470fd5963"
+    },
+    {
+      "path": "components/release_evidence/EP4_ECONOMIC_FISCAL_INDUSTRIAL_MANIFEST_1.1.0.json",
+      "bytes": 7449,
+      "sha256": "1813a723e052fc54c6cbb0d251bad61835ee4308283fcff6ef89ce3e4773224a"
+    },
+    {
+      "path": "components/release_evidence/EP4_ECONOMIC_FISCAL_INDUSTRIAL_RELEASE_AUDIT_1.1.0.json",
+      "bytes": 1490,
+      "sha256": "b3d008779a028dfdbbd5801177c04369a75628bb7d321db50da6e446ef9b7693"
+    },
+    {
+      "path": "components/release_evidence/EP5_MILITARY_CAPABILITY_MANIFEST_1.1.0.json",
+      "bytes": 7976,
+      "sha256": "765a74792cb63699356ee80dc885b715211936bffc85e055b9f78cd361f495ec"
+    },
+    {
+      "path": "components/release_evidence/EP5_MILITARY_CAPABILITY_RELEASE_AUDIT_1.1.0.json",
+      "bytes": 1476,
+      "sha256": "ccfd71f4d97e3414dd1900070e2376cbff17c7fd8eb41c57078923b2684d8ce1"
+    },
+    {
+      "path": "components/release_evidence/EP6_SPATIAL_OPERATIONAL_MANIFEST_1.0.0.json",
+      "bytes": 9058,
+      "sha256": "846e366775a2409759ebe66fe63346df8045cc21cd9a9641d1b1543c22a6c49c"
+    },
+    {
+      "path": "components/release_evidence/EP6_SPATIAL_OPERATIONAL_RELEASE_AUDIT_1.0.0.json",
+      "bytes": 1325,
+      "sha256": "4bc89552e330c12f6e8117fc2d510ff4951e4c707478749572e5c7812a16e79b"
+    },
+    {
+      "path": "components/release_evidence/EP7_HWS_INTEGRATION_MANIFEST_1.0.1.json",
+      "bytes": 12809,
+      "sha256": "5fd73181a9fc6b8d506cd06a16ea26991bd90fa9749b27c7549688671bcdbadb"
+    },
+    {
+      "path": "components/release_evidence/EP7_HWS_INTEGRATION_RELEASE_AUDIT_1.0.1.json",
+      "bytes": 1690,
+      "sha256": "40ce90d89dc21f6c2482d9236ea209077d6de4b0d1393d95f1c8b9eccc4cb42f"
+    },
+    {
+      "path": "components/release_evidence/EP8_HISTORICAL_CALIBRATION_DAY0_CONSISTENCY_MANIFEST_1.0.1.json",
+      "bytes": 12040,
+      "sha256": "846085aa7a7707dc28c8a47c28a99a5f6e373f79ea825faf8ef7258864d088ba"
+    },
+    {
+      "path": "components/release_evidence/EP8_HISTORICAL_CALIBRATION_DAY0_CONSISTENCY_RELEASE_AUDIT_1.0.1.json",
+      "bytes": 1598,
+      "sha256": "474b7dcdde242b1f7e9d362b51505da6bff53c5f235b8714f09a5d41ea7ee9e2"
+    },
+    {
+      "path": "components/release_evidence/EP9_RED_TEAM_INDEPENDENT_AUDIT_MANIFEST_1.0.1.json",
+      "bytes": 21272,
+      "sha256": "3febb418e8a2297ca7ff05ed1cba3d57efdf89d9f50956d5de83cfa804f0b457"
+    },
+    {
+      "path": "components/release_evidence/EP9_RED_TEAM_INDEPENDENT_AUDIT_RELEASE_AUDIT_1.0.1.json",
+      "bytes": 2140,
+      "sha256": "b5d4b942e0f3325c6ebce7d03a313ee67e246812c69d1cc5723f852bc33d670f"
+    },
+    {
+      "path": "components/status/EP1_STATUS.json",
+      "bytes": 1192,
+      "sha256": "815696f11450b22e34e5def29e5fd3cf1dc17d6d0e4e8a0b2c9aac36afc00b32"
+    },
+    {
+      "path": "components/status/EP2_STATUS.json",
+      "bytes": 856,
+      "sha256": "cf00fa503db14994e08ab5b7141e5c59315e5be2fd7be42aed09c9178c0ba842"
+    },
+    {
+      "path": "components/status/EP3_STATUS.json",
+      "bytes": 824,
+      "sha256": "fb7ff09b3f924e020113eea16ea52fdc8627a94b0dcbc34a491332afc62a8010"
+    },
+    {
+      "path": "components/status/EP4_STATUS.json",
+      "bytes": 801,
+      "sha256": "ff815bbc7de8075e28677244204fbda21b1be88b6b7ab511f26e6a15d64c0910"
+    },
+    {
+      "path": "components/status/EP5_STATUS.json",
+      "bytes": 820,
+      "sha256": "c7d0d7ec026591f117e3c8fe7489638fa117ed934d1ca96f3ea6f60e4d5ae784"
+    },
+    {
+      "path": "components/status/EP6_STATUS.json",
+      "bytes": 949,
+      "sha256": "4784715f8c54d0a7a5a818bc8c2777d0f1e8d1185ff8b4760ce66148e6857794"
+    },
+    {
+      "path": "components/status/EP7_STATUS.json",
+      "bytes": 1954,
+      "sha256": "91b8a3fc2289715459d5276b8a5ce3e858419a5326992462eafd5b7c47e7faae"
+    },
+    {
+      "path": "components/status/EP8_STATUS.json",
+      "bytes": 1417,
+      "sha256": "cb3865ef51d5c563f0df048c010a29e0eefb74a5d210870282829bd9ee6146aa"
+    },
+    {
+      "path": "components/status/EP9_STATUS.json",
+      "bytes": 1010,
+      "sha256": "4ee688bc8dc4b4b6529083df5513072ea51964ef42cba3171b1b2d827c476a7b"
+    },
+    {
+      "path": "datasets/demographic/demographic_series_projection.json",
+      "bytes": 132566,
+      "sha256": "2614453d0a09911d641fdf502c7264a0c2ede45a18c38d21a874f8f536fab023"
+    },
+    {
+      "path": "datasets/economic/actor_economic_coverage.json",
+      "bytes": 290660,
+      "sha256": "d1e4ff899430df9b81952fd600b655e7e2ec1f9db705f0771f4c3f5c75a42283"
+    },
+    {
+      "path": "datasets/economic/economic_series.json",
+      "bytes": 206586,
+      "sha256": "0116024141b8b1900ccef713297c808c0d0c4190bc3182d5aab0574e966720fe"
+    },
+    {
+      "path": "datasets/fiscal/fiscal_authority_interfaces.json",
+      "bytes": 7419,
+      "sha256": "615504b52f437314a30d6060b89bfd3710242ff911455715c3e74d92f7d615fa"
+    },
+    {
+      "path": "datasets/industrial/industrial_assets.json",
+      "bytes": 352,
+      "sha256": "151417b537e49b37e47a842d780bf8df2b8e22c5fa49e41b8f8399c1ff96cfe0"
+    },
+    {
+      "path": "datasets/military/doctrine_anchors.json",
+      "bytes": 10340,
+      "sha256": "7ffc91bc9ffa45020d0770ea3ce627ecaff8a69c367cdae3428be42e454ba70e"
+    },
+    {
+      "path": "datasets/military/military_authority_interfaces.json",
+      "bytes": 9445,
+      "sha256": "a77eea560a0ba85cc3efcfa53b67dc9cec5298078e97db61abbb850c619d3dac"
+    },
+    {
+      "path": "datasets/military/military_formations.json",
+      "bytes": 2827,
+      "sha256": "3235bcfb1f1b5e045c42f0b8eba2bb5099483344c964e77008ddd73302ffb4ed"
+    },
+    {
+      "path": "datasets/military/military_profiles.json",
+      "bytes": 432552,
+      "sha256": "32a0cdf1ad005666a5fcc5a251ac4d16967a436e99f22b731c994e5cb7dee034"
+    },
+    {
+      "path": "datasets/military/military_references.json",
+      "bytes": 26778,
+      "sha256": "73f611c01f6c0dbd91dc917f707abc8010350e550004082191221f94b54f20b8"
+    },
+    {
+      "path": "datasets/military/prohibited_template_controls.json",
+      "bytes": 5884,
+      "sha256": "adbe1cc138bb8c8547815ea98522975305e0ca226f07a7b54e20f48ca3f3e107"
+    },
+    {
+      "path": "datasets/ports/ports.json",
+      "bytes": 1110,
+      "sha256": "b2e11c67403a9fa114e28b01965e3a2ef5e68c94ce6c1a5f65490066f1e9e04d"
+    },
+    {
+      "path": "datasets/rail/spatial_references.json",
+      "bytes": 62602,
+      "sha256": "03f67a51f8e23ab377bc75e7b3f491f1b69f45d5e90f84e855b1b7b330025194"
+    },
+    {
+      "path": "datasets/rail/transport_network.json",
+      "bytes": 1115,
+      "sha256": "744e04f7d66ae4ca0f9965d02dc163b983d7c9e8841570eea4f2742be39d6391"
+    },
+    {
+      "path": "datasets/supply/SUPPLY_DATA_AVAILABILITY.json",
+      "bytes": 536,
+      "sha256": "85705f9a2a06997daebc145dd9585170aaabc584ba697308c0376c5b26155d46"
+    },
+    {
+      "path": "datasets/supply/spatial_authority_interfaces.json",
+      "bytes": 14949,
+      "sha256": "93df82dd8efba0373806eafe24aad799a99d03eb1465e9b08770d1790e953b11"
+    },
+    {
+      "path": "datasets/supply/spatial_coverage.json",
+      "bytes": 282345,
+      "sha256": "161c7ae53b19e6fa3c918bf7e84047b336cc39560864283003e72e3df873a401"
+    },
+    {
+      "path": "docs/GOVERNANCE_BOUNDARY.md",
+      "bytes": 384,
+      "sha256": "fde940515317654753124da44869073db3611707d74d71b3f8c8607f05b72b50"
+    },
+    {
+      "path": "docs/USER_GUIDE.md",
+      "bytes": 705,
+      "sha256": "4536dcd464c79ba1cb8f4209e37beebe6899de1ea9226d790b9b6f2d380a9d61"
+    },
+    {
+      "path": "docs/authority/AUTHORIAL_WORLD_STRUCTURE_RESOLUTION_1890_v1.0.md",
+      "bytes": 17283,
+      "sha256": "8abc8698be3a341a2c6ca3f5674fa27f34fff4c243b4849b73de270aed1377b6"
+    },
+    {
+      "path": "docs/authority/AUTHORITY_INDEX.json",
+      "bytes": 2737,
+      "sha256": "caa9d60a8a984fbe57a07b5afc7492bc0ab3cb2f87a9de5e241db4fa175db4c4"
+    },
+    {
+      "path": "docs/authority/CONTROLLED_TERMINOLOGY.md",
+      "bytes": 642,
+      "sha256": "204d90ef1992a5a76920d67b0295bc9fe52e75d425227a0ecf9219ba7f7142ec"
+    },
+    {
+      "path": "docs/authority/EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0.json",
+      "bytes": 2852,
+      "sha256": "d0081e886f30667aa475dc6ae81ab2d69d016d8e1ba15f52636e4b97f918e21d"
+    },
+    {
+      "path": "docs/authority/EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0.md",
+      "bytes": 15133,
+      "sha256": "27f60ee28b3a2298416bce5f182b6438113628c4bf38d0f425e3bf31afa0aa5b"
+    },
+    {
+      "path": "docs/authority/EUROPE_1890_ROADMAP_v2.0.md",
+      "bytes": 10949,
+      "sha256": "33519e244fa39d123a413cbb769d2be7fa58a239771d00bd30b3a92c16faeb8c"
+    },
+    {
+      "path": "docs/authority/EUROPE_1890_WORK_HANDOFF_v1.0.md",
+      "bytes": 5705,
+      "sha256": "f7f1531040418ca219860e74c2fbcec704ddc11fe41162250d07622f3cc8f681"
+    },
+    {
+      "path": "docs/authority/FOUNDATIONAL_CANON_1814_1890_v1.0.md",
+      "bytes": 42031,
+      "sha256": "be8da5b16524a3fc4da8a4d1fbb7c69218a97903049bc0e4e4afa33db55303e6"
+    },
+    {
+      "path": "docs/authority/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.json",
+      "bytes": 12166,
+      "sha256": "f1f8c840843ca1e25ae7531ae6e59b4b0f188d749d258ebe74e8f2ba961144e1"
+    },
+    {
+      "path": "docs/authority/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.md",
+      "bytes": 37102,
+      "sha256": "f0ad1a9f9b9a1b46b65bf51ff5a030d7aa6183afabf75ec466f4a26df235427c"
+    },
+    {
+      "path": "docs/authority/FOUNDATIONAL_CANON_EXTRACTION_ADJUDICATION_v1.0.md",
+      "bytes": 19657,
+      "sha256": "2ae766b2549ed5e311a85dd124d0f473dd0a974c3ba029bf4abf4c0155d82257"
+    },
+    {
+      "path": "docs/authority/PROJECT_CANON_CONTEXT.md",
+      "bytes": 6549,
+      "sha256": "02799090295542229d4107e37cce057ed937c574ad23a2ab67ff36d172618ebc"
+    },
+    {
+      "path": "docs/authority/PROJECT_STATE_2026-08-13.md",
+      "bytes": 5881,
+      "sha256": "c26c0c1e1b8f91ba54fe746b7ececcad47866647fb9b2c63099fd9f3815f52a3"
+    },
+    {
+      "path": "hws/HWS_3.5.0_GOVERNANCE_ACCEPTANCE.json",
+      "bytes": 3712,
+      "sha256": "792ee6e0a2f62d664be36b469c304c3ffd1683acc9f27d3ed9b2eddca7eb091c"
+    },
+    {
+      "path": "hws/HWS_3.5.0_RELEASE.zip",
+      "bytes": 499540,
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+    },
+    {
+      "path": "hws/HWS_3.5.0_RELEASE_MANIFEST.json",
+      "bytes": 4099,
+      "sha256": "0b60c2a0937eb18d93dc7f709b313d64dce3d0ff6c7fd8e729e0a20b05a27eb8"
+    },
+    {
+      "path": "hws/HWS_3.5.0_SHA256SUMS.txt",
+      "bytes": 20349,
+      "sha256": "35fb9eeac44a7b0b59a751881bdd21896aadf2f7184647877f2a888040c0cf0b"
+    },
+    {
+      "path": "hws/HWS_AUTHORITY_BINDING.json",
+      "bytes": 564,
+      "sha256": "a8b7ed0f85fa13f9d47389ed1ae41fcc4916c447388705ba04cdb44191a137ee"
+    },
+    {
+      "path": "mappings/ACTOR_IDENTITY_MAPPING.json",
+      "bytes": 16474,
+      "sha256": "235fd7ce852c3aac008b1e6db9fa4b8f74ecbe78c434c79e604b3464120c58df"
+    },
+    {
+      "path": "mappings/AUTHORITY_ACTION_SCOPE_MAPPING.json",
+      "bytes": 12210,
+      "sha256": "767481925764d025ace17ba78b55e9b8ebb7cdc3131b0352dea94be48548a1f2"
+    },
+    {
+      "path": "mappings/EUROPE1890_HWS35_AGENCY_PROFILE.json",
+      "bytes": 70294,
+      "sha256": "720a8c61b4c9478326a59757f9689f034dfd68d8d641439335fb3eba47de1c11"
+    },
+    {
+      "path": "mappings/EUROPE1890_HWS35_DIPLOMACY_BINDINGS.json",
+      "bytes": 6784,
+      "sha256": "d07970947f8dcee52057effca4797fde202f2f066bf628074e7765c3274c4747"
+    },
+    {
+      "path": "mappings/EUROPE1890_HWS35_QUANTITATIVE_BINDINGS.json",
+      "bytes": 2117,
+      "sha256": "8c8e08abebf2be3d2e8aa65665310a62a4a95fa22b1d7b2bf1a45ac04ce9907f"
+    },
+    {
+      "path": "mappings/EUROPE1890_HWS35_TECHNICAL_ACTORS.json",
+      "bytes": 23996,
+      "sha256": "a1875f5f22cf967040c22d43fb6608a0d93e8d13a38ade84f4b83ee63bddc77f"
+    },
+    {
+      "path": "mappings/HWS_FIELD_MAPPING_MATRIX.json",
+      "bytes": 5931,
+      "sha256": "7468b46c2d04dd004cf18297e348336778f2466c3afb4c5e24afe19f25a1dd53"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 2491,
+      "sha256": "ac6438cb193f33242abd76168d0cdd9cac6da6c9591a8d6d053e8416e0ed912e"
+    },
+    {
+      "path": "package.json",
+      "bytes": 361,
+      "sha256": "772c548c7e4e6484946202f13723e64c3413423329f2d3a8ccb672a0c2370a33"
+    },
+    {
+      "path": "provenance/ASSEMBLY_PROVENANCE.json",
+      "bytes": 38557,
+      "sha256": "6836efb6da7cfd58fd77def6a922afa2f0060357123d259f2ec6091dcf237832"
+    },
+    {
+      "path": "provenance/conversion_provenance.json",
+      "bytes": 82703,
+      "sha256": "18655e2967926535e57ffac478cad33c940c58063eb0aaff2345ace17cab15e3"
+    },
+    {
+      "path": "provenance/provenance_registry.json",
+      "bytes": 1347500,
+      "sha256": "7a33f41052dda7b0a39ba65ab9bb9d2696deeb19111eae52c9bc0175bb381ba1"
+    },
+    {
+      "path": "registries/claims/claim_ledger.json",
+      "bytes": 1288362,
+      "sha256": "0284bceb20d35b1d7868a9544c08c78dac1c5887dd84b5711191e2db3bd9119c"
+    },
+    {
+      "path": "registries/diplomacy/commitments.json",
+      "bytes": 25436,
+      "sha256": "ba8da029c29788a3ccf54b71a23851112438c6935960333b2add15f7f333f511"
+    },
+    {
+      "path": "registries/diplomacy/crises.json",
+      "bytes": 2651,
+      "sha256": "e8dd2a48bbdabf70cb831847ac7134793052fa120c5e3c69db867b66e0b8800e"
+    },
+    {
+      "path": "registries/diplomacy/guarantees.json",
+      "bytes": 1153,
+      "sha256": "d0a62932a096fab5cbbf6d07864addd35b1d126cde3b24c7b180904fb520d071"
+    },
+    {
+      "path": "registries/diplomacy/information_paths.json",
+      "bytes": 201,
+      "sha256": "6b2ef969ef3d6963bcd5a2fc96b1901564ae45a202516d1c8a1577e69fb90063"
+    },
+    {
+      "path": "registries/diplomacy/party_sets.json",
+      "bytes": 2562,
+      "sha256": "7f4eebea93080e9bb0344f771616030b14ed67bd1192b38682ee33cdeaab0c97"
+    },
+    {
+      "path": "registries/diplomacy/perceived_states.json",
+      "bytes": 15015,
+      "sha256": "2912ff1139bf8ddb30125161cd88a529575fa0207fd93109239924a1713f7488"
+    },
+    {
+      "path": "registries/diplomacy/ratifications.json",
+      "bytes": 6180,
+      "sha256": "810a02a4a160e36a07d79a0823ed975c1baf87cc30badc9351c424c238ef047d"
+    },
+    {
+      "path": "registries/diplomacy/relations.json",
+      "bytes": 13994,
+      "sha256": "7eda495ef7fb17ec6829f5c7e5ae24fc7f22963c39e6cd68bb6e4449f9d02a1a"
+    },
+    {
+      "path": "registries/diplomacy/treaties.json",
+      "bytes": 14249,
+      "sha256": "7b7ab043e87b28eb2632a8a4b8667a598abae827a5f6276e61584f0d8f463a90"
+    },
+    {
+      "path": "registries/diplomacy/visibility.json",
+      "bytes": 17378,
+      "sha256": "09e0b561d9203cce86406f7f484254fdacebcb55d05dd55139d6b3a3ca3aa41e"
+    },
+    {
+      "path": "registries/entities/entity_identity_registry.json",
+      "bytes": 181002,
+      "sha256": "332c286dd3b6e686308da2a8aa036a8e448d431d923aa84749ee885e042e9ee7"
+    },
+    {
+      "path": "registries/ontology/actors.json",
+      "bytes": 43877,
+      "sha256": "ef01b2ef0c7e43dbaf83b5c95fd752106fe0a35e39be92faf586e10581a2dd96"
+    },
+    {
+      "path": "registries/ontology/appointments.json",
+      "bytes": 6491,
+      "sha256": "5527e40154edd6fb6ee8937c2d35324a897f24bec83fbe209a66906944c1a99e"
+    },
+    {
+      "path": "registries/ontology/authority_edges.json",
+      "bytes": 28924,
+      "sha256": "78ac74a2f2fc194ed2b70c378147a730443337ec03e22bcf46e2e3aa7b183070"
+    },
+    {
+      "path": "registries/ontology/factions.json",
+      "bytes": 226,
+      "sha256": "631d602aa584cf29e6a1683e34e01d348f5f6c2b20bca311103d969b9b1e63e3"
+    },
+    {
+      "path": "registries/ontology/institutions.json",
+      "bytes": 22381,
+      "sha256": "ba820edc8f43e5f568a61e54fcfbb1aace3dd1d6394562c1cbe50eaf39449ed3"
+    },
+    {
+      "path": "registries/ontology/membership_edges.json",
+      "bytes": 46449,
+      "sha256": "85f38f3c9d5d12cf610b46f0958fac026fc15d1d51a7e1798c63621667009646"
+    },
+    {
+      "path": "registries/ontology/offices.json",
+      "bytes": 6416,
+      "sha256": "05e69fb4a122c2449197b529fd22ab7d8fa264bcf1921ec9b13788df3c2b4de3"
+    },
+    {
+      "path": "registries/ontology/organizations.json",
+      "bytes": 3952,
+      "sha256": "102f9cfbee0dae5acee623d400bee398209b2c8ce28679acb31a7c805bb36fb1"
+    },
+    {
+      "path": "registries/ontology/persons.json",
+      "bytes": 6271,
+      "sha256": "332c13970b59a4108375e9234e6ed432cdbafd3b78c55f3413c0a0f6cc83279c"
+    },
+    {
+      "path": "registries/ontology/procedures.json",
+      "bytes": 8663,
+      "sha256": "129b01f7b9e308a284f52aa9006cbdaefff63830573129079688e6d4ab3e7ca5"
+    },
+    {
+      "path": "registries/ontology/succession_rules.json",
+      "bytes": 4189,
+      "sha256": "cb5c09e88a88f6f7f5ea62b75ec81a3be4918f43654e5f1f3ba3b276793e323a"
+    },
+    {
+      "path": "registries/ontology/vote_weight_schedules.json",
+      "bytes": 6594,
+      "sha256": "91499cee99443beede52e45a7225c0246dc0a154c3d979d18891cfa0d38acff1"
+    },
+    {
+      "path": "registries/reality_inheritance/reality_inheritance_review_ledger.json",
+      "bytes": 1974249,
+      "sha256": "1b6149db626181536ca6f9ab1eb8a43be24499f13bf021f2f0c0223f9e541f58"
+    },
+    {
+      "path": "registries/sources/source_registry.json",
+      "bytes": 113657,
+      "sha256": "373b5e2e46639b89a618171bedbf96c46f89f866f1cfc241690ee14be7e1091a"
+    },
+    {
+      "path": "registries/territory/operational_spaces.json",
+      "bytes": 40552,
+      "sha256": "11d783eb4243623a6ccd1b3a363cc7fc21e12ec726a5637b1a16f5f2579016b6"
+    },
+    {
+      "path": "registries/territory/spatial_negative_controls.json",
+      "bytes": 2025,
+      "sha256": "032e3946ddf2d4357b178022d32c19a075bd3754c935a8ececb694235f4a6866"
+    },
+    {
+      "path": "registries/territory/territorial_relation_vocabulary.json",
+      "bytes": 2047,
+      "sha256": "cbc736a3779b3e41b9fba1fc7065a222a2e02fa5647c6a5069bf8a8dc34b66c7"
+    },
+    {
+      "path": "registries/territory/territorial_relations.json",
+      "bytes": 36263,
+      "sha256": "c6d7532a9540eae36be35981aed23b6908ac7998ef9444479858d16212a256f4"
+    },
+    {
+      "path": "registries/territory/territory_profiles.json",
+      "bytes": 76689,
+      "sha256": "57add5a4e8970965321a86808dff651092221ddf5580e59aad834563950451b8"
+    },
+    {
+      "path": "registries/territory/territory_zones.json",
+      "bytes": 14139,
+      "sha256": "273e491f7eee28fec4afb134139e7cfc0edfe751d7593ca72c534aaf837a5817"
+    },
+    {
+      "path": "release_config.json",
+      "bytes": 1050,
+      "sha256": "90b866edb45d42a365004fc78c5abd6890ba3424e2e205f8651df3ab406a0993"
+    },
+    {
+      "path": "reports/CANON_CONFLICT_REPORT.json",
+      "bytes": 837,
+      "sha256": "ded275ff0b89586cd21d0c02e86e02cf04b0ab9bc8b4652a48385c5e07945fb4"
+    },
+    {
+      "path": "reports/COMPLETE_VALIDATION.json",
+      "bytes": 1440,
+      "sha256": "0daf181c4d5e3fd557f95e3649e5690beaa24967d64e4e84b27a94d724617d50"
+    },
+    {
+      "path": "reports/COMPONENT_VALIDATION_BASELINE.json",
+      "bytes": 1533,
+      "sha256": "d504d944f7373054eae553b355e6e75d62ec0ac77c5d356a940c68072a5fdd15"
+    },
+    {
+      "path": "reports/EP1_EUROPE_WIDE_ACTOR_EVIDENCE_COVERAGE.json",
+      "bytes": 40681,
+      "sha256": "d75fedf1e9539b2f38784d9e2497bac948a8daa656deaef242ac2cba262fff66"
+    },
+    {
+      "path": "reports/EP2_READINESS_ASSESSMENT.json",
+      "bytes": 714,
+      "sha256": "b8cca51f294fb4c3547836b996cf464366271f7a28a42ca12bc7e849b7c23b7c"
+    },
+    {
+      "path": "reports/EUROPE_WIDE_EVIDENCE_COVERAGE_CLOSURE.json",
+      "bytes": 120787,
+      "sha256": "c519beff351bd35d3536aacbf5349a986aed0025187fdc501ef1ecefcff4b28d"
+    },
+    {
+      "path": "reports/EVIDENCE_AND_UNCERTAINTY_SUMMARY.json",
+      "bytes": 2230,
+      "sha256": "4194ef23fc48d631d26a85fd41dd970ceb8de6082d47fca6c675242ef8b37be8"
+    },
+    {
+      "path": "reports/EVIDENCE_KIND_AND_STRENGTH_DISTRIBUTION.json",
+      "bytes": 1035,
+      "sha256": "35adedb33d33f37657343810bf706c25c81c4a1c478eede3825441105c7776e2"
+    },
+    {
+      "path": "reports/FINAL_QUALIFICATION_REPORT.md",
+      "bytes": 3622,
+      "sha256": "963df371625cb8ac4376a61d6fc755d970adc454d7ba1c13b1404630ec2ffb1c"
+    },
+    {
+      "path": "reports/OPEN_EVIDENCE.json",
+      "bytes": 16583,
+      "sha256": "abc2746f1ce2a391718b63894406a884c9283c594daab9ece45b0ebc184b3e54"
+    },
+    {
+      "path": "reports/PROGRAM_GATE_MATRIX.json",
+      "bytes": 1821,
+      "sha256": "d494e3b79b52da3ced62441dfbc0e1363492f0dfafaa15ea20fce672def3729b"
+    },
+    {
+      "path": "reports/UNRESOLVED_CONFLICTS_AND_OPEN_EVIDENCE.json",
+      "bytes": 17759,
+      "sha256": "38c66959067f86fe34c73b3b5d6f7b76f33af0aa031a3c139a51dbc960e7056d"
+    },
+    {
+      "path": "schemas/calibration/calibration_interfaces.schema.json",
+      "bytes": 3582,
+      "sha256": "956e94815ae1381da2e0930238f7d99eb2eec573004e7f31219b338a127ee80e"
+    },
+    {
+      "path": "schemas/calibration/comparator_calibrations.schema.json",
+      "bytes": 2670,
+      "sha256": "6edb0f9cdec5936b904c096482a0ea4b7551421660229fba39131d24ed4b5d85"
+    },
+    {
+      "path": "schemas/diplomacy/commitment.schema.json",
+      "bytes": 3631,
+      "sha256": "c0aff06438fe613a78ef8bc0737d416f6cc139d85e29e921466f61f3adea015c"
+    },
+    {
+      "path": "schemas/diplomacy/crisis.schema.json",
+      "bytes": 3011,
+      "sha256": "b8897c7133584bf067a08ad5c0cbca50f19bb360f0426f665c55844156ab73b6"
+    },
+    {
+      "path": "schemas/diplomacy/guarantee.schema.json",
+      "bytes": 2817,
+      "sha256": "33e3f7908a9edc04d501510ecccdb6e971fbc810b5a5a607a49d417c060e8edf"
+    },
+    {
+      "path": "schemas/diplomacy/information_path.schema.json",
+      "bytes": 2441,
+      "sha256": "5d565aed850e0e2d20ca8dbe5ccf0ba22647ed08b2011539e8b0a5db2eb822b5"
+    },
+    {
+      "path": "schemas/diplomacy/party_set.schema.json",
+      "bytes": 2173,
+      "sha256": "fa4bf0402f15a3c9602f5b6793f0f0749795436b3cdecbf3f58ca0ab8c6e7aab"
+    },
+    {
+      "path": "schemas/diplomacy/perceived_state.schema.json",
+      "bytes": 2687,
+      "sha256": "0c29e42565a65dbbb3c9fdea9c909ec8c17c7ed89c9ebb7fe1f6b765570c7fac"
+    },
+    {
+      "path": "schemas/diplomacy/ratification.schema.json",
+      "bytes": 2667,
+      "sha256": "89b1e89d51cc6a6a1d84d8390bc2232dcd81b7be0d5c253ff789d3040ca3fd8d"
+    },
+    {
+      "path": "schemas/diplomacy/relation.schema.json",
+      "bytes": 3587,
+      "sha256": "edb93346e88eb5f8d371938768030d537429d0bf9b679b2accf759845a91c5ba"
+    },
+    {
+      "path": "schemas/diplomacy/treaty.schema.json",
+      "bytes": 4811,
+      "sha256": "8662b591c76e2604c0b927e7e2645860630b37c05031bfc763193ef5a4b1d1a6"
+    },
+    {
+      "path": "schemas/diplomacy/visibility.schema.json",
+      "bytes": 2723,
+      "sha256": "b2408cb976bff6108a26972b6bb58dac34fd8fe58454a34c1bd3a35fce295318"
+    },
+    {
+      "path": "schemas/economic/actor_economic_coverage.schema.json",
+      "bytes": 16324,
+      "sha256": "23caceee48b12508c6d99f25e3365aa39c0aeaa57471b0f5df272964809b994d"
+    },
+    {
+      "path": "schemas/economic/conversion_provenance.schema.json",
+      "bytes": 1945,
+      "sha256": "45d2921b560ec419384a445e89ef7bec81e3b502d94f307656bcfd98664513c7"
+    },
+    {
+      "path": "schemas/economic/economic_series.schema.json",
+      "bytes": 3490,
+      "sha256": "688a7e15af20f7fc38aa74b0fe942b1ab008ca571fd25336fb5de2c7f3dbb110"
+    },
+    {
+      "path": "schemas/economic/fiscal_authority_interface.schema.json",
+      "bytes": 1750,
+      "sha256": "5ff09ed4c1902ade550cf010a1035935f33f9126d65e0ab994fe7b7efd23d55a"
+    },
+    {
+      "path": "schemas/evidence/claim.schema.json",
+      "bytes": 17899,
+      "sha256": "3462d9fd59ee56473b9784156d4b9eb79ce7254f7ef636f175dc60272011681a"
+    },
+    {
+      "path": "schemas/evidence/entity_identity.schema.json",
+      "bytes": 6796,
+      "sha256": "a3bc242e03ee4da3ae4879e4623f1f8190a362bf1cb45431c80d065619a47d83"
+    },
+    {
+      "path": "schemas/evidence/provenance.schema.json",
+      "bytes": 12019,
+      "sha256": "b299f68e343f55333f65108237832ef992edc7ab4a197dc7185d76799f3b8012"
+    },
+    {
+      "path": "schemas/evidence/reality_inheritance_review.schema.json",
+      "bytes": 9264,
+      "sha256": "bd7df9373968f7685ff80c5493bf838e0bbd01bd7eb1bcc5ba3276d45843bdd3"
+    },
+    {
+      "path": "schemas/evidence/source.schema.json",
+      "bytes": 10946,
+      "sha256": "679c88d6e610fc56b7cc0dc6e40a9320475de59dd84a5d4ee35aadfe2f244f99"
+    },
+    {
+      "path": "schemas/evidence/uncertainty.schema.json",
+      "bytes": 17611,
+      "sha256": "d850462ab2a898f7e88e8b85da2098584162cedd7ebfbac485d58363be93b22d"
+    },
+    {
+      "path": "schemas/military/military_authority_interface.schema.json",
+      "bytes": 1708,
+      "sha256": "840db20e8002e318f2e4a4f2f2c2902c5d73f36e2238baa17fbc96ca7da08b61"
+    },
+    {
+      "path": "schemas/military/military_formation.schema.json",
+      "bytes": 2270,
+      "sha256": "fffdf9947eed12fdb90bd558701dc8348a21f18e68a5f04fd08abc79830e1e76"
+    },
+    {
+      "path": "schemas/military/military_profile.schema.json",
+      "bytes": 23763,
+      "sha256": "edad7887f345e4658af69c3ca7c7eed4532a04d415fb1f3068232bfdc48cb739"
+    },
+    {
+      "path": "schemas/military/military_reference.schema.json",
+      "bytes": 2945,
+      "sha256": "4b05e7f21f34afb15712ab0d396b4c23f23895e35b47a4af34af411f048acf6e"
+    },
+    {
+      "path": "schemas/ontology/actor.schema.json",
+      "bytes": 2601,
+      "sha256": "08f44cd74387a11ee6f730e7bcc6ea58ddd7924492cc3b761599724cbe2f5c6f"
+    },
+    {
+      "path": "schemas/ontology/appointment.schema.json",
+      "bytes": 2396,
+      "sha256": "a13cfd90dbbfffd71580d8f88d988531cda560cd9f147c83dbf634b3f164ebe1"
+    },
+    {
+      "path": "schemas/ontology/authority_edge.schema.json",
+      "bytes": 3730,
+      "sha256": "c5808db27a4cbb179b701ea2f53908e6becf096460aff3a5990230808533d4a7"
+    },
+    {
+      "path": "schemas/ontology/faction.schema.json",
+      "bytes": 2280,
+      "sha256": "28f89da010f30864a9e0f3c8b2a65b7ad0ff3aa2f2b450555541b3643a285bd1"
+    },
+    {
+      "path": "schemas/ontology/institution.schema.json",
+      "bytes": 2275,
+      "sha256": "c18d73855368d17c4f16ba5cc24232003526c7ced57d8bc9e40c5a654b225ca4"
+    },
+    {
+      "path": "schemas/ontology/membership_edge.schema.json",
+      "bytes": 2624,
+      "sha256": "84c27b8c1cb1b08e8928aeeaa9e5efb834d977202183fe76060ee55bff396976"
+    },
+    {
+      "path": "schemas/ontology/office.schema.json",
+      "bytes": 2426,
+      "sha256": "2daa7201238cdb203c1d6fb71ff28cf93de1ed05d2db7908aa8dbddb6860d564"
+    },
+    {
+      "path": "schemas/ontology/organization.schema.json",
+      "bytes": 2306,
+      "sha256": "8f610c4da3a11c3916bde39d90837b9ad0aba72074ac2e51234f7d42c1861f27"
+    },
+    {
+      "path": "schemas/ontology/person.schema.json",
+      "bytes": 2110,
+      "sha256": "2848099e46d294204ab912f7d3f651fa95adce75ca86d9fe6afe2fa93b7143e0"
+    },
+    {
+      "path": "schemas/ontology/procedure.schema.json",
+      "bytes": 2801,
+      "sha256": "88d9636b3d961afd859cf9d1a2228ae188928cc1a5dc662ada9d2390c2b5a2e5"
+    },
+    {
+      "path": "schemas/ontology/succession_rule.schema.json",
+      "bytes": 2082,
+      "sha256": "c4a816878362daad691421cabd7037ae16ae8e42788c76d310666b22f9c19fe4"
+    },
+    {
+      "path": "schemas/ontology/vote_weight_schedule.schema.json",
+      "bytes": 4902,
+      "sha256": "bad067358f9c346060149938ea168ce7171f40d1e72292b5b4075cf07d4a8184"
+    },
+    {
+      "path": "schemas/spatial/operational_space.schema.json",
+      "bytes": 2246,
+      "sha256": "d154cdb718d94c6344f5cbf7946859695ddc5a48a06a29dd0b99e6cb58c31c71"
+    },
+    {
+      "path": "schemas/spatial/port.schema.json",
+      "bytes": 2565,
+      "sha256": "85f7a6ce7169f537c3159d5d3b3e8d6f0a1e6351050ba76f400d883e1d8e0e2a"
+    },
+    {
+      "path": "schemas/spatial/spatial_coverage.schema.json",
+      "bytes": 17672,
+      "sha256": "d2c894efad68d1eb601205aaddcf5210f1677dc51bbc76b14a63bd6fd915641e"
+    },
+    {
+      "path": "schemas/spatial/spatial_reference.schema.json",
+      "bytes": 2435,
+      "sha256": "958ed3f79cc4fd4c7ae0d2397b062b5a5f4bc265cd547ba53f6df8f7dd28786c"
+    },
+    {
+      "path": "schemas/spatial/territorial_relation.schema.json",
+      "bytes": 2076,
+      "sha256": "ca5bddafaccc3c860ece9e236bfd2a7a379939efa5e74ffe24b0f378d7dfbffd"
+    },
+    {
+      "path": "schemas/spatial/territory_profile.schema.json",
+      "bytes": 3490,
+      "sha256": "6fb5cb828e719bd29a25cdca0c259f76cdce8f903de7ce593e0332dcc5343d12"
+    },
+    {
+      "path": "schemas/spatial/territory_zone.schema.json",
+      "bytes": 2202,
+      "sha256": "739aadae3574093e03cc73ffdfd3885d2067ba53f25b42ffd49e4296ef06fc27"
+    },
+    {
+      "path": "schemas/spatial/transport_network.schema.json",
+      "bytes": 3991,
+      "sha256": "b1a1c3fea061aeb46a093f07eab129e3ba6deb9beb93f0eb0381abde153945b9"
+    },
+    {
+      "path": "tests/finalize_ep10_gate.mjs",
+      "bytes": 3278,
+      "sha256": "36005a9ddc120238749f3f033198e724bca26b54bf1d78b0c327add033bc9240"
+    },
+    {
+      "path": "tests/finalize_ep10_reports.mjs",
+      "bytes": 3694,
+      "sha256": "8dd6c7ef7a6eac1d7aad254e9bb6e81af05ceea61f876a881edee2313e6b40a0"
+    },
+    {
+      "path": "tests/run_ep10_release_attacks.mjs",
+      "bytes": 13005,
+      "sha256": "cc3166228362c869834172da7e78622675ba5741e377584c1a4ddf5203dd035f"
+    },
+    {
+      "path": "tests/validate_ep10.mjs",
+      "bytes": 16817,
+      "sha256": "166f67838c28284e317ec32e97210d991fd3c17e4155f7305306c1f1bec28ace"
+    },
+    {
+      "path": "tests/validate_ep10_release_gate.mjs",
+      "bytes": 3269,
+      "sha256": "cc0baeec70556882a14df9039a70d6dcce0db2a22311ad3bf42ee0970eb700bb"
+    },
+    {
+      "path": "tests/validate_ep10_second_pass.mjs",
+      "bytes": 11919,
+      "sha256": "829678e6c650ad825e7b75b5aeac643395559f860f6a8f8a88cba8725c4cffda"
+    },
+    {
+      "path": "tools/verify_manifest_archive.mjs",
+      "bytes": 2400,
+      "sha256": "bfae59be97a9ea127c93498bf248d496ede60190ab882373f7f099aab894ff88"
+    },
+    {
+      "path": "uncertainty/uncertainty_registry.json",
+      "bytes": 611040,
+      "sha256": "0988db141bf524851b77f6538f5d4c933aa268f8477829637ad509182f705fa2"
+    }
+  ],
+  "stop_condition": "EUROPE-1890 CAPABILITY PACK RELEASE CANDIDATE",
+  "archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_RELEASE_CANDIDATE_v1.0.0.zip",
+    "bytes": 16221933,
+    "sha256": "aca534511f8bfd3af5cc0923cc8e30db3f5f9ea5f209ce820f9d6b8ca8a8422a",
+    "regular_file_count": 213,
+    "path_set_match": true,
+    "member_bytes_and_sha256_match": true,
+    "independent_rebuild_byte_identical": true
+  },
+  "clean_copy_validation": {
+    "status": "PASS",
+    "validators": [
+      {
+        "command": "node tests/run_ep10_release_attacks.mjs",
+        "status": "PASS",
+        "check_total": 27,
+        "pass_count": 27
+      },
+      {
+        "command": "node tests/validate_ep10.mjs",
+        "status": "PASS",
+        "check_total": 81,
+        "pass_count": 81
+      },
+      {
+        "command": "node tests/validate_ep10_second_pass.mjs",
+        "status": "PASS",
+        "check_total": 31,
+        "pass_count": 31
+      },
+      {
+        "command": "node tests/finalize_ep10_reports.mjs",
+        "status": "PASS",
+        "check_total": 4,
+        "pass_count": 4
+      },
+      {
+        "command": "node tests/validate_ep10_release_gate.mjs",
+        "status": "RELEASE_CANDIDATE",
+        "check_total": 8,
+        "pass_count": 8
+      },
+      {
+        "command": "node tests/finalize_ep10_gate.mjs",
+        "status": "PASS",
+        "check_total": 4,
+        "pass_count": 4
+      },
+      {
+        "command": "node tests/run_ep10_release_attacks.mjs",
+        "status": "PASS",
+        "check_total": 27,
+        "pass_count": 27
+      },
+      {
+        "command": "node tests/validate_ep10_second_pass.mjs",
+        "status": "PASS",
+        "check_total": 31,
+        "pass_count": 31
+      }
+    ]
+  }
+}

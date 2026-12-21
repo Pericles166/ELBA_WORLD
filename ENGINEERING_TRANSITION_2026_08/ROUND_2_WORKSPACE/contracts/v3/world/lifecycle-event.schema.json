@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/lifecycle-event.schema.json",
+  "title": "ELBA WORLD V3 Lifecycle Event",
+  "type": "object",
+  "required": [
+    "lifecycle_event_id",
+    "event_type",
+    "effective_time",
+    "recorded_time",
+    "source_entity_refs",
+    "target_entity_refs",
+    "causal_process_refs",
+    "preconditions",
+    "state_changes",
+    "continuity_allocation_ref",
+    "inheritance_plan_ref",
+    "recognition_changes",
+    "uncertainty_refs",
+    "evidence_refs",
+    "provenance_refs"
+  ],
+  "properties": {
+    "lifecycle_event_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "FORM",
+        "ACTIVATE",
+        "TRANSFORM",
+        "SPLIT",
+        "MERGE",
+        "ANNEX",
+        "DISSOLVE",
+        "SECEDE",
+        "SUCCEED",
+        "TRANSFER_TERRITORY",
+        "GAIN_AGENCY",
+        "LOSE_AGENCY",
+        "CHANGE_REPRESENTATION"
+      ]
+    },
+    "effective_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "recorded_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "source_entity_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "target_entity_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "causal_process_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "preconditions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "state_changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "continuity_allocation_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "inheritance_plan_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "recognition_changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

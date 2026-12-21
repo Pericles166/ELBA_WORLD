@@ -1,0 +1,65 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Controls.CommandBoundaryPanel"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:loc="clr-namespace:ElbaWorld.ControlCenter.Localization">
+  <Border Background="#20323E" Padding="8" Margin="0,8,0,0">
+    <Grid><Grid.ColumnDefinitions><ColumnDefinition Width="Auto"/><ColumnDefinition Width="340"/><ColumnDefinition Width="Auto"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <TextBlock VerticalAlignment="Center" Text="{loc:Loc Key=CommandBoundary}"/>
+      <ComboBox Grid.Column="1" ItemsSource="{Binding AvailableCommands}" SelectedItem="{Binding SelectedCommandType}" AutomationProperties.Name="Select exact command type"/>
+      <Button Grid.Column="2" Command="{Binding SubmitDryRunCommand}" Content="{loc:Loc Key=SignedDryRun}" ToolTip="Requires a content-bound ALLOW decision and a separately supplied command-signing context" AutomationProperties.Name="Submit exact signed dry-run command" AutomationProperties.HelpText="Submits the closed draft supplied by a trusted signer; the UI never creates authority or signatures." Margin="6,0"/>
+      <StackPanel Grid.Column="3">
+        <TextBlock Text="{Binding SelectedTargetLane, StringFormat=Target lane: {0}}"/>
+        <TextBlock Text="{Binding SelectedCommandMode, StringFormat=Operation class: {0}}" TextWrapping="Wrap"/>
+        <TextBlock Text="{Binding SelectedPermissionSummary}" TextWrapping="Wrap"/>
+        <TextBlock Text="{Binding CommandIntentSchemaId, StringFormat=Intent contract: {0}}" TextWrapping="Wrap"/>
+        <TextBlock Text="{Binding CommandIntentStatus, StringFormat=Intent status: {0}}" TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite"/>
+        <TextBox IsReadOnly="True" Text="{Binding CommandIntentBindingHash, Mode=OneWay}" AutomationProperties.Name="Copyable exact command intent binding hash"/>
+        <Expander Header="Exact user-selected command intent" AutomationProperties.Name="Edit exact content-bound command intent">
+          <StackPanel>
+            <TextBlock Text="Expected subject revision"/>
+            <TextBox Text="{Binding CommandExpectedRevision, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Expected subject revision"/>
+            <TextBlock Text="Branch typed reference JSON"/>
+            <TextBox Text="{Binding CommandBranchRefJson, UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" TextWrapping="Wrap" AutomationProperties.Name="Exact branch typed reference JSON"/>
+            <TextBlock Text="Realization typed reference JSON"/>
+            <TextBox Text="{Binding CommandRealizationRefJson, UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" TextWrapping="Wrap" AutomationProperties.Name="Exact realization typed reference JSON"/>
+            <TextBlock Text="Qualification typed references JSON array"/>
+            <TextBox Text="{Binding CommandQualificationRefsJson, UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" TextWrapping="Wrap" AutomationProperties.Name="Exact qualification typed reference array"/>
+            <TextBlock Text="Input typed references JSON array"/>
+            <TextBox Text="{Binding CommandInputRefsJson, UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" TextWrapping="Wrap" AutomationProperties.Name="Exact input typed reference array"/>
+            <TextBlock Text="Schema-bound canonical parameters JSON"/>
+            <TextBox Text="{Binding CommandParametersJson, UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" MinLines="3" MaxLines="10" VerticalScrollBarVisibility="Auto" TextWrapping="Wrap" AutomationProperties.Name="Exact schema-bound canonical command parameters JSON" AutomationProperties.HelpText="The signer must return this exact material and cannot select or alter intent."/>
+          </StackPanel>
+        </Expander>
+        <TextBlock Text="{Binding LastCommandAuthority, StringFormat=Authority evidence: {0}}" TextWrapping="Wrap"/>
+        <TextBox IsReadOnly="True" Text="{Binding LastCommandReceipt, Mode=OneWay}" AutomationProperties.Name="Copyable command receipt references"/>
+        <Expander Header="Authoritative control-plane validation plan" AutomationProperties.Name="Server-returned authoritative write plan">
+          <StackPanel>
+            <TextBox IsReadOnly="True" Text="{Binding LastAuthoritativeWritePlanHash, Mode=OneWay}" AutomationProperties.Name="Authoritative server write plan hash"/>
+            <TextBox IsReadOnly="True" Text="{Binding LastValidationReceipt, Mode=OneWay}" AutomationProperties.Name="Durable validation receipt reference"/>
+            <TextBox IsReadOnly="True" Text="{Binding LastAuthoritativeWritePlan, Mode=OneWay}" AcceptsReturn="True" TextWrapping="Wrap" MaxLines="12" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Structured authoritative server write plan"/>
+          </StackPanel>
+        </Expander>
+        <TextBlock Text="{Binding LastCommandResult}" TextWrapping="Wrap" AutomationProperties.Name="Command result" AutomationProperties.LiveSetting="Assertive"/>
+        <Border Visibility="{Binding HasPendingConfirmation, Converter={StaticResource BooleanToVisibility}}" BorderBrush="#D2A84A" BorderThickness="2" Padding="6" Margin="0,6,0,0" AutomationProperties.Name="Exact mutation confirmation">
+          <StackPanel>
+            <TextBlock FontWeight="Bold" Text="Exact write-plan confirmation"/>
+            <TextBlock Text="{Binding PendingCommandType, StringFormat=Action: {0}}"/>
+            <TextBlock Text="{Binding PendingTarget, StringFormat=Target: {0}}" TextWrapping="Wrap"/>
+            <TextBlock Text="{Binding PendingBranchRef, StringFormat=Branch: {0}}" TextWrapping="Wrap"/>
+            <TextBlock Text="{Binding PendingRealizationRef, StringFormat=Realization: {0}}" TextWrapping="Wrap"/>
+            <TextBlock Text="{Binding PendingInputRefs, StringFormat=Inputs: {0}}" TextWrapping="Wrap"/>
+            <TextBox IsReadOnly="True" Text="{Binding PendingParametersSha256, Mode=OneWay}" AutomationProperties.Name="Copyable exact parameters hash"/>
+            <TextBox IsReadOnly="True" Text="{Binding PendingIntentBindingHash, Mode=OneWay}" AutomationProperties.Name="Copyable exact intent binding hash for confirmation"/>
+            <TextBox IsReadOnly="True" Text="{Binding PendingWritePlanHash, Mode=OneWay}" AutomationProperties.Name="Copyable exact write plan hash"/>
+            <TextBox IsReadOnly="True" Text="{Binding PendingValidationReceipt, Mode=OneWay}" AutomationProperties.Name="Exact durable validation receipt appended to commit inputs"/>
+            <TextBox IsReadOnly="True" Text="{Binding PendingWritePlan, Mode=OneWay}" AcceptsReturn="True" TextWrapping="Wrap" MaxLines="10" VerticalScrollBarVisibility="Auto" AutomationProperties.Name="Exact authoritative plan being confirmed"/>
+            <TextBlock Text="{Binding PendingRollbackSemantics, StringFormat=Rollback semantics: {0}}" TextWrapping="Wrap"/>
+            <CheckBox IsChecked="{Binding ConfirmationAcknowledged}" Content="I confirm this exact target, state, authority, and write-plan hash" AutomationProperties.Name="Acknowledge exact write plan"/>
+            <Button Command="{Binding ConfirmCommitCommand}" Content="Confirm with fresh signature and commit" AutomationProperties.Name="Confirm exact plan and submit fresh signed commit" AutomationProperties.HelpText="Single-use confirmation; a state change requires a new dry-run."/>
+          </StackPanel>
+        </Border>
+        <ItemsControl ItemsSource="{Binding PermissionDecisions}" AutomationProperties.Name="Permission decisions"><ItemsControl.ItemTemplate><DataTemplate><TextBlock AutomationProperties.Name="{Binding AccessibleName}" Text="{Binding AccessibleName}" TextWrapping="Wrap"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+      </StackPanel>
+    </Grid>
+  </Border>
+</UserControl>

@@ -1,0 +1,720 @@
+{
+  "count": 64,
+  "entries": [
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "ANH",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:anh"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "AUT",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:aut"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BAD",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bad"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BAV",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bav"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BEL",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bel"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BRA_TRANS",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "transitional_republic",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bra-trans"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BRE",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bre"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BRU",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bru"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "BUL",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bul"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "CHE",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "republic",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:che"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "CSA",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "federal_republic_divergence_affected",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:csa"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "DNK",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:dnk"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "EGY",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:egy"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "ELB",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "crown_led_dualistic_constitutional_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:elb"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "ESP",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "parliamentary_support_constitutional_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:esp"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "FRA_2E",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "plebiscitary_empire",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-2e"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "FRA_CITY",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-city"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "GBR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "GBR_CAN",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr-can"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "GRC",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:grc"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "HAM",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ham"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "HAN",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:han"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "HES_DAR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-dar"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "HES_KAS",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-kas"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "HUN_KINGDOM",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "autonomous_kingdom_within_empire",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hun-kingdom"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "LIE",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lie"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "LIP",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lip"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "LUB",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lub"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "LUX",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lux"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "MAH_SDN",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "autocratic_or_imperial_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mah-sdn"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "MEC_SCH",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-sch"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "MEC_STR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-str"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "MEX_EMP",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "autocratic_or_imperial_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mex-emp"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "MNE",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mne"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "MUR_SOUTH",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mur-south"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "NAS",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nas"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "NLD",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nld"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "NOR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nor"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "OLD",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:old"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "OTT",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "autocratic_or_imperial_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ott"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "PAP",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pap"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "PRT",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:prt"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "PRU",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pru"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "REU_ELD",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-eld"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "REU_YNG",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-yng"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "RHE_SYS",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rhe-sys"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "ROU",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rou"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "RUS",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "autocratic_or_imperial_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rus"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SAV_ITA",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sav-ita"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SAX",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SAX_ALT",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-alt"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SAX_COB_GOT",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-cob-got"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SAX_MEI",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-mei"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SAX_WEI",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-wei"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SCH_LIP",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-lip"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SCH_RUD",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-rud"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SCH_SON",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-son"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SHL_DUCHIES",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:shl-duchies"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SMR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "republic",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:smr"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SRB",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:srb"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "SWE",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:swe"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "USA",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "republic",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:usa"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "WAL_PYR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wal-pyr"
+    },
+    {
+      "compatibility_facets": [
+        "POLITY_STATE_LIKE",
+        "TERRITORIAL_CONTEXT"
+      ],
+      "identity_resolution": "PRESERVED_LEGACY_ALIAS_PENDING_EVIDENCE_BOUND_ADJUDICATION",
+      "legacy_id": "WUR",
+      "legacy_projection_kind": "COUNTRY_STATE_VECTOR",
+      "political_order_hint": "constitutional_or_estate_monarchy",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wur"
+    }
+  ],
+  "rules": [
+    "legacy identifiers remain immutable aliases",
+    "mapping does not merge or split historical identity",
+    "mapping does not confer qualification, activation, Canon, or Actual status",
+    "unknown legacy semantics remain explicitly unresolved"
+  ],
+  "schema": "ELBA-V3-EUROPE1890-COUNTRY-ENTITY-FACET-MAP-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\sources\\day1_launch_v1.0.2\\realization\\EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+  "source_sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+  "status": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+  "version": "1.0.0"
+}

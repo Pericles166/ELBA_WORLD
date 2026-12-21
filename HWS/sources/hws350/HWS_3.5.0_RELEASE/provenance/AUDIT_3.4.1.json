@@ -1,0 +1,322 @@
+{
+  "schema": "HWS341-INDEPENDENT-AUDIT-1",
+  "version": "3.4.1",
+  "passed": true,
+  "check_count": 35,
+  "failure_count": 0,
+  "checks": [
+    {
+      "check_id": "version.single_identity",
+      "passed": true,
+      "detail": {
+        "version_file": "3.4.1",
+        "runtime": "3.4.1",
+        "pyproject": "3.4.1"
+      }
+    },
+    {
+      "check_id": "state.schema",
+      "passed": true,
+      "detail": "HWS-STATE-3.4"
+    },
+    {
+      "check_id": "release.accreditation",
+      "passed": true,
+      "detail": "HISTORICAL_AGENCY_QUALIFIED"
+    },
+    {
+      "check_id": "freeze.policy",
+      "passed": true,
+      "detail": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK"
+    },
+    {
+      "check_id": "registry.parameters",
+      "passed": true,
+      "detail": 77
+    },
+    {
+      "check_id": "registry.model_forms",
+      "passed": true,
+      "detail": 10
+    },
+    {
+      "check_id": "registry.processes",
+      "passed": true,
+      "detail": 12
+    },
+    {
+      "check_id": "registry.procedures",
+      "passed": true,
+      "detail": "79dc0b0d5c134128f73e870700372da1f263c848e34d27d93495ce9b32fd09db"
+    },
+    {
+      "check_id": "registry.actions",
+      "passed": true,
+      "detail": "99ff307b8d502ba58519098a99b798cb3340403aa11e9b03f2a73d614c4def7b"
+    },
+    {
+      "check_id": "registry.treaty_clauses",
+      "passed": true,
+      "detail": "121315cf9264188352c53906fbb15f0ab16bb3a84be6c1763e696e9dbcbada6b"
+    },
+    {
+      "check_id": "registry.adapters",
+      "passed": true,
+      "detail": "a82ef66439df648ce668d63bed692c68ec55192f5966cefde9f2d07088462ba8"
+    },
+    {
+      "check_id": "agency.referential_closure",
+      "passed": true,
+      "detail": {
+        "errors": [],
+        "persons": 12,
+        "offices": 12
+      }
+    },
+    {
+      "check_id": "agency.default_pipeline",
+      "passed": true,
+      "detail": [
+        "PEACE_IMPLEMENTATION",
+        "ENVIRONMENT",
+        "AGRICULTURE",
+        "HEALTH",
+        "DEMOGRAPHY",
+        "MIGRATION",
+        "EDUCATION",
+        "TECHNOLOGY",
+        "INFRASTRUCTURE",
+        "ENERGY_RESOURCES",
+        "INDUSTRY",
+        "ECONOMY",
+        "LABOR",
+        "TRADE",
+        "FINANCE",
+        "FISCAL",
+        "SOCIAL",
+        "CULTURE_INFO",
+        "PERCEPTION",
+        "ACTOR_DECISIONS",
+        "INSTITUTION_PROPOSAL",
+        "INSTITUTION_PROCEDURE",
+        "AUTHORIZED_ACTION_EXECUTION",
+        "POLITICS",
+        "POLITICAL_TRANSITION",
+        "MULTILATERAL_DIPLOMACY",
+        "MULTILATERAL_CONFLICT",
+        "INTERNATIONAL_ORDER",
+        "MILITARY",
+        "CONTINGENCY"
+      ]
+    },
+    {
+      "check_id": "agency.authorization_pipeline",
+      "passed": true,
+      "detail": [
+        "proposed",
+        "authorized",
+        "executed",
+        "effect_applied"
+      ]
+    },
+    {
+      "check_id": "multilateral.authorized_route",
+      "passed": true,
+      "detail": [
+        {
+          "month_index": 1,
+          "from": "dispute",
+          "to": "ultimatum",
+          "actor": "Borealis",
+          "action_type": "issue_ultimatum"
+        }
+      ]
+    },
+    {
+      "check_id": "agency.office_transfer",
+      "passed": true,
+      "detail": {
+        "old": "Borealis::person::government",
+        "new": "Borealis::person::audit_successor"
+      }
+    },
+    {
+      "check_id": "multilateral.treaty",
+      "passed": true,
+      "detail": {
+        "visible": [
+          "public"
+        ],
+        "report": "b35353250d7253c64c0f20e33af245531fce5a622bcecc8b7b7c4d748396fe58"
+      }
+    },
+    {
+      "check_id": "multilateral.crisis",
+      "passed": true,
+      "detail": [
+        {
+          "month_index": 1,
+          "from": "dispute",
+          "to": "ultimatum",
+          "actor": "Borealis",
+          "action_type": "issue_ultimatum"
+        },
+        {
+          "month_index": 2,
+          "from": "ultimatum",
+          "to": "mediation",
+          "actor": "Doria",
+          "action_type": "mediate"
+        },
+        {
+          "month_index": 3,
+          "from": "mediation",
+          "to": "armed_conflict",
+          "actor": "Cyrenia",
+          "action_type": "open_hostilities"
+        }
+      ]
+    },
+    {
+      "check_id": "adapter.contract",
+      "passed": true,
+      "detail": {
+        "conservation": {
+          "bounded": true
+        },
+        "adapter_id": "audit-adapter",
+        "adapter_version": "1",
+        "contract_sha256": "401e5e2df9d5d7746ed1d2f1da84d7c23378dd4df5afba91e20f77b2520fdff8",
+        "host_input_sha256": "ec44ed0c2c4c7b9df4eaec6fa344d224197e22b9b837be55dcb9025bf6737f51",
+        "host_state_sha256": "53e6113b470e5793020f0c65bcd18f5865a1872715c2270b491fd1575af29c61",
+        "host_conservation": {
+          "bounded": true
+        },
+        "validation_artifact_verified": true,
+        "result_sha256": "62af6da056645c25982413b6916702b7bb5ff9d0d2b760b600bfb2568fbaf15a"
+      }
+    },
+    {
+      "check_id": "identity.agency_binding",
+      "passed": true,
+      "detail": "b4c5246550e86a4bf301d5a9f9977419dd25f233ceee9f8c6eeaa06c29b10f25"
+    },
+    {
+      "check_id": "freeze.interlock",
+      "passed": true,
+      "detail": [
+        "release_manifest",
+        "campaign_manifest",
+        "scenario_state",
+        "rom_candidate",
+        "detailed_trace_bundle",
+        "evidence_coverage_report",
+        "model_form_report",
+        "epistemic_report",
+        "rdm_report",
+        "confidence_report",
+        "issue_ledger",
+        "canonical_freeze_disabled_pending_europe_1890_capability_pack"
+      ]
+    },
+    {
+      "check_id": "hardening.execution_runtime_binding",
+      "passed": true,
+      "detail": {
+        "before": "b6bc1926f438baeddbc2c9883ec7b02a669ef28779e7106b58983ff448d7dbbd",
+        "after": "4843953fac667f3bb5ea2e97110bcb41e5e84cb70eeca6a747b3c5cd175e346b"
+      }
+    },
+    {
+      "check_id": "hardening.adapter_host_conservation",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.settled_intervention",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.treaty_provenance",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.treaty_runtime_state_injection",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.ledger_authorization",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.adapter_validation_artifact",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.federate_write_contract",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "hardening.proposal_failure_semantics",
+      "passed": true,
+      "detail": [
+        {
+          "event_id": "HWS32-INSTITUTION_PROPOSAL-00001-Borealis::government-institutional_proposal_rejected",
+          "time_index_month": 1,
+          "category": "institutional_proposal_rejected",
+          "actor": "Borealis::government",
+          "description": "Borealis::government proposal was rejected before registration.",
+          "mechanism": "proposal_admission_fail_closed",
+          "evidence_grade": "M",
+          "historical_confidence": "HC-D",
+          "delta": {},
+          "metadata": {
+            "reason_sha256": "1c86f43b81aeb36c944722ab91809a69a92cc2e10bd05f6b19c2879c94ae8efe"
+          }
+        }
+      ]
+    },
+    {
+      "check_id": "hardening.policy_decay_semantics",
+      "passed": true,
+      "detail": "d4a3f02a33e247d00a94ca6c6ad331744b8139308c1e12a312b77a30f755d58e"
+    },
+    {
+      "check_id": "hardening.restore_entrypoint",
+      "passed": true,
+      "detail": true
+    },
+    {
+      "check_id": "release.manifest_claims",
+      "passed": true,
+      "detail": {
+        "path": "RELEASE_MANIFEST.json",
+        "sha256": "a36019c6f39be25dbb7e8df8326b9db3efe18e3952d9e8a88fb85e4ff6f4fa1a"
+      }
+    },
+    {
+      "check_id": "release.validation_artifact",
+      "passed": true,
+      "detail": {
+        "path": "provenance/RELEASE_VALIDATION.json",
+        "sha256": "c2016e487f04541f1a36a590546260bf8d12ce73b07907a27badb26bafca91be"
+      }
+    },
+    {
+      "check_id": "issues.counts",
+      "passed": true,
+      "detail": {
+        "blockers": 1,
+        "critical": 2
+      }
+    }
+  ],
+  "qualification_scope": "Generic historical-agency software mechanism; no Europe-1890 historical content or Canonical certificate",
+  "audit_sha256": "e74b7ffa7086eae6cc12890a8e10bc0681e006c65c16afc01def2676a58c54e2"
+}

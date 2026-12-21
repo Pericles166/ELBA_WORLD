@@ -1,0 +1,20 @@
+{
+  "source_ecology_id": "urn:elba:source-ecology:global-world-v1",
+  "version": "1.0.0",
+  "source_classes": [
+    "diplomatic-record",
+    "trade-record",
+    "financial-record",
+    "migration-record",
+    "military-record",
+    "public-health-record",
+    "infrastructure-record",
+    "media-record",
+    "diagnostic"
+  ],
+  "rules": [
+    "world truth is not a source",
+    "access events mediate observations",
+    "diagnostics remain OMNISCIENT_DIAGNOSTIC"
+  ]
+}

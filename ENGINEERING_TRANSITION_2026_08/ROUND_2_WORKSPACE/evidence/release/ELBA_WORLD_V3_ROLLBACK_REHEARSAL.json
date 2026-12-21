@@ -1,0 +1,15 @@
+{
+  "activation_authorized": false,
+  "authority_effect": "NONE",
+  "candidate_sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+  "install": "PASS",
+  "isolated_scope": "RUNTIME_SCRATCH_ONLY",
+  "migration_dry_run": "PASS_NONOFFICIAL_DRY_RUN",
+  "official": false,
+  "production_pointer_changed": false,
+  "production_write": false,
+  "rollback": "PASS",
+  "schema": "ELBA-V3-WP19-ROLLBACK-REHEARSAL-1",
+  "status": "PASS_ISOLATED_INSTALL_UNINSTALL_ROLLBACK",
+  "uninstall": "PASS"
+}

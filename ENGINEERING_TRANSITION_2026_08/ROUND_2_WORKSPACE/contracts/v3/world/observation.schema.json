@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/observation.schema.json",
+  "title": "ELBA WORLD V3 Observation",
+  "type": "object",
+  "required": [
+    "observation_id",
+    "observer_ref",
+    "observation_time",
+    "world_valid_time_scope",
+    "information_cutoff",
+    "source_refs",
+    "access_event_refs",
+    "method_ref",
+    "extraction_output_sha256",
+    "uncertainty_refs",
+    "provenance_refs"
+  ],
+  "properties": {
+    "observation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "observer_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "observation_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "world_valid_time_scope": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "information_cutoff": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "access_event_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "method_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "extraction_output_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

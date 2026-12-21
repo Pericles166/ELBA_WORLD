@@ -1,0 +1,101 @@
+{
+  "schema": "HWS350-RELEASE-MANIFEST-1",
+  "product": "Historical World Simulator Core",
+  "version": "3.5.0",
+  "release_date": "2026-08-13",
+  "release_class": "SEALED_CORE_SUCCESSOR_TECHNICAL_CANDIDATE",
+  "candidate_status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "authoritative_predecessor": {
+    "version": "3.4.1",
+    "status": "FROZEN AUTHORITATIVE CORE",
+    "archive_sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42"
+  },
+  "scope": {
+    "qualified_candidate": [
+      "explicit legacy and compound procedure semantic modes",
+      "exact rational conjunctive threshold clauses",
+      "stable member identity and multiple-office de-duplication",
+      "dynamic affected-member affirmative consent",
+      "generic initiation and evidence preconditions",
+      "exact-day temporary authorization lifecycle",
+      "ratification, expiry, replay, and checkpoint persistence",
+      "state-only migration from HWS 3.4.1",
+      "schemas, registries, audits, and deterministic packaging"
+    ],
+    "excluded": [
+      "governance acceptance",
+      "Europe-1890 pack qualification or EP-7 continuation",
+      "EP-1 through EP-6 reconstruction",
+      "new historical research or content",
+      "Canon, Day 0, or Authorial Resolution changes",
+      "1891+ work",
+      "Canonical Freeze",
+      "ROM trajectory accuracy"
+    ]
+  },
+  "compatibility": {
+    "legacy_procedure_mode": "HWS34-LEGACY-1",
+    "compound_procedure_mode": "HWS35-COMPOUND-1",
+    "mixed_or_unversioned_semantics": "FAIL_CLOSED",
+    "hws341_state_migration": "SUPPORTED_WITH_NEW_EXECUTION_IDENTITY",
+    "hws341_checkpoint_binary_compatibility": "NOT_CLAIMED",
+    "hws341_event_trace_compatibility": "NOT_CLAIMED"
+  },
+  "temporal_contract": {
+    "structural_cadence": "MONTHLY_UNCHANGED",
+    "deadline_cadence": "EXACT_ABSOLUTE_TIME",
+    "tie_break": "EXPIRY_BEFORE_RATIFICATION_AT_EQUAL_INSTANT"
+  },
+  "consumer_contract": {
+    "exact_probe_sha256": "aa0da44c838204b7f1cab6099e19f696ef874f976be273127ecc3dd6f49ca401",
+    "false_authorization_eliminated": true,
+    "probe_modified": false,
+    "pack_status": "NOT_QUALIFIED / BLOCKED_AT_EP7",
+    "mainline_continued": false
+  },
+  "qualification": {
+    "passed": true,
+    "complete_test_count": 127,
+    "independent_audit_checks": 19,
+    "targeted_mutations": 7,
+    "targeted_mutation_survivors": 0,
+    "detailed_long_run_months": 360,
+    "rom_stress_samples": 400,
+    "rom_stress_months": 1200,
+    "clean_install_passed": true,
+    "event_replay_verified": true,
+    "checkpoint_restore_verified": true
+  },
+  "package": {
+    "wheel": "dist/hws32-3.5.0-py3-none-any.whl",
+    "wheel_sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "wheel_reproducible": true,
+    "archive_prefix": "HWS_3.5.0_RELEASE",
+    "complete_inventory": "SHA256SUMS.txt"
+  },
+  "governance": {
+    "governance_acceptance": "PENDING",
+    "canonical_freeze": "DISABLED",
+    "future_period_1891_plus": "NOT_STARTED",
+    "candidate_is_authoritative": false
+  },
+  "primary_documents": {
+    "procedure_specification": "docs/PROCEDURE_SEMANTICS_3.5.md",
+    "temporal_specification": "docs/TEMPORAL_SUBSTRATE_3.5.md",
+    "migration": "docs/MIGRATION_3.4.1_TO_3.5.0.md",
+    "permissible_use": "docs/PERMISSIBLE_USE_3.5.0.md",
+    "model_card": "docs/MODEL_CARD.md",
+    "validation_protocol": "docs/VALIDATION_PROTOCOL.md"
+  },
+  "primary_evidence": {
+    "input_preflight": "provenance/INPUT_PREFLIGHT_3.5.0.json",
+    "release_validation": "provenance/RELEASE_VALIDATION_3.5.0.json",
+    "independent_audit": "provenance/AUDIT_3.5.0.json",
+    "mutation_review": "provenance/MUTATION_REVIEW_3.5.0.json",
+    "temporal_report": "provenance/TEMPORAL_SEMANTICS_REPORT_3.5.0.json",
+    "migration_report": "provenance/MIGRATION_REPORT_3.5.0.json",
+    "consumer_contract_report": "provenance/CONSUMER_CONTRACT_REPORT_3.5.0.json",
+    "package_validation": "provenance/PACKAGE_VALIDATION_3.5.0.json",
+    "remaining_not_qualified": "provenance/REMAINING_NOT_QUALIFIED.json"
+  }
+}

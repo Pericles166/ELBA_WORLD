@@ -1,0 +1,19 @@
+{
+  "current_resolution_profile_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "requested_vector_changes": {},
+  "trigger_evidence_refs": [],
+  "causal_sufficiency_assessment": {},
+  "evidence_ceiling_assessment": {},
+  "archive_backing_refs": [],
+  "conservation_assessment": {},
+  "information_loss_assessment": {}
+}

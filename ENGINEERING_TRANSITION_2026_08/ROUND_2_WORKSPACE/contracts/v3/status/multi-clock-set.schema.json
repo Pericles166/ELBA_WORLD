@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/status/multi-clock-set.schema.json",
+  "title": "ELBA WORLD V3 Multi Clock Set",
+  "type": "object",
+  "required": [
+    "occurrence_time",
+    "actor_knowledge_time",
+    "record_creation_revision_time",
+    "archive_access_time",
+    "ehs_acquisition_time",
+    "interpretation_review_time",
+    "publication_time",
+    "system_transaction_supersession_time"
+  ],
+  "properties": {
+    "occurrence_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "actor_knowledge_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "record_creation_revision_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "archive_access_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "ehs_acquisition_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "interpretation_review_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "publication_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "system_transaction_supersession_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "artifact_id": "EUROPE1890-EXISTING-SEED-DRAW-AUDIT",
+  "artifact_version": "1.0.0",
+  "authoritative_actual_project_seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+  "explicit_legacy_findings": [
+    {
+      "actual_project_seed": false,
+      "classification": "STATIC_INITIALIZATION_EVIDENCE",
+      "legacy_seed_sha256": "5e4f3349784bd97c003c61b1fda3791af709d8df0c64a300265783fe856cfcd7",
+      "path": "initialization/DAY0_REALIZATION_SEED.json"
+    },
+    {
+      "actual_project_seed": false,
+      "classification": "STATIC_INITIALIZATION_EVIDENCE",
+      "frozen_values_redrawn": false,
+      "legacy_seed_sha256": "5e4f3349784bd97c003c61b1fda3791af709d8df0c64a300265783fe856cfcd7",
+      "path": "initialization/DAY0_INITIALIZATION_DRAW_TRACE.json"
+    }
+  ],
+  "generated_on": "2026-08-14",
+  "record_count": 16,
+  "records": [
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "audit/checkpoints/FINAL_PREPACKAGING_CHECKPOINT.json",
+      "sample_paths": [
+        "$.realization_seed_sha256"
+      ],
+      "seed_or_draw_key_occurrence_count": 1,
+      "sha256": "4fdd6f0c99c759b07119b5593933de140c64fa937454933c7f0badd7c7e3f779"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "audit/dynamic/TARGETED_HARDENING_VALIDATION.json",
+      "sample_paths": [
+        "$.checks[3].detail.access_seed",
+        "$.checks[3].detail.twin_seed"
+      ],
+      "seed_or_draw_key_occurrence_count": 2,
+      "sha256": "105c0f928bd98851ee4860a7d40a1785d9b11e0596fb87c69786872583f45f55"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "audit/dynamic/V1.2.0_TARGETED_HARDENING_NEGATIVE_CONTROL.json",
+      "sample_paths": [
+        "$.checks[3].detail.twin_seed"
+      ],
+      "seed_or_draw_key_occurrence_count": 1,
+      "sha256": "7d33065d2799e28b08e00f3000677c491c48936b81b728301f20c3bc6bb1d91f"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "QUALIFICATION_OR_VALIDATION_SUPPORT",
+      "path": "calibration/CAMPAIGN_DAY0_CROSS_DOMAIN_CALIBRATION.json",
+      "sample_paths": [
+        "$.checks[8].detail.draws",
+        "$.checks[13].detail.egypt.draw_id",
+        "$.checks[13].detail.mahdist_sudan.draw_id",
+        "$.checks[13].detail.montenegro.draw_id"
+      ],
+      "seed_or_draw_key_occurrence_count": 4,
+      "sha256": "c2111ed3fa6bbd72a6af649c8ec048c7471848e4a4937c0f26d55c38bcfc1c59"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "QUALIFICATION_OR_VALIDATION_SUPPORT",
+      "path": "datasets/rail/CAMPAIGN_QUALIFIED_TRANSPORT_NETWORK_v1.1.0.json",
+      "sample_paths": [
+        "$.edges[0].uncertainty.draw_address",
+        "$.edges[1].uncertainty.draw_address",
+        "$.edges[2].uncertainty.draw_address",
+        "$.edges[3].uncertainty.draw_address",
+        "$.edges[4].uncertainty.draw_address",
+        "$.edges[5].uncertainty.draw_address",
+        "$.edges[6].uncertainty.draw_address",
+        "$.edges[7].uncertainty.draw_address",
+        "$.edges[8].uncertainty.draw_address",
+        "$.edges[9].uncertainty.draw_address",
+        "$.edges[10].uncertainty.draw_address",
+        "$.edges[11].uncertainty.draw_address"
+      ],
+      "seed_or_draw_key_occurrence_count": 105,
+      "sha256": "164a9f33c3add32aef1477a40c250e5675c2e21b8fc342b9d86c608cc52d2f0b"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "QUALIFICATION_CONSTRUCTION",
+      "path": "initialization/DAY0_CAMPAIGN_INITIALIZATION_REQUIREMENTS_MATRIX.json",
+      "sample_paths": [
+        "$.records[0].draw_id",
+        "$.records[1].draw_id",
+        "$.records[2].draw_id",
+        "$.records[3].draw_id",
+        "$.records[4].draw_id",
+        "$.records[5].draw_id",
+        "$.records[6].draw_id",
+        "$.records[7].draw_id",
+        "$.records[8].draw_id",
+        "$.records[9].draw_id",
+        "$.records[10].draw_id",
+        "$.records[11].draw_id"
+      ],
+      "seed_or_draw_key_occurrence_count": 6402,
+      "sha256": "9cb40b1227f281203a68a2d3fe7e78b92b6e36ec311485a849f018434723c080"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "QUALIFICATION_CONSTRUCTION",
+      "path": "initialization/DAY0_HWS35_MODEL_CONFIGURATION.json",
+      "sample_paths": [
+        "$.parameter_draw"
+      ],
+      "seed_or_draw_key_occurrence_count": 1,
+      "sha256": "12ed89d187fc7007a0dd130ea58e6981d02d3652ae13d5d65af90c47c9c55731"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "QUALIFICATION_CONSTRUCTION",
+      "path": "initialization/DAY0_HWS35_PRIORS.json",
+      "sample_paths": [
+        "$.parameter_draw",
+        "$.provenance_contract.seed_sha256"
+      ],
+      "seed_or_draw_key_occurrence_count": 2,
+      "sha256": "d3c908453e348c3a3d7981adeb1df327f31f50ca0fb754d5a64e774805aa82fb"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "QUALIFICATION_CONSTRUCTION",
+      "path": "initialization/DAY0_HWS35_STATIC_STATE.json",
+      "sample_paths": [
+        "$.epistemic.parameter_draw"
+      ],
+      "seed_or_draw_key_occurrence_count": 1,
+      "sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "STATIC_INITIALIZATION_EVIDENCE",
+      "path": "initialization/DAY0_INITIALIZATION_DRAW_TRACE.json",
+      "sample_paths": [
+        "$.seed_sha256",
+        "$.records[0].draw_id",
+        "$.records[0].seed_sha256",
+        "$.records[0].drawn_value",
+        "$.records[0].drawn_value_is_canon",
+        "$.records[1].draw_id",
+        "$.records[1].seed_sha256",
+        "$.records[1].drawn_value",
+        "$.records[1].drawn_value_is_canon",
+        "$.records[2].draw_id",
+        "$.records[2].seed_sha256",
+        "$.records[2].drawn_value"
+      ],
+      "seed_or_draw_key_occurrence_count": 257,
+      "sha256": "7938faf79fc28f9247e4026c1625708b7aa1b4fe63ae388189289c9470efb1c6"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "STATIC_INITIALIZATION_EVIDENCE",
+      "path": "initialization/DAY0_REALIZATION_SEED.json",
+      "sample_paths": [
+        "$.seed",
+        "$.seed_sha256"
+      ],
+      "seed_or_draw_key_occurrence_count": 2,
+      "sha256": "bb3da4358251bcc1518f006ef252fd816c2e9d49139751d7c0de94a5a3f1e2a9"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "qualification/EUROPE1890_DAY0_ACTOR_PERCEPTION_STATE.json",
+      "sample_paths": [
+        "$.first_perception_update_test.access_seed",
+        "$.first_perception_update_test.twin_seed"
+      ],
+      "seed_or_draw_key_occurrence_count": 2,
+      "sha256": "a0addbed36cc76e595e8c28e0767aa1947172e2a9faab13e3242315287f35eb4"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "qualification/EUROPE1890_DYNAMIC_ROBUSTNESS_ASSESSMENT.json",
+      "sample_paths": [
+        "$.actor_perception_sensitivity.access_seed",
+        "$.actor_perception_sensitivity.twin_seed",
+        "$.ordering_sensitivity.same_seed",
+        "$.single_lucky_seed_dependency"
+      ],
+      "seed_or_draw_key_occurrence_count": 4,
+      "sha256": "3a3590e8a00cc89c071a6f3698e9c8e37f7889e143fe30ac0df6c77c311f13f6"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "qualification/EUROPE1890_HWS35_AGENCY_PARAMETERIZATION_v1.3.json",
+      "sample_paths": [
+        "$.actors[0].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[1].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[2].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[3].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[4].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[5].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[6].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[7].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[8].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[9].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[10].modal_profile_provenance.realization_level_random_effect",
+        "$.actors[11].modal_profile_provenance.realization_level_random_effect"
+      ],
+      "seed_or_draw_key_occurrence_count": 192,
+      "sha256": "dd96c894b0ea8551804a0c740a5b664f5667af9a2b824d14c075794cb2736b79"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "qualification/EUROPE1890_HWS35_HISTORICAL_DYNAMICS_VALIDATION.json",
+      "sample_paths": [
+        "$.ensemble.records[0].parameter_draw_sha256",
+        "$.ensemble.records[1].parameter_draw_sha256",
+        "$.ensemble.records[2].parameter_draw_sha256",
+        "$.ensemble.records[3].parameter_draw_sha256",
+        "$.ensemble.records[4].parameter_draw_sha256",
+        "$.ensemble.records[5].parameter_draw_sha256",
+        "$.ensemble.records[6].parameter_draw_sha256",
+        "$.ensemble.records[7].parameter_draw_sha256",
+        "$.ensemble.records[8].parameter_draw_sha256",
+        "$.ensemble.records[9].parameter_draw_sha256",
+        "$.ensemble.records[10].parameter_draw_sha256",
+        "$.ensemble.records[11].parameter_draw_sha256"
+      ],
+      "seed_or_draw_key_occurrence_count": 18,
+      "sha256": "600e5d9c4ce52005915b9516140851a70c4549c80e96e13164e37273b1148edc"
+    },
+    {
+      "authoritative_actual_project_seed": false,
+      "classification": "SYNTHETIC_BENCHMARK",
+      "path": "qualification/HWS35_EUROPE1890_PARAMETER_QUALIFICATION.json",
+      "sample_paths": [
+        "$.independent_draw_all_parameters"
+      ],
+      "seed_or_draw_key_occurrence_count": 1,
+      "sha256": "7b0258ce0418476246109d901ebd59268ad5ca454d8f0102370b11ab6ed817f1"
+    }
+  ],
+  "schema": "EUROPE1890-EXISTING-SEED-DRAW-AUDIT-1",
+  "source_capability_pack_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+  "status": "PASS_ALL_PREEXISTING_SEEDS_NONAUTHORITATIVE_FOR_ACTUAL_PROJECT"
+}

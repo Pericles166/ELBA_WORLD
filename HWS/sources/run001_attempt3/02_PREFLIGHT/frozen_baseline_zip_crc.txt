@@ -1,0 +1,48 @@
+Archive:  /workspace/scratch/9405f9a538f4/canonical_migration_takeover.BYdg0I/04_FROZEN_BASELINE/ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0.zip
+    testing: 00_PROJECT_CONSTITUTION/ELBA_WORLD_PROJECT_CONSTITUTION_v1.0.md   OK
+    testing: 01_PRE_SIMULATION_BASELINE/ELBA_WORLD_PRE_SIMULATION_BASELINE_DOSSIER_v1.0.md   OK
+    testing: 02_SYSTEM_ARCHITECTURE/ELBA_WORLD_SYSTEM_ARCHITECTURE_v1.0.md   OK
+    testing: 03_ENGINEERING_HISTORY/ELBA_WORLD_ENGINEERING_HISTORY_AND_METHODOLOGY_v1.0.md   OK
+    testing: 04_ARCHIVAL_GOVERNANCE/ELBA_WORLD_ARCHIVAL_CANON_POLICY_v1.0.md   OK
+    testing: 05_ADR/ADR-001_1890-12-31作为人工Canon最终边界.md   OK
+    testing: 05_ADR/ADR-002_旧1891—1918世界线降为Archive.md   OK
+    testing: 05_ADR/ADR-003_采用Reality Inheritance而非现实历史默认继承.md   OK
+    testing: 05_ADR/ADR-004_UNKNOWN与fail-closed.md   OK
+    testing: 05_ADR/ADR-005_HWS Core与Europe Capability Pack分离.md   OK
+    testing: 05_ADR/ADR-006_Authorial Decision与Historical Evidence分离.md   OK
+    testing: 05_ADR/ADR-007_HWS 3.5.0升级以支持compound institution semantics.md   OK
+    testing: 05_ADR/ADR-008_Sealed bytes与Governance Acceptance分离.md   OK
+    testing: 05_ADR/ADR-009_Campaign Qualification不是EP-10完成的同义词.md   OK
+    testing: 05_ADR/ADR-010_Actor Perception与True State分离.md   OK
+    testing: 05_ADR/ADR-011_禁止Seed Shopping与Future Peek.md   OK
+    testing: 05_ADR/ADR-012_Actual Realization与Benchmark_Ensemble分离.md   OK
+    testing: 05_ADR/ADR-013_Pre-Launch Freeze Point与独立Day-1授权.md   OK
+    testing: 05_ADR/ADR-014_模拟输出需Freeze Gate后才成为Canon.md   OK
+    testing: 05_ADR/ADR-015_Deprecated不删除，Archive不等于Authority.md   OK
+    testing: 06_REGISTRY/ELBA_WORLD_ARTIFACT_AUTHORITY_REGISTRY_v1.0.json   OK
+    testing: 06_REGISTRY/ELBA_WORLD_AUTHORITY_CHAIN_v1.0.json   OK
+    testing: 06_REGISTRY/ELBA_WORLD_PRE_SIMULATION_STATE_SNAPSHOT_v1.0.json   OK
+    testing: 07_SOURCE_AUTHORITY/AUTHORIAL_WORLD_STRUCTURE_RESOLUTION_1890_v1.0.md   OK
+    testing: 07_SOURCE_AUTHORITY/CHANGELOG.md   OK
+    testing: 07_SOURCE_AUTHORITY/DYNAMIC_CAMPAIGN_QUALIFICATION_REPORT.md   OK
+    testing: 07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_1814_1890_v1.0.md   OK
+    testing: 07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.json   OK
+    testing: 07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.md   OK
+    testing: 07_SOURCE_AUTHORITY/FOUNDATIONAL_CANON_EXTRACTION_ADJUDICATION_v1.0.md   OK
+    testing: 07_SOURCE_AUTHORITY/HWS_3.5.0_GOVERNANCE_ACCEPTANCE.json   OK
+    testing: 07_SOURCE_AUTHORITY/PROJECT_CANON_CONTEXT_CURRENT_v2.3.md   OK
+    testing: 07_SOURCE_AUTHORITY/PROJECT_STATE_2026-08-14_v2.3.md   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_ACTUAL_REALIZATION_SEED.json   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_DAY1_LAUNCH_READINESS_REPORT.md   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_EXECUTION_IDENTITY.json   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/EUROPE1890_NO_FUTURE_PEEK_ATTESTATION.json   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json   OK
+    testing: 08_LAUNCH_AND_ACCEPTANCE/EUROPE_1890_DAY1_LAUNCH_PACKAGE_MAIN_GOVERNANCE_REVIEW_v1.0.0.json   OK
+    testing: BASELINE_ACCEPTANCE_CANDIDATE.json   OK
+    testing: MASTER/ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0_MASTER_DOSSIER.docx   OK
+    testing: MASTER/ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0_MASTER_DOSSIER.md   OK
+    testing: README.md                OK
+    testing: STATUS.json              OK
+    testing: VERSION                  OK
+No errors detected in compressed data of /workspace/scratch/9405f9a538f4/canonical_migration_takeover.BYdg0I/04_FROZEN_BASELINE/ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0.zip.

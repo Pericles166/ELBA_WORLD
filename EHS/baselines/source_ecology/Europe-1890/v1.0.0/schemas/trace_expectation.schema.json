@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Trace Expectation",
+  "type": "object",
+  "required": [
+    "schema",
+    "trace_id",
+    "occurrence_ref",
+    "source_family",
+    "production_status",
+    "evidence_status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-TRACE-EXPECTATION-1"
+    },
+    "trace_id": {
+      "type": "string"
+    },
+    "occurrence_ref": {
+      "type": "string"
+    },
+    "source_family": {
+      "enum": [
+        "OFFICIAL_ADMINISTRATIVE",
+        "DIPLOMATIC",
+        "MILITARY",
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "PARLIAMENTARY_POLITICAL",
+        "PRESS_PUBLIC",
+        "PRIVATE_CORRESPONDENCE_DIARY",
+        "ASSOCIATIONAL_COMMERCIAL",
+        "RELIGIOUS_LOCAL",
+        "MATERIAL_SPATIAL",
+        "TESTIMONY_MEMORY",
+        "LATER_COMPILATION"
+      ]
+    },
+    "creator_institution_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "production_status": {
+      "enum": [
+        "ENTAILED",
+        "ROUTINE_EXPECTED",
+        "CONDITIONAL",
+        "CONTINGENT",
+        "UNKNOWN",
+        "NOT_APPLICABLE"
+      ]
+    },
+    "evidence_status": {
+      "const": "NOT_EVIDENCE_UNTIL_ADMITTED"
+    },
+    "origin_route_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

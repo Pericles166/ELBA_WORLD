@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.EntityExplorerView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Entity lifecycle lineage facets relationships and agency">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Entity explorer sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <GroupBox Header="Identity, lifecycle, and lineage" Margin="0,0,6,0"><DataGrid ItemsSource="{Binding Items}" AutoGenerateColumns="True" IsReadOnly="True" AutomationProperties.Name="Entity lifecycle equivalent table"/></GroupBox>
+      <StackPanel Grid.Column="1" Margin="6,0,0,0"><GroupBox Header="Agency, interests, memory, and perception"><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="Agency episodes"/></GroupBox><GroupBox Header="Political facets and relationships" Margin="0,8,0,0"><TextBlock Text="Government, regime, polity, organization, movement, population, identity, and network facets remain separately typed." TextWrapping="Wrap"/></GroupBox></StackPanel>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

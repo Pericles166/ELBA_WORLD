@@ -1,0 +1,151 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/causal-effect.schema.json",
+  "title": "ELBA WORLD V3 Causal Effect",
+  "type": "object",
+  "required": [
+    "causal_effect_id",
+    "source_event_or_process_ref",
+    "target_ref",
+    "mechanism_ref",
+    "domain",
+    "effective_interval",
+    "lag_model_ref",
+    "scale",
+    "direction",
+    "magnitude_or_distribution",
+    "precondition_refs",
+    "mediator_refs",
+    "conservation_account_ref",
+    "unmodeled_residual",
+    "uncertainty_refs",
+    "observation_consequence_refs",
+    "provenance_refs"
+  ],
+  "properties": {
+    "causal_effect_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_event_or_process_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "target_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "mechanism_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "domain": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective_interval": {
+      "type": "object",
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+        },
+        "end": {
+          "oneOf": [
+            {
+              "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "lag_model_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "scale": {
+      "type": "object"
+    },
+    "direction": {
+      "type": "string",
+      "minLength": 1
+    },
+    "magnitude_or_distribution": {
+      "type": "object"
+    },
+    "precondition_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "mediator_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "conservation_account_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "unmodeled_residual": {
+      "oneOf": [
+        {
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "observation_consequence_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,1 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Controls.ArtifactRefLink" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"><Button Command="{Binding OpenEvidenceCommand}" Content="Open immutable artifact reference" AutomationProperties.Name="Open immutable artifact evidence in app"/></UserControl>

@@ -1,0 +1,1529 @@
+{
+  "catalog_sha256": "ec0cd88caf6c2dd86ddedb0a1c5d02a3305f2277586f27b837f7f0a4b427b4ef",
+  "error_code_catalog_sha256": "be1847e1f51d9e817eee35bbbb08922b9c7045c61a99fa51eb0beca4e767f011",
+  "reader_version": "3.0.0",
+  "schema": "ELBA-V3-CONTRACT-COMPATIBILITY-MATRIX-1",
+  "schemas": [
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/authority-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/authority-resolution-result.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/authorization-decision.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/capability-grant.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/permission-decision.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/signature-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/signed-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/supersession-edge.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/trust-binding.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/trust-policy.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/trust-root-update-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/authority/write-boundary.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/canon/canon-admission-record.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/canon/canon-decision.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/activity-plan.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/adjudication.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/agent-identity.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/agent-run.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/ai-provider-identity.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/causal-explanation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/citation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim-dependency.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim-evidence-link.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim-policy.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/claim.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/counterfactual-comparison.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/evidence-admission.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/evidence-item.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/harm-representation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/harm-review.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/hypothesis.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/independence-assessment.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/product.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/research-charter.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/research-question.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-assignment.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-record.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-report.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/review-submission.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/revision-impact.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/revision.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/source-family.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/source-instance.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/synthesis.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/ehs/tool-invocation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/branch-identity.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/component-identity.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/principal-identity.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/identity/typed-ref.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/integrated_baseline_manifest.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/object-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/audit-receipt.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/command-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/command-result.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "2.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/operation/write-plan.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/branch-intervention-proposal.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/entity-change-proposal.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/proposal-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/proposal/resolution-change-proposal.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/client-hello.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/error-descriptor.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/event-notification.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/request.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/response.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/protocol/server-hello.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/qualification/qualification-candidate.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/qualification/qualification-envelope.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/qualification/qualification-profile.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/historical-instant.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/lane-frontier.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/multi-clock-set.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/project-status-snapshot.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/stale-declaration.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/status/staleness-assessment.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/access-event.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/agency-episode.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/belief-state.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/branch-manifest.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/branch-summary.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-edge.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-effect.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-event.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/causal-process.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/checkpoint-manifest.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/coverage-manifest.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/decision-policy.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/decision-trace.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity-assertion.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity-detail.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity-summary.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/entity.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/federate-contract.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/frontier-contract.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/generated-source.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/harm-process.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/lifecycle-event.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/lifecycle-lineage.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/lineage-allocation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/memory-state.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/observation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/path-dependence-carrier.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/political-facets.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/region-resolution.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/relation.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/relationship-view.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/resolution-profile.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/resolution-transition.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/scheduler-manifest.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/semantic-assertion.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/semantic-mapping.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/semantic-vocabulary.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/state-fact.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/timeline-event.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/uncertainty.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/world-state.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/world-summary.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    },
+    {
+      "deprecated": {
+        "deprecated": false,
+        "replacement": null
+      },
+      "id": "https://schemas.elba.world/v3/world/world-trace.schema.json",
+      "policy": {
+        "minimum-reader": "3.0.0",
+        "policy": "same-major"
+      },
+      "result": "COMPATIBLE",
+      "schema_version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "ELBA-SR6-HISTORICAL-WORLD-PACKAGE/1",
+  "schema_version": "1.0.0",
+  "package_id": "urn:elba:sr6:historical-world-package:europe-1891-01-01:canon-candidate",
+  "title": "Europe 1891-01-01 Canon Integration Candidate World Package",
+  "effective_date": "1891-01-01",
+  "source_cutoff": "1890-12-31T23:59:59",
+  "classification": "CANON_INTEGRATION_CANDIDATE_NONOFFICIAL",
+  "official": false,
+  "authority": {
+    "actual": false,
+    "canon": false,
+    "publication": false,
+    "grants": []
+  },
+  "initial_state": {
+    "kind": "RUNTIME_RESOURCE",
+    "resource_id": "europe-1890-12-31",
+    "relative_path": null,
+    "schema": "ELBA-SR1-INITIAL-STATE-1",
+    "initial_state_id": "urn:elba:sr1:initial-state:europe-1890-12-31",
+    "content_sha256": "a12da31ea83c3ecb782d2b62a8893079bb4b997b88653a085b9c8a8c50dd6ffd"
+  },
+  "conversion": {
+    "adapter": "ELBA-SR6-SR1-COMPATIBILITY/1",
+    "input_schema": "ELBA-SR1-INITIAL-STATE-1",
+    "output_schema": "ELBA-RUNTIME-SCENARIO-NUMERIC-STATE/1",
+    "mapping_profile": "EXISTING_SR1_PROJECTION_V1",
+    "unknown_policy": "PRESERVE_LEDGER_FAIL_CLOSED",
+    "authority_effect": "NONE"
+  },
+  "source_assets": [
+    {
+      "source_id": "canon-boundary",
+      "source_kind": "ARCHIVE_MEMBER",
+      "artifact_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+      "artifact_path_hint": "HWS/sources/day1_launch_v1.0.2/baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "revision_id": "1.3.1",
+      "schema_id": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE",
+      "classification": "FIXED_FOUNDATIONAL_CANON",
+      "valid_time": "1890-12-31T23:59:59",
+      "member_path": "docs/authority/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.json",
+      "member_sha256": "f1f8c840843ca1e25ae7531ae6e59b4b0f188d749d258ebe74e8f2ba961144e1"
+    },
+    {
+      "source_id": "day0-realization",
+      "source_kind": "JSON_ARTIFACT",
+      "artifact_sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+      "artifact_path_hint": "HWS/sources/day1_launch_v1.0.2/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+      "revision_id": "HWS-STATE-3.5",
+      "schema_id": "HWS-STATE-3.5",
+      "classification": "LEGACY_ACTUAL_MODEL_STATE_NOT_CANON",
+      "valid_time": "1890-12-31T23:59:59",
+      "member_path": null,
+      "member_sha256": null
+    },
+    {
+      "source_id": "v3-legacy-id-map",
+      "source_kind": "JSON_ARTIFACT",
+      "artifact_sha256": "bf1d9114b954c8c29b9e5decf21e4896a21c949c5c8a5f34d67e9264b81e5a1d",
+      "artifact_path_hint": "ENGINEERING_TRANSITION_2026_08/ROUND_2_WORKSPACE/migrations/mappings/europe1890-legacy-id-map.json",
+      "revision_id": "ebc08c17dcf4f94f445909148367f34edd586de2",
+      "schema_id": "ELBA-V3-EUROPE1890-LEGACY-ID-MAP-1",
+      "classification": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+      "valid_time": null,
+      "member_path": null,
+      "member_sha256": null
+    }
+  ],
+  "warnings": [
+    "CANON INTEGRATION CANDIDATE ONLY: this package grants no Actual, Canon, or Publication authority.",
+    "Protected source paths are immutable provenance hints and are not imported or modified while loading this package.",
+    "Compatibility output preserves the existing five-actor SR-1 projection and is not a complete historical world model."
+  ],
+  "digest": "596cab8d0edb8c750e402d215d606eee813c88cff1b076f110a593b6b0a507ac"
+}

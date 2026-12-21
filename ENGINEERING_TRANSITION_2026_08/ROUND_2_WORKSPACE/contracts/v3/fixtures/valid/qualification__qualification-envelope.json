@@ -1,0 +1,182 @@
+{
+  "qualification_id": "fixture",
+  "revision_id": "fixture",
+  "record": {
+    "candidate_id": "fixture",
+    "revision_id": "fixture",
+    "profile_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "subject_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "dependency_refs": [],
+    "environment_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "scope": {
+      "qualification_scope": "WP01_CONTRACT_BASELINE"
+    },
+    "intended_use": {
+      "use": "official-execution-admission"
+    },
+    "evidence_refs": [],
+    "assessor_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "independence_assessment_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "assumptions": [
+      {
+        "assumption_id": "protected-inputs-bound"
+      }
+    ],
+    "uncertainty_quantification": {
+      "method": "bounded-contract-fixture"
+    },
+    "claims_permitted": [],
+    "claims_excluded": [],
+    "limitations": [],
+    "failure_effects": [],
+    "requalification_triggers": [],
+    "status": "CANDIDATE",
+    "acceptance_criteria": [
+      {
+        "criterion_id": "schema-and-test-conformance"
+      }
+    ],
+    "assessor": {
+      "identity_ref": {
+        "ref_type": "object",
+        "object_id": "urn:elba:fixture:object",
+        "revision_id": "urn:elba:fixture:revision:1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "schema_sha256": null,
+        "artifact_path_hint": null,
+        "valid_time": null,
+        "selector": null
+      },
+      "independence_class": "INDEPENDENT",
+      "independence_assessment_ref": {
+        "ref_type": "object",
+        "object_id": "urn:elba:fixture:object",
+        "revision_id": "urn:elba:fixture:revision:1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "schema_sha256": null,
+        "artifact_path_hint": null,
+        "valid_time": null,
+        "selector": null
+      },
+      "conflict_disclosure_refs": []
+    },
+    "test_evidence_refs": [
+      {
+        "ref_type": "object",
+        "object_id": "urn:elba:fixture:object",
+        "revision_id": "urn:elba:fixture:revision:1",
+        "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+        "schema_sha256": null,
+        "artifact_path_hint": null,
+        "valid_time": null,
+        "selector": null
+      }
+    ],
+    "known_limitations": [
+      "fixture-data-only"
+    ],
+    "suspension_conditions": [
+      {
+        "condition_id": "dependency-drift"
+      }
+    ],
+    "revocation_conditions": [
+      {
+        "condition_id": "integrity-failure"
+      }
+    ],
+    "supersession_conditions": [
+      {
+        "condition_id": "qualified-successor"
+      }
+    ],
+    "issued_at": "2026-08-25T00:00:00Z",
+    "valid_from": "2026-08-25T00:00:00Z",
+    "valid_until": null,
+    "validity_event_refs": [],
+    "issuer_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "authority_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "status_transition_refs": []
+  },
+  "payload_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "signature": {
+    "profile": "ED25519/JCS-SHA256/v1",
+    "key_id": "key-fixture",
+    "signer_subject": "urn:elba:principal:fixture",
+    "signature_base64url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "signed_at": "2026-08-25T00:00:00Z",
+    "trust_policy_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    }
+  }
+}

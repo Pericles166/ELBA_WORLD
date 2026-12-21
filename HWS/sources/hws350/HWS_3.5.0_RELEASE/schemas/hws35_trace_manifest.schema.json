@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws35_trace_manifest.schema.json",
+  "title": "HWS 3.4 Detailed trace manifest",
+  "type": "object",
+  "required": [
+    "schema", "model_version", "master_seed", "realization_id", "execution_id",
+    "genesis_state_sha256", "final_state_sha256", "event_count", "final_event_sha256",
+    "replay_verified", "rng_access_trace_sha256", "trace_id"
+  ],
+  "properties": {
+    "schema": {"const": "HWS35-TRACE-MANIFEST-1"},
+    "model_version": {"const": "3.5.0"},
+    "master_seed": {"type": "integer"},
+    "realization_id": {"$ref": "#/$defs/sha256"},
+    "execution_id": {"$ref": "#/$defs/sha256"},
+    "genesis_state_sha256": {"$ref": "#/$defs/sha256"},
+    "final_state_sha256": {"$ref": "#/$defs/sha256"},
+    "event_count": {"type": "integer", "minimum": 0},
+    "final_event_sha256": {"type": "string", "minLength": 1},
+    "replay_verified": {"const": true},
+    "rng_access_trace_sha256": {"$ref": "#/$defs/sha256"},
+    "trace_id": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+  "additionalProperties": false
+}

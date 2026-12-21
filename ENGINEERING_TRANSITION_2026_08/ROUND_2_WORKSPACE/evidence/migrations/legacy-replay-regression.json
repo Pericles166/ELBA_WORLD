@@ -1,0 +1,10 @@
+{
+  "legacy_execution_performed_by_round2": false,
+  "process_record_sha256": "9d99a5bb79da5cb40ee0612832b9eaee5dcc349d990cf2f96cfdcc0eea53adc9",
+  "qualification_evidence_zip_sha256": "69432ca2740ac31b724390938117013f5f98e90c50554d5f52ea2c3ec348f014",
+  "recorded_exit_code": 0,
+  "schema": "ELBA-V3-LEGACY-REPLAY-REGRESSION-EVIDENCE-1",
+  "simulation_performed_by_round2": false,
+  "status": "BOUND_PREEXISTING_REPLAY_PASS_NOT_REEXECUTED",
+  "stdout_sha256": "7d206b04292fab2e476134a85e4531888b7d23d3c6caea60a14bf825d4519c93"
+}

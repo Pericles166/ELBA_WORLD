@@ -1,0 +1,290 @@
+{
+  "count": 35,
+  "entries": [
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 6108,
+      "legacy_path": "00_START_HERE_EHS_v1.0.md",
+      "legacy_sha256": "590be8c947044b810dde0448a746d831e8a23197c4a13dbdfbae00ed6220ecc0",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:00-start-here-ehs-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 10132,
+      "legacy_path": "01_ELBA_HISTORIOGRAPHICAL_CONSTITUTION_v1.0.md",
+      "legacy_sha256": "e93ccbd0560a824e1e0a7ebfce4e4bd60154551c30f7cfb5ca7905648ea67115",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:01-elba-historiographical-constitution-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 4415,
+      "legacy_path": "02_EHS_ARCHITECTURE_AND_DATA_BOUNDARIES_v1.0.md",
+      "legacy_sha256": "1ddc0782ca8eb20a5aca605b5aad2c41fd10f9cc067497ddbbdfb662a1a70377",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:02-ehs-architecture-and-data-boundaries-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 6021,
+      "legacy_path": "03_EHS_SOURCE_ECOLOGY_AND_EVIDENCE_HORIZON_STANDARD_v1.0.md",
+      "legacy_sha256": "85d488e22c1e66d0281d4b76c0144b539055e6530336118998aaf3bd1eadf159",
+      "projection_kind": "SOURCE_CATALOG_ARTIFACT",
+      "v3_object_id": "urn:elba:v3:ehs-import:03-ehs-source-ecology-and-evidence-horizon-standard-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 3829,
+      "legacy_path": "04_EHS_HISTORICAL_RESEARCH_WORKFLOW_v1.0.md",
+      "legacy_sha256": "2cbaaf121bdbd5c6a6ce2cf604f1393c205315fe20a4ab367f87bad5ee52301b",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:04-ehs-historical-research-workflow-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 4909,
+      "legacy_path": "05_EHS_RETROSPECTIVE_HORIZON_AND_MATURITY_PROTOCOL_v1.0.md",
+      "legacy_sha256": "2a57752f0ffb5e6249b3a8ec8141cb09d1505f8d81055c461821d2a9abd204e0",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:05-ehs-retrospective-horizon-and-maturity-protocol-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 4304,
+      "legacy_path": "06_EHS_CAUSAL_SCALE_PERIODIZATION_PROTOCOL_v1.0.md",
+      "legacy_sha256": "dd78d5aba500b5d615086a83a1c923645c37ef53c8596c0a9ca304b82d6a3d43",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:06-ehs-causal-scale-periodization-protocol-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 2505,
+      "legacy_path": "07_EHS_HISTORIAN_ANALYST_RED_TEAM_PROTOCOL_v1.0.md",
+      "legacy_sha256": "c5720ab9a48b05419acb0320583fde68f999cbd66e5306cd40fc01781786b2b3",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:07-ehs-historian-analyst-red-team-protocol-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 4707,
+      "legacy_path": "08_HISTORICAL_PROSE_AND_LITERARY_STANDARD_v2.0.md",
+      "legacy_sha256": "e5dfbf0e637088a8874fbbef5293a07f1ecaad70f01c177057eb89b5eec38f3c",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:08-historical-prose-and-literary-standard-v2-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1869,
+      "legacy_path": "09_EHS_PRODUCT_TAXONOMY_AND_AUTHOR_EXPERIENCE_v1.0.md",
+      "legacy_sha256": "3393f9e20161bc25f357294cc484bd9eef70343b1d4609369adaaffc2828292f",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:09-ehs-product-taxonomy-and-author-experience-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 2497,
+      "legacy_path": "10_ELBA_WORLD_MONTHLY_CANONICAL_PRODUCTION_LOOP_v2.0.md",
+      "legacy_sha256": "07cd41a821d395c3acf5a09aebd95f56346ddb067228fb617ede79bdcc24ae1e",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:10-elba-world-monthly-canonical-production-loop-v2-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 2004,
+      "legacy_path": "11_ELBA_WORLD_SYSTEM_ARCHITECTURE_WORKFLOW_ADDENDUM_v3.0.md",
+      "legacy_sha256": "a5111978fadf69c8debffde4499782ce16e7a2050c88e4a8b2b4e100a84c2589",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:11-elba-world-system-architecture-workflow-addendum-v3-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1626,
+      "legacy_path": "12_EHS_HWS_CORE_CHANGE_ASSESSMENT_v1.0.json",
+      "legacy_sha256": "4f23212d97a0a90bc82213657dd52d339bfa1cb0fe1ebae0f131f7bb02f2177e",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:12-ehs-hws-core-change-assessment-v1-0-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 2266,
+      "legacy_path": "13_EHS_CURRENT_STATE_AND_RESEARCH_AGENDA_1891_02_v1.0.json",
+      "legacy_sha256": "fbf3239a75a33c1fcdce3725169cca9307f01f47647408f8d70b3f183991c709",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:13-ehs-current-state-and-research-agenda-1891-02-v1-0-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1958,
+      "legacy_path": "14_EHS_SUPERSESSION_AND_PROSE_DISPOSITION_v1.0.json",
+      "legacy_sha256": "6f80eecb109cf5d800d5f0b5fa21595530cb9179a879bafbc5eae7d874273ef3",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:14-ehs-supersession-and-prose-disposition-v1-0-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1850,
+      "legacy_path": "15_EHS_AUTHORITY_AND_ACTIVATION_v1.0.json",
+      "legacy_sha256": "1ca241e7d8017a477b02bb3311bfbc7878cb58fc9e19ac9d5c94072307b7f94e",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:15-ehs-authority-and-activation-v1-0-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 5252,
+      "legacy_path": "16_EHS_SCHOLARLY_BASIS_AUDIT_v1.0.md",
+      "legacy_sha256": "6fd42c2e45ecd0a03615c003233886ca381638e2b14ecc20995d1ebe864a85ce",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:16-ehs-scholarly-basis-audit-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 2646,
+      "legacy_path": "17_EHS_ENGINEERING_IMPLEMENTATION_AUDIT_v1.0.md",
+      "legacy_sha256": "580c1a03606af0f9855e85e454639dd2af878d4bc5a1dce5a0380354d4776dea",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:17-ehs-engineering-implementation-audit-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 617,
+      "legacy_path": "18_EHS_LOCAL_INSTALLATION_SPEC_v1.0.md",
+      "legacy_sha256": "e7e4cdd7211bdf679688f2c74a8dd99c922b0a6eb5e17ea8a66c155ba29996f5",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:18-ehs-local-installation-spec-v1-0-md"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 3962,
+      "legacy_path": "19_EHS_PACKAGE_QUALIFICATION_v1.0.json",
+      "legacy_sha256": "48fa3cc521d9f69f502854d780069d9347e7f1c8c4b6cc44e3dd2b568b539aad",
+      "projection_kind": "REVIEW_OR_QUALIFICATION_ARTIFACT",
+      "v3_object_id": "urn:elba:v3:ehs-import:19-ehs-package-qualification-v1-0-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 46717,
+      "legacy_path": "ELBA_HISTORIOGRAPHICAL_SYSTEM_v1.0_MASTER_DOSSIER.docx",
+      "legacy_sha256": "3a0c815d3ccbc24858835b23d16035e2b3307321db202feb078b488601be21b7",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:elba-historiographical-system-v1-0-master-dossier-docx"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 4537,
+      "legacy_path": "reference/__pycache__/ehs_validate.cpython-313.pyc",
+      "legacy_sha256": "ab8c18e401fc8408fbeb49e5795c0b01ef70c07406a1b1f8369d645f8c8d396c",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:reference-pycache-ehs-validate-cpython-313-pyc"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 2354,
+      "legacy_path": "reference/ehs_validate.py",
+      "legacy_sha256": "c18dca1e7f73c40b117471e454d267d3ac0d5e68e718c044e90eee0dbeb69557",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:reference-ehs-validate-py"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1450,
+      "legacy_path": "schemas/evidence_claim.schema.json",
+      "legacy_sha256": "686a451ecf01c8c11459cfcfd7ee4ce479e21d9dc74f994835312c4319452a28",
+      "projection_kind": "CLAIM_OR_CLAIM_POLICY_ARTIFACT",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-evidence-claim-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1300,
+      "legacy_path": "schemas/interpretation.schema.json",
+      "legacy_sha256": "c109f716ce7249862850c8b15833826891b1b904b40f9ae8d4d03d6923d74999",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-interpretation-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 849,
+      "legacy_path": "schemas/red_team.schema.json",
+      "legacy_sha256": "9fee3b1eb6379a196d93d38e1822a2c50e18116974db65602d1e96b9fa040f17",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-red-team-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1072,
+      "legacy_path": "schemas/research_question.schema.json",
+      "legacy_sha256": "d798a2a3c011e50ca3bfaac6af47b4db56be451113b38984a93c044b4cd65fd3",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-research-question-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 890,
+      "legacy_path": "schemas/revision.schema.json",
+      "legacy_sha256": "3ec034bcd89b78dcf1634a2d07ef5fd547effafe96029848c32b86fd57d677e8",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-revision-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1297,
+      "legacy_path": "schemas/source_observability.schema.json",
+      "legacy_sha256": "db915aae34458805bb6094765e4c437ca5d16f31f7331b8dbfd8cd32f5d4e54e",
+      "projection_kind": "SOURCE_CATALOG_ARTIFACT",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-source-observability-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 1771,
+      "legacy_path": "schemas/synthesis_packet.schema.json",
+      "legacy_sha256": "e6a44b582449316b282481e1811ba75d69d80274269dac4a0325715cb4257ca1",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:schemas-synthesis-packet-schema-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 352,
+      "legacy_path": "tests/evidence_positive.json",
+      "legacy_sha256": "1fd39d0941a94e1add73d363d90c9d144a0752869f2531bbc9d5419a1d94746e",
+      "projection_kind": "EVIDENCE_RESEARCH_ARTIFACT",
+      "v3_object_id": "urn:elba:v3:ehs-import:tests-evidence-positive-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 230,
+      "legacy_path": "tests/research_negative_numeric_score.json",
+      "legacy_sha256": "be173efef8c54a9bb376cfe63a9bee8aa9224fe5a4a2ccbee47a9b918bd06bcc",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:tests-research-negative-numeric-score-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 376,
+      "legacy_path": "tests/research_positive.json",
+      "legacy_sha256": "de2df712a176f15769024673a3f77cf0642bb6c1f34788410366fa2f264ccbd9",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:tests-research-positive-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 361,
+      "legacy_path": "tests/synthesis_negative_firewall.json",
+      "legacy_sha256": "38908c6551b3d0864dd277675fea91d0887cd9a9d6b8eb367ec2c24c1a2dfb11",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:tests-synthesis-negative-firewall-json"
+    },
+    {
+      "authority_semantics": "IMPORTED_EVIDENCE_ONLY_NO_PUBLICATION_AUTHORITY",
+      "legacy_bytes": 443,
+      "legacy_path": "tests/synthesis_positive.json",
+      "legacy_sha256": "454e1340578f1147321dc16c82d681fc5f1afa7273ab5145ac1bbc7efed0894e",
+      "projection_kind": "LEGACY_EHS_ARTIFACT_UNRESOLVED_SUBTYPE",
+      "v3_object_id": "urn:elba:v3:ehs-import:tests-synthesis-positive-json"
+    }
+  ],
+  "schema": "ELBA-V3-EHS-V1-OBJECT-MAP-1",
+  "source_manifest": "D:\\ELBA_WORLD\\EHS\\v1.0.0\\MANIFEST.json",
+  "source_manifest_sha256": "528397829ff7ed645d902945edbd36ec056d5a75e7eca7ed9d753b60e9a760d7",
+  "status": "MECHANICAL_IMPORT_BINDING_NOT_RESEARCH_ADJUDICATION",
+  "version": "1.0.0"
+}

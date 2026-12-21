@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Silence Diagnostic",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "conditions",
+    "outcome"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-SILENCE-DIAGNOSTIC-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "conditions": {
+      "type": "object",
+      "required": [
+        "route_could_know",
+        "system_covers_event_class",
+        "recording_expected",
+        "record_set_survives",
+        "horizon_accessible",
+        "search_adequate",
+        "salient_in_scope"
+      ],
+      "properties": {
+        "route_could_know": {
+          "type": "boolean"
+        },
+        "system_covers_event_class": {
+          "type": "boolean"
+        },
+        "recording_expected": {
+          "type": "boolean"
+        },
+        "record_set_survives": {
+          "type": "boolean"
+        },
+        "horizon_accessible": {
+          "type": "boolean"
+        },
+        "search_adequate": {
+          "type": "boolean"
+        },
+        "salient_in_scope": {
+          "type": "boolean"
+        },
+        "independent_routes_checked": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "outcome": {
+      "enum": [
+        "SILENCE_PRESUMPTIVE_ALLOWED",
+        "SILENCE_NOT_DIAGNOSTIC"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

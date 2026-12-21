@@ -1,0 +1,18 @@
+{
+  "artifact_id": "EUROPE1890-ACTUAL-REALIZATION-SEED",
+  "artifact_version": "1.0.0",
+  "future_runtime_address_schema": "HWS-RNG-ADDRESS-1",
+  "generated_on": "2026-08-14",
+  "integer_decimal": "14756008541955171393077520398739766798422602378926575426959527898215197771296",
+  "integer_hex": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+  "integer_rule": "FULL_256_BIT_BIG_ENDIAN_INTEGER",
+  "post_day0_outcomes_consulted": false,
+  "prelaunch_address_schema": "EUROPE1890-SEMANTIC-RNG-ADDRESS-1",
+  "sample_index": 0,
+  "schema": "EUROPE1890-ACTUAL-REALIZATION-SEED-1",
+  "seed_or_parameter_shopping": false,
+  "sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+  "status": "AUTHORITATIVE_ACTUAL_PROJECT_REALIZATION_SEED",
+  "truncated": false,
+  "utf8_material": "ELBA_WORLD|EUROPE1890|DAY0_ACTUAL_REALIZATION|v1|114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d|75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af|ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+}

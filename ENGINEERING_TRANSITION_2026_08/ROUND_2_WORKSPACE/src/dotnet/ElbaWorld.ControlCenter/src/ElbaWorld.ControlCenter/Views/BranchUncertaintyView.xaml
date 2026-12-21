@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.BranchUncertaintyView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Branches uncertainty carriers and claim ceilings">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Branch and uncertainty sections"/>
+    <Grid Grid.Row="2"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+      <controls:LaneRibbon ItemsSource="{Binding Lanes}"/>
+      <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions><GroupBox Header="Branch identity and divergence" Margin="0,8,6,0"><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="Branch identities"/></GroupBox><GroupBox Grid.Column="1" Header="Uncertainty and claim ceiling" Margin="6,8,0,0"><TextBlock Text="Frequency under a model remains distinct from calibrated real-world probability; comparisons never merge branches." TextWrapping="Wrap"/></GroupBox></Grid>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

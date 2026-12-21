@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class DiagnosticsSettingsViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Diagnostics & Settings", "component-identity-service", "ListComponents", ["diagnostics_bundle.export"], "elba://diagnostics", "Hash-attested component identity, protocol compatibility, source drift, degraded states, local preferences, and redacted diagnostics export.", ["Component identities and runtime hashes", "Protocol/schema handshake", "Module-origin source drift", "GUI-local paths and write boundaries", "Provider configuration status without secrets", "Degraded and restricted sections", "Redacted diagnostic export"]);

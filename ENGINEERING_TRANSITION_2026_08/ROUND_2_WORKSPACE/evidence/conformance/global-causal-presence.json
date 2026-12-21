@@ -1,0 +1,627 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP05-A01",
+      "statement": "All eleven required global causal domains have explicit coverage manifests, boundary interfaces, residual accounts and known-omission treatment.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_runtime_cli.py",
+        "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+      ]
+    },
+    {
+      "assertion_id": "WP05-A02",
+      "statement": "Missing boundary values are never interpreted as zero and every boundary flow carries uncertainty, reciprocity and promotion semantics.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_runtime_cli.py",
+        "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+      ]
+    },
+    {
+      "assertion_id": "WP05-A03",
+      "statement": "Qing/China, Japan, Korea/Joseon, the Americas, Africa and Asia outside Europe have explicit identities without implying uniform resolution.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_runtime_cli.py",
+        "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+      ]
+    },
+    {
+      "assertion_id": "WP05-A04",
+      "statement": "External-region flow effects are reciprocal and conservation/residual treatment is auditable.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_runtime_cli.py",
+        "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+      ]
+    },
+    {
+      "assertion_id": "WP05-A05",
+      "statement": "The packaged diagnostic CLI validates the complete global resource set without exposing execution or authority commands.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_runtime_cli.py",
+        "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+      ]
+    },
+    {
+      "assertion_id": "WP05-A06",
+      "statement": "The recorded predecessor is exactly the accepted minimum-world tag.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_runtime_cli.py",
+        "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-004"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 10627,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/coverage.py",
+        "sha256": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110"
+      },
+      {
+        "bytes": 3716,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/cli.py",
+        "sha256": "3648bbbd2fdfa844a4abcbcac55d3a1dcbd3949052fe3598d2ab72f97c7411a4"
+      },
+      {
+        "bytes": 1376,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/federates/global_flows.py",
+        "sha256": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a"
+      },
+      {
+        "bytes": 801,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/baseline-uncertainty.json",
+        "sha256": "39131afe7a1c35c5365ebb6d68e097ecbb7887740f02d886b3fa8822d2900d8a"
+      },
+      {
+        "bytes": 799,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/capability_manifest.json",
+        "sha256": "bd192f528e430ac503f0033d64fccd3dc07a194f0728828b5d53ac47d6bc9b37"
+      },
+      {
+        "bytes": 6951,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/diplomacy.json",
+        "sha256": "4e747c5e23c391e976472ca4260bdbb994bd12ed0e84ae22dac282c1b795e864"
+      },
+      {
+        "bytes": 6895,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/disease.json",
+        "sha256": "f2313f100ba1f64e173616cdc08978423735e4c980cc5934996455742dcedef6"
+      },
+      {
+        "bytes": 7007,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/environment.json",
+        "sha256": "788f811d17df2043b2f5ea3bba239cfe657fa4ae11e884777d7abe2d181fc78f"
+      },
+      {
+        "bytes": 6895,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/finance.json",
+        "sha256": "80e704d54f0adf8ed8652ccc429f9c1b852e166cf30849800fed92cd4e67aa3b"
+      },
+      {
+        "bytes": 7175,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/information-media.json",
+        "sha256": "fa903afd9a68eee1388eeb0aa21702ae3346bfd64edf5615573bb15a79c98a59"
+      },
+      {
+        "bytes": 7399,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/infrastructure-technology.json",
+        "sha256": "7293fbb8f690af7a4e992ea107ced14e52a8bbd7955861daa39e277c3b13a244"
+      },
+      {
+        "bytes": 6951,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/migration.json",
+        "sha256": "e61be5199136aee610a12078830296f56f77da8138628fb3c45cc54dec13b4df"
+      },
+      {
+        "bytes": 6951,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/resources.json",
+        "sha256": "2b9841bacfdaa8c6fa97f4eadd2c5ce83196a25d9949ac4ad96c18e61fa73638"
+      },
+      {
+        "bytes": 6923,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/security.json",
+        "sha256": "740d8db1eddc2bc3c1bd9aadbe418f31efc4ff546816ff918fe0a45e8939117c"
+      },
+      {
+        "bytes": 6839,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/trade.json",
+        "sha256": "69095cff24d7151c33ae59055112a16bb3e465b3880ae89a695037bd1954cd0c"
+      },
+      {
+        "bytes": 7063,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/transnational.json",
+        "sha256": "830a147dbc6a1beaf68fb3654d3931c3d9fa5fcef305500fd0a17f220f292f9b"
+      },
+      {
+        "bytes": 1993,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/default-resolution-profiles.json",
+        "sha256": "1d05fbbe79618dae23267dc18ebd4b790d624099d406ba99f304f755ba685caf"
+      },
+      {
+        "bytes": 6585,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/entity_registry.json",
+        "sha256": "fe36749fc4f543db122a4178199bdc1772e04d6d8974df729fccc837e747e9d6"
+      },
+      {
+        "bytes": 574,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/institution-registry.json",
+        "sha256": "9b67676ee125f7aea732ee8fe2cf7e1cb90cc895fca1c1adedfb7985b30d6b62"
+      },
+      {
+        "bytes": 907,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/network-registry.json",
+        "sha256": "610048ce1c49b4059bf0c7b7f5ea097a94d7ce22971752c17c9d08abc6bb3571"
+      },
+      {
+        "bytes": 3707,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/polity-state-government-registry.json",
+        "sha256": "e3ff11d9f2cf61b200ef5a9299e6cf4a4694f338d6fe0817628bdfa558246804"
+      },
+      {
+        "bytes": 6872,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/population-registry.json",
+        "sha256": "ef65ffd82b57e30cf8056a8c78179a888fd7fd378d7d95fa269da8d353a8971f"
+      },
+      {
+        "bytes": 735,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/semantic-vocabulary-registry.json",
+        "sha256": "16c9efbc0d23f94461ac5cf7ac3aef1bbf9866ff2eadeb0da7e5c4533f846ce3"
+      },
+      {
+        "bytes": 470,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/source-ecology.json",
+        "sha256": "c3055ec21b4e90565788a4a30899bad165eee0e2363db654220b1a485f5dfe42"
+      },
+      {
+        "bytes": 5103,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/resources/global_world_v1/territory-registry.json",
+        "sha256": "4acd057fb3a732e64d8f52bee5843029bbea218ab139d5ead723b886dbcc5038"
+      }
+    ],
+    "source_set_sha256": "6d11567e25ea64ac2894ca281db0eeb1db5670e42b7bf35ff6f1f8b8f5995d9e",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 1003,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_runtime_cli.py",
+        "sha256": "ac96f5f6f72122c982f1614fb950ffa88f87fb06586127a08a4f082adb9f2851"
+      },
+      {
+        "bytes": 1116,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+        "sha256": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359"
+      },
+      {
+        "bytes": 1116,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+        "sha256": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37"
+      },
+      {
+        "bytes": 958,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+        "sha256": "1e985deb2aa196359480d9ff58cb79877a3900607f94cfb27fc70d6a4dbb428c"
+      },
+      {
+        "bytes": 1163,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp05-global-presence-complete",
+    "exact_predecessor_tag": "round2/wp04-minimum-world-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp05:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_runtime_cli.py",
+    "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+    "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+    "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+    "tests/python/unit/world/test_conservation_and_residual_accounts.py"
+  ],
+  "global_boundary_residual_detail": {
+    "aggregate_causal_closure_debt": 33.0,
+    "domain_count": 11,
+    "domains": [
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/diplomacy.json",
+        "coverage_manifest_sha256": "4e747c5e23c391e976472ca4260bdbb994bd12ed0e84ae22dac282c1b795e864",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "diplomacy",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:diplomacy:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/disease.json",
+        "coverage_manifest_sha256": "f2313f100ba1f64e173616cdc08978423735e4c980cc5934996455742dcedef6",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "disease",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:disease:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/environment.json",
+        "coverage_manifest_sha256": "788f811d17df2043b2f5ea3bba239cfe657fa4ae11e884777d7abe2d181fc78f",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "environment",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:environment:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/finance.json",
+        "coverage_manifest_sha256": "80e704d54f0adf8ed8652ccc429f9c1b852e166cf30849800fed92cd4e67aa3b",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "finance",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:finance:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/information-media.json",
+        "coverage_manifest_sha256": "fa903afd9a68eee1388eeb0aa21702ae3346bfd64edf5615573bb15a79c98a59",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "information-media",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:information-media:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/infrastructure-technology.json",
+        "coverage_manifest_sha256": "7293fbb8f690af7a4e992ea107ced14e52a8bbd7955861daa39e277c3b13a244",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "infrastructure-technology",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:infrastructure-technology:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/migration.json",
+        "coverage_manifest_sha256": "e61be5199136aee610a12078830296f56f77da8138628fb3c45cc54dec13b4df",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "migration",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:migration:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/resources.json",
+        "coverage_manifest_sha256": "2b9841bacfdaa8c6fa97f4eadd2c5ce83196a25d9949ac4ad96c18e61fa73638",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "resources",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:resources:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/security.json",
+        "coverage_manifest_sha256": "740d8db1eddc2bc3c1bd9aadbe418f31efc4ff546816ff918fe0a45e8939117c",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "security",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:security:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/trade.json",
+        "coverage_manifest_sha256": "69095cff24d7151c33ae59055112a16bb3e465b3880ae89a695037bd1954cd0c",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "trade",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:trade:global"
+        ]
+      },
+      {
+        "boundary_interface_count": 3,
+        "causal_closure_debt_total": 3.0,
+        "closure_metrics": {
+          "evidence_limitation": 1,
+          "residual_magnitude": 0,
+          "unclosed_feedback": 1,
+          "unknown_reciprocity": 0,
+          "unrepresented_actor_initiation": 1,
+          "unresolved_material_flow": 0
+        },
+        "coverage_manifest_path": "src/python/elba_world_runtime/resources/global_world_v1/coverage/transnational.json",
+        "coverage_manifest_sha256": "830a147dbc6a1beaf68fb3654d3931c3d9fa5fcef305500fd0a17f220f292f9b",
+        "covered_edge_count": 3,
+        "covered_node_count": 27,
+        "domain": "transnational",
+        "known_omission_count": 1,
+        "qualification_ref": null,
+        "residual_account_ids": [
+          "residual:transnational:global"
+        ]
+      }
+    ],
+    "remaining_debt_is_explicit_not_silenced": true,
+    "total_boundary_interfaces": 33,
+    "total_residual_accounts": 11,
+    "zero_means_observed_zero_only": true
+  },
+  "implementation_paths": [
+    "src/python/elba_world_runtime/coverage.py",
+    "src/python/elba_world_runtime/cli.py",
+    "src/python/elba_world_runtime/federates/global_flows.py",
+    "src/python/elba_world_runtime/resources/global_world_v1/baseline-uncertainty.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/capability_manifest.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/diplomacy.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/disease.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/environment.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/finance.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/information-media.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/infrastructure-technology.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/migration.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/resources.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/security.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/trade.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/coverage/transnational.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/default-resolution-profiles.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/entity_registry.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/institution-registry.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/network-registry.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/polity-state-government-registry.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/population-registry.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/semantic-vocabulary-registry.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/source-ecology.json",
+    "src/python/elba_world_runtime/resources/global_world_v1/territory-registry.json"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Global causal-presence boundary",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP05"
+}

@@ -1,0 +1,57 @@
+{
+  "harm_type": "fixture",
+  "event_or_process_refs": [],
+  "affected_person_or_population_refs": [],
+  "responsible_entity_assertions": [],
+  "command_participation_facilitation_refs": [],
+  "coercive_institution_refs": [],
+  "spatial_extent_refs": [],
+  "valid_interval": {
+    "start": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "end": null
+  },
+  "dimensions": {
+    "mortality": {},
+    "injury": {},
+    "displacement": {},
+    "deprivation": {},
+    "coercion": {},
+    "material_loss": {},
+    "cultural_loss": {},
+    "long_tail_effects": {}
+  },
+  "uncertainty_refs": [],
+  "contested_attribution_refs": [],
+  "source_refs": [],
+  "source_silence_or_suppression_refs": [],
+  "memory_and_aftereffect_refs": [],
+  "claim_restrictions": [],
+  "accountable_owner_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "review_profile_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "HWS341-SPLIT-TEST-EVIDENCE-1",
+  "returncode": 0,
+  "collected": 92,
+  "passed": 92,
+  "seconds": null,
+  "summary": "92 passed via complete split validation: 90 non-long tests passed; 1 100-year ROM stress test passed; 1 fresh-process 360-month full federation test passed with audit and complete sequential replay.",
+  "components": [
+    {
+      "name": "non_long_suite",
+      "passed": 90,
+      "returncode": 0,
+      "seconds": 17.13
+    },
+    {
+      "name": "rom_100_year_stress",
+      "passed": 1,
+      "returncode": 0,
+      "seconds": 1.01
+    },
+    {
+      "name": "detailed_360_month_full_federation",
+      "passed": 1,
+      "returncode": 0,
+      "run_seconds": 148.87415313720703,
+      "replay_seconds": 31.07315707206726,
+      "evidence": "provenance/LONG_RUN_360_VALIDATION.json"
+    }
+  ],
+  "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4"
+}

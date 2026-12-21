@@ -1,0 +1,132 @@
+{
+  "schema": "ELBA-WORLD-MAIN-GOVERNANCE-STANDING-DELEGATION-1",
+  "project": "厄尔巴岛世界 / ELBA_WORLD",
+  "artifact_id": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION",
+  "artifact_version": "1.0",
+  "status": "ACTIVE_CURRENT_AUTHORITY",
+  "effective_time": "2026-08-17T17:50:18+08:00",
+  "grantor": "PROJECT_AUTHOR",
+  "delegate": "MAIN_GOVERNANCE",
+  "acceptance_basis": {
+    "project_author_instruction": "我接受 WORKFLOW_CALIBRATION_RESPONSE.md 中提出的 ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0 standing delegation方案。",
+    "accepted_draft_source": {
+      "artifact": "WORKFLOW_CALIBRATION_RESPONSE.md",
+      "sha256": "f9e419540b58adfbeefd70a469212da568a2f849166946a852afc4480b64fb4b",
+      "section": "一次性 Standing Delegation 草案（供作者一次性决定）"
+    },
+    "workflow_directive": {
+      "artifact": "ELBA_WORLD_MAIN_GOVERNANCE_WORKFLOW_CALIBRATION_AND_CORRECTION_DIRECTIVE_v1.0.md",
+      "role": "METHODOLOGY_BASIS"
+    }
+  },
+  "delegated_scope": {
+    "routine_technical_and_archival_checkpoint": "AUTHORIZED",
+    "single_month_scoped_run_authority_on_frozen_qualified_infrastructure": "AUTHORIZED",
+    "work_evidence_review": "AUTHORIZED",
+    "non_material_anomaly_classification_and_disposition": "AUTHORIZED",
+    "freeze_candidate_generation_and_review": "AUTHORIZED",
+    "routine_scoped_freeze_and_canon": {
+      "authorized": true,
+      "conditions": [
+        "no open irreducible authorial choice",
+        "no unresolved material anomaly",
+        "no HWS Core material change",
+        "no official realization/seed/model-form material change",
+        "no Foundational Canon or authorial world-structure change",
+        "no reroll/replacement proposal"
+      ]
+    },
+    "canonical_timeline_generation_and_maintenance": "AUTHORIZED",
+    "formal_historical_prose_generation_and_governance": {
+      "authorized": true,
+      "must_follow": "HISTORICAL_PROSE_STYLE_STANDARD_v1.0"
+    },
+    "live_state_and_registry_update": "AUTHORIZED",
+    "next_month_readiness_and_scoped_authority_preparation": "AUTHORIZED",
+    "automatic_future_execution": "PROHIBITED"
+  },
+  "reserved_project_author_scope": {
+    "foundational_canon_change": "PROJECT_AUTHOR_REQUIRED",
+    "authorial_world_structure_change": "PROJECT_AUTHOR_REQUIRED",
+    "hws_core_material_change": "PROJECT_AUTHOR_REQUIRED",
+    "official_realization_material_change": "PROJECT_AUTHOR_REQUIRED",
+    "seed_draw_model_form_material_change": "PROJECT_AUTHOR_REQUIRED",
+    "unresolved_material_historical_ambiguity": "PROJECT_AUTHOR_REQUIRED",
+    "major_canon_interpretation_choice": "PROJECT_AUTHOR_REQUIRED",
+    "reroll_or_replacement_proposal": "PROJECT_AUTHOR_REQUIRED",
+    "project_constitution_change": "PROJECT_AUTHOR_REQUIRED",
+    "delegation_scope_change": "PROJECT_AUTHOR_REQUIRED",
+    "external_action_that_must_be_performed_by_project_author": "PROJECT_AUTHOR_REQUIRED"
+  },
+  "author_interruption_policy": {
+    "routine_checkpoint": "DO_NOT_ESCALATE",
+    "routine_qualification_or_integrity_check": "DO_NOT_ESCALATE_UNLESS_REQUALIFICATION_TRIGGER_EXISTS",
+    "ordinary_warning": "DO_NOT_ESCALATE_BEFORE_MAIN_GOVERNANCE_MATERIALITY_REVIEW",
+    "mechanical_monthly_authorization": "MAIN_GOVERNANCE_MAY_ISSUE_WITHIN_DELEGATED_SCOPE",
+    "multiple_true_author_issues": "AGGREGATE_INTO_ONE_AUTHOR_DOCKET",
+    "one_author_docket_required": true
+  },
+  "monthly_execution_policy": {
+    "each_official_batch_requires_scoped_single_use_authority": true,
+    "issuer_under_this_delegation": "MAIN_GOVERNANCE",
+    "months_per_authority": 1,
+    "hard_stop_required": true,
+    "no_automatic_retry": true,
+    "no_reroll": true,
+    "no_outcome_selection": true,
+    "no_automatic_future_run": true,
+    "new_month_alone_is_not_requalification_trigger": true
+  },
+  "requalification_policy": {
+    "persistent_qualified_infrastructure": true,
+    "normal_monthly_mode": "PER_RUN_IDENTITY_AND_PREFLIGHT",
+    "requalification_triggers": [
+      "material HWS Core change",
+      "material Capability change",
+      "material controller or execution-profile change",
+      "qualified environment integrity break",
+      "regression",
+      "semantic divergence",
+      "explicit governance requirement"
+    ]
+  },
+  "historical_product_policy": {
+    "project_final_product": "TRUSTWORTHY_OPEN_HISTORY",
+    "required_downstream_chain": [
+      "actual history",
+      "Canon",
+      "Canonical Timeline",
+      "formal historical prose"
+    ],
+    "engineering_and_governance_role": "ASSURANCE_LAYER_NOT_FINAL_PRODUCT"
+  },
+  "non_effects": [
+    "does not modify January 1891 Canon or its scoped freeze",
+    "does not modify Foundational Canon",
+    "does not modify HWS Core",
+    "does not modify the official realization, seed, draws, or model forms",
+    "does not authorize reroll or replacement",
+    "does not authorize automatic future execution",
+    "does not itself execute February 1891",
+    "does not rebuild any large Project State Checkpoint",
+    "does not require monthly Windows/hwsctl requalification"
+  ],
+  "supersession_effect": {
+    "supersedes_methodology": [
+      "routine Project Author acceptance for ordinary archive/current-state checkpoints",
+      "mechanical requirement for Project Author signature on every routine monthly continuation authority",
+      "automatic escalation of ordinary warnings or non-material anomalies"
+    ],
+    "does_not_supersede": [
+      "existing immutable historical checkpoint bytes",
+      "existing formal January Canon/Freeze decision",
+      "existing qualification evidence",
+      "existing raw simulation artifacts"
+    ]
+  },
+  "revocation_or_amendment": {
+    "authority": "PROJECT_AUTHOR_ONLY",
+    "method": "NEW_EXPLICIT_HASH_BOUND_GOVERNANCE_ARTIFACT",
+    "silent_expansion_or_reduction": "PROHIBITED"
+  }
+}

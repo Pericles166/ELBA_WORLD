@@ -1,0 +1,17 @@
+{
+  "schema": "HWS350-CONSUMER-CONTRACT-REPORT-1",
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "probe_path": "provenance/consumer_contract/HWS_STATIC_CAPABILITY_PROBE.py",
+  "probe_sha256": "aa0da44c838204b7f1cab6099e19f696ef874f976be273127ecc3dd6f49ca401",
+  "probe_modified": false,
+  "hws_authorized": false,
+  "semantic_mismatch_reproduced": false,
+  "member_count_threshold_field_ignored_by_current_evaluator": false,
+  "final_authorization_state": "FAIL_CLOSED",
+  "fail_closed_reason": "MIXED_OR_UNVERSIONED_PROCEDURE_SEMANTICS",
+  "note": "The probe's own status label is fixed consumer text. The decisive machine fields above show that the prior false authorization is eliminated without editing the probe.",
+  "consumer_pack_status": "Europe-1890 Pack = NOT_QUALIFIED / BLOCKED_AT_EP7",
+  "mainline_continued": false,
+  "evidence": "provenance/AUDIT_3.5.0.json#consumer.ep7_exact_probe_fail_closed"
+}

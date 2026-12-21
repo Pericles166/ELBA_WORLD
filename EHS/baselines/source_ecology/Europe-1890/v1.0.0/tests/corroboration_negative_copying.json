@@ -1,0 +1,16 @@
+{
+  "status": "CORROBORATED_MULTI_ROUTE",
+  "claimed_independent_count": 2,
+  "evidence_objects": [
+    {
+      "origin_route_ids": [
+        "ROUTE_EXEC_ADMIN"
+      ]
+    },
+    {
+      "origin_route_ids": [
+        "ROUTE_EXEC_ADMIN"
+      ]
+    }
+  ]
+}

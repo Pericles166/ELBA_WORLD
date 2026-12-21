@@ -1,0 +1,31 @@
+{
+  "schema": "HWSCTL-JOB-1",
+  "job_id": "EXAMPLE_NONCANONICAL_ONE_MONTH",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "operation": "NONCANONICAL_RUN",
+  "months": 1,
+  "input": {
+    "checkpoint": "sources/day1_launch_v1.0.2/checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+    "checkpoint_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0"
+  },
+  "authority": {
+    "schema": "HWSCTL-NONCANONICAL-AUTHORITY-1",
+    "project": "ELBA_WORLD_EUROPE_1890",
+    "grantor": "PROJECT_AUTHOR",
+    "job_id": "EXAMPLE_NONCANONICAL_ONE_MONTH",
+    "operation": "NONCANONICAL_RUN",
+    "input_checkpoint_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+    "months": 1,
+    "self_granted": false,
+    "official_project_tick_authorized": false,
+    "canon_authority": false,
+    "reroll": false,
+    "automatic_retry": false,
+    "status": "FORMAL_PROJECT_AUTHOR_NONCANONICAL_GRANT"
+  },
+  "policy": {
+    "automatic_retry": false,
+    "reroll": false,
+    "canon_authority": false
+  }
+}

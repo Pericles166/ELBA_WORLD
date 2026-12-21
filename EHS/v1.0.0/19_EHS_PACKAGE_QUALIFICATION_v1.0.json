@@ -1,0 +1,96 @@
+{
+  "schema": "ELBA-EHS-PACKAGE-QUALIFICATION-1",
+  "artifact_id": "ELBA_HISTORIOGRAPHICAL_SYSTEM_V1_PACKAGE_QUALIFICATION",
+  "version": "1.0.0",
+  "status": "QUALIFIED",
+  "classification": "PASS_EHS_V1_METHODOLOGY_AND_CONTROL_CONTRACTS",
+  "scope": [
+    "methodology/document integrity",
+    "JSON Schema meta-validation",
+    "positive/negative policy controls",
+    "Writer Firewall",
+    "numeric maturity-score prohibition",
+    "monthly-historiography decoupling",
+    "HWS non-interference design review"
+  ],
+  "tests": {
+    "json_parse:12_EHS_HWS_CORE_CHANGE_ASSESSMENT_v1.0.json": "PASS",
+    "json_parse:13_EHS_CURRENT_STATE_AND_RESEARCH_AGENDA_1891_02_v1.0.json": "PASS",
+    "json_parse:14_EHS_SUPERSESSION_AND_PROSE_DISPOSITION_v1.0.json": "PASS",
+    "json_parse:15_EHS_AUTHORITY_AND_ACTIVATION_v1.0.json": "PASS",
+    "json_parse:schemas/evidence_claim.schema.json": "PASS",
+    "json_parse:schemas/interpretation.schema.json": "PASS",
+    "json_parse:schemas/red_team.schema.json": "PASS",
+    "json_parse:schemas/research_question.schema.json": "PASS",
+    "json_parse:schemas/revision.schema.json": "PASS",
+    "json_parse:schemas/source_observability.schema.json": "PASS",
+    "json_parse:schemas/synthesis_packet.schema.json": "PASS",
+    "json_parse:tests/evidence_positive.json": "PASS",
+    "json_parse:tests/research_negative_numeric_score.json": "PASS",
+    "json_parse:tests/research_positive.json": "PASS",
+    "json_parse:tests/synthesis_negative_firewall.json": "PASS",
+    "json_parse:tests/synthesis_positive.json": "PASS",
+    "schema_meta:evidence_claim.schema.json": "PASS",
+    "schema_meta:interpretation.schema.json": "PASS",
+    "schema_meta:red_team.schema.json": "PASS",
+    "schema_meta:research_question.schema.json": "PASS",
+    "schema_meta:revision.schema.json": "PASS",
+    "schema_meta:source_observability.schema.json": "PASS",
+    "schema_meta:synthesis_packet.schema.json": "PASS",
+    "policy_test:research_positive": "PASS",
+    "policy_test:research_negative_numeric_score": "PASS",
+    "policy_test:evidence_positive": "PASS",
+    "policy_test:synthesis_positive": "PASS",
+    "policy_test:synthesis_negative_firewall": "PASS",
+    "semantic_contract:ontology_epistemology_separation": "PASS",
+    "semantic_contract:four_clocks": "PASS",
+    "semantic_contract:question_not_calendar": "PASS",
+    "semantic_contract:no_fixed_waiting_period": "PASS",
+    "semantic_contract:horizon_sensitivity_no_score": "PASS",
+    "semantic_contract:writer_firewall": "PASS",
+    "semantic_contract:raw_hws_forbidden_to_writer": "PASS",
+    "semantic_contract:monthly_prose_no_longer_mandatory": "PASS",
+    "semantic_contract:no_new_mature_synthesis_normal": "PASS",
+    "semantic_contract:dual_review": "PASS",
+    "semantic_contract:hws_core_unchanged": "PASS",
+    "semantic_contract:anti_ai_literary_audit": "PASS"
+  },
+  "test_details": {
+    "research_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "research_negative_numeric_score": {
+      "passed": false,
+      "errors": [
+        "numeric_maturity_score_prohibited"
+      ]
+    },
+    "evidence_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "synthesis_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "synthesis_negative_firewall": {
+      "passed": false,
+      "errors": [
+        "forbidden_writer_keys:raw_events"
+      ]
+    }
+  },
+  "hws_core_change_assessment": "NO_HWS_CORE_CHANGE_REQUIRED_FOR_EHS_V1",
+  "simulation_execution": {
+    "ticks_executed_by_qualification": 0,
+    "future_outcomes_inspected": false,
+    "march_1891_authorized": false,
+    "march_1891_executed": false
+  },
+  "limitations": [
+    "Europe-1890 Source Ecology baseline is not yet modeled; status remains INITIAL_MODEL_REQUIRED.",
+    "EHS v1.0 does not claim to resolve all disputes in philosophy of history.",
+    "No HWS/Capability numerical semantics are requalified because EHS v1.0 does not change them."
+  ]
+}

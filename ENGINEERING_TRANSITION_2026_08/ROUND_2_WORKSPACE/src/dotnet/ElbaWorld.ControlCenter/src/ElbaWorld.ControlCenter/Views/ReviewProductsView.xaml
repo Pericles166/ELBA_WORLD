@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.ReviewProductsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Independent review synthesis revisions and products">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Review synthesis and product sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition Width="2*"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <GroupBox Header="Sealed submissions, review, adjudication, and revision"><DataGrid ItemsSource="{Binding Items}" AutoGenerateColumns="True" IsReadOnly="True" AutomationProperties.Name="Independent review equivalent table"/></GroupBox>
+      <StackPanel Grid.Column="1" Margin="8,0,0,0"><GroupBox Header="Structural independence"><TextBlock Text="Submitter and reviewer identities, mutable contexts, frozen packet, supplemental evidence, and access log are evaluated structurally." TextWrapping="Wrap"/></GroupBox><controls:PermissionBadge Margin="0,8,0,0"/><controls:IntegrityBadge Margin="0,8,0,0"/></StackPanel>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

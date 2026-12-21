@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class SourcesObservationsViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Sources & Observations", "ehs-query-service", "QueryObservations", ["observation.create", "observation.revise", "evidence_admission.validate", "evidence_admission.commit"], "elba://observations", "Generated and external sources, access events, immutable observations, custody, uncertainty, and evidence admission.", ["Source-family ecology and silence", "Immutable source instances", "Access events and custody", "Observation extraction queue", "Evidence admission queue", "Global coverage gaps"]);

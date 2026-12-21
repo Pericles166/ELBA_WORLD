@@ -1,0 +1,149 @@
+{
+  "schema": "ELBA-WORLD-OFFICIAL-LOCAL-CONTINUATION-AUTHORITY-QUALIFICATION-1",
+  "project": "厄尔巴岛世界 / ELBA_WORLD_EUROPE_1890",
+  "artifact_id": "ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION",
+  "artifact_version": "1.0",
+  "decision_time": "2026-08-17T16:55:00+08:00",
+  "issued_by": "PROJECT_AUTHOR_DIRECTED_MAIN_GOVERNANCE",
+  "author_instruction": "建立一个很小、很明确的 Official Local Continuation Authority / Qualification",
+  "classification": "GOVERNANCE_CONTINUATION_QUALIFIED_RUNTIME_ACTIVATION_PENDING",
+  "status": "CURRENT_AUTHORITY",
+  "purpose": "Establish the sole qualified governance contract for any future official local continuation of the Europe-1890 actual-history chain after the January 1891 scoped Canon freeze, without authorizing any new month or executing any post-January tick.",
+  "authority_chain": {
+    "accepted_project_state_checkpoint": {
+      "artifact": "ELBA_WORLD_PROJECT_STATE_CHECKPOINT_1891_01_LOCAL_READY_v1.0.zip",
+      "sha256": "ff776ad60aee5ab30fada03c0f07d7078d1019ee9a01fbfc559b3620501f89a4",
+      "acceptance_sha256": "876adebdb28b08b6dc09647d67e7ec75c007d5aa579f89d985d10bd149e5687a"
+    },
+    "january_freeze_gate_project_author_decision": {
+      "artifact": "ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+      "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859",
+      "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE",
+      "canonical_boundary": "1891-01-31T24:00:00"
+    },
+    "hws_core": {
+      "version": "3.5.0",
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+    },
+    "europe1890_capability_pack": {
+      "version": "1.3.1",
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+      "campaign_qualification_acceptance_sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b"
+    },
+    "historical_day1_launch_package": {
+      "version": "1.0.2",
+      "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+      "role": "RUN001_HISTORICAL_EXECUTION_DEPENDENCY_NOT_REUSABLE_AUTHORITY"
+    },
+    "run001_attempt3": {
+      "package_sha256": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+      "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+      "role": "CANONICAL_ACTUAL_HISTORY_SOURCE"
+    },
+    "windows_execution_platform_qualification": {
+      "artifact": "EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json",
+      "sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+      "classification": "QUALIFIED",
+      "execution_profile_id": "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1"
+    },
+    "hwsctl_controller": {
+      "version": "1.0.0",
+      "payload_sha256": "cd96e527959218a5c6afac995643196613b1c7bf123ecb5fefdf34a1b6a2d3c2",
+      "qualification_artifact_sha256": "1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+      "qualification_evidence_zip_sha256": "dc91e44c6f71e812b70355fe52269c5f9db5f97d1e23d315aadc4e9614e6103a",
+      "classification": "QUALIFIED"
+    }
+  },
+  "sole_continuation_head": {
+    "boundary": "1891-01-31T24:00:00",
+    "source": "Run 001 Attempt 3 full postbatch checkpoint",
+    "checkpoint_file_sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af",
+    "checkpoint_payload_sha256": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717",
+    "final_state_semantic_hash": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0",
+    "final_event_hash": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a",
+    "committed_event_count": 22,
+    "contribution_count": 21,
+    "state_only_resume": "PROHIBITED",
+    "raw_output_mutation": "PROHIBITED"
+  },
+  "qualification_basis": {
+    "method": "ZERO_TICK_COMPOSITIONAL_QUALIFICATION",
+    "reason": "A post-January dry-run would reveal future stochastic outcomes before official authorization and would violate the project's no-future-peek discipline. Qualification therefore binds already-qualified checkpoint, platform, and controller evidence without running February.",
+    "checks_relied_upon": [
+      "January Freeze Gate continuation checkpoint identity PASS.",
+      "January official event replay exact on Windows PASS.",
+      "Windows native bitwise determinism 3/3 PASS and matches prior Windows fingerprint.",
+      "hwsctl controller qualification 3/3 byte-exact and matches L2-C Windows fingerprint.",
+      "hwsctl doctor pre/post qualification PASS.",
+      "Protected authoritative artifacts unchanged.",
+      "Official-month negative test remains fail-closed."
+    ],
+    "post_january_ticks_executed_for_this_qualification": 0,
+    "future_outcomes_inspected": false,
+    "february_noncanonical_probe_performed": false
+  },
+  "qualified_official_local_lane": {
+    "execution_platform": "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1",
+    "controller": "hwsctl v1.0 qualified control plane, or a formally qualified successor that preserves this contract",
+    "simulation_runtime": "D:\\HWS\\envs\\europe1890-win31210\\Scripts\\python.exe",
+    "continuation_input": "EXACT_FULL_POSTBATCH_CHECKPOINT_ONLY",
+    "months_per_authority": 1,
+    "automatic_retry": false,
+    "reroll": false,
+    "outcome_selection": false,
+    "output_isolation_required": true,
+    "one_shot_latch_required": true,
+    "protected_artifact_pre_post_hash_check_required": true,
+    "post_run_replay_required": true,
+    "post_run_checkpoint_validation_required": true,
+    "post_run_evidence_package_required": true,
+    "post_run_result_manifest_required": true,
+    "canon_status_after_execution": "VALID_ACTUAL_OUTPUT_PENDING_SEPARATE_FREEZE_GATE_DECISION"
+  },
+  "monthly_authorization_contract": {
+    "required_for_every_official_month": true,
+    "must_bind": [
+      "exact start checkpoint SHA-256 and checkpoint payload hash",
+      "start and intended end boundary",
+      "exact qualified execution profile",
+      "exact qualified controller version/qualification",
+      "one month only",
+      "no retry / no reroll / no outcome selection",
+      "explicit Project Author authorization"
+    ],
+    "authority_is_single_use": true,
+    "authority_cannot_be_reused_for_next_month": true,
+    "execution_success_does_not_self_grant_canon": true
+  },
+  "runtime_controller_state": {
+    "hwsctl_v1_0_official_month_run": "HARD_LOCKED_BY_CODE",
+    "formal_continuation_qualification_prerequisite": "SATISFIED_BY_THIS_ARTIFACT",
+    "separate_month_authorization_prerequisite": "NOT_YET_SATISFIED",
+    "runtime_official_mode_activation": "PENDING_ONE_TIME_GENERIC_CONTROLLER_POLICY_EXTENSION",
+    "activation_rule": "The controller may only be extended to accept OFFICIAL_MONTH_RUN by validating this exact continuation qualification plus a separate single-use monthly Project Author authority. The extension must not modify HWS simulation semantics or the frozen Europe-1890 runtime."
+  },
+  "grants": [
+    "The January canonical full postbatch checkpoint is the sole legal continuation head.",
+    "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1 is the qualified native platform for future official local continuation.",
+    "The qualified hwsctl control-plane architecture is the required orchestration layer for future official local continuation.",
+    "The formal continuation-qualification prerequisite for future official local execution is satisfied."
+  ],
+  "does_not_grant": [
+    "February 1891 authorization",
+    "official second tick authorization",
+    "permission to execute any post-January month now",
+    "immediate hwsctl OFFICIAL_MONTH_RUN runtime unlock",
+    "reroll, retry, alternate realization, or outcome selection",
+    "Canon status for any future output",
+    "permission to modify January Canon, raw Run001 output, or the frozen Europe-1890 runtime"
+  ],
+  "current_governance_state_after_this_artifact": {
+    "january_1891": "CANON_FROZEN",
+    "canonical_boundary": "1891-01-31T24:00:00",
+    "official_local_continuation_governance_basis": "QUALIFIED",
+    "runtime_official_mode": "LOCKED_PENDING_GENERIC_POLICY_ACTIVATION",
+    "february_1891": "NOT_AUTHORIZED",
+    "official_second_tick": "NOT_AUTHORIZED",
+    "next_decision": "Complete the one-time generic hwsctl official-mode policy activation under this qualification, then Project Author may separately consider February 1891 authorization."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema": "ELBA-EHRP-STATUS-1",
+  "pilot": "EHRP-1891-01-02",
+  "version": "1.0.0",
+  "status": "QUALIFIED_PENDING_LOCAL_ACTIVATION",
+  "classification": "PASS_EHRP_1891_01_02_EVIDENCE_HORIZON_RECONSTRUCTION_AND_CONTROLS",
+  "canonical_frontier": "1891-02-28T24:00:00",
+  "H0_public_evidence_count": 0,
+  "H1_institutional_evidence_count": 8,
+  "general_history": "NOT_TRIGGERED",
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED"
+}

@@ -1,0 +1,1962 @@
+{
+  "actor_count": 233,
+  "actors": [
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ANH::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:anh-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:anh"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ANH::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:anh-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:anh"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ANH::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:anh-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:anh"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "AUT::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:aut-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:aut"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "AUT::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:aut-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:aut"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "AUT::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:aut-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:aut"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BAD::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bad-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bad"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BAD::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bad-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bad"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BAD::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bad-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bad"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BAV::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bav-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bav"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BAV::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bav-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bav"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BAV::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bav-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bav"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BEL::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bel-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bel"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BEL::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bel-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bel"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BEL::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bel-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bel"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRA_TRANS::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bra-trans-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bra-trans"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRA_TRANS::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bra-trans-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bra-trans"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRA_TRANS::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bra-trans-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bra-trans"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRE::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bre-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bre"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRE::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bre-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bre"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRE::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bre-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bre"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRU::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bru-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bru"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRU::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bru-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bru"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BRU::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bru-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bru"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BUL::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bul-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bul"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BUL::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bul-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bul"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "BUL::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:bul-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bul"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "CHE::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:che-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:che"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "CHE::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:che-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:che"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "CHE::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:che-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:che"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "CSA::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:csa-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:csa"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "CSA::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:csa-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:csa"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "CSA::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:csa-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:csa"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "DNK::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:dnk-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:dnk"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "DNK::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:dnk-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:dnk"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "DNK::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:dnk-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:dnk"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "EGY::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:egy-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:egy"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "EGY::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:egy-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:egy"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "EGY::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:egy-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:egy"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ELB::crown",
+      "role_token": "crown",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:elb-crown",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:elb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ELB::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:elb-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:elb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ELB::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:elb-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:elb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ELB::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:elb-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:elb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ESP::crown",
+      "role_token": "crown",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:esp-crown",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:esp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ESP::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:esp-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:esp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ESP::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:esp-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:esp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ESP::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:esp-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:esp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ESP::senate",
+      "role_token": "senate",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:esp-senate",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:esp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "FRA_2E::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:fra-2e-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-2e"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "FRA_2E::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:fra-2e-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-2e"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "FRA_2E::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:fra-2e-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-2e"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "FRA_CITY::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:fra-city-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-city"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "FRA_CITY::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:fra-city-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-city"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "FRA_CITY::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:fra-city-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-city"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GBR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GBR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GBR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GBR_CAN::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-can-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr-can"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GBR_CAN::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-can-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr-can"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GBR_CAN::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-can-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr-can"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_AUSTRIAN_CHAIR_PRINCIPAL_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::chair::AUT",
+      "role_token": "chair::AUT",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-chair-aut",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:aut"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::ANH",
+      "role_token": "delegate::ANH",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-anh",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:anh"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::AUT",
+      "role_token": "delegate::AUT",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-aut",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:aut"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::BAD",
+      "role_token": "delegate::BAD",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-bad",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bad"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::BAV",
+      "role_token": "delegate::BAV",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-bav",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bav"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::BRE",
+      "role_token": "delegate::BRE",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-bre",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bre"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::BRU",
+      "role_token": "delegate::BRU",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-bru",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:bru"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::FRA_CITY",
+      "role_token": "delegate::FRA_CITY",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-fra-city",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:fra-city"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::HAM",
+      "role_token": "delegate::HAM",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-ham",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ham"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::HAN",
+      "role_token": "delegate::HAN",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-han",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:han"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::HES_DAR",
+      "role_token": "delegate::HES_DAR",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-hes-dar",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-dar"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::HES_KAS",
+      "role_token": "delegate::HES_KAS",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-hes-kas",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-kas"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::LIE",
+      "role_token": "delegate::LIE",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-lie",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lie"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::LIP",
+      "role_token": "delegate::LIP",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-lip",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lip"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::LUB",
+      "role_token": "delegate::LUB",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-lub",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lub"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::MEC_SCH",
+      "role_token": "delegate::MEC_SCH",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-mec-sch",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-sch"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::MEC_STR",
+      "role_token": "delegate::MEC_STR",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-mec-str",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-str"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::NAS",
+      "role_token": "delegate::NAS",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-nas",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nas"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::OLD",
+      "role_token": "delegate::OLD",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-old",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:old"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::PRU",
+      "role_token": "delegate::PRU",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-pru",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pru"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::REU_ELD",
+      "role_token": "delegate::REU_ELD",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-reu-eld",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-eld"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::REU_YNG",
+      "role_token": "delegate::REU_YNG",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-reu-yng",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-yng"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SAX",
+      "role_token": "delegate::SAX",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sax",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SAX_ALT",
+      "role_token": "delegate::SAX_ALT",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sax-alt",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-alt"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SAX_COB_GOT",
+      "role_token": "delegate::SAX_COB_GOT",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sax-cob-got",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-cob-got"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SAX_MEI",
+      "role_token": "delegate::SAX_MEI",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sax-mei",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-mei"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SAX_WEI",
+      "role_token": "delegate::SAX_WEI",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sax-wei",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-wei"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SCH_LIP",
+      "role_token": "delegate::SCH_LIP",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sch-lip",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-lip"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SCH_RUD",
+      "role_token": "delegate::SCH_RUD",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sch-rud",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-rud"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SCH_SON",
+      "role_token": "delegate::SCH_SON",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-sch-son",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-son"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::SHL_DUCHIES",
+      "role_token": "delegate::SHL_DUCHIES",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-shl-duchies",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:shl-duchies"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::WAL_PYR",
+      "role_token": "delegate::WAL_PYR",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-wal-pyr",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wal-pyr"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON; RUNTIME_COUNTRY_IS_MEMBER_STATE_NOT_COMPOSITE",
+      "legacy_actor_id": "GER_CONF::delegate::WUR",
+      "role_token": "delegate::WUR",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ger-conf-delegate-wur",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wur"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GRC::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:grc-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:grc"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GRC::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:grc-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:grc"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "GRC::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:grc-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:grc"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HAM::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ham-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ham"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HAM::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ham-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ham"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HAM::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ham-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ham"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HAN::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:han-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:han"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HAN::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:han-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:han"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HAN::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:han-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:han"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HES_DAR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hes-dar-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-dar"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HES_DAR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hes-dar-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-dar"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HES_DAR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hes-dar-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-dar"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HES_KAS::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hes-kas-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-kas"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HES_KAS::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hes-kas-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-kas"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HES_KAS::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hes-kas-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hes-kas"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HUN_KINGDOM::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hun-kingdom-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hun-kingdom"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HUN_KINGDOM::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hun-kingdom-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hun-kingdom"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "HUN_KINGDOM::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:hun-kingdom-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:hun-kingdom"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON",
+      "legacy_actor_id": "ITA_CONF::delegate::ELB",
+      "role_token": "delegate::ELB",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ita-conf-delegate-elb",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:elb"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON",
+      "legacy_actor_id": "ITA_CONF::delegate::MUR_SOUTH",
+      "role_token": "delegate::MUR_SOUTH",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ita-conf-delegate-mur-south",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mur-south"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON",
+      "legacy_actor_id": "ITA_CONF::delegate::PAP",
+      "role_token": "delegate::PAP",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ita-conf-delegate-pap",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pap"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON",
+      "legacy_actor_id": "ITA_CONF::delegate::SAV_ITA",
+      "role_token": "delegate::SAV_ITA",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ita-conf-delegate-sav-ita",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sav-ita"
+    },
+    {
+      "adapter_identity_semantics": "TECHNICAL_INSTITUTIONAL_DELEGATION_AGENT_NOT_A_HISTORICAL_PERSON",
+      "legacy_actor_id": "ITA_CONF::delegate::SMR",
+      "role_token": "delegate::SMR",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ita-conf-delegate-smr",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:smr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LIE::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lie-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lie"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LIE::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lie-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lie"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LIE::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lie-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lie"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LIP::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lip-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lip"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LIP::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lip-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lip"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LIP::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lip-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lip"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LUB::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lub-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lub"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LUB::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lub-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lub"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LUB::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lub-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lub"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LUX::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lux-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lux"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LUX::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lux-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lux"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "LUX::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:lux-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:lux"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MAH_SDN::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mah-sdn-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mah-sdn"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MAH_SDN::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mah-sdn-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mah-sdn"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MAH_SDN::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mah-sdn-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mah-sdn"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEC_SCH::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mec-sch-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-sch"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEC_SCH::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mec-sch-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-sch"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEC_SCH::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mec-sch-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-sch"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEC_STR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mec-str-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-str"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEC_STR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mec-str-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-str"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEC_STR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mec-str-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mec-str"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEX_EMP::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mex-emp-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mex-emp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEX_EMP::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mex-emp-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mex-emp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MEX_EMP::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mex-emp-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mex-emp"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MNE::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mne-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mne"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MNE::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mne-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mne"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MNE::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mne-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mne"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MUR_SOUTH::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mur-south-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mur-south"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MUR_SOUTH::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mur-south-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mur-south"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "MUR_SOUTH::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:mur-south-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:mur-south"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NAS::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nas-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nas"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NAS::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nas-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nas"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NAS::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nas-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nas"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NLD::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nld-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nld"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NLD::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nld-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nld"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NLD::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nld-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nld"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NOR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nor-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nor"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NOR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nor-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nor"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "NOR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:nor-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:nor"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "OLD::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:old-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:old"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "OLD::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:old-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:old"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "OLD::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:old-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:old"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "OTT::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ott-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ott"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "OTT::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ott-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ott"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "OTT::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:ott-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:ott"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PAP::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:pap-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pap"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PAP::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:pap-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pap"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PAP::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:pap-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pap"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PRT::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:prt-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:prt"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PRT::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:prt-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:prt"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PRT::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:prt-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:prt"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PRU::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:pru-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pru"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PRU::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:pru-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pru"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "PRU::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:pru-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:pru"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "REU_ELD::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:reu-eld-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-eld"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "REU_ELD::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:reu-eld-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-eld"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "REU_ELD::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:reu-eld-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-eld"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "REU_YNG::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:reu-yng-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-yng"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "REU_YNG::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:reu-yng-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-yng"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "REU_YNG::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:reu-yng-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:reu-yng"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "RHE_SYS::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rhe-sys-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rhe-sys"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "RHE_SYS::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rhe-sys-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rhe-sys"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "RHE_SYS::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rhe-sys-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rhe-sys"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ROU::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rou-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rou"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ROU::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rou-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rou"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "ROU::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rou-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rou"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "RUS::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rus-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rus"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "RUS::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rus-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rus"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "RUS::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:rus-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:rus"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAV_ITA::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sav-ita-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sav-ita"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAV_ITA::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sav-ita-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sav-ita"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAV_ITA::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sav-ita-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sav-ita"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_ALT::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-alt-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-alt"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_ALT::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-alt-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-alt"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_ALT::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-alt-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-alt"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_COB_GOT::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-cob-got-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-cob-got"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_COB_GOT::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-cob-got-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-cob-got"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_COB_GOT::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-cob-got-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-cob-got"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_MEI::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-mei-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-mei"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_MEI::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-mei-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-mei"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_MEI::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-mei-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-mei"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_WEI::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-wei-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-wei"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_WEI::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-wei-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-wei"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SAX_WEI::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sax-wei-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sax-wei"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_LIP::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-lip-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-lip"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_LIP::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-lip-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-lip"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_LIP::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-lip-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-lip"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_RUD::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-rud-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-rud"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_RUD::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-rud-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-rud"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_RUD::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-rud-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-rud"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_SON::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-son-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-son"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_SON::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-son-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-son"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SCH_SON::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:sch-son-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:sch-son"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SHL_DUCHIES::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:shl-duchies-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:shl-duchies"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SHL_DUCHIES::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:shl-duchies-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:shl-duchies"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SHL_DUCHIES::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:shl-duchies-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:shl-duchies"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SMR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:smr-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:smr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SMR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:smr-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:smr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SMR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:smr-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:smr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SRB::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:srb-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:srb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SRB::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:srb-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:srb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SRB::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:srb-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:srb"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SWE::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:swe-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:swe"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SWE::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:swe-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:swe"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "SWE::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:swe-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:swe"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "USA::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:usa-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:usa"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "USA::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:usa-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:usa"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "USA::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:usa-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:usa"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "WAL_PYR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:wal-pyr-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wal-pyr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "WAL_PYR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:wal-pyr-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wal-pyr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "WAL_PYR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:wal-pyr-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wal-pyr"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "WUR::government",
+      "role_token": "government",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:wur-government",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wur"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "WUR::military",
+      "role_token": "military",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:wur-military",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wur"
+    },
+    {
+      "adapter_identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+      "legacy_actor_id": "WUR::opposition",
+      "role_token": "opposition",
+      "truth_access": "LEGACY_ACTOR_LOCAL_EPISTEMIC_PROJECTION_ONLY",
+      "v3_actor_id": "urn:elba:v3:actor:europe1890:wur-opposition",
+      "v3_entity_id": "urn:elba:v3:entity:europe1890:wur"
+    }
+  ],
+  "agency_registries": {
+    "action_contracts": {
+      "legacy_pointer": "/agency/action_contracts",
+      "record_count": 27,
+      "v3_projection": "ACTION_CONTRACTS"
+    },
+    "authority_edges": {
+      "legacy_pointer": "/agency/authority_edges",
+      "record_count": 723,
+      "v3_projection": "AUTHORITY_EDGES"
+    },
+    "authorization_lifecycle_history": {
+      "legacy_pointer": "/agency/authorization_lifecycle_history",
+      "record_count": 0,
+      "v3_projection": "AUTHORIZATION_LIFECYCLE_HISTORY"
+    },
+    "campaign_profile_layers": {
+      "legacy_pointer": "/agency/campaign_profile_layers",
+      "record_count": 4,
+      "v3_projection": "CAMPAIGN_PROFILE_LAYERS"
+    },
+    "deadline_queue": {
+      "legacy_pointer": "/agency/deadline_queue",
+      "record_count": 0,
+      "v3_projection": "DEADLINE_QUEUE"
+    },
+    "factions": {
+      "legacy_pointer": "/agency/factions",
+      "record_count": 116,
+      "v3_projection": "FACTIONS"
+    },
+    "institutions": {
+      "legacy_pointer": "/agency/institutions",
+      "record_count": 193,
+      "v3_projection": "INSTITUTIONS"
+    },
+    "lifecycle_history": {
+      "legacy_pointer": "/agency/lifecycle_history",
+      "record_count": 0,
+      "v3_projection": "LIFECYCLE_HISTORY"
+    },
+    "members": {
+      "legacy_pointer": "/agency/members",
+      "record_count": 108,
+      "v3_projection": "MEMBERS"
+    },
+    "offices": {
+      "legacy_pointer": "/agency/offices",
+      "record_count": 233,
+      "v3_projection": "OFFICES"
+    },
+    "organizations": {
+      "legacy_pointer": "/agency/organizations",
+      "record_count": 116,
+      "v3_projection": "ORGANIZATIONS"
+    },
+    "persons": {
+      "legacy_pointer": "/agency/persons",
+      "record_count": 233,
+      "v3_projection": "PERSONS"
+    },
+    "procedures": {
+      "legacy_pointer": "/agency/procedures",
+      "record_count": 200,
+      "v3_projection": "PROCEDURES"
+    },
+    "proposal_ledger": {
+      "legacy_pointer": "/agency/proposal_ledger",
+      "record_count": 0,
+      "v3_projection": "PROPOSAL_LEDGER"
+    },
+    "protected_target_registry": {
+      "legacy_pointer": "/agency/protected_target_registry",
+      "record_count": 2,
+      "v3_projection": "PROTECTED_TARGET_REGISTRY"
+    },
+    "temporary_authorizations": {
+      "legacy_pointer": "/agency/temporary_authorizations",
+      "record_count": 0,
+      "v3_projection": "TEMPORARY_AUTHORIZATIONS"
+    }
+  },
+  "rules": [
+    "legacy identifiers remain immutable aliases",
+    "mapping does not merge or split historical identity",
+    "mapping does not confer qualification, activation, Canon, or Actual status",
+    "unknown legacy semantics remain explicitly unresolved"
+  ],
+  "schema": "ELBA-V3-EUROPE1890-ACTOR-AGENCY-MAP-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\sources\\day1_launch_v1.0.2\\realization\\EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+  "source_sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+  "status": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+  "version": "1.0.0"
+}

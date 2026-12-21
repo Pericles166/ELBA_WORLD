@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Historiographical Red-Team Report",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "interpretation_id",
+    "decision",
+    "findings"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-RED-TEAM-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "interpretation_id": {
+      "type": "string"
+    },
+    "decision": {
+      "enum": [
+        "PASS_FOR_DESIGNATED_PRODUCT",
+        "PASS_WITH_EXPLICIT_LIMITS",
+        "RETURN_FOR_RESEARCH",
+        "MATERIAL_RIVAL_REQUIRES_MAIN_GOVERNANCE",
+        "AUTHOR_DOCKET_REQUIRED"
+      ]
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "material_objections_open": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": false
+}

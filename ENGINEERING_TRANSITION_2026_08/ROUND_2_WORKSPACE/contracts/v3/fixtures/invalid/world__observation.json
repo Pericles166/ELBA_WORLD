@@ -1,0 +1,54 @@
+{
+  "observer_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "observation_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "world_valid_time_scope": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "information_cutoff": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "source_refs": [],
+  "access_event_refs": [],
+  "method_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "extraction_output_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "uncertainty_refs": [],
+  "provenance_refs": []
+}

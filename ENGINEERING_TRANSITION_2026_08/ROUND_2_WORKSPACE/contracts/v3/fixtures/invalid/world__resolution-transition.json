@@ -1,0 +1,56 @@
+{
+  "target_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "from_profile_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "to_vector": {
+    "temporal": "AGGREGATE",
+    "spatial": "AGGREGATE",
+    "actor": "AGGREGATE",
+    "institutional": "AGGREGATE",
+    "material": "AGGREGATE",
+    "informational": "AGGREGATE",
+    "causal": "AGGREGATE",
+    "observational": "AGGREGATE"
+  },
+  "transition_type": "PROMOTE",
+  "effective_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "trigger_refs": [],
+  "loss_ledger": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "epistemic_realization": {},
+  "preserved_invariants": [],
+  "status": "PROPOSED"
+}

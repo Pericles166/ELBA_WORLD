@@ -1,0 +1,779 @@
+{
+  "authoritative_predecessor": "HWS 3.4.1 = FROZEN AUTHORITATIVE CORE",
+  "candidate_status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "canonical_freeze": "DISABLED",
+  "check_count": 19,
+  "checks": [
+    {
+      "check_id": "identity.single_version",
+      "evidence": {
+        "VERSION": "3.5.0",
+        "pyproject": "3.5.0",
+        "runtime": "3.5.0"
+      },
+      "passed": true
+    },
+    {
+      "check_id": "status.candidate_not_authoritative",
+      "evidence": "TECHNICALLY_QUALIFIED_CANDIDATE_PENDING_GOVERNANCE",
+      "passed": true
+    },
+    {
+      "check_id": "freeze.disabled",
+      "evidence": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+      "passed": true
+    },
+    {
+      "check_id": "freeze.certificate_impossible",
+      "evidence": "HWS 3.5.0 cannot issue a Canonical certificate: DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+      "passed": true
+    },
+    {
+      "check_id": "compound.weight_pass_count_fail_rejects",
+      "evidence": {
+        "affected_member_resolution": [],
+        "approval_weight": 0.7,
+        "approval_weight_exact": {
+          "canonical": "7/10",
+          "denominator": 10,
+          "numerator": 7
+        },
+        "conjunction": "ALL",
+        "decision": "rejected",
+        "effective_time": "1890-01-31T24:00:00",
+        "eligible_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "eligible_weight": 1.0,
+        "eligible_weight_exact": {
+          "canonical": "1/1",
+          "denominator": 1,
+          "numerator": 1
+        },
+        "expiry_deadline": null,
+        "final_authorization_state": "REJECTED",
+        "participating_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2"
+        ],
+        "participating_weight": 0.7,
+        "participating_weight_exact": {
+          "canonical": "7/10",
+          "denominator": 10,
+          "numerator": 7
+        },
+        "procedure_id": "A::procedure::audit_compound",
+        "proposal_causal_id": "a40efd9e9b9ace5984cb4ea69967fec8a70898a7d518ce5b69643a8ff0bca386",
+        "ratification_dependency": null,
+        "rejection_weight": 0.0,
+        "rejection_weight_exact": {
+          "canonical": "0/1",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "report_sha256": "f0560a47e44296e41f4cc3408608576fbf168c84ec4f275642e147ace602a406",
+        "required_consents": [],
+        "schema": "HWS35-PROCEDURE-REPORT-1",
+        "semantics_version": "HWS35-COMPOUND-1",
+        "stable_member_count_identities": {
+          "approving": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2"
+          ],
+          "ballot_offices_by_member": {
+            "AUDIT-MEMBER-1": [
+              "A::office::head_of_government"
+            ],
+            "AUDIT-MEMBER-2": [
+              "A::office::military_command"
+            ]
+          },
+          "eligible": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "participating": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2"
+          ],
+          "rejecting": []
+        },
+        "temporary_authorization_id": null,
+        "threshold_clauses": [
+          {
+            "basis": "APPROVAL_WEIGHT",
+            "clause_id": "AUDIT-WEIGHT-2-3",
+            "denominator": {
+              "canonical": "1/1",
+              "denominator": 1,
+              "numerator": 1
+            },
+            "denominator_basis": "ELIGIBLE",
+            "numerator": {
+              "canonical": "7/10",
+              "denominator": 10,
+              "numerator": 7
+            },
+            "passed": true,
+            "threshold": {
+              "canonical": "2/3",
+              "denominator": 3,
+              "numerator": 2
+            },
+            "value": {
+              "canonical": "7/10",
+              "denominator": 10,
+              "numerator": 7
+            }
+          },
+          {
+            "basis": "APPROVING_MEMBER_COUNT",
+            "clause_id": "AUDIT-COUNT-2-3",
+            "denominator": {
+              "canonical": "4/1",
+              "denominator": 1,
+              "numerator": 4
+            },
+            "denominator_basis": "ELIGIBLE",
+            "numerator": {
+              "canonical": "2/1",
+              "denominator": 1,
+              "numerator": 2
+            },
+            "passed": false,
+            "threshold": {
+              "canonical": "2/3",
+              "denominator": 3,
+              "numerator": 2
+            },
+            "value": {
+              "canonical": "1/2",
+              "denominator": 2,
+              "numerator": 1
+            }
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "check_id": "compound.count_pass_weight_fail_rejects",
+      "evidence": {
+        "affected_member_resolution": [],
+        "approval_weight": 0.6,
+        "approval_weight_exact": {
+          "canonical": "3/5",
+          "denominator": 5,
+          "numerator": 3
+        },
+        "conjunction": "ALL",
+        "decision": "rejected",
+        "effective_time": "1890-01-31T24:00:00",
+        "eligible_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "eligible_weight": 1.0,
+        "eligible_weight_exact": {
+          "canonical": "1/1",
+          "denominator": 1,
+          "numerator": 1
+        },
+        "expiry_deadline": null,
+        "final_authorization_state": "REJECTED",
+        "participating_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "participating_weight": 1.0,
+        "participating_weight_exact": {
+          "canonical": "1/1",
+          "denominator": 1,
+          "numerator": 1
+        },
+        "procedure_id": "A::procedure::audit_compound",
+        "proposal_causal_id": "a40efd9e9b9ace5984cb4ea69967fec8a70898a7d518ce5b69643a8ff0bca386",
+        "ratification_dependency": null,
+        "rejection_weight": 0.4,
+        "rejection_weight_exact": {
+          "canonical": "2/5",
+          "denominator": 5,
+          "numerator": 2
+        },
+        "report_sha256": "aa67d2520c6ebd7f0e354ccb80e12738a2fa96c44ab34c22c1766d5de19e3e24",
+        "required_consents": [],
+        "schema": "HWS35-PROCEDURE-REPORT-1",
+        "semantics_version": "HWS35-COMPOUND-1",
+        "stable_member_count_identities": {
+          "approving": [
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "ballot_offices_by_member": {
+            "AUDIT-MEMBER-1": [
+              "A::office::head_of_government"
+            ],
+            "AUDIT-MEMBER-2": [
+              "A::office::military_command"
+            ],
+            "AUDIT-MEMBER-3": [
+              "A::office::opposition_leader"
+            ],
+            "AUDIT-MEMBER-4": [
+              "A::office::audit_delegate_four"
+            ]
+          },
+          "eligible": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "participating": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "rejecting": [
+            "AUDIT-MEMBER-1"
+          ]
+        },
+        "temporary_authorization_id": null,
+        "threshold_clauses": [
+          {
+            "basis": "APPROVAL_WEIGHT",
+            "clause_id": "AUDIT-WEIGHT-2-3",
+            "denominator": {
+              "canonical": "1/1",
+              "denominator": 1,
+              "numerator": 1
+            },
+            "denominator_basis": "ELIGIBLE",
+            "numerator": {
+              "canonical": "3/5",
+              "denominator": 5,
+              "numerator": 3
+            },
+            "passed": false,
+            "threshold": {
+              "canonical": "2/3",
+              "denominator": 3,
+              "numerator": 2
+            },
+            "value": {
+              "canonical": "3/5",
+              "denominator": 5,
+              "numerator": 3
+            }
+          },
+          {
+            "basis": "APPROVING_MEMBER_COUNT",
+            "clause_id": "AUDIT-COUNT-2-3",
+            "denominator": {
+              "canonical": "4/1",
+              "denominator": 1,
+              "numerator": 4
+            },
+            "denominator_basis": "ELIGIBLE",
+            "numerator": {
+              "canonical": "3/1",
+              "denominator": 1,
+              "numerator": 3
+            },
+            "passed": true,
+            "threshold": {
+              "canonical": "2/3",
+              "denominator": 3,
+              "numerator": 2
+            },
+            "value": {
+              "canonical": "3/4",
+              "denominator": 4,
+              "numerator": 3
+            }
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "check_id": "compound.all_axes_pass_authorizes",
+      "evidence": {
+        "affected_member_resolution": [],
+        "approval_weight": 0.9,
+        "approval_weight_exact": {
+          "canonical": "9/10",
+          "denominator": 10,
+          "numerator": 9
+        },
+        "conjunction": "ALL",
+        "decision": "authorized",
+        "effective_time": "1890-01-31T24:00:00",
+        "eligible_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "eligible_weight": 1.0,
+        "eligible_weight_exact": {
+          "canonical": "1/1",
+          "denominator": 1,
+          "numerator": 1
+        },
+        "expiry_deadline": null,
+        "final_authorization_state": "AUTHORIZED",
+        "participating_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "participating_weight": 1.0,
+        "participating_weight_exact": {
+          "canonical": "1/1",
+          "denominator": 1,
+          "numerator": 1
+        },
+        "procedure_id": "A::procedure::audit_compound",
+        "proposal_causal_id": "a40efd9e9b9ace5984cb4ea69967fec8a70898a7d518ce5b69643a8ff0bca386",
+        "ratification_dependency": null,
+        "rejection_weight": 0.1,
+        "rejection_weight_exact": {
+          "canonical": "1/10",
+          "denominator": 10,
+          "numerator": 1
+        },
+        "report_sha256": "8664394e6d0eb159b25dafda25780787d101f8e6da3796ba7d0ae00a3f72f808",
+        "required_consents": [],
+        "schema": "HWS35-PROCEDURE-REPORT-1",
+        "semantics_version": "HWS35-COMPOUND-1",
+        "stable_member_count_identities": {
+          "approving": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3"
+          ],
+          "ballot_offices_by_member": {
+            "AUDIT-MEMBER-1": [
+              "A::office::head_of_government"
+            ],
+            "AUDIT-MEMBER-2": [
+              "A::office::military_command"
+            ],
+            "AUDIT-MEMBER-3": [
+              "A::office::opposition_leader"
+            ],
+            "AUDIT-MEMBER-4": [
+              "A::office::audit_delegate_four"
+            ]
+          },
+          "eligible": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "participating": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "rejecting": [
+            "AUDIT-MEMBER-4"
+          ]
+        },
+        "temporary_authorization_id": null,
+        "threshold_clauses": [
+          {
+            "basis": "APPROVAL_WEIGHT",
+            "clause_id": "AUDIT-WEIGHT-2-3",
+            "denominator": {
+              "canonical": "1/1",
+              "denominator": 1,
+              "numerator": 1
+            },
+            "denominator_basis": "ELIGIBLE",
+            "numerator": {
+              "canonical": "9/10",
+              "denominator": 10,
+              "numerator": 9
+            },
+            "passed": true,
+            "threshold": {
+              "canonical": "2/3",
+              "denominator": 3,
+              "numerator": 2
+            },
+            "value": {
+              "canonical": "9/10",
+              "denominator": 10,
+              "numerator": 9
+            }
+          },
+          {
+            "basis": "APPROVING_MEMBER_COUNT",
+            "clause_id": "AUDIT-COUNT-2-3",
+            "denominator": {
+              "canonical": "4/1",
+              "denominator": 1,
+              "numerator": 4
+            },
+            "denominator_basis": "ELIGIBLE",
+            "numerator": {
+              "canonical": "3/1",
+              "denominator": 1,
+              "numerator": 3
+            },
+            "passed": true,
+            "threshold": {
+              "canonical": "2/3",
+              "denominator": 3,
+              "numerator": 2
+            },
+            "value": {
+              "canonical": "3/4",
+              "denominator": 4,
+              "numerator": 3
+            }
+          }
+        ]
+      },
+      "passed": true
+    },
+    {
+      "check_id": "compound.noncanonical_ratio_fails_closed",
+      "evidence": {
+        "affected_member_resolution": [],
+        "approval_weight": 0.9,
+        "approval_weight_exact": {
+          "canonical": "9/10",
+          "denominator": 10,
+          "numerator": 9
+        },
+        "conjunction": "ALL",
+        "decision": "rejected",
+        "effective_time": "1890-01-31T24:00:00",
+        "eligible_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "eligible_weight": 1.0,
+        "eligible_weight_exact": {
+          "canonical": "1/1",
+          "denominator": 1,
+          "numerator": 1
+        },
+        "expiry_deadline": null,
+        "fail_closed_reason": "threshold clause AUDIT-WEIGHT-2-3 must contain positive coprime integers",
+        "final_authorization_state": "FAIL_CLOSED",
+        "participating_members": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3"
+        ],
+        "participating_weight": 0.9,
+        "participating_weight_exact": {
+          "canonical": "9/10",
+          "denominator": 10,
+          "numerator": 9
+        },
+        "procedure_id": "A::procedure::audit_compound",
+        "proposal_causal_id": "a40efd9e9b9ace5984cb4ea69967fec8a70898a7d518ce5b69643a8ff0bca386",
+        "ratification_dependency": null,
+        "rejection_weight": 0.0,
+        "rejection_weight_exact": {
+          "canonical": "0/1",
+          "denominator": 1,
+          "numerator": 0
+        },
+        "report_sha256": "a2c75dfa6321673c0a6ec2871b80a65fa701f4b024f36b035f5e3dc79bab0249",
+        "required_consents": [],
+        "schema": "HWS35-PROCEDURE-REPORT-1",
+        "semantics_version": "HWS35-COMPOUND-1",
+        "stable_member_count_identities": {
+          "approving": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3"
+          ],
+          "ballot_offices_by_member": {
+            "AUDIT-MEMBER-1": [
+              "A::office::head_of_government"
+            ],
+            "AUDIT-MEMBER-2": [
+              "A::office::military_command"
+            ],
+            "AUDIT-MEMBER-3": [
+              "A::office::opposition_leader"
+            ]
+          },
+          "eligible": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3",
+            "AUDIT-MEMBER-4"
+          ],
+          "participating": [
+            "AUDIT-MEMBER-1",
+            "AUDIT-MEMBER-2",
+            "AUDIT-MEMBER-3"
+          ],
+          "rejecting": []
+        },
+        "temporary_authorization_id": null,
+        "threshold_clauses": []
+      },
+      "passed": true
+    },
+    {
+      "check_id": "compound.stable_member_deduplication",
+      "evidence": {
+        "approving": [
+          "AUDIT-MEMBER-1"
+        ],
+        "ballot_offices_by_member": {
+          "AUDIT-MEMBER-1": [
+            "A::office::audit_delegate_one_b",
+            "A::office::head_of_government"
+          ],
+          "AUDIT-MEMBER-2": [
+            "A::office::military_command"
+          ],
+          "AUDIT-MEMBER-3": [
+            "A::office::opposition_leader"
+          ],
+          "AUDIT-MEMBER-4": [
+            "A::office::audit_delegate_four"
+          ]
+        },
+        "eligible": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "participating": [
+          "AUDIT-MEMBER-1",
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ],
+        "rejecting": [
+          "AUDIT-MEMBER-2",
+          "AUDIT-MEMBER-3",
+          "AUDIT-MEMBER-4"
+        ]
+      },
+      "passed": true
+    },
+    {
+      "check_id": "consent.missing_rejects",
+      "evidence": [
+        {
+          "consent_sha256": null,
+          "decision": "missing",
+          "member_id": "AUDIT-MEMBER-4",
+          "passed": false
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check_id": "consent.affirmative_authorizes",
+      "evidence": [
+        {
+          "consent_sha256": "8033fb1f6895eff77464c3617df7ace77750bf2d633476932fba16f885d49b29",
+          "decision": "approve",
+          "member_id": "AUDIT-MEMBER-4",
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "check_id": "temporal.exact_day_deadline",
+      "evidence": {
+        "authorization": {
+          "action_sha256": "0afc4d525b13e99446672d1d06c7303e12ed678077b386095411feb79f56f4f9",
+          "deadline_id": "a6b004f3609090c0c8e336a70379bc7af0f5a14da7f0145119d8cf6a370e82fc",
+          "effect_application_id": "4db86a5f0ca20dc1912cc367068f29c47dcdc0c02575160dbfa7bdfd577809d7",
+          "effective_time": "1890-01-31T24:00:00",
+          "expired_at": "1890-03-03T00:00:00",
+          "expiry_deadline": "1890-03-03T00:00:00",
+          "history": [
+            {
+              "causal_proposal_id": "ea380fa3d4fce876956f091b18acdd479b6875529170ee7e7599eea5637146aa",
+              "effective_time": "1890-01-31T24:00:00",
+              "state": "TEMPORARY_ACTIVE"
+            },
+            {
+              "causal_proposal_id": "ea380fa3d4fce876956f091b18acdd479b6875529170ee7e7599eea5637146aa",
+              "effect_application_id": "4db86a5f0ca20dc1912cc367068f29c47dcdc0c02575160dbfa7bdfd577809d7",
+              "effective_time": "1890-01-31T24:00:00",
+              "state": "EFFECT_APPLIED"
+            },
+            {
+              "causal_deadline_id": "a6b004f3609090c0c8e336a70379bc7af0f5a14da7f0145119d8cf6a370e82fc",
+              "effective_time": "1890-03-03T00:00:00",
+              "state": "EXPIRED"
+            }
+          ],
+          "ratification_procedure_id": "A::procedure::audit_normal",
+          "ratification_proposal_id": null,
+          "schema": "HWS35-TEMPORARY-AUTHORIZATION-1",
+          "source_procedure_id": "A::procedure::audit_temporary",
+          "source_proposal_id": "ea380fa3d4fce876956f091b18acdd479b6875529170ee7e7599eea5637146aa",
+          "status": "EXPIRED",
+          "temporary_authorization_id": "27b7886fe66dc3903d8824624203279cf91c0685b0ed371d32599aafc5fb5791"
+        },
+        "expected": "1890-03-03T00:00:00"
+      },
+      "passed": true
+    },
+    {
+      "check_id": "temporal.deadline_replay_checkpoint",
+      "evidence": {
+        "deadline_event_count": 1,
+        "replay_verified": true
+      },
+      "passed": true
+    },
+    {
+      "check_id": "temporal.ratification_dependency_recorded",
+      "evidence": "A::procedure::audit_normal",
+      "passed": true
+    },
+    {
+      "check_id": "migration.legacy_semantics_explicit",
+      "evidence": {
+        "binary_checkpoint_compatibility": "NOT_CLAIMED",
+        "canonical_status": "BLOCKED_PENDING_NEW_HWS35_IDENTITY_AND_GOVERNANCE",
+        "event_trace_compatibility": "NOT_CLAIMED",
+        "legacy_procedure_count": 6,
+        "legacy_semantics_preserved": true,
+        "migrated_state_sha256": "e86580f7531f4c8ad97fb449a088ef646d386c56b16f1bb7a691e75a0ca3b354",
+        "schema": "HWS35-MIGRATION-HWS341-1",
+        "source_state_sha256": "9504318056f25066dc58ef9876c85c822322e195de82d9e81fa95a7acb405950",
+        "validation_errors": [],
+        "validation_passed": true
+      },
+      "passed": true
+    },
+    {
+      "check_id": "schemas.draft_2020_12_valid",
+      "evidence": {
+        "hws35_agency.schema.json": true,
+        "hws35_execution_manifest.schema.json": true,
+        "hws35_freeze_manifest.schema.json": true,
+        "hws35_procedure_report.schema.json": true,
+        "hws35_realization_manifest.schema.json": true,
+        "hws35_rng_access_trace.schema.json": true,
+        "hws35_rom_candidate.schema.json": true,
+        "hws35_scenario_manifest.schema.json": true,
+        "hws35_state.schema.json": true,
+        "hws35_trace_manifest.schema.json": true
+      },
+      "passed": true
+    },
+    {
+      "check_id": "consumer.ep7_exact_probe_fail_closed",
+      "evidence": {
+        "probe_sha256": "aa0da44c838204b7f1cab6099e19f696ef874f976be273127ecc3dd6f49ca401",
+        "result": {
+          "adapter_input_agency_error": "ValueError: adapter contract declares invalid input path: agency.procedures",
+          "adapter_output_agency_error": "ValueError: adapter contract declares invalid output path: agency.procedures.GER_CONF",
+          "artifact_id": "EUROPE1890-HWS341-DUAL-THRESHOLD-STATIC-PROBE",
+          "artifact_version": "0.9.0",
+          "author_dual_rule_authorized": false,
+          "case": {
+            "approving_member_count_over_eligible": 0.5,
+            "approving_offices": [
+              "ACT-A",
+              "ACT-B"
+            ],
+            "required_member_fraction": 0.6666666666666666,
+            "required_weight_fraction": 0.6666666666666666,
+            "weighted_yes_over_eligible": 0.7,
+            "weights": {
+              "OFF-A": 0.4,
+              "OFF-B": 0.3,
+              "OFF-C": 0.2,
+              "OFF-D": 0.1
+            }
+          },
+          "execution_class": "STATIC_MONTH_ZERO_SINGLE_PROPOSAL_NO_CAMPAIGN_NO_TIME_ADVANCE",
+          "hws_authorized": false,
+          "hws_report": {
+            "affected_member_resolution": [],
+            "approval_weight": 0.7,
+            "decision": "rejected",
+            "effective_time": "month+0",
+            "eligible_weight": 1.0,
+            "expiry_deadline": null,
+            "fail_closed_reason": "MIXED_OR_UNVERSIONED_PROCEDURE_SEMANTICS",
+            "final_authorization_state": "FAIL_CLOSED",
+            "participating_weight": 0.7,
+            "procedure_id": "PROC-STATIC-DUAL",
+            "proposal_causal_id": "UNBOUND_LEGACY_PROBE_PROPOSAL",
+            "quorum_passed": true,
+            "ratification_dependency": null,
+            "rejection_weight": 0.0,
+            "report_sha256": "db64c00b8dee05b258e0a3e1898f2833195957beb9015aa73d9e97131ffb61cf",
+            "required_consents": [],
+            "schema": "HWS35-PROCEDURE-REPORT-1",
+            "semantics_version": "INVALID_MIXED",
+            "temporary_authorization_id": null,
+            "threshold_clauses": [],
+            "threshold_passed": true,
+            "veto_offices": [],
+            "veto_passed": true
+          },
+          "member_count_threshold_field_ignored_by_current_evaluator": false,
+          "semantic_mismatch_reproduced": false,
+          "status": "PASS_GAP_REPRODUCED"
+        },
+        "returncode": 0
+      },
+      "passed": true
+    },
+    {
+      "check_id": "generic.no_consumer_specific_semantics",
+      "evidence": {
+        "hws32/agency.py": [],
+        "hws32/core.py": [],
+        "hws32/temporal.py": []
+      },
+      "passed": true
+    },
+    {
+      "check_id": "mutation.targeted_semantic_guards",
+      "evidence": {
+        "killed_count": 7,
+        "mutation_count": 7,
+        "survived_count": 0
+      },
+      "passed": true
+    }
+  ],
+  "consumer_pack_status": "Europe-1890 Pack = NOT_QUALIFIED / BLOCKED_AT_EP7",
+  "failed_checks": [],
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "schema": "HWS350-INDEPENDENT-AUDIT-1",
+  "version": "3.5.0"
+}

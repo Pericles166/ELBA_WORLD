@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.ProvenanceIntegrityView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Artifact graph hashes staleness dependency closure and Canon binding">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Provenance and integrity sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition Width="2*"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <controls:CausalGraph/>
+      <StackPanel Grid.Column="1" Margin="8,0,0,0"><GroupBox Header="Artifact and dependency verification"><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="Provenance artifacts"/></GroupBox><controls:IntegrityBadge Margin="0,8,0,0"/><controls:ArtifactRefLink Margin="0,8,0,0"/></StackPanel>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

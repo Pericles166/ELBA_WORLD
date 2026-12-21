@@ -1,0 +1,124 @@
+{
+  "artifact_id": "EUROPE1890-EP1-FINAL-RELEASE-AUDIT",
+  "artifact_version": "2.0.0",
+  "gate": "EP-1 FINAL GATE",
+  "generated_on": "2026-08-13",
+  "status": "PASS",
+  "release_complete": true,
+  "package": {
+    "filename": "ELBA_WORLD_EUROPE_1890_EP1_FINAL_GATE_v2.0.0.zip",
+    "bytes": 121564,
+    "sha256": "9643f34a225e0e5fffd5589f92dc0dd576247f215b38e751d8436a3b25974900",
+    "regular_file_count": 39,
+    "manifest_filename": "EP1_MANIFEST.json",
+    "manifest_sha256": "6480487f249dec94fd8247ecb861d4a7e85f8cc10035425794ad1dca4d8192cf",
+    "sha256_inventory_filename": "SHA256SUMS.txt",
+    "sha256_inventory_sha256": "98bb3f64c65cf511c80ddf7f8d543ba754e98b2d99f7ecd7cfc1fc8bafb6c157"
+  },
+  "release_discipline": {
+    "clean_staging_build": "PASS",
+    "independent_second_clean_staging_build": "PASS",
+    "independent_archives_byte_identical": true,
+    "archive_path_set_equals_manifest": true,
+    "archive_member_bytes_equal_manifest": true,
+    "archive_member_sha256_equal_manifest": true,
+    "archive_extraction": "PASS",
+    "sha256_inventory_members_verified": 39,
+    "pinned_dependency_restore": "NPM_CI_PASS",
+    "clean_copy_full_validation": "PASS"
+  },
+  "validation": {
+    "in_tree_static_checks": {
+      "pass_count": 2992,
+      "check_total": 2992,
+      "fail_count": 0
+    },
+    "extracted_clean_copy_checks": {
+      "pass_count": 3113,
+      "check_total": 3113,
+      "fail_count": 0
+    }
+  },
+  "evidence_counts": {
+    "sources": 12,
+    "claims": 70,
+    "provenance": 70,
+    "entity_identities": 36,
+    "uncertainties": 70,
+    "reality_inheritance_reviews": 14,
+    "conflict_groups": 5,
+    "unresolved_non_canon_conflicts": 1,
+    "open_evidence": 12,
+    "hard_canon_conflicts": 0
+  },
+  "evidence_strength_distribution": {
+    "E0_UNSUPPORTED": 0,
+    "E1_WEAK": 0,
+    "E2_PLAUSIBLE": 0,
+    "E3_SUPPORTED": 0,
+    "E4_STRONG": 12,
+    "E5_DIRECT": 58
+  },
+  "uncertainty_distribution": {
+    "EXACT_QUALIFIED": 60,
+    "INTERVAL_CLOSED": 1,
+    "QUALITATIVE_BAND": 1,
+    "UNKNOWN": 8
+  },
+  "reality_inheritance_distribution": {
+    "KEEP": 2,
+    "MODIFY": 6,
+    "REJECT": 5,
+    "UNKNOWN": 1,
+    "PENDING": 0
+  },
+  "model_field_mapping": {
+    "claim_not_mapped": 70,
+    "uncertainty_not_mapped": 70,
+    "candidate_non_binding": 0,
+    "qualified": 0,
+    "qualification_authority": "EP-7_HWS_3.4.1_INTEGRATION"
+  },
+  "canon_and_simulation_boundary": {
+    "canon_escalation_required": false,
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_3_4_1_core_modified": false,
+    "real_german_empire_template_imported": false,
+    "real_austria_hungary_template_imported": false,
+    "simulation_1891_plus_started": false
+  },
+  "open_conflict": {
+    "conflict_group_id": "CFG-RHE-RAIL-INHERITANCE",
+    "canon_impact": "OPEN_EVIDENCE",
+    "state": "UNKNOWN",
+    "resolution_rule": "Do not inherit the real 1878 route until alternate construction or continuity evidence exists."
+  },
+  "ep2_readiness": {
+    "status": "READY_WITH_CONTROLLED_OPEN_EVIDENCE",
+    "overall_campaign_pack_qualified": false,
+    "simulation_1891_plus_permitted": false
+  },
+  "packaging_history": [
+    {
+      "version": "1.0.0",
+      "classification": "PACKAGE_NONCONFORMANT",
+      "reason": "Archive contained two members not declared by the v1.0.1 Manifest inventory."
+    },
+    {
+      "version": "1.0.1",
+      "classification": "REPAIRED_PASS",
+      "archive_sha256": "0afc735feaf72e0dbc3a16e1abad8c05aa3f7abaa8370f553316e6d193acd2a6"
+    },
+    {
+      "version": "1.1.0",
+      "classification": "PILOT_PASS",
+      "archive_sha256": "0f83962c43e94e70a201cdca1859d9685875e0e355a30743fbe7e66622086e92"
+    },
+    {
+      "version": "2.0.0",
+      "classification": "RELEASE_COMPLETE",
+      "archive_sha256": "9643f34a225e0e5fffd5589f92dc0dd576247f215b38e751d8436a3b25974900"
+    }
+  ]
+}

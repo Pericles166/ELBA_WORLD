@@ -1,0 +1,36 @@
+{
+  "activation_authorized": false,
+  "authority_effect": "NONE",
+  "build_receipt": {
+    "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-build.json",
+    "sha256": "418297cdc13fb3d0dac31d4146c869bf82e169b1c3e00ad275a18fa1d0eeea80",
+    "size": 6113
+  },
+  "candidate": {
+    "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-candidate.zip",
+    "sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+    "size": 85061051
+  },
+  "candidate_id": "elba-control-center-v3-6f829b99c9fbdcff143bb066c9893daac9b27566df0bb76ef927eddec135f401",
+  "candidate_manifest_sha256": "e9cef0b010cf4a95ee6bcccd52881685a44b3e6ae8b3edb73dd62916535fbb8c",
+  "candidate_payload_sha256": "6f829b99c9fbdcff143bb066c9893daac9b27566df0bb76ef927eddec135f401",
+  "component_acceptance_tag": "round2/wp16-control-center-complete",
+  "component_role": "WP16_GUI_AND_CONTROL_CENTER_COMPONENT_ONLY",
+  "internal_rollback_metadata_sha256": "e116c5b68f4fbd21d2d6c30edc9bffd4ee634846552af981aedb000cab4da6ce",
+  "internal_runtime_manifest_sha256": "b80c0fc49d5d7956d376510ad41c77ed2494b2aa867e84cae114127a8e430bbc",
+  "internal_sbom_sha256": "49e0eb28e9e5a330d394892f159a5ab6107b7e7914c8a4ef7eec6830b7cf54ae",
+  "internal_source_manifest_sha256": "9f33a97bd2bab157667f2d5eb4f5452c23a6a5692f1ef3b7adeb41d3985653de",
+  "production_write": false,
+  "rehearsal_receipt": {
+    "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-install-rehearsal.json",
+    "sha256": "785065cc37e723c312129456c2354221f6d2d77b41a048ba11a3e290c13f54f6",
+    "size": 2303
+  },
+  "schema": "ELBA-V3-WP19-CONTROL-CENTER-COMPONENT-MANIFEST-1",
+  "security_receipt": {
+    "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/installer-security-result.json",
+    "sha256": "c65b00afa06abc22e95596c85a00fa784e6fe3f726191a22a383a31fac4a92be",
+    "size": 7714
+  },
+  "status": "PASS_COMPONENT_HASH_AND_ISOLATED_LIFECYCLE_BOUND"
+}

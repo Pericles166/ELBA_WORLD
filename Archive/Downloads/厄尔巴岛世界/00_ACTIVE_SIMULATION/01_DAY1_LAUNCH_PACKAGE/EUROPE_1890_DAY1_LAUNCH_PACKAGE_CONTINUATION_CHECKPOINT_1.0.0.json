@@ -1,0 +1,22 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-PACKAGE-DETACHED-CONTINUATION-CHECKPOINT",
+  "artifact_version": "1.0.0",
+  "detached_manifest_sha256": "7f7913615393b44a94eeb109d6b80a27828a04a6d5402909edc07bf5b94448e1",
+  "execution_identity_sha256": "2188fdb0d87e4a55d713416586762e03009e57583f07846cf056254070a67356",
+  "generated_on": "2026-08-14",
+  "next_required_external_action": "MAIN_GOVERNANCE_REVIEW_THEN_SEPARATE_PROJECT_AUTHOR_DAY1_DECISION",
+  "package": {
+    "bytes": 21957367,
+    "filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip",
+    "sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b"
+  },
+  "packaging_audit_sha256": "1eb23a9e740c82a086111c4a678a693e6234b07389ddbcb6333c8a9e25c7a40d",
+  "readiness_report_sha256": "8441a29b33b3d355131c12e8ebed0c1a03899f52e05cdfe3d21f26addb4c2b79",
+  "resume_boundary": {
+    "actual_project_tick_count": 0,
+    "canonical_freeze": "DISABLED",
+    "launch_authorization": "NOT_GRANTED"
+  },
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-DETACHED-CONTINUATION-CHECKPOINT-1",
+  "status": "EUROPE-1890 DAY-1 LAUNCH PACKAGE READY"
+}

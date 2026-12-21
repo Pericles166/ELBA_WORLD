@@ -1,0 +1,65 @@
+{
+  "artifact_id": "ELBA_WORLD_CANONICAL_TIMELINE_1891_02",
+  "artifact_version": "1.0",
+  "canonical_boundary_after_period": "1891-02-28T24:00:00",
+  "canonical_facts": [
+    {
+      "fact": "本月没有新条约 semantic event。",
+      "id": "FEB1891-NEG-01",
+      "robustness": "OFFICIAL_REALIZATION_FACT"
+    },
+    {
+      "fact": "本月没有危机、战争、停战、政治 transition 或 contingency event；101条 conflict records 全部仍为 latent。",
+      "id": "FEB1891-NEG-02",
+      "robustness": "OFFICIAL_REALIZATION_FACT_WITH_THRESHOLD_MARGIN_SUPPORT"
+    },
+    {
+      "fact": "64个建模国家/政治单元的合计人口由约504,027,623增至504,497,435，增加约469,812，月增幅约0.09321%；64/64均为正增长。",
+      "id": "FEB1891-DEM-01",
+      "robustness": "STRONGLY_SUPPORTED_OFFICIAL_AND_INHERITED_MECHANISM"
+    },
+    {
+      "fact": "95项提案进入正式制度程序，64项获授权并产生 generic policy effects，31项被程序拒绝；另有13项非hold偏好在注册/权限入口 fail-closed。",
+      "id": "FEB1891-INST-01",
+      "robustness": "OFFICIAL_REALIZATION_PROCESS_FACT_GENERIC_ONLY"
+    },
+    {
+      "fact": "匈牙利王国军事 actor 的独立对外 arm 偏好未获准注册，也没有形成任何匈牙利独立外部 force/diplomatic effect。",
+      "id": "FEB1891-HUN-01",
+      "robustness": "DETERMINISTIC_FAIL_CLOSED_AUTHORITY_RESULT"
+    },
+    {
+      "fact": "官方实现中合计 real GDP 月度变化约 -0.15285%（10个单元上升、54个下降），但不得表述为稳健的欧洲性经济衰退。",
+      "id": "FEB1891-ECO-01",
+      "robustness": "NOT_ROBUST_INTERPRETIVE_CONSTRAINT"
+    }
+  ],
+  "canonical_source": {
+    "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE",
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "freeze_gate_decision_sha256": "17d353c44ff1591d494d9ec4cdd91d91d64dcad14669fb551418a48296bd52e1",
+    "run": "ELBA1890_1891_02_OFFICIAL_RUN_001"
+  },
+  "canonical_summary": "1891年2月没有出现新条约、国际危机、战争、停战、重大 contingency 或政权/职位更替。64个建模国家与政治单元的人口继续普遍增长；官方实现中的短期经济回落范围较1月更广，但幅度仍小且不具稳健的“欧洲衰退”解释资格。制度活动较为繁忙，64项授权效果进入 generic policy-effect 层面，若干未获权限或程序接纳的偏好则 fail-closed。",
+  "continuation_checkpoint_payload_sha256": "267e9de649c68c4fc797943ef55b1f7be9bf563ccbe0d1c72029a6a0baa9f143",
+  "continuation_checkpoint_sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+  "continuation_requires_full_postbatch_checkpoint": true,
+  "editorial_heading": "连续性中的分化：人口增长、经济回落与制度运转",
+  "narrative_constraints": [
+    "No target-specific FRA_2E external-action narrative.",
+    "No perception/choice/proposal/rejected warning as completed act.",
+    "No invented named law/decree/treaty/mobilization/recruitment/incident/battle/political transition.",
+    "101 latent conflict records are not 101 historical conflicts.",
+    "ELB military pressure_government warning is non-admitted process trace, not a historical confrontation.",
+    "GER_CONF technical-role warnings are non-admitted process trace.",
+    "Small aggregate GDP decline is not a robust recession claim.",
+    "Military personnel stock movement is not recruitment/mobilization without semantic evidence."
+  ],
+  "period": {
+    "end": "1891-02-28T24:00:00",
+    "label": "1891年2月",
+    "start": "1891-02-01T00:00:00"
+  },
+  "schema": "ELBA-WORLD-CANONICAL-TIMELINE-MONTH-1",
+  "status": "CANON_FROZEN"
+}

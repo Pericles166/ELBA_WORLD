@@ -1,0 +1,45 @@
+{
+  "artifact_id": "EUROPE1890-RUN001-ATTEMPT3-OUTPUT-HASH-TREE",
+  "artifact_version": "1.0.0",
+  "attempt": 3,
+  "leaves": [
+    {
+      "bytes": 25375074,
+      "path": "03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_STATE.json",
+      "sha256": "27325d3450d635adfd363b2578381899e40f4dd6705e7cca4555b674288d48e3"
+    },
+    {
+      "bytes": 3069347,
+      "path": "03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_EVENTS.json",
+      "sha256": "711542537891908d900db1039533466ac3531bbf4859b0d1f81adf327214e3a3"
+    },
+    {
+      "bytes": 36832717,
+      "path": "03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json",
+      "sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af"
+    },
+    {
+      "bytes": 206677,
+      "path": "04_TRACE/EUROPE1890_DAY1_CONTRIBUTIONS.json",
+      "sha256": "ef4b4cdc261d0e7d2ca5633dc45ac146f0cf85b3d714dea9e56ca9e3b621c206"
+    },
+    {
+      "bytes": 3471831,
+      "path": "04_TRACE/EUROPE1890_DAY1_DETAILED_TRACE.json",
+      "sha256": "6a50774c867c598cff178d11a9d83fd19ec9c4ba2e4cc334141d323263827283"
+    },
+    {
+      "bytes": 14927,
+      "path": "04_TRACE/EUROPE1890_DAY1_TRACE_LINK_AUDIT.json",
+      "sha256": "c5b8c1623e6e89b011ced68d734ea199f263500020008c0cfa14ca0e29982691"
+    },
+    {
+      "bytes": 2275,
+      "path": "04_TRACE/EUROPE1890_DAY1_TRACE_MANIFEST_v1.0.0.json",
+      "sha256": "04e4cb0e5d2f5f593347b7155d51369cc298e23942f3e826819046df0edee8d6"
+    }
+  ],
+  "root_sha256": "40f61c08d0f079bf3b75b26ba1f3266821cf4b00458fab587ad8a1310166ec28",
+  "run_id": "EUROPE1890-ACTUAL-RUN-001",
+  "schema": "EUROPE1890-RUN001-ATTEMPT3-OUTPUT-HASH-TREE-1"
+}

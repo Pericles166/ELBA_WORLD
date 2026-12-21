@@ -1,0 +1,87 @@
+{
+  "schema": "EUROPE1890-DYNAMIC-CAMPAIGN-DETACHED-CONTINUATION-CHECKPOINT-1",
+  "artifact_id": "EUROPE1890-DYNAMIC-CAMPAIGN-DETACHED-CONTINUATION-CHECKPOINT",
+  "artifact_version": "1.2.0",
+  "generated_on": "2026-08-13",
+  "status": "CANDIDATE_COMPLETE_PENDING_MAIN_GOVERNANCE_DECISION",
+  "stop_condition": "EUROPE-1890 DYNAMIC CAMPAIGN QUALIFICATION CANDIDATE",
+  "sealed_identity": {
+    "archive": {
+      "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_CANDIDATE_v1.2.0.zip",
+      "bytes": 17052688,
+      "sha256": "740aebcfcf5d84dd30734323d92eeb405c97121a38d8cd8bcadbb6fbf90455be"
+    },
+    "manifest": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_CANDIDATE_MANIFEST_1.2.0.json",
+      "bytes": 56795,
+      "sha256": "efe6f66ee98213d28964408a2fcb03c633168e9833586b60d4201d397c6c5f9d"
+    },
+    "packaging_audit": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_CANDIDATE_PACKAGING_AUDIT_1.2.0.json",
+      "bytes": 17493,
+      "sha256": "f464162ef4b98bae530bb3ad82dab080de8daf941e322f396515e6d1c2cfe692"
+    }
+  },
+  "validation": {
+    "governance": {
+      "status": "PASS",
+      "passed": 16,
+      "total": 16
+    },
+    "static_primary": {
+      "status": "PASS",
+      "passed": 90,
+      "total": 90
+    },
+    "static_red_team": {
+      "status": "PASS_ALL_ATTACKS_DETECTED",
+      "detected": 35,
+      "total": 35
+    },
+    "static_independent": {
+      "status": "PASS",
+      "passed": 39,
+      "total": 39
+    },
+    "dynamic_primary": {
+      "status": "PASS",
+      "passed": 54,
+      "total": 54
+    },
+    "dynamic_red_team": {
+      "status": "PASS_ALL_17_ATTACKS_DETECTED",
+      "detected": 17,
+      "total": 17
+    },
+    "dynamic_independent": {
+      "status": "PASS",
+      "passed": 47,
+      "total": 47
+    },
+    "dynamic_mechanisms": {
+      "status": "PASS",
+      "passed": 11,
+      "total": 11,
+      "ensemble_passed": 16,
+      "ensemble_total": 16
+    },
+    "robustness": {
+      "status": "PASS",
+      "parameter_blockers": []
+    }
+  },
+  "known_defects": [],
+  "pending": [
+    "author/main-governance decision on the existing CAMPAIGN_QUALIFIED recommendation"
+  ],
+  "resume_instruction": "Verify all four detached SHA-256 entries; review QUALIFICATION.json and reports/DYNAMIC_CAMPAIGN_QUALIFICATION_REPORT.md from this exact archive; promote only by a separate acceptance record that cites the existing archive hash.",
+  "boundaries": {
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_core_modified": false,
+    "actual_project_realization_created": false,
+    "simulation_1891_plus_started": false,
+    "canonical_freeze": "DISABLED",
+    "campaign_qualification_self_granted": false
+  }
+}

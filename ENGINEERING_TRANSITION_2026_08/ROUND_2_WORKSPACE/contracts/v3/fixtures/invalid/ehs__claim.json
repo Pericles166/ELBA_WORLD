@@ -1,0 +1,46 @@
+{
+  "claim_revision_id": "fixture",
+  "question_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "claim_text": "fixture",
+  "claim_type": "fixture",
+  "claim_level": "fixture",
+  "scope": {},
+  "asserted_by_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "support_links": [],
+  "opposition_links": [],
+  "uncertainty_statement": "fixture",
+  "confidence_basis": {},
+  "qualification_refs": [],
+  "dependency_refs": [],
+  "limitations": [],
+  "status": "DRAFT",
+  "submission_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "review_disposition_refs": []
+}

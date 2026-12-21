@@ -1,0 +1,415 @@
+{
+  "schema": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE",
+  "version": "1.0",
+  "project": "厄尔巴岛世界",
+  "status": "ACTIVE_FROZEN_TECHNICAL_BASELINE",
+  "capability_qualification": "NOT_QUALIFIED",
+  "snapshot": {
+    "id": "ELBA_WORLD_DAY0_1890_12_31_V1",
+    "time": "1890-12-31T23:59:59",
+    "day_index": 0,
+    "next_time": "1891-01-01T00:00:00",
+    "next_day_index": 1,
+    "historical_generation_authority_after_snapshot": "HWS",
+    "hws_core_baseline": "HWS_3.4.1",
+    "canonical_freeze_gate": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK"
+  },
+  "status_labels": [
+    "AUTHOR_LOCKED",
+    "FROZEN_CANON",
+    "FROZEN_HISTORICAL_ANCHOR",
+    "PROVISIONAL_QUANTITATIVE",
+    "OPEN_EVIDENCE",
+    "REALITY_INHERITANCE_PENDING_VALIDATION",
+    "INTERPRETIVE_ONLY",
+    "EXCLUDED_POST_1890_LEGACY",
+    "INVALID_TEMPLATE"
+  ],
+  "world_invariants": {
+    "german_empire_exists": false,
+    "austria_hungary_historical_dual_state_exists": false,
+    "unified_savoy_italy_over_entire_peninsula_exists": false,
+    "france_second_empire_exists": true,
+    "france_head_of_state": "Napoleon_V",
+    "elba_head_of_state": "Napoleon_II",
+    "usa_exists": true,
+    "csa_exists": true,
+    "mexico_second_empire_exists": true,
+    "brazil_empire_exists": false,
+    "brazil_formal_united_states_republic_1891_exists": false,
+    "umberto_I_holds_spanish_crown": false,
+    "post_1890_legacy_may_precommit_future": false
+  },
+  "actors": {
+    "ELB": {
+      "name": "Kingdom of Elba",
+      "type": "sovereign_microstate",
+      "status": "FROZEN_CANON",
+      "head_of_state": "Napoleon_II",
+      "territorial_core": [
+        "Elba_Island"
+      ],
+      "foreign_policy_doctrine": "permanent_armed_neutrality",
+      "foreign_permanent_bases": "prohibited",
+      "foreign_permanent_garrisons": "prohibited"
+    },
+    "FRA_2E": {
+      "name": "French Second Empire",
+      "type": "great_power_empire",
+      "status": "FROZEN_CANON",
+      "head_of_state": "Napoleon_V"
+    },
+    "PRU": {
+      "name": "Kingdom of Prussia",
+      "type": "sovereign_kingdom",
+      "status": "FROZEN_CANON",
+      "silesia_control": false,
+      "rhine_ruhr_control": false,
+      "unified_germany_leadership": false
+    },
+    "AUT": {
+      "name": "Austrian Empire",
+      "type": "composite_empire",
+      "status": "FROZEN_CANON",
+      "historical_1867_dualism": false,
+      "hungarian_autonomy": "high",
+      "silesia_control": true
+    },
+    "GER_CONF": {
+      "name": "Reorganized German Confederation/System",
+      "type": "confederal_system",
+      "status": "FROZEN_CANON",
+      "lead_power": "AUT",
+      "exact_institutions": "OPEN_EVIDENCE"
+    },
+    "RHE_SYS": {
+      "name": "Rhine-Ruhr political system",
+      "type": "sovereign_or_confederal_system_unknown",
+      "status": "FROZEN_CANON",
+      "prussian_sovereignty": false,
+      "french_influence": "strong",
+      "direct_french_annexation": false,
+      "exact_sovereignty": "OPEN_EVIDENCE"
+    },
+    "BAV": {
+      "name": "Bavaria",
+      "type": "member_state",
+      "status": "FROZEN_CANON"
+    },
+    "SAX": {
+      "name": "Saxony",
+      "type": "member_state",
+      "status": "FROZEN_CANON"
+    },
+    "WUR": {
+      "name": "Wurttemberg",
+      "type": "member_state",
+      "status": "FROZEN_CANON"
+    },
+    "HAN": {
+      "name": "Hanover",
+      "type": "member_state",
+      "status": "FROZEN_CANON"
+    },
+    "ITA_CONF": {
+      "name": "Italian Confederation",
+      "type": "confederal_system",
+      "status": "FROZEN_CANON",
+      "exact_common_powers": "OPEN_EVIDENCE"
+    },
+    "SAV_ITA": {
+      "name": "Savoy north-central Italian state",
+      "type": "sovereign_member_state",
+      "status": "FROZEN_CANON",
+      "ruler": "Umberto_I",
+      "spanish_crown_held": false
+    },
+    "MUR_SOUTH": {
+      "name": "Murat Naples-Sicily state",
+      "type": "sovereign_member_state",
+      "status": "FROZEN_CANON"
+    },
+    "PAP": {
+      "name": "Papal States",
+      "type": "sovereign_member_state",
+      "status": "FROZEN_CANON"
+    },
+    "ESP": {
+      "name": "Kingdom of Spain",
+      "type": "sovereign_kingdom",
+      "status": "FROZEN_CANON",
+      "umberto_I_is_king": false,
+      "crown_branch": "other_Savoy_branch",
+      "exact_head": "OPEN_EVIDENCE"
+    },
+    "USA": {
+      "name": "United States of America",
+      "type": "sovereign_republic",
+      "status": "FROZEN_CANON",
+      "capital": "Philadelphia"
+    },
+    "CSA": {
+      "name": "Confederate States of America",
+      "type": "sovereign_republic",
+      "status": "FROZEN_CANON",
+      "capital": "Richmond"
+    },
+    "MEX_EMP": {
+      "name": "Second Mexican Empire",
+      "type": "sovereign_empire",
+      "status": "FROZEN_CANON",
+      "head_of_state": "Maximilian_I"
+    },
+    "BRA_TRANS": {
+      "name": "Brazilian republican transitional government",
+      "type": "transitional_state",
+      "status": "FROZEN_CANON",
+      "empire_exists": false,
+      "formal_1891_republic_exists": false,
+      "northeast_crisis": "temporary_compromise"
+    },
+    "EGY": {
+      "name": "Egypt",
+      "type": "subordinated_polity",
+      "status": "FROZEN_CANON",
+      "british_french_control": "substantial",
+      "exact_legal_authority": "OPEN_EVIDENCE"
+    },
+    "MAH_SDN": {
+      "name": "Mahdist Sultanate",
+      "type": "sovereign_or_de_facto_state",
+      "status": "FROZEN_CANON",
+      "capital": "Omdurman"
+    },
+    "BIH_PROT": {
+      "name": "Bosnia protectorate structure",
+      "type": "protectorate_structure",
+      "status": "FROZEN_CANON",
+      "austrian_relation": "protective_control",
+      "ottoman_relation": "formal_suzerainty"
+    }
+  },
+  "reality_inheritance_pending": [
+    "GBR",
+    "RUS",
+    "OTT",
+    "SRB",
+    "ROU",
+    "BEL",
+    "NLD",
+    "CHE",
+    "PRT",
+    "ARG",
+    "GBR_CAN"
+  ],
+  "persons": {
+    "P_ELB_NAP2": {
+      "name": "Napoleon II",
+      "office": "King of Elba",
+      "actor": "ELB",
+      "status": "FROZEN_CANON"
+    },
+    "P_FRA_NAP5": {
+      "name": "Napoleon V (Victor Bonaparte)",
+      "office": "Emperor of the French",
+      "actor": "FRA_2E",
+      "status": "FROZEN_CANON"
+    },
+    "P_SAV_UMB1": {
+      "name": "Umberto I",
+      "office": "ruler of SAV_ITA; no longer King of Spain",
+      "actor": "SAV_ITA",
+      "status": "FROZEN_CANON"
+    },
+    "P_MEX_MAX1": {
+      "name": "Maximilian I",
+      "office": "Emperor of Mexico",
+      "actor": "MEX_EMP",
+      "status": "FROZEN_CANON"
+    },
+    "P_BRA_FONSECA": {
+      "name": "Marshal Fonseca",
+      "office": "core leader of Brazilian republican transition",
+      "actor": "BRA_TRANS",
+      "status": "FROZEN_CANON"
+    },
+    "P_ESP_HEAD_1890": {
+      "name": null,
+      "office": "Spanish crown holder/regency",
+      "actor": "ESP",
+      "status": "OPEN_EVIDENCE"
+    },
+    "P_ELB_PM_1890": {
+      "name": null,
+      "office": "Elban head of government/chief minister",
+      "actor": "ELB",
+      "status": "OPEN_EVIDENCE"
+    }
+  },
+  "elba": {
+    "population": {
+      "value": 30200,
+      "unit": "persons",
+      "status": "PROVISIONAL_QUANTITATIVE"
+    },
+    "economy": {
+      "structure": [
+        "mining",
+        "ports",
+        "shipping"
+      ],
+      "key_resource": "iron_ore",
+      "coal_constraint": true,
+      "freshwater_constraint": true,
+      "exact_1890_data": "OPEN_EVIDENCE"
+    },
+    "military": {
+      "doctrine": "armed_neutrality",
+      "missions": [
+        "territorial_defense",
+        "port_and_coast_control",
+        "security_of_crown_and_constitutional_organs",
+        "neutrality_enforcement"
+      ],
+      "large_expeditionary_army": false,
+      "great_power_navy": false,
+      "heritage_units": [
+        "Bataillon_Napoleon",
+        "Drouot_Artillery",
+        "Larabit_Engineers",
+        "Polish_Cavalry_Tradition"
+      ],
+      "mobilization_1889_1890": {
+        "low": 3800,
+        "high": 3900,
+        "status": "PROVISIONAL_QUANTITATIVE"
+      },
+      "exact_1890_order_of_battle": "OPEN_EVIDENCE"
+    },
+    "institutions": {
+      "crown": "FROZEN_CANON",
+      "government_exists": "FROZEN_CANON",
+      "parliament_or_representative_organs": "PRE_1892_CONTINUITY_SUPPORTED_BUT_DETAILS_OPEN",
+      "exact_constitution": "OPEN_EVIDENCE",
+      "cabinet": "OPEN_EVIDENCE",
+      "courts": "OPEN_EVIDENCE"
+    }
+  },
+  "treaties": {
+    "TR_1814_FONT": {
+      "year": 1814,
+      "name": "Treaty of Fontainebleau - Elba settlement",
+      "status": "FROZEN_HISTORICAL_ANCHOR"
+    },
+    "TR_1861_ITA": {
+      "year": 1861,
+      "name": "Italian Confederation settlement",
+      "status": "FROZEN_CANON",
+      "exact_articles": "OPEN_EVIDENCE"
+    },
+    "TR_1863_NA": {
+      "year": 1863,
+      "name": "North American armistice/peace settlement",
+      "status": "FROZEN_CANON",
+      "exact_name_articles": "OPEN_EVIDENCE"
+    },
+    "TR_1867_BRU": {
+      "year": 1867,
+      "name": "Treaty of Brussels",
+      "status": "FROZEN_CANON"
+    },
+    "TR_1868_PEST": {
+      "year": 1868,
+      "name": "Pest constitutional arrangement",
+      "status": "FROZEN_CANON",
+      "exact_articles": "OPEN_EVIDENCE"
+    },
+    "TR_1868_PORTO": {
+      "year": 1868,
+      "name": "Portoferraio neutrality guarantee",
+      "status": "FROZEN_CANON",
+      "exact_signatories_text": "OPEN_EVIDENCE"
+    },
+    "TR_1878_BER": {
+      "year": 1878,
+      "name": "Berlin arrangement",
+      "status": "FROZEN_CANON"
+    },
+    "TR_1890_CROWNS": {
+      "year": 1890,
+      "name": "Two Crowns War settlement",
+      "status": "FROZEN_CANON",
+      "exact_name_articles": "OPEN_EVIDENCE"
+    },
+    "TR_1890_BRA": {
+      "year": 1890,
+      "name": "Brazilian temporary compromise",
+      "status": "FROZEN_CANON",
+      "exact_terms": "OPEN_EVIDENCE"
+    }
+  },
+  "open_evidence": [
+    "ELB_1890_constitution",
+    "ELB_1890_cabinet",
+    "ELB_1890_parliament",
+    "ELB_1890_courts",
+    "ELB_1890_exact_population_fiscal_trade_military",
+    "ITA_confederation_members_common_organs_foreign_fiscal_military_powers",
+    "GER_confederation_members_common_institutions",
+    "PRU_GER_CONF_legal_relation",
+    "RHE_SYS_exact_sovereignty_common_organs",
+    "AUT_Hungary_exact_authority_graph",
+    "ESP_1890_exact_monarch_regency_cabinet_military",
+    "EGY_GBR_FRA_OTT_exact_legal_authority",
+    "BIH_exact_authority",
+    "MAH_SDN_control_boundaries",
+    "Europe_1890_demographic_fiscal_industrial_military_spatial_datasets"
+  ],
+  "explicitly_absent_day0": [
+    "Konigsberg_Russo_Prussian_defense_cooperation_1891",
+    "Franco_Austrian_defense_treaty_1893",
+    "British_Savoy_naval_entente_1902",
+    "Austria_formal_annexation_of_Bosnia_1908",
+    "Elba_1892_charter_revision",
+    "Legacy_1914_1918_war_trajectory",
+    "Legacy_1917_1918_Portoferrraio_peace"
+  ],
+  "readiness": {
+    "foundational_premises": "COMPLETE_FROZEN",
+    "macrohistory": "COMPLETE_FROZEN",
+    "day0_schema_coverage": "COMPLETE_FROZEN",
+    "divergent_actor_skeleton": "COMPLETE_FROZEN",
+    "core_territorial_constraints": "COMPLETE_FROZEN",
+    "treaty_skeleton": "COMPLETE_FROZEN_PARTIAL_TEXT",
+    "elba_qualitative_state": "COMPLETE_FROZEN",
+    "elba_exact_institutions": "OPEN_EVIDENCE",
+    "elba_exact_quantitative_state": "PROVISIONAL_OPEN",
+    "europe_evidence_base": "NOT_BUILT",
+    "economic_fiscal_industrial_datasets": "NOT_BUILT",
+    "military_capability_datasets": "NOT_BUILT",
+    "spatial_operational_datasets": "NOT_BUILT",
+    "hws_adapters": "NOT_BUILT",
+    "historical_calibration": "NOT_BUILT",
+    "red_team_audit": "NOT_BUILT",
+    "europe_1890_release": "NOT_QUALIFIED",
+    "post_1890_simulation": "PROHIBITED_FOR_NOW"
+  },
+  "provenance": {
+    "primary": [
+      "FOUNDATIONAL_CANON_1814_1890_v1.0",
+      "FOUNDATIONAL_CANON_EXTRACTION_ADJUDICATION_v1.0"
+    ],
+    "legacy_support": [
+      "厄尔巴岛世界线_1814-1918年2月_史学文学.md",
+      "厄尔巴王国国家详述_1918-02-28冻结点.md",
+      "厄尔巴王国军事力量档案_1814-1918年2月.md"
+    ],
+    "author_decisions": [
+      "FP-01",
+      "FP-02",
+      "FP-03",
+      "Day0_1890-12-31",
+      "Day1_1891-01-01"
+    ]
+  }
+}

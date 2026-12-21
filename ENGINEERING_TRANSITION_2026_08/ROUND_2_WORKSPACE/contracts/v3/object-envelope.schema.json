@@ -1,0 +1,217 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/object-envelope.schema.json",
+  "title": "ELBA WORLD V3 Object Envelope",
+  "type": "object",
+  "required": [
+    "schema_uri",
+    "schema_version",
+    "schema_sha256",
+    "object_id",
+    "object_type",
+    "revision_id",
+    "subject_id",
+    "status",
+    "lane",
+    "valid_time",
+    "transaction_time",
+    "recorded_at",
+    "created_by",
+    "baseline_id",
+    "branch_id",
+    "authority_refs",
+    "permission_ref",
+    "supersedes",
+    "content_sha256",
+    "payload",
+    "retention_class",
+    "sensitivity",
+    "signature"
+  ],
+  "properties": {
+    "schema_uri": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "object_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "object_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "subject_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "ACTIVE",
+        "APPROVED",
+        "SUSPENDED",
+        "SUPERSEDED",
+        "REVOKED",
+        "REJECTED",
+        "COMPLETED",
+        "FAILED"
+      ]
+    },
+    "lane": {
+      "type": "string",
+      "enum": [
+        "ACTUAL",
+        "CANON",
+        "EHS",
+        "ENSEMBLE",
+        "COUNTERFACTUAL",
+        "BENCHMARK",
+        "SENSITIVITY",
+        "INTERVENTION",
+        "DIAGNOSTIC",
+        "GOVERNANCE"
+      ]
+    },
+    "valid_time": {
+      "type": "object",
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+        },
+        "end": {
+          "oneOf": [
+            {
+              "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "transaction_time": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "recorded_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "created_by": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "baseline_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "branch_id": {
+      "oneOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authority_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "permission_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "payload": {
+      "type": "object"
+    },
+    "retention_class": {
+      "type": "string",
+      "enum": [
+        "AUTHORITATIVE",
+        "EVIDENCE",
+        "REPRODUCIBILITY",
+        "REGENERABLE"
+      ]
+    },
+    "sensitivity": {
+      "type": "string",
+      "enum": [
+        "PUBLIC",
+        "INTERNAL",
+        "RESTRICTED"
+      ]
+    },
+    "signature": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/authority/signature-envelope.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

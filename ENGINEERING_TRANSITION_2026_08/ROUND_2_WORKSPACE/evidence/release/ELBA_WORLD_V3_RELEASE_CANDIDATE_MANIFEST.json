@@ -1,0 +1,636 @@
+{
+  "activation_authorized": false,
+  "actual_or_canon_effect": "NONE",
+  "authority_effect": "NONE",
+  "candidate_id": "urn:elba:v3:release-candidate:99b3b41a26648111e256e993b1cb4f6a80934d76191fd7aa2ba0c9ce7bf0615d",
+  "candidate_version": "3.0.0",
+  "deployment_ready": false,
+  "evidence_preterminal_content_root_sha256": "ca55ff8ba1b28e3083aafdda5952ecbea93700ca5fa52eb0f02022b7583630c7",
+  "layered_evidence_binding": {
+    "final_index_contract": {
+      "exact_bytes_verified_by_tool": true,
+      "must_include_this_manifest": true,
+      "path": "evidence/EVIDENCE_INDEX.json",
+      "required_status": "COMPLETE"
+    },
+    "outer_binding": {
+      "commit_subject": "chore(release): freeze complete V3 implementation candidate",
+      "tag": "round2/v3-complete-implementation-candidate",
+      "tag_message_must_bind_manifest_and_index_sha256": true,
+      "tag_type": "annotated"
+    },
+    "pre_manifest_projection": {
+      "artifact_count": 97,
+      "artifact_manifest": [
+        {
+          "path": "evidence/builds/control-center-build.json",
+          "sha256": "f59eb4652112b84d7fb63cb065ce8e8830016c6d70d46ff68f1d01eb9e3be7f1",
+          "size": 5954
+        },
+        {
+          "path": "evidence/builds/control-center-gui-protocol-conformance.json",
+          "sha256": "4e4872cc8cebc56cdcf068bc5f8375526333e63b89eb068726c844153b906f6a",
+          "size": 7357
+        },
+        {
+          "path": "evidence/builds/control-center-install-rehearsal.json",
+          "sha256": "b3926a905077dea028826830c566842d93f25e9d2e4c4713445b38b1644e3bd4",
+          "size": 2199
+        },
+        {
+          "path": "evidence/builds/control-center-principal-view-captures.json",
+          "sha256": "8496269ac70df0bd9e9d20f9b57d8a2aba5b5b517a85837d8ca3c1d5a8aa6059",
+          "size": 7608
+        },
+        {
+          "path": "evidence/builds/control-center-ui-test-summary.json",
+          "sha256": "35af87d988ee1423f4f0361c473933bceebf846a8397908f2971e2aa851427ec",
+          "size": 48178
+        },
+        {
+          "path": "evidence/builds/control-center-wp16-evidence-manifest.json",
+          "sha256": "a75cdef2303a5980e135c6b1b7b129efe50a136ab18c3b19477e92846b9bcf87",
+          "size": 5081
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/01-overview.png",
+          "sha256": "a09009f30f55620c17ae7e9f568d5bf87aecc4aff3fd22fcad8b366461eac2b4",
+          "size": 104724
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/02-world.png",
+          "sha256": "1e333909b4876e1fada591bcf655979d6ea4988abcf46f05dc4e0a2e72191950",
+          "size": 79573
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/03-entities.png",
+          "sha256": "4e56dc18b66fba5c2eb6774b129cd66c29010aee34575b77f0bd1538a99d8a6b",
+          "size": 88328
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/04-events.png",
+          "sha256": "910b6c5356104ef4321a250b20780e957f40299517142550bd76c6279e9cc7ff",
+          "size": 81113
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/05-branches.png",
+          "sha256": "1a0d358f63e28b3958a51489e78d85e68ee661368083217c0f39184acba1fbcf",
+          "size": 107194
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/06-observations.png",
+          "sha256": "774c490e5ec1afebb5758a5db11ce4b9b1d336b3ca38dc617ee2fdabb6dc7911",
+          "size": 84464
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/07-questions.png",
+          "sha256": "7d9d2ad41ac9939cad7684f122d68a7e61d61c40bf926c3c9c4c5dd9d6fe1b04",
+          "size": 88306
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/08-submissions.png",
+          "sha256": "b9e66b919f70dd9b37220ecaf6153623d80fe4dab6e32d616650c15d64e92e96",
+          "size": 90537
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/09-operations.png",
+          "sha256": "c7884c0f7994032e3656736d44ee15a4f689149ebf9f225a7c840db7703513bf",
+          "size": 98583
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/10-governance.png",
+          "sha256": "0de2230d2b6e9f3ec1bed94efc9d5caf092c62c57770afa5ec69e3ce8b7f0975",
+          "size": 91234
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/11-provenance.png",
+          "sha256": "6919e49d6b7a59d7b33872425746427ecae2d832c50687cab810056eb729f6d1",
+          "size": 85334
+        },
+        {
+          "path": "evidence/builds/ui-screenshots/12-diagnostics.png",
+          "sha256": "9eff47a130ef4d72b8d4f951f43eeebb6a8a952bb595c3383696286be812149c",
+          "size": 91578
+        },
+        {
+          "path": "evidence/conformance/architecture-conformance-index.json",
+          "sha256": "0eed385dd4eb66aa6e2e598c556984b8dca2be267997b67d1c8c6aae755a41e6",
+          "size": 663003
+        },
+        {
+          "path": "evidence/conformance/causal-scheduler.json",
+          "sha256": "7b994b758222c086d8cc9ba93422d6e704ff1aa64ce1c074d407a35ef5c7fed7",
+          "size": 17753
+        },
+        {
+          "path": "evidence/conformance/control-command-permission-matrix.json",
+          "sha256": "c8621ecebb2bb6c22d68244750eb4c10e8092f9badbb1ed95558cc1154007f28",
+          "size": 45603
+        },
+        {
+          "path": "evidence/conformance/control-plane-authority.json",
+          "sha256": "2446c4495215a5a90b1aea753ce33976bc48999fcccf80e3eb20b77f4881619b",
+          "size": 5850
+        },
+        {
+          "path": "evidence/conformance/control-rejection-receipts.json",
+          "sha256": "a878c538f6b59ca01cde219f04fd0f9f902d46375fee1cac05459a076b450b63",
+          "size": 8253
+        },
+        {
+          "path": "evidence/conformance/dynamic-resolution.json",
+          "sha256": "bbb0de06ff1ecbceca1075428a1fbe060e0c0d311a30a0b8a56276ad52e5aae9",
+          "size": 7068
+        },
+        {
+          "path": "evidence/conformance/ehs-agent-provenance-sample.json",
+          "sha256": "08fc59b5fc3dbe3cc7eca428bb0bd9c6d1c58ac2b0ce9af038be04f77435ea02",
+          "size": 24412
+        },
+        {
+          "path": "evidence/conformance/ehs-dependency-propagation-graph.json",
+          "sha256": "9b8b0d665e77a7956e055283148d7e8ca045d0ab4b8b17fac06c68a1d98cd649",
+          "size": 24787
+        },
+        {
+          "path": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "size": 24339
+        },
+        {
+          "path": "evidence/conformance/ehs-workflow.json",
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "size": 24900
+        },
+        {
+          "path": "evidence/conformance/entity-lifecycle-lineage.json",
+          "sha256": "55601c5b7963275c8af0f0501bc8023d8a6ed05e3ade2811c6f5750f371fa240",
+          "size": 7348
+        },
+        {
+          "path": "evidence/conformance/evolving-historical-agency.json",
+          "sha256": "d34b7f78314ddd605b8652932ccf87d411cb49cd412b68eb2b93abce41f648f5",
+          "size": 7048
+        },
+        {
+          "path": "evidence/conformance/global-causal-presence.json",
+          "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "size": 26639
+        },
+        {
+          "path": "evidence/conformance/legacy-tranche-hash-projection.json",
+          "sha256": "fcaa84061e9af8866078f2332c95a2e3dcd18494834f7d5abe567bbf6dc31d6d",
+          "size": 6098
+        },
+        {
+          "path": "evidence/conformance/meta-authority-state-conformance.json",
+          "sha256": "3a8fb383c7caa7bbd8e70bed758f94f3fa989d33deec879a5239c033515bfa51",
+          "size": 13334
+        },
+        {
+          "path": "evidence/conformance/minimum-historical-world.json",
+          "sha256": "e08f0d12e34b606308eda7b8c21077860366b4f037fba56cd5ef44152efbc4fa",
+          "size": 7663
+        },
+        {
+          "path": "evidence/conformance/political-order-continuity.json",
+          "sha256": "638ee32a8ea5b6ddbd4ca4b1ed5885db5179322fae18920318bf169b09313803",
+          "size": 5437
+        },
+        {
+          "path": "evidence/conformance/population-identity-language.json",
+          "sha256": "85bc8cdb3d1c5266b6841589cbf912a0d721cc054a57c609a122a1c68e074ea7",
+          "size": 5599
+        },
+        {
+          "path": "evidence/conformance/successor-tranche-admission.json",
+          "sha256": "ec5ea0f33ba67b4dbb96606105100b6509b9124a2f2f613a427f0844623e32ac",
+          "size": 8334
+        },
+        {
+          "path": "evidence/conformance/trace-source-observation-evidence.json",
+          "sha256": "9f3325791aa4995a07f0a51d8c155633057ddfb651d752e2a63e3c0e983ee817",
+          "size": 8604
+        },
+        {
+          "path": "evidence/conformance/uncertainty-branches.json",
+          "sha256": "c2a7fc3274f4b29620e3469255b26068380a3d4b308eb97a6721f27f76ceac16",
+          "size": 7776
+        },
+        {
+          "path": "evidence/contracts/compatibility-matrix.json",
+          "sha256": "4b64cf289183df91ae6466393efd22028adfd254877b65efc3d24d3981df2e6d",
+          "size": 39609
+        },
+        {
+          "path": "evidence/contracts/schema-catalog-validation.json",
+          "sha256": "57e26548d6e7f9ee6f9d1851b232c6598e13c014604b4c6fe228bfe11cb4d255",
+          "size": 24094
+        },
+        {
+          "path": "evidence/imports/import-summary.json",
+          "sha256": "d62462f6ef42b8b2ef3fd780c04ffea227f457b40f7d3e6d7e45cf4788977940",
+          "size": 15376
+        },
+        {
+          "path": "evidence/imports/protected-input-baseline.json",
+          "sha256": "14e3814a841ffbda84d398052eab8cb6ce171eb865b82fa2d54ab7433796b2ce",
+          "size": 2508380
+        },
+        {
+          "path": "evidence/migrations/controller-drift-binding.json",
+          "sha256": "d20eded9be5b3597fb73e212d9f0cf6c2cb7764ee7c15935499e04b42a5c3e8b",
+          "size": 20866
+        },
+        {
+          "path": "evidence/migrations/ehs-v1-import.json",
+          "sha256": "f30c14fb401abf8d9b25cd3449162171b3737ef9014ff15998da68c1c10a71eb",
+          "size": 1103
+        },
+        {
+          "path": "evidence/migrations/europe1890-hws35-mapping-preflight.json",
+          "sha256": "a346c908d6e4f59d3d12b051868709f067522d259d47c19927638ed5b6143930",
+          "size": 6807
+        },
+        {
+          "path": "evidence/migrations/hws35-local-install-boundary.json",
+          "sha256": "1bb8a1c85f7191ee9e5a37e76e3345e534ba5668980642f03714598473fbc037",
+          "size": 935
+        },
+        {
+          "path": "evidence/migrations/legacy-replay-regression.json",
+          "sha256": "413ea0493731ad5bfe9190c33a1814c83a1e7537c51a6e7f7aad7b2499a2108b",
+          "size": 530
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-causal-model-branch-comparability-eda4209a4ab8ad9e.json",
+          "sha256": "eda4209a4ab8ad9ec9481b948a943604ab83564a40de0d20e1cc080770e919b8",
+          "size": 41641
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-causal-model-cross-model-composition-7bb928b6acaa79d0.json",
+          "sha256": "7bb928b6acaa79d075510952b8c95d8f62573de2e605fe0ca2b0c12117bd5e33",
+          "size": 51349
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-causal-model-global-boundary-closure-0d127a65f4ad4733.json",
+          "sha256": "0d127a65f4ad4733f95d361843f05fadf26263dc6e813fb96d8368da872e68ab",
+          "size": 38853
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-causal-model-resolution-dependent-causal-validity-fa7d5ad2f3933d65.json",
+          "sha256": "fa7d5ad2f3933d65329024830a82124edcd25cef11514bc7aca7d16858c22828",
+          "size": 41850
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-causal-model-uncertainty-sensitivity-a61f0f39f15d980d.json",
+          "sha256": "a61f0f39f15d980d8fe9228b254953c937a470e03c79ded2c3a7c004ad97a704",
+          "size": 38177
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-ehs-agent-model-tool-assurance-232af3882338c6e5.json",
+          "sha256": "232af3882338c6e5fd2d508e218e5839aa1cf0f4ccbd7261acd89b0fe9333c61",
+          "size": 77230
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-ehs-evidence-integrity-c45a85ce068fc94e.json",
+          "sha256": "c45a85ce068fc94e045513923eae3191f29febf37684324e47a27f0c16ddb9a1",
+          "size": 63669
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-ehs-incident-suspend-correct-propagation-2c3df64408c74dcf.json",
+          "sha256": "2c3df64408c74dcf67bd4fd9a69d5831ee6f308b5b494bcac838add00c53023b",
+          "size": 52914
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-ehs-structural-independent-review-546eafeede1dcaac.json",
+          "sha256": "546eafeede1dcaac3783276a0c88443ae625960ac13256ed6cc02e7bc4084f1b",
+          "size": 69318
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historical-world-dynamic-resolution-dbfa87f2871a9973.json",
+          "sha256": "dbfa87f2871a997345a03511713626270e3773a27cf2cbdb2e49b30f9eadb2fd",
+          "size": 37315
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historical-world-entity-lifecycle-lineage-50942e4c653b92f9.json",
+          "sha256": "50942e4c653b92f93b3230720e77ec5dc966b80e7db0512fd253fe2057f9faf8",
+          "size": 43131
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historical-world-global-causal-coverage-50451f57afc793c1.json",
+          "sha256": "50451f57afc793c1889b29db12c1434ebe6af6d6060857dbfd5e234766a28b1d",
+          "size": 74371
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historical-world-harm-preserving-retention-355db9863a1e143b.json",
+          "sha256": "355db9863a1e143b9e11381151e416bee95365dddbb133696d3a4c64c7a44b0c",
+          "size": 53322
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historical-world-long-horizon-evolution-626812547aeac7cc.json",
+          "sha256": "626812547aeac7cc0af0a0f8b7f1195661724d99da857f86f9937f5b89a31fba",
+          "size": 149494
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historical-world-semantic-continuity-a7efe89da50e8962.json",
+          "sha256": "a7efe89da50e896233539c2e45a2046ccee7a9bed970f32aad23951de8765a82",
+          "size": 52768
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historiographical-product-citation-rendering-78ea4965b3e3c548.json",
+          "sha256": "78ea4965b3e3c548aa5fc46fe19d55b9a589f90d9ef3d98b41e78b484db116a5",
+          "size": 39896
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historiographical-product-claim-evidence-uncertainty-language-7f44625645f4a7de.json",
+          "sha256": "7f44625645f4a7dec0520b151aba5252094d7948127ec0a97ffc6a4b0def13c4",
+          "size": 53645
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historiographical-product-independent-harm-review-6f0e02ae15fcab1a.json",
+          "sha256": "6f0e02ae15fcab1a1ee3b3dd43a7b0b42c95d3746660b72c9169bc6512423e94",
+          "size": 54647
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historiographical-product-publication-canon-separation-9b9961b2f9c64650.json",
+          "sha256": "9b9961b2f9c6465085a3192c5ddee11c9162f4d7703ed66873d6b4d169840d61",
+          "size": 48056
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-historiographical-product-revision-status-b9a9c3fda99ee675.json",
+          "sha256": "b9a9c3fda99ee675bc65e8fccfd7a38c175acc868499c7355527f21c85690811",
+          "size": 48869
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-simulation-control-plane-gui-live-conformance-0a9c32d631e50f80.json",
+          "sha256": "0a9c32d631e50f8091b387139a653c01733b1a9440236794b8aa4fe7cd8c0f81",
+          "size": 493880
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-simulation-runtime-kernel-54847f784ca6d364.json",
+          "sha256": "54847f784ca6d36421861928a3ceed020e9e5edb3499c1c057f8db755b20006a",
+          "size": 232817
+        },
+        {
+          "path": "evidence/qualification-candidates/candidate-simulation-scheduler-composition-implementation-conformance-569234e0469e86a6.json",
+          "sha256": "569234e0469e86a646b4593fa5c6eddd806bb795148f5e8ad6ac4758681d1f17",
+          "size": 51511
+        },
+        {
+          "path": "evidence/qualification-candidates/profiles/profile-causal-model-be4751d1ef19a324.json",
+          "sha256": "be4751d1ef19a324b4356e09d7750d2d3e68103ab2b924fd2ce6c672f8fbeb2c",
+          "size": 7718
+        },
+        {
+          "path": "evidence/qualification-candidates/profiles/profile-ehs-317b9e293e76d895.json",
+          "sha256": "317b9e293e76d8950c8103562efd838904132d26ddc4477485b0fb48a8cb1df8",
+          "size": 6198
+        },
+        {
+          "path": "evidence/qualification-candidates/profiles/profile-historical-world-f5fe9e5d5880cbae.json",
+          "sha256": "f5fe9e5d5880cbae60545180e71274a6c35633cee320efd0ad373550fcb4c192",
+          "size": 9231
+        },
+        {
+          "path": "evidence/qualification-candidates/profiles/profile-historiographical-product-f5c519a00da85bd2.json",
+          "sha256": "f5c519a00da85bd2357429bcacc23fac719f2811e41d9266ebde47afad3de9f0",
+          "size": 8155
+        },
+        {
+          "path": "evidence/qualification-candidates/profiles/profile-simulation-3baaa39f237cf3d4.json",
+          "sha256": "3baaa39f237cf3d481b6d2cc796ded2a7e2ded61a92accc81b88a5acc4e5d8f5",
+          "size": 5916
+        },
+        {
+          "path": "evidence/qualification-candidates/qualification-candidate-index.json",
+          "sha256": "ea594c02c3fe73e5aba348e5b8a93fcb85eee6ca8cb0f0e81bbd1c4a75520758",
+          "size": 182953
+        },
+        {
+          "path": "evidence/qualification-candidates/qualification-invalidation-graph.json",
+          "sha256": "bbaebf9b15193c959f4ae359a5e3f74b3cfdb66cacc7d6ccd56705fa200dc582",
+          "size": 963299
+        },
+        {
+          "path": "evidence/qualification-candidates/qualification-subject-manifest.json",
+          "sha256": "cc72ab5006896d66c199d5e014db20a97641ae336f9f2ad4d1e97e35450a6045",
+          "size": 231335
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_ACTIVATION_GATE_MATRIX.json",
+          "sha256": "2a50ecf143e5bbe91eddaa976b99897e61a194f3df4e93d75870bd7f14dc35ef",
+          "size": 1866
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_CLAIM_REGISTER.json",
+          "sha256": "4c8b0716789371be93ed0d1387f86d37c9202ef43e877ead31ea5500c9ef4463",
+          "size": 1225
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_CLEAN_BUILD_RECEIPT.json",
+          "sha256": "c0a82dc25f660cda56c06c1b5ee363f9d6289fbf3d5519c37916fdb158ed61d4",
+          "size": 8501
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_CONTROL_CENTER_COMPONENT_MANIFEST.json",
+          "sha256": "66785d79ebde13b0fe552462117103a5ba16f8db3de4269e2049f099c106564f",
+          "size": 2076
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_LIMITATIONS_REGISTER.json",
+          "sha256": "6ee07003f0a132f9018a709f2e1c33ffd0581e4fad3cce2c7fa7261025e0ad34",
+          "size": 1880
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_MIGRATION_DRY_RUN_RECEIPT.json",
+          "sha256": "5b1663050eec89f15f0e3f5a2b7fadbc234fbff0efec909b699e59a134db48f0",
+          "size": 2059
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_MIGRATION_PACKAGE_MANIFEST.json",
+          "sha256": "428d4627c4f87916e14ae7124a8d708c38fe40174d046afba1ab87360a2f8f0b",
+          "size": 14317
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_PACKAGE_MANIFEST.json",
+          "sha256": "28935c3d0f366a98253870b9b8797b28abf20b3ed8c4d6d2a3db82b10aafc457",
+          "size": 2088
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_ROLLBACK_PACKAGE_MANIFEST.json",
+          "sha256": "3d5fbe71fb67ccd82380c685d29d41553e2e82d86fdc1eee9b4ae0a45c1773b1",
+          "size": 2840
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_ROLLBACK_REHEARSAL.json",
+          "sha256": "805202a61ffa14c5554dcec4d028661cb95d73e0da72565cec69e7639c227d91",
+          "size": 512
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_RUNTIME_MANIFEST.json",
+          "sha256": "34f55cf9607f7fc1b4469a8dce03213f1c04b3bc6d68fdfe264341053a9a9dbf",
+          "size": 365494
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_SBOM.spdx.json",
+          "sha256": "2caf721a04487ab6a8e0c22858a4b0f927105c3119baae6d5ee7147d98a36531",
+          "size": 14213
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_SOURCE_MANIFEST.json",
+          "sha256": "380e42778d84b0b92fb690c8076545735d303f91a71bc59171783c3d754e2e42",
+          "size": 705121
+        },
+        {
+          "path": "evidence/release/ELBA_WORLD_V3_UNGRANTED_AUTHORITY_LIST.json",
+          "sha256": "6c96ceb66896dedefa5dd2b9deb941eb3767e4670c727cf6f2f96568c898a976",
+          "size": 620
+        },
+        {
+          "path": "evidence/reproducibility/wp18-conformance-reproducibility.json",
+          "sha256": "08c532c3749b7a0babeb11876431b984b789656b846e4125156e546fe79343bb",
+          "size": 50731
+        },
+        {
+          "path": "evidence/tests/nonofficial-e2e-summary.json",
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "size": 556113
+        },
+        {
+          "path": "evidence/tests/protected-root-after-manifest.json",
+          "sha256": "b1bfa181c7182e2c9bb03792fb5b9d7fa27b7b5e02f7f6373eea783fa2a9bf2c",
+          "size": 2888427
+        },
+        {
+          "path": "evidence/tests/protected-root-before-manifest.json",
+          "sha256": "b1bfa181c7182e2c9bb03792fb5b9d7fa27b7b5e02f7f6373eea783fa2a9bf2c",
+          "size": 2888427
+        }
+      ],
+      "excluded_paths": [
+        "evidence/EVIDENCE_INDEX.json",
+        "evidence/release/ELBA_WORLD_V3_RELEASE_CANDIDATE_MANIFEST.json"
+      ],
+      "projection": "ALL_EVIDENCE_BYTES_EXCEPT_INDEX_AND_RELEASE_MANIFEST",
+      "root_algorithm": "RFC8785_SHA256_OF_ORDERED_PATH_SHA256_RECORDS",
+      "root_sha256": "ca55ff8ba1b28e3083aafdda5952ecbea93700ca5fa52eb0f02022b7583630c7"
+    },
+    "self_hash_cycle": "ABSENT_BY_LAYERED_PROJECTION"
+  },
+  "official_execution_authorized": false,
+  "qualification_granted": false,
+  "release_components": [
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_ACTIVATION_GATE_MATRIX.json",
+      "sha256": "2a50ecf143e5bbe91eddaa976b99897e61a194f3df4e93d75870bd7f14dc35ef",
+      "size": 1866
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_CLAIM_REGISTER.json",
+      "sha256": "4c8b0716789371be93ed0d1387f86d37c9202ef43e877ead31ea5500c9ef4463",
+      "size": 1225
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_CLEAN_BUILD_RECEIPT.json",
+      "sha256": "c0a82dc25f660cda56c06c1b5ee363f9d6289fbf3d5519c37916fdb158ed61d4",
+      "size": 8501
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_CONTROL_CENTER_COMPONENT_MANIFEST.json",
+      "sha256": "66785d79ebde13b0fe552462117103a5ba16f8db3de4269e2049f099c106564f",
+      "size": 2076
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_LIMITATIONS_REGISTER.json",
+      "sha256": "6ee07003f0a132f9018a709f2e1c33ffd0581e4fad3cce2c7fa7261025e0ad34",
+      "size": 1880
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_MIGRATION_DRY_RUN_RECEIPT.json",
+      "sha256": "5b1663050eec89f15f0e3f5a2b7fadbc234fbff0efec909b699e59a134db48f0",
+      "size": 2059
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_MIGRATION_PACKAGE_MANIFEST.json",
+      "sha256": "428d4627c4f87916e14ae7124a8d708c38fe40174d046afba1ab87360a2f8f0b",
+      "size": 14317
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_PACKAGE_MANIFEST.json",
+      "sha256": "28935c3d0f366a98253870b9b8797b28abf20b3ed8c4d6d2a3db82b10aafc457",
+      "size": 2088
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_ROLLBACK_PACKAGE_MANIFEST.json",
+      "sha256": "3d5fbe71fb67ccd82380c685d29d41553e2e82d86fdc1eee9b4ae0a45c1773b1",
+      "size": 2840
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_ROLLBACK_REHEARSAL.json",
+      "sha256": "805202a61ffa14c5554dcec4d028661cb95d73e0da72565cec69e7639c227d91",
+      "size": 512
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_RUNTIME_MANIFEST.json",
+      "sha256": "34f55cf9607f7fc1b4469a8dce03213f1c04b3bc6d68fdfe264341053a9a9dbf",
+      "size": 365494
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_SBOM.spdx.json",
+      "sha256": "2caf721a04487ab6a8e0c22858a4b0f927105c3119baae6d5ee7147d98a36531",
+      "size": 14213
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_SOURCE_MANIFEST.json",
+      "sha256": "380e42778d84b0b92fb690c8076545735d303f91a71bc59171783c3d754e2e42",
+      "size": 705121
+    },
+    {
+      "path": "evidence/release/ELBA_WORLD_V3_UNGRANTED_AUTHORITY_LIST.json",
+      "sha256": "6c96ceb66896dedefa5dd2b9deb941eb3767e4670c727cf6f2f96568c898a976",
+      "size": 620
+    }
+  ],
+  "release_content": {
+    "control_center_candidate_sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+    "evidence_projection_root_sha256": "ca55ff8ba1b28e3083aafdda5952ecbea93700ca5fa52eb0f02022b7583630c7",
+    "generated_document_root_sha256": "2314c6b236358fd095a6af18d284a11f12f417b0d2ea96c5d7cf4a27eca8dd9e",
+    "migration_package_sha256": "5d73f921878397dad01c4c5b42128b942b524cc7e4468df07d361f1338ecd64b",
+    "pre_wp19_evidence_root_sha256": "321968bb9017e5f08602e55c139f205f314976066f1c60f08cbf6d11cd3c94e7",
+    "rollback_package_sha256": "4fe31f4c071c6ec8ca24253a1c18981122c5beb390d50296a3a6431f89fea7b3",
+    "source_root_sha256": "881a6746d510d63e4da23bb7485c03b47baa0790824f48bbb5760c42ea4f5245",
+    "wp18_handoff_sha256": "26f7e8429443895a94d6049dd35797b5232ebcb3b4fef2f22a24c18327752451"
+  },
+  "release_content_root_sha256": "99b3b41a26648111e256e993b1cb4f6a80934d76191fd7aa2ba0c9ce7bf0615d",
+  "schema": "ELBA-V3-WP19-RELEASE-CANDIDATE-MANIFEST-1",
+  "status": "READY_FOR_SEPARATELY_GOVERNED_RELEASE_REVIEW",
+  "subject": {
+    "branch": "engineering/v3-complete-implementation",
+    "predecessor": {
+      "commit": "aeafe085262de3b0f3b2009132847a21f04a1c78",
+      "commit_subject": "test(conformance): complete architecture and qualification evidence",
+      "tag": "round2/wp18-conformance-complete",
+      "tag_object": "df8875b4768b6e636e74cb49862cc41548771ffe",
+      "tag_type": "annotated",
+      "tree": "d9229e87f6cdfa5bd999394fb4c3441ec12d0019"
+    },
+    "source": {
+      "commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+      "commit_timestamp": "2026-09-05T03:42:45Z",
+      "tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac"
+    }
+  },
+  "wp18_handoff": {
+    "artifact_root_sha256": "a7cc7232daec5fb617676d058789b5f8db9fdc295af297b1ccc1cd4280c2cad8",
+    "handoff_sha256": "26f7e8429443895a94d6049dd35797b5232ebcb3b4fef2f22a24c18327752451",
+    "predecessor": {
+      "commit": "aeafe085262de3b0f3b2009132847a21f04a1c78",
+      "commit_subject": "test(conformance): complete architecture and qualification evidence",
+      "tag": "round2/wp18-conformance-complete",
+      "tag_object": "df8875b4768b6e636e74cb49862cc41548771ffe",
+      "tag_type": "annotated",
+      "tree": "d9229e87f6cdfa5bd999394fb4c3441ec12d0019"
+    }
+  }
+}

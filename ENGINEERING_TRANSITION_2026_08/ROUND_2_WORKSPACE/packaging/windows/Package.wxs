@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="ELBA WORLD V3 Control Center" Manufacturer="ELBA WORLD"
+           Version="3.0.0" UpgradeCode="6F692B46-2E3E-47D4-9554-4D21E57B6B12"
+           Scope="perMachine" InstallerVersion="500">
+    <SummaryInformation Description="Side-by-side ELBA WORLD V3 candidate; activation requires separate A0 authority." />
+    <MajorUpgrade DowngradeErrorMessage="A newer V3 Control Center is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+    <!-- A0 is absent in Round 2. A caller-supplied MSI property is not
+         authority, so this source is intentionally non-installing until a
+         separately content-bound governed A0 transform is supplied. -->
+    <Launch Condition="0" Message="Production installation is prohibited: no content-bound A0 activation authority is present." />
+    <StandardDirectory Id="ProgramFiles64Folder">
+      <Directory Id="ELBAWorldProductRoot" Name="ELBA WORLD">
+        <Directory Id="V3SideBySideRoot" Name="Control Center V3">
+          <Directory Id="V3VersionRoot" Name="3.0.0">
+            <Component Id="V3CandidatePayload" Guid="*">
+              <Files Include="$(var.PublishDir)\**" />
+            </Component>
+          </Directory>
+        </Directory>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="V3Candidate" Title="ELBA WORLD V3 Control Center" Level="1">
+      <ComponentRef Id="V3CandidatePayload" />
+    </Feature>
+  </Package>
+</Wix>

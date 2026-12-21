@@ -1,0 +1,22 @@
+{
+  "artifact_id": "ELBA-WORLD-EUROPE-1890-DAY1-LAUNCH-PACKAGE",
+  "version": "1.0.2",
+  "generated_on": "2026-08-14",
+  "archive_name": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+  "manifest_name": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_MANIFEST_1.0.2.json",
+  "packaging_audit_name": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_AUTHORITY_ADMISSION_AUDIT_1.0.2.json",
+  "sha256_name": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_SHA256SUMS_1.0.2.txt",
+  "continuation_checkpoint_name": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_CONTINUATION_CHECKPOINT_1.0.2.json",
+  "readiness_report_name": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_READINESS_REPORT_1.0.2.json",
+  "runtime_representation_regression_name": "EUROPE1890_DAY1_LAUNCH_RUNTIME_REPRESENTATION_REPAIR_REGRESSION_1.0.2.json",
+  "frozen_realization_invariance_name": "EUROPE1890_FROZEN_REALIZATION_INVARIANCE_v1.0.2.json",
+  "status": "EUROPE-1890 TARGETED AUTHORITY-ADMISSION HARDENING CANDIDATE READY",
+  "predecessor_launch_package_sha256": "00b4fbde6a93d04f12a5da6b350541249956a45f64ba7b5b635ab43e2c904e37",
+  "capability_pack_v1_3_1_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+  "authority_admission_authorization_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+  "technical_failure_002_evidence_sha256": "24ef8fd3922928fe0ff45560956021ed745ffce86f094405cbfa5e974082873d",
+  "campaign_qualified_v1_3_1": false,
+  "launch_authorization": "NOT_GRANTED",
+  "actual_1891_plus_simulation": "NOT_STARTED",
+  "canonical_freeze": "DISABLED"
+}

@@ -1,0 +1,136 @@
+{
+  "artifact_id": "EUROPE1890-EP7-HWS-INTEGRATION-BLOCKER-CHECKPOINT-MANIFEST",
+  "artifact_version": "0.9.0",
+  "phase": "EP-7",
+  "generated_on": "2026-08-13",
+  "status": "CHECKPOINT_COMPLETE_HWS_CORE_CHANGE_REQUIRED",
+  "deterministic_order": "UNICODE_CODEPOINT_ASCENDING",
+  "manifest_scope": "ALL_REGULAR_RELEASE_FILES_EXCEPT_DETACHED_MANIFEST_AND_SHA256_INVENTORY",
+  "file_count": 19,
+  "counts": {
+    "mandatory_actors_closed": 66,
+    "tier_a_actors": 59,
+    "tier_b_actors": 7,
+    "mapping_records": 11,
+    "blocking_findings": 4,
+    "remaining_open_evidence": 12
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 386,
+      "sha256": "e72c19bd521985efaf8da04ad417cb79d78777ee09bb72bd02895ba59c2cae2c"
+    },
+    {
+      "path": "CONTINUATION_CHECKPOINT.json",
+      "bytes": 1219,
+      "sha256": "d38b7d03b122ec4a0710b81bebea8b21d5d58c1faae832c418f15fdf4f25f597"
+    },
+    {
+      "path": "EP7_STATUS.json",
+      "bytes": 623,
+      "sha256": "0cebd9265744b807a9fc374c0945953b832a4bbd3120fe1abcb844add0d9e984"
+    },
+    {
+      "path": "EP7_VALIDATION.json",
+      "bytes": 3491,
+      "sha256": "df07dde08ff9836362b6e5247d9941f2a2729a4dc22b388d2450894f227854f1"
+    },
+    {
+      "path": "README.md",
+      "bytes": 351,
+      "sha256": "a6421eb808bb1754c4914d4410c2f86025b73c03aaf991586498c13cb0979808"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "9d8c94f1ad3ea96b1e2ac4914fda4cb93c76b4a3e0d8cc6dd8976d6c0b227d15"
+    },
+    {
+      "path": "audit/EP7_MULTI_PASS_BLOCKER_AUDIT.json",
+      "bytes": 1012,
+      "sha256": "9e4a310f087f94ccac261317736ddf3830f1be117bc31e9496fde587b7d947a1"
+    },
+    {
+      "path": "authority/AUTHORIAL_WORLD_STRUCTURE_RESOLUTION_1890_v1.0.md",
+      "bytes": 17283,
+      "sha256": "8abc8698be3a341a2c6ca3f5674fa27f34fff4c243b4849b73de270aed1377b6"
+    },
+    {
+      "path": "mappings/HWS_FIELD_MAPPING_MATRIX.json",
+      "bytes": 4598,
+      "sha256": "77755e44c2a7b9c7a0e457e779bd6700de5bb8cbdc052739da0b67f2e7ee2455"
+    },
+    {
+      "path": "release_config.json",
+      "bytes": 604,
+      "sha256": "91706c9b5dd7e4365be0700b5b36a1ae7501cd01a785ad9296bf176dead1752f"
+    },
+    {
+      "path": "reports/EUROPE_WIDE_EVIDENCE_COVERAGE_CLOSURE.json",
+      "bytes": 120271,
+      "sha256": "f92759b4b37481203037933b4b36b1fefea28d85bb46b58ddc43a711f935b079"
+    },
+    {
+      "path": "reports/EUROPE_WIDE_EVIDENCE_COVERAGE_CLOSURE.md",
+      "bytes": 643,
+      "sha256": "1a8e8c51f369d0eb8c7232b652b4b428799d9a824cb00aba9ddb76f95e7c03ad"
+    },
+    {
+      "path": "reports/HWS_3_4_1_ASSET_VERIFICATION.json",
+      "bytes": 1461,
+      "sha256": "96fb812a8ecb94deec694f049c909db9660f8e8a338beb4f4e7bf8423a4ca31b"
+    },
+    {
+      "path": "reports/HWS_CORE_CHANGE_REQUIRED.md",
+      "bytes": 1216,
+      "sha256": "b603891fe26fd9928758f650ddc74df1c530170b093cf72ca930a211c78ac835"
+    },
+    {
+      "path": "reports/HWS_CORE_COMPATIBILITY_AUDIT.json",
+      "bytes": 6611,
+      "sha256": "b2eafaecaca07e8345d32e00042c197fb0bfb1720780be6f82d6d1cbacb62e71"
+    },
+    {
+      "path": "tests/HWS_DUAL_THRESHOLD_STATIC_TEST.json",
+      "bytes": 1408,
+      "sha256": "9f7462d54581d6588cfa4f1e968c88377fba56c16e727d459ff4bc2419cf17a2"
+    },
+    {
+      "path": "tests/HWS_STATIC_CAPABILITY_PROBE.py",
+      "bytes": 3015,
+      "sha256": "aa0da44c838204b7f1cab6099e19f696ef874f976be273127ecc3dd6f49ca401"
+    },
+    {
+      "path": "tests/validate_ep7_blocker.mjs",
+      "bytes": 5308,
+      "sha256": "1be545e0272807f844b85f6c58c45f1ec59ebf53c054435a1fbcced005eea938"
+    },
+    {
+      "path": "upstream/UPSTREAM_BINDINGS.json",
+      "bytes": 2264,
+      "sha256": "40f6bf0602463e96e4141b7e9de1e0283925d0347f4216dd04b47c117d0e735e"
+    }
+  ],
+  "stop_condition": "HWS CORE CHANGE REQUIRED",
+  "archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_EP7_HWS_INTEGRATION_BLOCKER_CHECKPOINT_v0.9.0.zip",
+    "bytes": 28660,
+    "sha256": "7848bbe67d55463701812e145e0d6e457499c140648bc3b201a4d874827f2501",
+    "regular_file_count": 19,
+    "path_set_match": true,
+    "member_bytes_and_sha256_match": true,
+    "independent_rebuild_byte_identical": true
+  },
+  "clean_copy_validation": {
+    "status": "PASS",
+    "validators": [
+      {
+        "command": "node tests/validate_ep7_blocker.mjs",
+        "status": "PASS",
+        "check_total": 27,
+        "pass_count": 27
+      }
+    ]
+  }
+}

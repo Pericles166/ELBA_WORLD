@@ -1,0 +1,31 @@
+{
+  "accepted_scope": [
+    "Exact official February continuation from the frozen January full checkpoint.",
+    "February sequences 23-44 and resulting final-state identity.",
+    "Official negative boundary facts: no treaty semantic event; no crisis/war/armistice; no political transition; no contingency event.",
+    "Exact qualified quantitative state at 1891-02-28T24:00:00, including population and accounting identities.",
+    "64 institutionally authorized effects only at generic process/policy-effect level.",
+    "HUN independent external-force non-admission and absence of external HUN effect."
+  ],
+  "author_docket_required": false,
+  "binding_exclusions": [
+    "No target-specific FRA_2E external-action narrative.",
+    "No perception/choice/proposal/rejected warning as completed act.",
+    "No invented named law/decree/treaty/mobilization/recruitment/incident/battle/political transition.",
+    "101 latent conflict records are not 101 historical conflicts.",
+    "ELB military pressure_government warning is non-admitted process trace, not a historical confrontation.",
+    "GER_CONF technical-role warnings are non-admitted process trace.",
+    "Small aggregate GDP decline is not a robust recession claim.",
+    "Military personnel stock movement is not recruitment/mobilization without semantic evidence."
+  ],
+  "continuation_head_after_freeze": {
+    "checkpoint_file_sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+    "checkpoint_payload_sha256": "267e9de649c68c4fc797943ef55b1f7be9bf563ccbe0d1c72029a6a0baa9f143",
+    "contribution_count": 42,
+    "event_count": 44,
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c",
+    "state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab"
+  },
+  "schema": "EUROPE1890-FEB1891-CANONICAL-SCOPE-PROPOSAL-1",
+  "status": "READY_FOR_ROUTINE_MAIN_GOVERNANCE_FREEZE"
+}

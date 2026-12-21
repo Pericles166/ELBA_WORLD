@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/world-summary.schema.json",
+  "title": "ELBA WORLD V3 World Summary",
+  "type": "object",
+  "required": [
+    "world_id",
+    "checkpoint_ref",
+    "branch_ref",
+    "lane",
+    "valid_time",
+    "entity_count",
+    "process_count",
+    "coverage_refs",
+    "resolution_summary_ref",
+    "source_refs"
+  ],
+  "properties": {
+    "world_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoint_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "branch_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "lane": {
+      "type": "string",
+      "enum": [
+        "ACTUAL",
+        "CANON",
+        "EHS",
+        "ENSEMBLE",
+        "COUNTERFACTUAL",
+        "BENCHMARK",
+        "SENSITIVITY",
+        "INTERVENTION",
+        "DIAGNOSTIC",
+        "GOVERNANCE"
+      ]
+    },
+    "valid_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "entity_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "process_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "coverage_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "resolution_summary_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

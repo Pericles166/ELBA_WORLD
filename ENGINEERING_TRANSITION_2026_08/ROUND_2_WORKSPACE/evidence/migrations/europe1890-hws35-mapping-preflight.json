@@ -1,0 +1,159 @@
+{
+  "adapter_artifacts": [
+    {
+      "bytes": 136,
+      "path": "src/python/elba_world_runtime/adapters/__init__.py",
+      "sha256": "42563ba3774bd8aa1ec2855aecd250aaf4da2b2f35e2d3a65d0cb66d9e9ce0f8"
+    },
+    {
+      "bytes": 962,
+      "path": "src/python/elba_world_runtime/adapters/europe1890.py",
+      "sha256": "0d0ebd03a12583b92cc51ea09dce3473443b8bb038a9f12a86cbd56f3c851c9e"
+    },
+    {
+      "bytes": 266,
+      "path": "src/python/elba_world_runtime/adapters/hws35/__init__.py",
+      "sha256": "f23baab164489f4faac9f46b7bb0b654e36b187b132633bea7ac2b584ec34581"
+    },
+    {
+      "bytes": 1277,
+      "path": "src/python/elba_world_runtime/adapters/hws35/kernel.py",
+      "sha256": "1cc50d4ff2e1de1dcdcef1fe72f577482b5a82e1b64d3d30678c466d8210ce68"
+    },
+    {
+      "bytes": 1723,
+      "path": "src/python/elba_world_runtime/adapters/hws35/state_projection.py",
+      "sha256": "39f841a3e0d6be6daf5f30ed6c64da7fe8f8bd0071b3e1d782ba6097afb00cd1"
+    },
+    {
+      "bytes": 824,
+      "path": "src/python/elba_world_runtime/adapters/hws35/actor_projection.py",
+      "sha256": "1387c81a87fd34c43787b75d2553141c40377b1d1db0ffbfd0732154a31e564c"
+    },
+    {
+      "bytes": 1226,
+      "path": "src/python/elba_world_runtime/adapters/hws35/federate_adapter.py",
+      "sha256": "72d2e5471dfee4de3bf986675f80e576d92168cfdd4e38333018092da9f06903"
+    },
+    {
+      "bytes": 873,
+      "path": "src/python/elba_world_runtime/adapters/hws35/event_bridge.py",
+      "sha256": "3cb5824fa4426b8d8c13129a7d696db4e4e9aad2306a458bd7dfc2680279fa44"
+    },
+    {
+      "bytes": 654,
+      "path": "src/python/elba_world_runtime/adapters/hws35/rng_bridge.py",
+      "sha256": "371e3610bbece033871fe692c160d561557b1ef6bae88bb9bdd737e28fc0ea3b"
+    },
+    {
+      "bytes": 967,
+      "path": "src/python/elba_world_runtime/adapters/hws35/checkpoint_bridge.py",
+      "sha256": "1f543a114967f29a89042fcd6909e219bf4685d95a319a264073e15def741dc5"
+    },
+    {
+      "bytes": 835,
+      "path": "src/python/elba_world_runtime/adapters/hws35/diagnostics.py",
+      "sha256": "5f788fac7f284337342dcdd653ba575cc646edd8c69f792d6d9dca17bc6ab94b"
+    }
+  ],
+  "adapter_boundary_test": {
+    "path": "tests/python/migration/test_hws35_adapter_boundary.py",
+    "sha256": "0b0bb5b79e7759e94654fd0f78584e9ff15e710e69742379b0c1bb0748dd6f9b"
+  },
+  "capability_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+  "field_coverage": {
+    "accounted_top_level_keys": {
+      "actors": "/agency_episodes",
+      "agency": "/legacy_extensions/agency",
+      "canonical_anchor": "/legacy_extensions/canonical_anchor",
+      "canonical_anchor_sha256": "/legacy_extensions/canonical_anchor_sha256",
+      "epistemic": "/legacy_extensions/epistemic",
+      "model_version": "/legacy_extensions/model_version",
+      "provenance": "/legacy_extensions/provenance",
+      "runtime": "/legacy_extensions/runtime",
+      "schema_version": "/legacy_extensions/schema_version",
+      "structural": "/entities,/political_orders,/legacy_extensions/world",
+      "time": "/historical_time"
+    },
+    "actor_count": 233,
+    "agency_episode_count": 233,
+    "country_count": 64,
+    "entity_count": 64,
+    "legacy_state_fact_leaf_groups": 9024,
+    "source_top_level_keys": [
+      "actors",
+      "agency",
+      "canonical_anchor",
+      "canonical_anchor_sha256",
+      "epistemic",
+      "model_version",
+      "provenance",
+      "runtime",
+      "schema_version",
+      "structural",
+      "time"
+    ],
+    "unaccounted_top_level_keys": []
+  },
+  "integrated_migration_accepted": false,
+  "mapping_coverage": {
+    "actor_ids": 233,
+    "agency_registry_objects": 999,
+    "country_facets": 64,
+    "country_ids": 64,
+    "relations": 17
+  },
+  "mapping_statuses": {
+    "ehs-v1-object-map.json": "MECHANICAL_IMPORT_BINDING_NOT_RESEARCH_ADJUDICATION",
+    "europe1890-actor-agency-map.json": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+    "europe1890-country-entity-facets.json": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+    "europe1890-legacy-id-map.json": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+    "europe1890-relation-map.json": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION"
+  },
+  "migration_plan_sha256": "64376f84661c22b3be79000a9bfb7e2e2968c96c82f0212a1f451f233baaf382",
+  "migration_tool_sha256": "ed6218178c80b10796773f070f668ff503f5fae4c83bcc854e6fca29ad932368",
+  "official": false,
+  "preflight_generator_sha256": "9284b96560a5c09906d35505768ea14f40a0a1a0f87dca17ab85827d18606a99",
+  "proposed_identities": {
+    "baseline_id": "urn:elba:v3:baseline:4f0fb8812d6658c1fc1a521ec0f344c1b65e78225e93725fa2fa343032654801",
+    "branch_id": "urn:elba:v3:branch:c55b7584ac9dc1054cbd20665ba50b26bca427ff5bd702939732657e778b0e47",
+    "checkpoint_id": "urn:elba:v3:checkpoint:afcc4b4e52b203dbc31a3177288eb3b2a147120667da66acb1f51d213367f53c",
+    "lane": "DERIVED_NONOFFICIAL_MIGRATION",
+    "migration_id": "urn:elba:v3:migration:0ea2fa6d59e741814e9ef78913dc944284895c7afc0239845051024e594db0ab",
+    "world_id": "urn:elba:v3:world:0d97363fd8daaa010f8d7bc6740e6bcbcc6a1ae1482ef6b957f512a0a6a327de"
+  },
+  "proposed_loss_ledger": [
+    {
+      "classification": "LATENT_UNKNOWN",
+      "reason": "The source capability did not represent a closed global historical world.",
+      "scope": "PRE_MIGRATION_GLOBAL_HISTORY_OUTSIDE_EUROPE1890"
+    },
+    {
+      "classification": "OMITTED_UNRESOLVED",
+      "reason": "A fixed legacy actor slot is not retroactively claimed as a V3 evolving agent.",
+      "scope": "LEGACY_ACTOR_EVOLUTION_BEFORE_MIGRATION"
+    },
+    {
+      "classification": "PARTIALLY_PRESERVED_WITH_EXPLICIT_UNRESOLVED_FACETS",
+      "reason": "The legacy country vector does not prove all V3 facet distinctions.",
+      "scope": "POLITY_STATE_GOVERNMENT_REGIME_SOVEREIGNTY_RECOGNITION_SEPARATION"
+    }
+  ],
+  "schema": "ELBA-V3-EUROPE1890-HWS35-MAPPING-PREFLIGHT-1",
+  "schema_catalog_sha256": "648d963c7032a2a5517b0d46ef27fd552ab65ba0b8ca23dc01637d6c15d711f8",
+  "source_checkpoint_sha256": "2af580449ccb623ef29aece11a67abedf30e76bde73fa1e7e1d6bc1e1c5d4fde",
+  "source_state_canonical_sha256": "57630f0e8781274d8b34e1d5c0796ebcd8236dc727ee7e60aee28f552ed4b32b",
+  "source_state_sha256": "948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+  "status": "PASS_DRAFT_MAPPING_PREFLIGHT_NOT_MIGRATED_WORLD_ACCEPTANCE",
+  "wheel_installed_source_parity": {
+    "added": [],
+    "changed": [],
+    "execution_performed": false,
+    "installed_module_count": 78,
+    "removed": [],
+    "runtime_python_sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+    "status": "PASS",
+    "wheel_module_count": 78,
+    "wheel_sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2"
+  }
+}

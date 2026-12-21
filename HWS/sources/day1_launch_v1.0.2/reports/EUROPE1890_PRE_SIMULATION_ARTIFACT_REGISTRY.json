@@ -1,0 +1,365 @@
+{
+  "actual_project_tick_count": 0,
+  "artifact_count": 58,
+  "artifact_id": "EUROPE1890-PRE-SIMULATION-ARTIFACT-REGISTRY",
+  "artifact_version": "1.0.2",
+  "artifacts": [
+    {
+      "bytes": 39,
+      "path": ".gitignore",
+      "role": "PACKAGE_CONTROL_METADATA",
+      "sha256": "c1703ff2d2a7998177c4e5b6676fb841b911ffb63c1a8a9f2f4a79f7106eeecc"
+    },
+    {
+      "bytes": 3362,
+      "path": "CONTINUATION_CHECKPOINT.json",
+      "role": "PACKAGE_CONTROL_METADATA",
+      "sha256": "67bb8bc27ad75eb81afb24ca2d7e6fc4f4c9b01c359d17393dcebd84751941be"
+    },
+    {
+      "bytes": 1235,
+      "path": "README.md",
+      "role": "PACKAGE_CONTROL_METADATA",
+      "sha256": "62ee21f8a422a2089cde6e6815fa7aed3b774d80cbfe4ade577c67c7f0dcb913"
+    },
+    {
+      "bytes": 932,
+      "path": "STATUS.json",
+      "role": "PACKAGE_CONTROL_METADATA",
+      "sha256": "23c96bed3c448eedad494a90fbf227f3826a9f47eba7c83afd92d0d8576d999f"
+    },
+    {
+      "bytes": 6,
+      "path": "VERSION",
+      "role": "PACKAGE_CONTROL_METADATA",
+      "sha256": "9fd28642d3aca191e5c7fc2383cfd6fabb2aac8743f029dabb8989ac584e31bc"
+    },
+    {
+      "bytes": 4789,
+      "path": "audit/EUROPE1890_AUTHORITY_ADMISSION_PRELAUNCH_ENGINEERING_AUDIT_v1.0.2.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "b789165c81f469280a4da093544f11650817f311f43898be80f280fc599170ca"
+    },
+    {
+      "bytes": 2250,
+      "path": "audit/EUROPE1890_DAY0_INPUT_PREFLIGHT.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "bbf60228c4b079c40b61b2b3fd235d03a789eb9c432450b52f1ce6640311e88f"
+    },
+    {
+      "bytes": 24469,
+      "path": "audit/EUROPE1890_DAY1_LAUNCH_RUNTIME_REPRESENTATION_REPAIR_REGRESSION_1.0.1.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "2b15335968e8caacd34f40745ea02f3b22bd2db50162774a839a7c00696fe266"
+    },
+    {
+      "bytes": 24497,
+      "path": "audit/EUROPE1890_DAY1_LAUNCH_RUNTIME_REPRESENTATION_REPAIR_REGRESSION_1.0.2.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "79defb387c9b3ff176d20595010984220c6f7f74f5dd4140ae7c76363fdb0f2d"
+    },
+    {
+      "bytes": 10575,
+      "path": "audit/EUROPE1890_EXISTING_SEED_DRAW_AUDIT.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "f559d7128c9eab14d06b49c723ed53eb30384f9254b55756dd1a94f20990600e"
+    },
+    {
+      "bytes": 5301,
+      "path": "audit/EUROPE1890_FROZEN_REALIZATION_INVARIANCE_v1.0.2.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "cabe121964cf6deffac922bf385c84231d0570ef7f8d65c45abf6f3d99ac5f9e"
+    },
+    {
+      "bytes": 938,
+      "path": "audit/EUROPE1890_NO_FUTURE_PEEK_ATTESTATION.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "8d2447728e080dea0ac437ab52406c8b0638948dc9e9a903a419c75efd95df44"
+    },
+    {
+      "bytes": 2437,
+      "path": "audit/EUROPE1890_PRELAUNCH_ENGINEERING_AUDIT.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "17e58e98b6cb33c182f84fa371aa38c43aeb909aca53fbc6066e1421a1fca2c9"
+    },
+    {
+      "bytes": 3141,
+      "path": "audit/EUROPE1890_PRELAUNCH_INDEPENDENT_VALIDATION.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "cca20c0b19168115e3428b93ba0e3184f6f69338f61380db5df6254ece442c1a"
+    },
+    {
+      "bytes": 8360,
+      "path": "audit/EUROPE1890_PRELAUNCH_VALIDATION.json",
+      "role": "ZERO_TICK_VALIDATION_OR_AUDIT_EVIDENCE",
+      "sha256": "e3ec68137d73b213c0a010993c818b81fbb7550bfa8689deb3bd28bec5aaf79d"
+    },
+    {
+      "bytes": 18405321,
+      "path": "baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0.zip",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d"
+    },
+    {
+      "bytes": 18436228,
+      "path": "baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d"
+    },
+    {
+      "bytes": 3146,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_CONTINUATION_CHECKPOINT_1.3.0.json",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "79141b02f48469cb084f21f86e74dc0d56434d501d86af4cd8dc8404ea6b993a"
+    },
+    {
+      "bytes": 3337,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_CONTINUATION_CHECKPOINT_1.3.1.json",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "6f87cb494423ebbdce3bf99ff1646198742d2e7ff20eb96569669a3c292b35ac"
+    },
+    {
+      "bytes": 59138,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.0.json",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee"
+    },
+    {
+      "bytes": 60924,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.1.json",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "0e5770054558893585913baacc95b856d13420134197608095c1649df588ba77"
+    },
+    {
+      "bytes": 19882,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.0.json",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5"
+    },
+    {
+      "bytes": 21627,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.1.json",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "5b4120f76907e694afa2d2dfc3e6a71145bc7bcd7e63da4d1f4daf2389325a3a"
+    },
+    {
+      "bytes": 576,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_SHA256SUMS_1.3.0.txt",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "4c8df1bcc5cf368d99ce410613d167f12bb5b35e8d1eb843fa238efc333d5c16"
+    },
+    {
+      "bytes": 576,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_SHA256SUMS_1.3.1.txt",
+      "role": "CANDIDATE_BASELINE_OR_PREDECESSOR_EVIDENCE",
+      "sha256": "d883a57b82a2e48b6ab36a5956c65c00a97da611d7b073ef4386be942b53ab0a"
+    },
+    {
+      "bytes": 33932262,
+      "path": "checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+      "role": "BYTE_IDENTICAL_NATIVE_PRELAUNCH_CHECKPOINT",
+      "sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0"
+    },
+    {
+      "bytes": 736,
+      "path": "docs/authority/DAY0_ACTUAL_REALIZATION_HANDOFF_README.md",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "80663e2bcb398464bc65f09b15735c165bfcb763c72b4ce6a03c1780f9f79fe8"
+    },
+    {
+      "bytes": 5408,
+      "path": "docs/authority/EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_2_TECHNICAL_FAILURE_002_MAIN_GOVERNANCE_REVIEW.json",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "a8de7f1434920e8cf3fae45629ce2a2d3eba7b7d6d06c95532e423a2c02ebeab"
+    },
+    {
+      "bytes": 4528,
+      "path": "docs/authority/EUROPE_1890_ACTUAL_RUN_001_TECHNICAL_FAILURE_MAIN_GOVERNANCE_REVIEW_v1.0.json",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "f31954da28b189c5a40f3bc7532d28daee2752a5f291de2278561ea8f32f237d"
+    },
+    {
+      "bytes": 3420,
+      "path": "docs/authority/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+    },
+    {
+      "bytes": 13524,
+      "path": "docs/authority/EUROPE_1890_DAY0_ACTUAL_REALIZATION_PREPARATION_AUTHORIZATION.md",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82"
+    },
+    {
+      "bytes": 6819,
+      "path": "docs/authority/EUROPE_1890_DAY1_LAUNCH_RUNTIME_REPRESENTATION_REPAIR_AUTHORIZATION.md",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "54ec43f45b548d2d006faca4b5ecd2d12391434b83a68aad32f13d66edac7917"
+    },
+    {
+      "bytes": 3754,
+      "path": "docs/authority/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0_GOVERNANCE_REVIEW.json",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "79517af5be99881a25afc16a209c29feb4f5d7a1f6fba1ea7f48edbedd03ce5e"
+    },
+    {
+      "bytes": 10385,
+      "path": "docs/authority/EUROPE_1890_TARGETED_AUTHORITY_ADMISSION_HARDENING_AUTHORIZATION.md",
+      "role": "GOVERNANCE_AUTHORITY_OR_HISTORICAL_EVIDENCE",
+      "sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514"
+    },
+    {
+      "bytes": 41317,
+      "path": "launch/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+      "role": "UNAUTHORIZED_CANDIDATE_LAUNCH_CONFIGURATION",
+      "sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+    },
+    {
+      "bytes": 7963751,
+      "path": "realization/DAY0_ACTUAL_REALIZATION_CLASSIFICATION.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38"
+    },
+    {
+      "bytes": 6519,
+      "path": "realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0"
+    },
+    {
+      "bytes": 112,
+      "path": "realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.sha256",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "5f52c475acce7718734a207513e07134957a6f555ee141082b3c2b7a72968fa9"
+    },
+    {
+      "bytes": 673096,
+      "path": "realization/EUROPE1890_ACTUAL_REALIZATION_DRAW_TRACE.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "db67105ed8aea0f7e2eb356675224c83150a745d4026f4c675ba3432ddbe6185"
+    },
+    {
+      "bytes": 1066,
+      "path": "realization/EUROPE1890_ACTUAL_REALIZATION_SEED.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "ce75955b65d265332ae0b52f87fd1213b04113e9bd6d48a4baebe3a585cdb662"
+    },
+    {
+      "bytes": 24574382,
+      "path": "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd"
+    },
+    {
+      "bytes": 37745,
+      "path": "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION_OVERLAY.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "cb11cf30a666a116867b2a5b92db9f5b48a22a67ad8d2eaa12d6abfb67a2875d"
+    },
+    {
+      "bytes": 2950,
+      "path": "realization/EUROPE1890_EXECUTION_IDENTITY.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "f2519785cab73892db9bdd05c7c38e46ce3e19db4a6a41dca1319f4090c9efe1"
+    },
+    {
+      "bytes": 4113,
+      "path": "realization/EUROPE1890_REALIZATION_INPUT_HASH_TREE.json",
+      "role": "FROZEN_DAY0_REALIZATION_OR_REBOUND_EXECUTION_IDENTITY",
+      "sha256": "6c177efacd26cc3a2566c0846788ab04c630ad76130c693a5749aa314ad079ce"
+    },
+    {
+      "bytes": 1530,
+      "path": "release_config.json",
+      "role": "PACKAGE_CONTROL_METADATA",
+      "sha256": "3177f4e67c74178cca2612107b496beb5981ca455576c4932744ad023f9a99c3"
+    },
+    {
+      "bytes": 1719,
+      "path": "reports/EUROPE1890_DAY1_LAUNCH_READINESS_REPORT.md",
+      "role": "CANDIDATE_READINESS_METADATA",
+      "sha256": "d9b4c6244f91041b0bcccb5d5b1421616f258f4f7652865b9c6bc425b2529da7"
+    },
+    {
+      "bytes": 1719,
+      "path": "reports/EUROPE1890_DAY1_LAUNCH_READINESS_REPORT_v1.0.2.md",
+      "role": "CANDIDATE_READINESS_METADATA",
+      "sha256": "d9b4c6244f91041b0bcccb5d5b1421616f258f4f7652865b9c6bc425b2529da7"
+    },
+    {
+      "bytes": 8179,
+      "path": "tests/validate_frozen_realization_invariance.py",
+      "role": "ZERO_TICK_VALIDATION_PROGRAM",
+      "sha256": "d8dc6add70b1bf48d056839b54e36d9574ae81e2bc504372018a0e831f293b0d"
+    },
+    {
+      "bytes": 32248,
+      "path": "tests/validate_prelaunch.py",
+      "role": "ZERO_TICK_VALIDATION_PROGRAM",
+      "sha256": "0b15a5f7da2676a7b26a748ad1b3a680c970fd8cdb25692ddb619ba8b07bef30"
+    },
+    {
+      "bytes": 14670,
+      "path": "tests/validate_prelaunch_independent.py",
+      "role": "ZERO_TICK_VALIDATION_PROGRAM",
+      "sha256": "0d81bf0a7f58ea116a5a1b8727c66487b07da4442243d77916a01507042b1c67"
+    },
+    {
+      "bytes": 12603,
+      "path": "tests/validate_runtime_representation_repair.py",
+      "role": "ZERO_TICK_VALIDATION_PROGRAM",
+      "sha256": "703f772fb6aa373f77dc3fdfc49af37df9ac0afc815aa77cdbff2d4162ffb421"
+    },
+    {
+      "bytes": 24753,
+      "path": "tools/build_release.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "be5783d52a99136cb4e04a8907fa11b9cc650055f4507a4b1477accd7ef9c752"
+    },
+    {
+      "bytes": 25823,
+      "path": "tools/prelaunch/build_policy_precommit.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "39e0807d7aea37ea5fb044cc9eee82f99d7cce18bf9c92542ae2c70c3729bbf7"
+    },
+    {
+      "bytes": 18417,
+      "path": "tools/prelaunch/build_prelaunch_metadata.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "fd35362accefe1a9eca5db2cbbc7ac1b3e54a50fba54a97ab51523bc27f20409"
+    },
+    {
+      "bytes": 13134,
+      "path": "tools/prelaunch/common.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "8098a79ef41eb83c50a40240f2c6d592206c916f8b0c75391be1511664a3c898"
+    },
+    {
+      "bytes": 9653,
+      "path": "tools/prelaunch/launch_actual_realization.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "092019867a30b3567be0ea2b3d7f474a531beadeaafc54e303b4778a36292159"
+    },
+    {
+      "bytes": 28945,
+      "path": "tools/prelaunch/materialize_actual_realization.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "72d05a09e2188122eeb0f3e9d9e965c753687ba7eeaa4de9293d717ec21ddc02"
+    },
+    {
+      "bytes": 9928,
+      "path": "tools/prelaunch/rebind_authority_admission_candidate.py",
+      "role": "DETERMINISTIC_NON_EXECUTION_ENGINEERING_TOOL",
+      "sha256": "0d616722aa38ce7e9c38f519243fc3d99e6bd809337490dfccd8b4f6168ba252"
+    }
+  ],
+  "campaign_qualified_v1_3_1": false,
+  "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+  "generated_on": "2026-08-14",
+  "launch_authorization": "NOT_GRANTED",
+  "registry_scope": "ALL_CLEAN_STAGE_FILES_EXCEPT_THIS_SELF_REFERENTIAL_REGISTRY",
+  "schema": "EUROPE1890-PRE-SIMULATION-ARTIFACT-REGISTRY-1",
+  "self_excluded": "reports/EUROPE1890_PRE_SIMULATION_ARTIFACT_REGISTRY.json",
+  "status": "CANDIDATE_SOURCE_COMPLETE_NO_OFFICIAL_HISTORY",
+  "total_bytes": 104592294
+}

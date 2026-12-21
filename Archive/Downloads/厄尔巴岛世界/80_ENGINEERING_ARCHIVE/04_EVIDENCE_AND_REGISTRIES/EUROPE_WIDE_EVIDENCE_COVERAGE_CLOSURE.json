@@ -1,0 +1,3970 @@
+{
+  "artifact_id": "EUROPE1890-EVIDENCE-COVERAGE-CLOSURE",
+  "artifact_version": "0.9.0",
+  "phase": "EP-7",
+  "generated_on": "2026-08-13",
+  "status": "PASS_WITH_EXPLICIT_UNKNOWNS",
+  "summary": {
+    "actor_count": 66,
+    "tier_distribution": {
+      "TIER_A_MANDATORY": 59,
+      "TIER_B_MANDATORY": 7
+    },
+    "closure_state_distribution": {
+      "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY": 66
+    },
+    "source_scarcity_distribution": {
+      "LIMITED_INDEPENDENT_SOURCE_DIVERSITY": 48,
+      "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION": 10,
+      "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM": 8
+    },
+    "actors_without_direct_independent_historical_claim": [
+      "BRA_TRANS",
+      "ELB",
+      "GER_CONF",
+      "HUN_KINGDOM",
+      "ITA_CONF",
+      "PAP",
+      "RHE_SYS",
+      "SMR"
+    ],
+    "actors_with_hidden_unknown": [],
+    "ep1_global": {
+      "sources": 56,
+      "claims": 621,
+      "provenance": 720,
+      "entities": 245,
+      "uncertainties": 621,
+      "inheritance_reviews": 407,
+      "evidence_basis_distribution": {
+        "HISTORICAL_PRIMARY_ONLY": 164,
+        "HISTORICAL_SECONDARY_ONLY": 183,
+        "MIXED_AUTHORITY_AND_HISTORY": 95,
+        "PROJECT_AUTHORITY_ONLY": 172,
+        "PROJECT_SCOPE_AUTHORITY_ONLY": 7
+      },
+      "adjudication_distribution": {
+        "ADJUDICATED": 20,
+        "OPEN": 18,
+        "QUALIFIED": 577,
+        "REJECTED": 6
+      },
+      "inheritance_decision_distribution": {
+        "KEEP": 35,
+        "MODIFY": 290,
+        "REJECT": 70,
+        "UNKNOWN": 12
+      },
+      "open_evidence_remaining": 12,
+      "resolved_by_authority": 7,
+      "open_evidence_remaining_ids": [
+        "OE-EGY-AUTHORITY-GRAPH",
+        "OE-ELB-MOBILIZATION",
+        "OE-ELB-NEUTRALITY-GUARANTORS",
+        "OE-ELB-PM",
+        "OE-ELB-POPULATION-EXACT",
+        "OE-EUROPE-MICROSTATE-BOUNDARY-SCOPE",
+        "OE-RHE-RAIL-INHERITANCE",
+        "OE-TR-1861-ITA-ARTICLES",
+        "OE-TR-1863-NA-NAME_ARTICLES",
+        "OE-TR-1868-PEST-ARTICLES",
+        "OE-TR-1890-BRA-TERMS",
+        "OE-TR-1890-CROWNS-NAME_ARTICLES"
+      ],
+      "author_resolved_ids": [
+        "OE-AUT-HUNGARY-GRAPH",
+        "OE-ELB-INSTITUTIONS",
+        "OE-ESP-CROWN",
+        "OE-GER-COMMON-AUTHORITY",
+        "OE-GER-MEMBER-LIST",
+        "OE-PRU-AUT-RELATION",
+        "OE-RHE-SOVEREIGNTY"
+      ]
+    },
+    "interpretation": "Closure proves all mandatory Tier A/B actors have explicit EP2/EP4/EP5/EP6 records and honest unknown semantics. It does not convert missing historical values into facts or claim actor-level source abundance where none exists."
+  },
+  "actors": [
+    {
+      "actor_id": "ANH",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "AUT",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 14,
+        "project_authority_claim_count": 14,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 13
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 9,
+        "procedure_count": 1
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 11,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_CANON_STRUCTURE": 1,
+          "QUALIFIED_UNKNOWN": 15
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BAD",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BAV",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 3,
+        "project_authority_claim_count": 3,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BEL",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BRA_TRANS",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "transitional_state",
+      "ep1": {
+        "qualified_claim_count": 1,
+        "project_authority_claim_count": 1,
+        "independent_historical_claim_count": 0,
+        "source_count": 1,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BRE",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BRU",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "BUL",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 3,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E5_DIRECT": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "CHE",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "CSA",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "sovereign_republic",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "DNK",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "EGY",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "subordinated_polity",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E5_DIRECT": 1
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "ELB",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_microstate",
+      "ep1": {
+        "qualified_claim_count": 26,
+        "project_authority_claim_count": 26,
+        "independent_historical_claim_count": 0,
+        "source_count": 3,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 26
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 7,
+        "procedure_count": 2
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "PROVISIONAL_CANDIDATE": 1,
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "PROVISIONAL_INTERVAL": 1,
+          "QUALIFIED_CANON_STRUCTURE": 2,
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_MISSION_SPACE_GEOMETRY_UNKNOWN": 1,
+          "QUALIFIED_NAMED_PORT_CAPACITY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 9
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "ESP",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_kingdom",
+      "ep1": {
+        "qualified_claim_count": 9,
+        "project_authority_claim_count": 9,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 8
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 6,
+        "procedure_count": 1
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_CANON_STRUCTURE": 1,
+          "QUALIFIED_UNKNOWN": 13,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "FRA_2E",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "great_power_empire",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 1,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "FRA_CITY",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "GBR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 1,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "GBR_CAN",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 11,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "GER_CONF",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "confederal_composite_actor",
+      "ep1": {
+        "qualified_claim_count": 9,
+        "project_authority_claim_count": 9,
+        "independent_historical_claim_count": 0,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 9
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 3,
+        "procedure_count": 4
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_CANON_STRUCTURE": 1,
+          "QUALIFIED_UNKNOWN": 15
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_PLANNING_COMPETENCE_GEOMETRY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "GRC",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "HAM",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "HAN",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 3,
+        "project_authority_claim_count": 3,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "HES_DAR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "HES_KAS",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "HUN_KINGDOM",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "autonomous_internal_kingdom_non_sovereign_internationally",
+      "ep1": {
+        "qualified_claim_count": 1,
+        "project_authority_claim_count": 1,
+        "independent_historical_claim_count": 0,
+        "source_count": 1,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 1,
+        "procedure_count": 1
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 11,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "ITA_CONF",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "confederal_composite_actor",
+      "ep1": {
+        "qualified_claim_count": 7,
+        "project_authority_claim_count": 7,
+        "independent_historical_claim_count": 0,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 7
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 2,
+        "procedure_count": 2
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_CANON_STRUCTURE": 1,
+          "QUALIFIED_UNKNOWN": 15
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_PLANNING_COMPETENCE_GEOMETRY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "LIE",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "LIP",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "LUB",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "LUX",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "MAH_SDN",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "sovereign_or_de_facto_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "MEC_SCH",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "MEC_STR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "MEX_EMP",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "sovereign_empire",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "MNE",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "MUR_SOUTH",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "NAS",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "NLD",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "NOR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 11,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "OLD",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "OTT",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 3,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E5_DIRECT": 1
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 1,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "PAP",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_member_state",
+      "ep1": {
+        "qualified_claim_count": 1,
+        "project_authority_claim_count": 1,
+        "independent_historical_claim_count": 0,
+        "source_count": 1,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "PRT",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "PRU",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 5,
+        "project_authority_claim_count": 5,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 4
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 2,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "REU_ELD",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "REU_YNG",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "RHE_SYS",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_federal_state",
+      "ep1": {
+        "qualified_claim_count": 7,
+        "project_authority_claim_count": 7,
+        "independent_historical_claim_count": 0,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 7
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 3,
+        "authority_edge_touch_count": 3,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "ROU",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 3,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E5_DIRECT": 1
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "RUS",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 9,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 4
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 14,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SAV_ITA",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SAX",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 3,
+        "project_authority_claim_count": 3,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SAX_ALT",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SAX_COB_GOT",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SAX_MEI",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SAX_WEI",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SCH_LIP",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SCH_RUD",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SCH_SON",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SHL_DUCHIES",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 10
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SMR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_state",
+      "ep1": {
+        "qualified_claim_count": 1,
+        "project_authority_claim_count": 1,
+        "independent_historical_claim_count": 0,
+        "source_count": 1,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {},
+        "project_strength_distribution": {
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_MACRO_STATUS_MICRO_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "NO_ACTOR_DIRECT_INDEPENDENT_HISTORICAL_CLAIM",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SRB",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 3,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E5_DIRECT": 1
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "SWE",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "REALITY_INHERITANCE_PENDING_ACTOR",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 0,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 11,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 2
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "USA",
+      "scope_tier": "TIER_B_MANDATORY",
+      "actor_kind": "sovereign_republic",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 1,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 1
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 1
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": true
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 13
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "WAL_PYR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 2,
+        "project_authority_claim_count": 2,
+        "independent_historical_claim_count": 2,
+        "source_count": 2,
+        "independent_historical_source_count": 1,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "LIMITED_INDEPENDENT_SOURCE_DIVERSITY",
+      "no_hidden_unknown_assertion": true
+    },
+    {
+      "actor_id": "WUR",
+      "scope_tier": "TIER_A_MANDATORY",
+      "actor_kind": "sovereign_confederal_member_state",
+      "ep1": {
+        "qualified_claim_count": 3,
+        "project_authority_claim_count": 3,
+        "independent_historical_claim_count": 2,
+        "source_count": 4,
+        "independent_historical_source_count": 2,
+        "historical_strength_distribution": {
+          "E4_STRONG": 2
+        },
+        "project_strength_distribution": {
+          "E4_STRONG": 1,
+          "E5_DIRECT": 2
+        }
+      },
+      "ep2": {
+        "actor_identity_present": true,
+        "identity_claim_count": 1,
+        "authority_edge_touch_count": 0,
+        "procedure_count": 0
+      },
+      "ep3": {
+        "diplomacy_record_mention_present": false
+      },
+      "ep4": {
+        "profile_present": true,
+        "dimension_count": 13,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 12,
+          "QUALIFIED_UNKNOWN_WITH_HISTORICAL_CONSTRAINT": 1
+        },
+        "explicit_unknown_or_null_count": 13,
+        "hidden_unknown_count": 0
+      },
+      "ep5": {
+        "profile_present": true,
+        "dimension_count": 16,
+        "state_distribution": {
+          "QUALIFIED_UNKNOWN": 16
+        },
+        "explicit_unknown_or_null_count": 16,
+        "hidden_unknown_count": 0
+      },
+      "ep6": {
+        "profile_present": true,
+        "dimension_count": 12,
+        "state_distribution": {
+          "HISTORICAL_CONSTRAINT_DAY0_TOPOLOGY_UNKNOWN": 1,
+          "QUALIFIED_UNKNOWN": 11
+        },
+        "explicit_unknown_or_null_count": 12,
+        "hidden_unknown_count": 0
+      },
+      "closure_state": "CLOSED_FOR_EP7_WITH_EXPLICIT_UNCERTAINTY",
+      "source_scarcity": "MULTI_SOURCE_OR_MULTI_CLAIM_FOUNDATION",
+      "no_hidden_unknown_assertion": true
+    }
+  ]
+}

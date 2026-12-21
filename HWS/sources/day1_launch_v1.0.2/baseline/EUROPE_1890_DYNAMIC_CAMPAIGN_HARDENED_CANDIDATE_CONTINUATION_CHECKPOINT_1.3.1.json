@@ -1,0 +1,106 @@
+{
+  "schema": "EUROPE1890-DYNAMIC-CAMPAIGN-HARDENED-DETACHED-CONTINUATION-CHECKPOINT-1",
+  "artifact_id": "EUROPE1890-DYNAMIC-CAMPAIGN-HARDENED-DETACHED-CONTINUATION-CHECKPOINT",
+  "artifact_version": "1.3.1",
+  "generated_on": "2026-08-14",
+  "status": "AUTHORITY_ADMISSION_HARDENED_CANDIDATE_COMPLETE_PENDING_MAIN_GOVERNANCE_REQUALIFICATION",
+  "stop_condition": "EUROPE-1890 TARGETED AUTHORITY-ADMISSION HARDENING CANDIDATE READY — STOP FOR MAIN GOVERNANCE REVIEW",
+  "sealed_identity": {
+    "archive": {
+      "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "bytes": 18436228,
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d"
+    },
+    "manifest": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.1.json",
+      "bytes": 60924,
+      "sha256": "0e5770054558893585913baacc95b856d13420134197608095c1649df588ba77"
+    },
+    "packaging_audit": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.1.json",
+      "bytes": 21627,
+      "sha256": "5b4120f76907e694afa2d2dfc3e6a71145bc7bcd7e63da4d1f4daf2389325a3a"
+    }
+  },
+  "validation": {
+    "governance": {
+      "status": "PASS",
+      "passed": 22,
+      "total": 22
+    },
+    "static_primary": {
+      "status": "PASS",
+      "passed": 90,
+      "total": 90
+    },
+    "static_red_team": {
+      "status": "PASS_ALL_ATTACKS_DETECTED",
+      "detected": 35,
+      "total": 35
+    },
+    "static_independent": {
+      "status": "PASS",
+      "passed": 39,
+      "total": 39
+    },
+    "dynamic_primary": {
+      "status": "PASS",
+      "passed": 61,
+      "total": 61
+    },
+    "dynamic_red_team": {
+      "status": "PASS_ALL_25_ATTACKS_DETECTED",
+      "detected": 25,
+      "total": 25
+    },
+    "dynamic_independent": {
+      "status": "PASS",
+      "passed": 53,
+      "total": 53
+    },
+    "targeted_hardening": {
+      "status": "PASS",
+      "passed": 6,
+      "total": 6
+    },
+    "exact_v1_2_negative_control": {
+      "status": "PASS_EXPECTED_FAILURE",
+      "observed_validator_status": "FAIL",
+      "expected_status": "FAIL",
+      "expected_status_observed": true,
+      "failed_as_expected": 6,
+      "total": 6
+    },
+    "dynamic_mechanisms": {
+      "status": "PASS",
+      "passed": 12,
+      "total": 12,
+      "ensemble_passed": 16,
+      "ensemble_total": 16
+    },
+    "robustness": {
+      "status": "PASS",
+      "parameter_blockers": []
+    },
+    "authority_admission": {
+      "status": "PASS",
+      "passed": 11,
+      "total": 11
+    }
+  },
+  "known_defects": [],
+  "pending": [
+    "Main Governance requalification decision",
+    "separate Day-1 Launch Authority if approved"
+  ],
+  "resume_instruction": "Verify all detached SHA-256 entries; review AUTHORITY_ADMISSION_HARDENING_STATUS_v1.3.1.json, the targeted regression and correction report from this exact archive; do not infer Campaign Qualification, Day-1 authority, Run 001 Attempt 3 authority or Canon.",
+  "boundaries": {
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_core_modified": false,
+    "actual_project_realization_created": false,
+    "simulation_1891_plus_started": false,
+    "canonical_freeze": "DISABLED",
+    "campaign_qualification_self_granted": false
+  }
+}

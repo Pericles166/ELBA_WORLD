@@ -1,0 +1,65 @@
+{
+  "schema": "ELBA-SR7-TEST-SOURCE-HASHES/1",
+  "files": [
+    {
+      "path": "HWS/authoritative/sealed/ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+      "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c"
+    },
+    {
+      "path": "HWS/authoritative/sealed/HWS_3.5.0_RELEASE.zip",
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.1.json",
+      "sha256": "0e5770054558893585913baacc95b856d13420134197608095c1649df588ba77"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/launch/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+      "sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+      "sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd"
+    },
+    {
+      "path": "HWS/sources/run001_attempt3/01_IDENTITIES/EUROPE_1890_DAY1_LAUNCH_PACKAGE_MANIFEST_1.0.2.json",
+      "sha256": "4965f61fa9263eb60ccbcf8bae4d886d86dcdd7d04700b9f49a1b93caddd05c4"
+    },
+    {
+      "path": "ENGINEERING_TRANSITION_2026_08/ROUND_2_WORKSPACE/migrations/mappings/europe1890-legacy-id-map.json",
+      "sha256": "bf1d9114b954c8c29b9e5decf21e4896a21c949c5c8a5f34d67e9264b81e5a1d"
+    },
+    {
+      "path": "HWS/sources/run001_attempt3/00_AUTHORITY/ELBA_WORLD_PRE_SIMULATION_BASELINE_ACCEPTANCE_v1.0.json",
+      "sha256": "c12e2708996803193ecd213281adabd1dfddb807958c3846ce913ca12eff40c6"
+    },
+    {
+      "path": "HWS/sources/run001_attempt3/00_AUTHORITY/ELBA_WORLD_PRE_SIMULATION_BASELINE_CORRECTIVE_ADDENDUM_v1.0.1.json",
+      "sha256": "81c4312664a1bd91831b0246b1d9be86a9b103b6aa2bc07d433e053b8cf25a27"
+    },
+    {
+      "path": "HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.1.json",
+      "sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b"
+    },
+    {
+      "path": "HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2_MAIN_GOVERNANCE_REVIEW.json",
+      "sha256": "2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4"
+    },
+    {
+      "path": "HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_AUTHORITY_v1.0.2.json",
+      "sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/realization/DAY0_ACTUAL_REALIZATION_CLASSIFICATION.json",
+      "sha256": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.json",
+      "sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0"
+    }
+  ]
+}

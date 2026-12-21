@@ -1,0 +1,76 @@
+{
+  "artifact_id": "EUROPE1890-CAPABILITY-PACK-RELEASE-CANDIDATE-RELEASE-AUDIT",
+  "artifact_version": "1.0.0",
+  "phase": "EP10",
+  "generated_on": "2026-08-13",
+  "status": "PASS",
+  "artifact_final_status": "RELEASE_CANDIDATE",
+  "stop_condition": "EUROPE-1890 CAPABILITY PACK RELEASE CANDIDATE",
+  "release_complete": false,
+  "archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_RELEASE_CANDIDATE_v1.0.0.zip",
+    "bytes": 16221933,
+    "sha256": "aca534511f8bfd3af5cc0923cc8e30db3f5f9ea5f209ce820f9d6b8ca8a8422a"
+  },
+  "manifest_sha256": "55fc75d571a5a96be50667db0c673056b0b862f703888abd419eb23362993666",
+  "sha_inventory_sha256": "9322c3b2bd76fa9528f98d68c8239e5936fffb642c6c2e809fa0716f034d1127",
+  "release_discipline": {
+    "clean_staging_build": "PASS",
+    "independent_second_build": "PASS",
+    "byte_identical": true,
+    "archive_path_set_equals_manifest": true,
+    "archive_member_bytes_and_sha256_equal_manifest": true,
+    "archive_extraction": "PASS",
+    "clean_copy_validation": "PASS"
+  },
+  "validation": [
+    {
+      "command": "node tests/run_ep10_release_attacks.mjs",
+      "status": "PASS",
+      "check_total": 27,
+      "pass_count": 27
+    },
+    {
+      "command": "node tests/validate_ep10.mjs",
+      "status": "PASS",
+      "check_total": 81,
+      "pass_count": 81
+    },
+    {
+      "command": "node tests/validate_ep10_second_pass.mjs",
+      "status": "PASS",
+      "check_total": 31,
+      "pass_count": 31
+    },
+    {
+      "command": "node tests/finalize_ep10_reports.mjs",
+      "status": "PASS",
+      "check_total": 4,
+      "pass_count": 4
+    },
+    {
+      "command": "node tests/validate_ep10_release_gate.mjs",
+      "status": "RELEASE_CANDIDATE",
+      "check_total": 8,
+      "pass_count": 8
+    },
+    {
+      "command": "node tests/finalize_ep10_gate.mjs",
+      "status": "PASS",
+      "check_total": 4,
+      "pass_count": 4
+    },
+    {
+      "command": "node tests/run_ep10_release_attacks.mjs",
+      "status": "PASS",
+      "check_total": 27,
+      "pass_count": 27
+    },
+    {
+      "command": "node tests/validate_ep10_second_pass.mjs",
+      "status": "PASS",
+      "check_total": 31,
+      "pass_count": 31
+    }
+  ]
+}

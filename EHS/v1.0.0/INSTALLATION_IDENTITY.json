@@ -1,0 +1,11 @@
+{
+  "schema": "ELBA-EHS-LOCAL-INSTALLATION-IDENTITY-1",
+  "version": "1.0.0",
+  "release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+  "installed_at_local": "20260818_103726",
+  "production_root": "D:\\ELBA_WORLD",
+  "hws_core_modified": false,
+  "canon_modified": false,
+  "simulation_invocations": 0,
+  "march_authorized": false
+}

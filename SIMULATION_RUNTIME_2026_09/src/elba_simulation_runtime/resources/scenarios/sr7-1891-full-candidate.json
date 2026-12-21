@@ -1,0 +1,17 @@
+{
+  "schema_version": "ELBA-SR7-FULL-WORLD-SCENARIO/1",
+  "name": "sr7-1891-full-candidate",
+  "title": "ELBA WORLD SR7 Full Historical World Candidate 1891",
+  "description": "Deterministic nonofficial 1891 runtime projection of the provenance-closed HWS Day-0 candidate world state.",
+  "classification": "DIAGNOSTIC",
+  "official": false,
+  "start_date": "1891-01-01",
+  "end_date": "1891-12-31",
+  "resolution": "monthly",
+  "seed": 18910107,
+  "world_package": "europe-1891-01-01-full-candidate",
+  "warnings": [
+    "SR7 retains all source entities while admitting only explicitly calibrated government actors to execution."
+  ],
+  "digest": "5b83338fd40c25b55083803f6b7cd0a3da7462e4bc32f87b3d785d063cd88034"
+}

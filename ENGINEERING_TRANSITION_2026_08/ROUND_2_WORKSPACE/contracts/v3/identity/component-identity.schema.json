@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/identity/component-identity.schema.json",
+  "title": "ELBA WORLD V3 Component Identity",
+  "type": "object",
+  "required": [
+    "component_id",
+    "component_version",
+    "artifact_ref",
+    "source_commit",
+    "dependency_lock_ref",
+    "schema_catalog_ref",
+    "environment_ref",
+    "status",
+    "content_sha256",
+    "provenance_refs"
+  ],
+  "properties": {
+    "component_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "component_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artifact_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "source_commit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dependency_lock_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "schema_catalog_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "environment_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DECLARED",
+        "VERIFIED",
+        "DRIFTED",
+        "INCOMPATIBLE",
+        "UNAVAILABLE"
+      ]
+    },
+    "content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

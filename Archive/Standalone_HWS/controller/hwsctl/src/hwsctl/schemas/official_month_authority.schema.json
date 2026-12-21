@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ELBA-WORLD-OFFICIAL-MONTH-RUN-AUTHORITY-1",
+  "title": "Elba World official one-month run authority",
+  "type": "object",
+  "required": [
+    "schema",
+    "status",
+    "authority_id",
+    "project",
+    "issuer",
+    "issuer_basis",
+    "standing_delegation_sha256",
+    "continuation_qualification_sha256",
+    "job_id",
+    "operation",
+    "target_month",
+    "start_boundary",
+    "hard_stop_boundary",
+    "input_checkpoint_sha256",
+    "input_checkpoint_payload_sha256",
+    "canonical_head_authority",
+    "months",
+    "automatic_retry",
+    "reroll",
+    "outcome_selection",
+    "canon_authority",
+    "self_granted",
+    "project_author_direct_signature_required",
+    "qualified_execution_profile_id",
+    "controller_version",
+    "formal_output_status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ELBA-WORLD-OFFICIAL-MONTH-RUN-AUTHORITY-1"
+    },
+    "status": {
+      "const": "ACTIVE_SINGLE_USE_SCOPED_RUN_AUTHORITY"
+    },
+    "authority_id": {
+      "type": "string"
+    },
+    "project": {
+      "const": "ELBA_WORLD_EUROPE_1890"
+    },
+    "issuer": {
+      "const": "MAIN_GOVERNANCE"
+    },
+    "issuer_basis": {
+      "const": "PROJECT_AUTHOR_STANDING_DELEGATION"
+    },
+    "operation": {
+      "const": "OFFICIAL_MONTH_RUN"
+    },
+    "months": {
+      "const": 1
+    },
+    "automatic_retry": {
+      "const": false
+    },
+    "reroll": {
+      "const": false
+    },
+    "outcome_selection": {
+      "const": false
+    },
+    "canon_authority": {
+      "const": false
+    },
+    "self_granted": {
+      "const": false
+    },
+    "project_author_direct_signature_required": {
+      "const": false
+    },
+    "controller_version": {
+      "const": "1.1.0"
+    },
+    "formal_output_status": {
+      "const": "VALID_ACTUAL_OUTPUT_PENDING_FREEZE_GATE"
+    }
+  }
+}

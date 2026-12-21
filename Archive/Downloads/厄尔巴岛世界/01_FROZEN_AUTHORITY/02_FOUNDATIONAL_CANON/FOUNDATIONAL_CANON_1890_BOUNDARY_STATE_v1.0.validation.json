@@ -1,0 +1,13 @@
+{
+  "snapshot_date": true,
+  "day1": true,
+  "no_german_empire_actor": true,
+  "no_austria_hungary_actor": true,
+  "elba_nap2": true,
+  "france_nap5": true,
+  "spain_no_umberto": true,
+  "brazil_not_1891_republic": true,
+  "freeze_gate_disabled": true,
+  "capability_not_qualified": true,
+  "all_pass": true
+}

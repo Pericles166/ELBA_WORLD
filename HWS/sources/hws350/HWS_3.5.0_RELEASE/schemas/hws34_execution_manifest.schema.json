@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws34_execution_manifest.schema.json",
+  "title": "HWS 3.4 execution manifest",
+  "type": "object",
+  "required": [
+    "schema", "model_version", "realization_id", "fidelity", "federates",
+    "adapters", "numerical_settings", "environment", "engine_semantics", "execution_id"
+  ],
+  "properties": {
+    "schema": {"const": "HWS34-EXECUTION-MANIFEST-1"},
+    "model_version": {"const": "3.4.1"},
+    "realization_id": {"$ref": "#/$defs/sha256"},
+    "fidelity": {"enum": ["ROM", "DETAILED"]},
+    "federates": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "object", "required": ["name"]}
+    },
+    "adapters": {"type": "array", "items": {"type": "object"}},
+    "numerical_settings": {"type": "object"},
+    "environment": {"type": "object"},
+    "engine_semantics": {
+      "type": "object",
+      "required": [
+        "model_version", "state_schema", "rng_address_schema",
+        "process_registry_sha256", "procedure_registry_sha256",
+        "action_contract_registry_sha256", "treaty_clause_registry_sha256",
+        "adapter_registry_sha256"
+      ],
+      "properties": {
+        "model_version": {"const": "3.4.1"},
+        "state_schema": {"const": "HWS-STATE-3.4"},
+        "rng_address_schema": {"const": "HWS-RNG-ADDRESS-1"},
+        "process_registry_sha256": {"$ref": "#/$defs/sha256"},
+        "procedure_registry_sha256": {"$ref": "#/$defs/sha256"},
+        "action_contract_registry_sha256": {"$ref": "#/$defs/sha256"},
+        "treaty_clause_registry_sha256": {"$ref": "#/$defs/sha256"},
+        "adapter_registry_sha256": {"$ref": "#/$defs/sha256"}
+      },
+      "additionalProperties": false
+    },
+    "execution_id": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+  "additionalProperties": false
+}

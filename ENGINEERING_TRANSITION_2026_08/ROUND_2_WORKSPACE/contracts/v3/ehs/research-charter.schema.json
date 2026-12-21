@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/ehs/research-charter.schema.json",
+  "title": "ELBA WORLD V3 Research Charter",
+  "type": "object",
+  "required": [
+    "charter_id",
+    "revision_id",
+    "subject_ref",
+    "lane",
+    "temporal_scope",
+    "spatial_scope",
+    "entity_scope",
+    "canonical_anchor_ref",
+    "allowed_evidence_classes",
+    "excluded_sources",
+    "privileged_source_rules",
+    "question_types",
+    "claim_ceiling",
+    "harm_policy_ref",
+    "sensitivity_policy_ref",
+    "resource_budget",
+    "review_profile_ref",
+    "publication_policy",
+    "authority_ref",
+    "expires_at",
+    "status",
+    "provenance_refs"
+  ],
+  "properties": {
+    "charter_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "subject_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "lane": {
+      "type": "string",
+      "enum": [
+        "ACTUAL",
+        "CANON",
+        "EHS",
+        "ENSEMBLE",
+        "COUNTERFACTUAL",
+        "BENCHMARK",
+        "SENSITIVITY",
+        "INTERVENTION",
+        "DIAGNOSTIC",
+        "GOVERNANCE"
+      ]
+    },
+    "temporal_scope": {
+      "type": "object"
+    },
+    "spatial_scope": {
+      "type": "object"
+    },
+    "entity_scope": {
+      "type": "object"
+    },
+    "canonical_anchor_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "allowed_evidence_classes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "excluded_sources": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "privileged_source_rules": {
+      "type": "object"
+    },
+    "question_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "claim_ceiling": {
+      "type": "string",
+      "minLength": 1
+    },
+    "harm_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "sensitivity_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "resource_budget": {
+      "type": "object"
+    },
+    "review_profile_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "publication_policy": {
+      "type": "object"
+    },
+    "authority_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "expires_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "APPROVED",
+        "ACTIVE",
+        "SUSPENDED",
+        "EXPIRED",
+        "CLOSED",
+        "SUPERSEDED"
+      ]
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

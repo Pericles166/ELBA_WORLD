@@ -1,0 +1,22 @@
+launch_config_sha256=PASS
+checkpoint_sha256=PASS
+authority_sha256=PASS
+launcher_sha256=PASS
+targeted_regression_sha256=PASS
+targeted_regression_status=PASS
+targeted_regression_count=PASS
+execution_id=PASS
+planned_months=PASS
+state_time=PASS
+tick_count=PASS
+month_index=PASS
+event_sequence=PASS
+checkpoint_events=PASS
+checkpoint_contributions=PASS
+canonical_freeze=PASS
+output_target_absent=PASS
+external_launch_authority_validator=PASS
+official_launcher_invocations_before=0
+output_target=/workspace/scratch/9405f9a538f4/attempt3_operator.kJErOO/EUROPE1890_ACTUAL_RUN_001_ATTEMPT_3_RAW
+checked_at_utc=2026-08-14T13:17:08.980037+00:00
+RESULT=PASS checks=17/17

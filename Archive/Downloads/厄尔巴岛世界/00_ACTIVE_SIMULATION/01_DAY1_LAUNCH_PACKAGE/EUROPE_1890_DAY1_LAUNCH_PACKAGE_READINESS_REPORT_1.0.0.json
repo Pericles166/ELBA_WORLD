@@ -1,0 +1,25 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-PACKAGE-READINESS-REPORT",
+  "artifact_version": "1.0.0",
+  "boundary": {
+    "actual_project_event_count": 0,
+    "actual_project_tick_count": 0,
+    "canonical_freeze": "DISABLED",
+    "launch_authorization": "NOT_GRANTED",
+    "simulation_1891_plus": "NOT_STARTED"
+  },
+  "execution_identity_sha256": "2188fdb0d87e4a55d713416586762e03009e57583f07846cf056254070a67356",
+  "generated_on": "2026-08-14",
+  "manifest_sha256": "7f7913615393b44a94eeb109d6b80a27828a04a6d5402909edc07bf5b94448e1",
+  "next_gate": "MAIN_GOVERNANCE_PRELAUNCH_REVIEW",
+  "package_filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip",
+  "package_sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b",
+  "packaging_audit_sha256": "1eb23a9e740c82a086111c4a678a693e6234b07389ddbcb6333c8a9e25c7a40d",
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-READINESS-REPORT-1",
+  "status": "EUROPE-1890 DAY-1 LAUNCH PACKAGE READY",
+  "validation": {
+    "independent": "12_OF_12_PASS",
+    "mandatory": "21_OF_21_PASS",
+    "negative_controls": "6_OF_6_REJECTED"
+  }
+}

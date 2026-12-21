@@ -1,0 +1,160 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "ehs.evidence-integrity.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "ehs.evidence-integrity"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "ehs.structural-independent-review.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "ehs.structural-independent-review"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "ehs.agent-model-tool-assurance.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "ehs.agent-model-tool-assurance"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "ehs.incident-suspend-correct-propagation.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "ehs.incident-suspend-correct-propagation"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "ehs.evidence-integrity"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "ehs.structural-independent-review"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "ehs.agent-model-tool-assurance"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "ehs.incident-suspend-correct-propagation"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "intended_uses": [
+    "Exact source-observation-admission and evidence-integrity assessment",
+    "Exact reviewer-independence assessment",
+    "Exact Agent/model/tool provenance and permission assessment",
+    "Exact dependency invalidation and correction propagation assessment"
+  ],
+  "primary_family": [
+    "EHS Qualification"
+  ],
+  "profile_id": "urn:elba:v3:qualification-profile:ehs",
+  "profile_revision": "475d2b19a244d69e626433ec713638b52dbee7eb81b1382dda6902b1a7e5372e",
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "ehs.evidence-integrity"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "ehs.evidence-integrity.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "ehs.structural-independent-review"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "ehs.structural-independent-review.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "ehs.agent-model-tool-assurance"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "ehs.agent-model-tool-assurance.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "ehs.incident-suspend-correct-propagation"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "ehs.incident-suspend-correct-propagation.exact-binding-drift"
+    }
+  ],
+  "status": "CANDIDATE",
+  "subject_types": [
+    "ehs.evidence-integrity",
+    "ehs.structural-independent-review",
+    "ehs.agent-model-tool-assurance",
+    "ehs.incident-suspend-correct-propagation"
+  ]
+}

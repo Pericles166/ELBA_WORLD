@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Models.Generated;
+namespace ElbaWorld.ControlCenter.Services.Contracts;
+public interface IHwsReadService : IQueryService { Task<ControlResponseEnvelope> GetExecutionAdmission(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> ListRunPackages(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> ListRuns(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetRun(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetTranche(QueryRequest r,CancellationToken c); Task<ControlResponseEnvelope> GetCheckpointLineage(QueryRequest r,CancellationToken c); }

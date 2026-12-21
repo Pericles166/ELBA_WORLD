@@ -1,0 +1,63 @@
+{
+  "schema": "ELBA-EHRP-HORIZONS-1",
+  "pilot": "EHRP-1891-01-02",
+  "horizons": [
+    {
+      "id": "EHRP-H0",
+      "name": "CONTEMPORARY_PUBLIC_FRONTIER",
+      "role": "OFFICIAL_PILOT_HISTORIAN_HORIZON",
+      "historiographical_present": "1891-02-28T24:00:00",
+      "retrospective_horizon": "1891-02-28T24:00:00",
+      "source_date_ceiling": "1891-02-28T24:00:00",
+      "access_scope": [
+        "PUBLIC_CONTEMPORARY",
+        "MATERIAL_OR_PUBLIC_TRACE"
+      ],
+      "excluded": [
+        "INSTITUTIONAL_CONTEMPORARY",
+        "PRIVATE_CONTEMPORARY",
+        "RESTRICTED_CONTEMPORARY",
+        "LATER_OPEN_CONDITIONALLY",
+        "all post-1891-02 sources",
+        "MODEL_ONLY"
+      ],
+      "purpose": "What a strictly contemporaneous public-facing historian/chronicle can support without later archival access.",
+      "status": "ACTIVE_OFFICIAL_PILOT_HORIZON"
+    },
+    {
+      "id": "EHRP-H1",
+      "name": "DISTRIBUTED_INSTITUTIONAL_CONTEMPORARY_ENVELOPE",
+      "role": "DIAGNOSTIC_NOT_A_SINGLE_HISTORIAN",
+      "historiographical_present": "1891-02-28T24:00:00",
+      "retrospective_horizon": "1891-02-28T24:00:00",
+      "source_date_ceiling": "1891-02-28T24:00:00",
+      "access_scope": [
+        "PUBLIC_CONTEMPORARY",
+        "INSTITUTIONAL_CONTEMPORARY",
+        "MATERIAL_OR_PUBLIC_TRACE"
+      ],
+      "excluded": [
+        "PRIVATE_CONTEMPORARY",
+        "RESTRICTED_CONTEMPORARY unless explicitly qualified",
+        "LATER_OPEN_CONDITIONALLY",
+        "MODEL_ONLY"
+      ],
+      "purpose": "Diagnostic upper envelope of what contemporaneous institutions collectively recorded/know; cannot be used as a single omniscient historian position.",
+      "status": "DIAGNOSTIC_ONLY"
+    },
+    {
+      "id": "EHRP-H2",
+      "name": "FUTURE_RETROSPECTIVE_ARCHIVAL_HORIZON",
+      "role": "REAL_LATER_HISTORIAN_PLACEHOLDER",
+      "historiographical_present": null,
+      "retrospective_horizon": null,
+      "source_date_ceiling": null,
+      "access_scope": [],
+      "excluded": [
+        "UNSIMULATED_FUTURE_PRESERVATION_OPENING_DISCOVERY"
+      ],
+      "purpose": "Reserved for a later edition when Canon establishes preservation, opening, discovery, testimony and later consequences.",
+      "status": "PENDING_FUTURE_CANON_NOT_INSTANTIATED"
+    }
+  ]
+}

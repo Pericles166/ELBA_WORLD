@@ -1,0 +1,139 @@
+{
+  "schema": "HWS341-EXTERNAL-RED-TEAM-1",
+  "version": "3.4.1",
+  "date": "2026-08-12",
+  "external_node": {
+    "service": "Replit",
+    "project": "HWS 3.4 External Audit",
+    "role": "secondary red-team / independent implementation comparison"
+  },
+  "method": "Initial hostile review -> forced self-rebuttal/scope review -> second attack-surface review -> local source adjudication and adversarial reproduction -> hardening regression tests and independent audit.",
+  "findings": [
+    {
+      "id": "RT-01",
+      "title": "ROM representative selector used extra non-gateway randomness / version-sensitive clustering",
+      "initial_severity": "HIGH",
+      "final_class": "HARDENING_GAP",
+      "resolution": "Large-cluster medoid evaluation is deterministic; selector records NumPy/scikit-learn versions and an algorithm digest. Shared ROM/Detailed world-RNG qualification was not invalidated because selection is post-ensemble."
+    },
+    {
+      "id": "RT-02",
+      "title": "Specialist adapter conservation could be self-attested",
+      "initial_severity": "HIGH",
+      "final_class": "CONFIRMED_DEFECT",
+      "resolution": "Qualified adapters require host-verified validation-artifact identity and host-executed supported conservation/invariant checks; self-report alone cannot pass."
+    },
+    {
+      "id": "RT-03",
+      "title": "Intervention could modify a settled crisis without normal transition provenance",
+      "initial_severity": "HIGH",
+      "final_class": "CONFIRMED_DEFECT",
+      "resolution": "Settled crises reject intervention atomically; intervention records consistent provenance and automatic status changes use the formal transition contract."
+    },
+    {
+      "id": "RT-04",
+      "title": "Dispute could settle without escalation",
+      "initial_severity": "HIGH",
+      "final_class": "FALSE_POSITIVE",
+      "resolution": "Rejected as a defect: direct peaceful settlement is explicitly allowed by the crisis transition table."
+    },
+    {
+      "id": "RT-05",
+      "title": "Treaty registration could carry prefabricated legal/provenance state",
+      "initial_severity": "HIGH",
+      "final_class": "CONFIRMED_RUNTIME_BOUNDARY_GAP",
+      "resolution": "Runtime actor-created treaties use strict new_draft registration: draft, unsigned, unratified, and no caller-supplied breach/dispute/history provenance. validated_import remains only for evidenced bootstrap/import of pre-existing treaty state."
+    },
+    {
+      "id": "RT-06",
+      "title": "Policy impulse decay appeared to bypass Historical Agency authorization",
+      "initial_severity": "RELEASE_BLOCKING",
+      "final_class": "SCOPE_AND_SEMANTIC_HARDENING",
+      "resolution": "Decay is inherited system dynamics, not a new actor action; moved to CORE month-open and explicitly documented/event-sourced separately from authorization effects."
+    },
+    {
+      "id": "RT-07",
+      "title": "Proposal admission ValueError was only a warning",
+      "initial_severity": "HIGH",
+      "final_class": "OBSERVABILITY_GAP",
+      "resolution": "Failed proposal admission emits machine-distinguishable institutional_proposal_rejected semantic evidence while retaining hashed runtime warning context."
+    },
+    {
+      "id": "RT-08",
+      "title": "Checkpoint/core restore path could bypass consistency checking",
+      "initial_severity": "HIGH",
+      "final_class": "PARTIAL_FALSE_POSITIVE_PLUS_HARDENING",
+      "resolution": "Official checkpoint path was already replay-verified; direct HWS32Core(existing_events=...) now additionally requires explicit genesis_state and successful full replay to the supplied state."
+    },
+    {
+      "id": "RT-09",
+      "title": "FederateContract reads/writes were declarative only",
+      "initial_severity": "HIGH",
+      "final_class": "CONFIRMED_HARDENING_GAP",
+      "resolution": "Qualified federate writes are runtime-enforced in identity-bound Detailed execution and default 3.4 contract write sets were corrected. Federate reads remain dependency metadata, not a confidentiality sandbox; untrusted specialist adapters use actual host input projection."
+    },
+    {
+      "id": "RT-10",
+      "title": "trace_identity accepted arbitrary dictionaries",
+      "initial_severity": "HIGH",
+      "final_class": "FALSE_POSITIVE",
+      "resolution": "Rejected as a release defect: trace_identity is a hash primitive; Freeze Gate independently enforces exact trace fields and cross-manifest consistency."
+    },
+    {
+      "id": "RT-11",
+      "title": "ROM trajectory failure excluded from release passed predicate",
+      "initial_severity": "HIGH",
+      "final_class": "FALSE_POSITIVE_SCOPE_MISREAD",
+      "resolution": "ROM trajectory accuracy was explicitly excluded from 3.4 qualification and remains NOT_QUALIFIED; 4/32 population comparisons still fail in 3.4.1."
+    },
+    {
+      "id": "RT-12",
+      "title": "audit_340 partly trusted pre-generated release validation",
+      "initial_severity": "MEDIUM",
+      "final_class": "CONFIRMED_AUDIT_INDEPENDENCE_GAP",
+      "resolution": "audit_341 re-executes hardening invariants and substantively cross-checks test, 360-month audit/replay, identity, RNG-coupling, registry and unresolved-issue evidence instead of accepting a top-level passed boolean."
+    },
+    {
+      "id": "RT-13",
+      "title": "ExecutionID did not bind executable code bytes/semantics",
+      "initial_severity": "RELEASE_BLOCKING",
+      "final_class": "CONFIRMED_INTEGRITY_GAP",
+      "resolution": "Execution manifest now binds engine_source_sha256, each federate module source digest, and runtime callable-semantics digest; runtime substitution changes Execution identity or is rejected."
+    },
+    {
+      "id": "RT-14",
+      "title": "Multilateral effect_applied status preceded actual treaty/crisis effect",
+      "initial_severity": "HIGH",
+      "final_class": "CONFIRMED_DEFECT",
+      "resolution": "Deferred multilateral proposals remain executed until the relevant treaty/crisis state-machine operation succeeds; only then are they marked effect_applied."
+    },
+    {
+      "id": "RT-15",
+      "title": "Action ledger trusted presence of proposal_id",
+      "initial_severity": "HIGH",
+      "final_class": "CONFIRMED_DEFECT",
+      "resolution": "Diplomatic/force ledgers cross-check authoritative proposal existence, executed/effect_applied status, action type, proposer actor and country; fabricated entries fail closed."
+    },
+    {
+      "id": "RT-16",
+      "title": "Automatic crisis status changes used direct assignment",
+      "initial_severity": "MEDIUM",
+      "final_class": "CONFIRMED_CONSISTENCY_GAP",
+      "resolution": "Automatic crisis escalation routes through the formal transition helper so status_since/history provenance is uniform."
+    },
+    {
+      "id": "RT-17",
+      "title": "Lifecycle API could directly transfer offices/authority",
+      "initial_severity": "MEDIUM",
+      "final_class": "SCOPE_REVIEW",
+      "resolution": "No default production federate was found calling the lifecycle API as an unauthorized actor action. Lifecycle operations remain explicit system/evidence events and are not treated as actor proposals; no release-blocking path was reproduced."
+    }
+  ],
+  "release_disposition": {
+    "confirmed_or_hardened": 14,
+    "false_positives_or_scope_misreads": 3,
+    "canonical_freeze_allowed": false,
+    "europe_1890_pack_allowed_to_be_qualified_by_this_report": false
+  },
+  "note": "The Replit node produced a parallel 3.4.1 implementation and reported its own tests. The deliverable release is independently rebuilt from the authoritative local 3.4.0 archive plus adjudicated fixes; Replit test counts are not substituted for local release evidence."
+}

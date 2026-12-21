@@ -1,0 +1,185 @@
+{
+  "acceptance_tag": "round2/wp16-control-center-complete",
+  "acceptance_tag_binding": "FINAL_ACCEPTANCE_COMMIT_CONTAINS_THIS_EVIDENCE_NOT_A_BUILD_INPUT",
+  "authority_effect": "NONE",
+  "candidate_sha256": "d2ff11c9763543e342b81719972d21620b1e68073f9ce5816320853b0a2a7ae6",
+  "canon_effect": "NONE",
+  "command_broker_status": "UNPROVISIONED_EXTERNAL_AUTHENTICATION_BINDING_REQUIRED",
+  "command_route_count": 69,
+  "control_binding_id": "8d8151b613ce48cfe1c92593487d171a5b75166ee078a677580e4e4c7156a3df",
+  "implementation_source_commit": "a8b4ee27ad498fbfe813e0d83fc8b0a952642802",
+  "implementation_source_tree": "54d2cfd50078ea554507441e55860834e44677fb",
+  "installer_security": {
+    "archive_ingress_negative_coverage": "SUBSTANTIVE",
+    "archive_payload_execution": "NOT_EXECUTED_UNSIGNED_NEGATIVE_SUITE",
+    "baseline_candidate_verification": "PASS",
+    "builder_script_sha256": "dc6217e71a5e2419924856b57331c5beb483052148b218d6ce1a1e3fce8b76d4",
+    "candidate_id": "elba-control-center-v3-6b4569eb17e78b652e18ebfc3851882b551a9d28090f7f63a20282b18d5ebb24",
+    "candidate_manifest_sha256": "8b4e423dabeb7ad83a40ca5b628fbeb8ea677a50a92b7b2578b8e04bac350907",
+    "candidate_sha256": "d2ff11c9763543e342b81719972d21620b1e68073f9ce5816320853b0a2a7ae6",
+    "case_count": 22,
+    "cases": [
+      {
+        "case": "manifest-payload-and-candidate-id-tamper-with-rewritten-sidecar",
+        "outside_guard": "UNCHANGED",
+        "reason": "MANIFEST_INTERNAL_PAYLOAD_BINDING_MISMATCH",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "unsigned-release-eligibility-tamper",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSIGNED_RELEASE_STATUS_INCONSISTENT",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "declared-payload-byte-tamper",
+        "outside_guard": "UNCHANGED",
+        "reason": "MEMBER_INTEGRITY_INVALID",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "unsigned-candidate-cannot-enable-package-bound-broker",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSIGNED_RELEASE_STATUS_INCONSISTENT",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "parent-traversal",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_MEMBER_COMPONENT",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "absolute-path",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_MEMBER_NAME",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "drive-relative",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_MEMBER_NAME",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "ads-colon",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_MEMBER_NAME",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "dot-component",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_MEMBER_COMPONENT",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "empty-component",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_MEMBER_COMPONENT",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "reserved-device",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_RESERVED_DEVICE_NAME",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "trailing-dot",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_TRAILING_DOT_OR_SPACE",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "trailing-space",
+        "outside_guard": "UNCHANGED",
+        "reason": "UNSAFE_ARCHIVE_TRAILING_DOT_OR_SPACE",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "symlink-external-attributes",
+        "outside_guard": "UNCHANGED",
+        "reason": "ARCHIVE_LINK_OR_REPARSE_MEMBER_PROHIBITED",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "case-fold-duplicate",
+        "outside_guard": "UNCHANGED",
+        "reason": "DUPLICATE_ARCHIVE_MEMBER",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "compression-ratio",
+        "outside_guard": "UNCHANGED",
+        "reason": "ARCHIVE_COMPRESSION_RATIO_EXCEEDED",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "entry-count-limit",
+        "outside_guard": "UNCHANGED",
+        "reason": "ARCHIVE_ENTRY_COUNT_EXCEEDED",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "member-size-limit",
+        "outside_guard": "UNCHANGED",
+        "reason": "ARCHIVE_MEMBER_TOO_LARGE",
+        "result": "REJECTED_BEFORE_EXTRACTION"
+      },
+      {
+        "case": "stale-build-output",
+        "outside_guard": "UNCHANGED",
+        "reason": "OUTPUT_ROOT_NOT_CLEAN",
+        "result": "REJECTED_BEFORE_PUBLISH"
+      },
+      {
+        "case": "build-root-junction",
+        "outside_guard": "UNCHANGED",
+        "reason": "OUTPUT_ROOT_MUST_BE_STRICTLY_UNDER_RUNTIME_SCRATCH_REPARSE_POINT",
+        "result": "REJECTED_BEFORE_WRITE"
+      },
+      {
+        "case": "rollback-candidate-path-injection",
+        "outside_guard": "UNCHANGED",
+        "reason": "ROLLBACK_CANDIDATE_ID_INVALID",
+        "result": "REJECTED_BEFORE_VERIFY"
+      },
+      {
+        "case": "msi-a0-caller-property",
+        "reason": "A0_AUTHORITY_ABSENT_CONDITION_FALSE",
+        "result": "STATIC_FAIL_CLOSED"
+      }
+    ],
+    "extraction_attempted": false,
+    "implementation_source_commit": "a8b4ee27ad498fbfe813e0d83fc8b0a952642802",
+    "implementation_source_tree": "54d2cfd50078ea554507441e55860834e44677fb",
+    "outside_guard_sha256": "0ccb700bb4adad0e3cdd8d232d0643213398f3dbaba05a9340f3117137a373cd",
+    "outside_write": false,
+    "payload_sha256": "6b4569eb17e78b652e18ebfc3851882b551a9d28090f7f63a20282b18d5ebb24",
+    "rehearsal_script_sha256": "612aa29c9a852f26a9729805911b64f7777db314ab1157bd331e68173d6747f4",
+    "schema_version": "2.0.0",
+    "security_test_script_sha256": "83dc9d5d5ce410f204fb00433d4578d5070351c59cf89bab3682fe2810989ba5",
+    "status": "PASS",
+    "verifier_script_sha256": "ade676aa69a884eb86d82b2259f8a212c732705ab28eebd0b7adb15409eb155c"
+  },
+  "integration_assertions_passed": 116,
+  "official_run_executed": false,
+  "package_smoke_global_runtime_resolution": false,
+  "package_smoke_status": "PASS",
+  "packaged_bootstrap_exercised": true,
+  "predecessor_commit": "acbc07e266adbb62281e6748fe21aa84b0451c0c",
+  "predecessor_tag": "round2/wp15-control-plane-integration-hardened",
+  "production_activation_performed": false,
+  "qualification_effect": "NONE",
+  "query_route_count": 81,
+  "release_eligible": false,
+  "requalification_performed": false,
+  "route_catalog_sha256": "da8fe377e3664f2a9912552b5ad27d9d2cfff4a101a6ce6e71cdabe0e67d0e22",
+  "schema": "ELBA-V3-WP16-GUI-PROTOCOL-CONFORMANCE-2",
+  "schema_catalog_sha256": "079631b8d0179c1fdd40580ef2f5f2fa3eb867bf4690a37ec18536432f0d99bd",
+  "simulation_executed": false,
+  "source_manifest_sha256": "d64c8ce74192ee4211715ade9c7c1d8150490a6f305ddb2ce90c9728573f663f",
+  "status": "PASS_NONOFFICIAL_EXACT_PROTOCOL_CONFORMANCE",
+  "work_package": "WP16"
+}

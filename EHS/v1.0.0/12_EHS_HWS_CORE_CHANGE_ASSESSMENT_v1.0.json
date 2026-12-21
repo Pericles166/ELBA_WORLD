@@ -1,0 +1,32 @@
+{
+  "schema": "ELBA-EHS-HWS-CORE-CHANGE-ASSESSMENT-1",
+  "system": "EHS",
+  "version": "1.0.0",
+  "status": "FINAL",
+  "assessment": "NO_HWS_CORE_CHANGE_REQUIRED_FOR_EHS_V1",
+  "current_hws_core": "3.5.0",
+  "current_capability_pack": "Europe-1890 Capability Pack v1.3.1 CAMPAIGN_QUALIFIED",
+  "changes_now": {
+    "hws_core": "NONE",
+    "capability_pack": "NONE",
+    "official_realization": "NONE",
+    "seed_draw_model_form": "NONE",
+    "hwsctl": "NONE",
+    "windows_execution_profile": "NONE"
+  },
+  "reasoning": [
+    "EHS v1.0 operates downstream of Canon and changes epistemic/research/narrative data flow, not simulation semantics.",
+    "Source Ecology v1.0 is an observability/evidence model and schema, not an automatic generator of world-internal documents.",
+    "Existing Canon remains world ontology; EHS controls what can become historian knowledge and narrative."
+  ],
+  "future_capability_change_triggers": [
+    "A source-production variable must causally affect world behavior rather than only historian knowledge.",
+    "Archive destruction/preservation, secrecy law, statistical capacity, press/information infrastructure or source access must be endogenously simulated.",
+    "Existing Capability primitives cannot represent the required world-state semantics."
+  ],
+  "future_core_change_rule": "Only propose HWS Core successor if the required semantics are general-purpose and cannot be expressed by the Capability Pack without distorting world history.",
+  "requalification_required_now": false,
+  "simulation_rerun_required": false,
+  "march_authorized": false,
+  "future_tick_executed": false
+}

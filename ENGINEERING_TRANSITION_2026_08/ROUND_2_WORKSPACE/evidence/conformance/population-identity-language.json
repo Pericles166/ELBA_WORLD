@@ -1,0 +1,152 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP10-A01",
+      "statement": "Population/community identity remains distinct from polity and territorial containment.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_population_identity_semantics.py",
+        "tests/python/unit/world/test_harm_responsibility_uncertainty.py"
+      ]
+    },
+    {
+      "assertion_id": "WP10-A02",
+      "statement": "Self-description and analyst/model category assertions cannot silently substitute for one another.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_population_identity_semantics.py",
+        "tests/python/unit/world/test_harm_responsibility_uncertainty.py"
+      ]
+    },
+    {
+      "assertion_id": "WP10-A03",
+      "statement": "Migration flows bind source populations, regions, institutions, markets, causal processes, harm and uncertainty.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_population_identity_semantics.py",
+        "tests/python/unit/world/test_harm_responsibility_uncertainty.py"
+      ]
+    },
+    {
+      "assertion_id": "WP10-A04",
+      "statement": "Aggregation refuses to discard an affected population identity.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_population_identity_semantics.py",
+        "tests/python/unit/world/test_harm_responsibility_uncertainty.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-009",
+    "DEC-ARCH-014",
+    "DEC-ARCH-016"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 4892,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/populations.py",
+        "sha256": "0ac6de3b87d37c83b62b17478fe2142878476d5d7d9bb4595b0a9a97e7b1c7bb"
+      }
+    ],
+    "source_set_sha256": "8d179515b93f10ee9396d93f9b5ce5585bd9e45929f9f15fe89a86798cfd837b",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 2464,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_population_identity_semantics.py",
+        "sha256": "5e5f558f168a7a705ad26f6c7dbee078a4bd07686f1c05e24c163ec5f55c999b"
+      },
+      {
+        "bytes": 1264,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+        "sha256": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp10-populations-complete",
+    "exact_predecessor_tag": "round2/wp09-political-order-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp10:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_population_identity_semantics.py",
+    "tests/python/unit/world/test_harm_responsibility_uncertainty.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/populations.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Populations, identities, language and migration networks",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP10"
+}

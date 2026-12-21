@@ -1,0 +1,1089 @@
+{
+  "actor_count": 195,
+  "actor_residual_count": 585,
+  "actor_residual_overlay": {
+    "ANH::government": {
+      "authority": 0.7952105264251202,
+      "information_quality": 0.7792532395830309,
+      "risk_tolerance": 0.431758338995331
+    },
+    "ANH::military": {
+      "authority": 0.44109950128160014,
+      "information_quality": 0.6435110806198379,
+      "risk_tolerance": 0.6285444709477219
+    },
+    "ANH::opposition": {
+      "authority": 0.3397893472856472,
+      "information_quality": 0.6767829588534202,
+      "risk_tolerance": 0.35462850019895853
+    },
+    "AUT::government": {
+      "authority": 0.7419087404551485,
+      "information_quality": 0.7639233833850603,
+      "risk_tolerance": 0.45897695205675676
+    },
+    "AUT::military": {
+      "authority": 0.39518525438651814,
+      "information_quality": 0.586553214593975,
+      "risk_tolerance": 0.5855982718123671
+    },
+    "AUT::opposition": {
+      "authority": 0.3530938790244434,
+      "information_quality": 0.6025671723521824,
+      "risk_tolerance": 0.4085250975000186
+    },
+    "BAD::government": {
+      "authority": 0.7829253503310447,
+      "information_quality": 0.7647809423753785,
+      "risk_tolerance": 0.4930911825821603
+    },
+    "BAD::military": {
+      "authority": 0.4380339228623205,
+      "information_quality": 0.6195067383814826,
+      "risk_tolerance": 0.5840946912850433
+    },
+    "BAD::opposition": {
+      "authority": 0.31718212184574474,
+      "information_quality": 0.6339229156126688,
+      "risk_tolerance": 0.4195453896917112
+    },
+    "BAV::government": {
+      "authority": 0.7513082975699344,
+      "information_quality": 0.7524880602173494,
+      "risk_tolerance": 0.46506513301965796
+    },
+    "BAV::military": {
+      "authority": 0.4190620096090788,
+      "information_quality": 0.5781807397044237,
+      "risk_tolerance": 0.6246904347216558
+    },
+    "BAV::opposition": {
+      "authority": 0.3287908104445947,
+      "information_quality": 0.6529538267477565,
+      "risk_tolerance": 0.4485534323822531
+    },
+    "BEL::government": {
+      "authority": 0.8558432966578545,
+      "information_quality": 0.7821927741604049,
+      "risk_tolerance": 0.5480112630947424
+    },
+    "BEL::military": {
+      "authority": 0.4923969226870692,
+      "information_quality": 0.5895532569548482,
+      "risk_tolerance": 0.5799571495813785
+    },
+    "BEL::opposition": {
+      "authority": 0.3508682531914309,
+      "information_quality": 0.6517458990084493,
+      "risk_tolerance": 0.47750101061492256
+    },
+    "BRA_TRANS::government": {
+      "authority": 0.85457763543997,
+      "information_quality": 0.7206679660649358,
+      "risk_tolerance": 0.5168043385794727
+    },
+    "BRA_TRANS::military": {
+      "authority": 0.44686913136877676,
+      "information_quality": 0.6315684825367938,
+      "risk_tolerance": 0.5307257168891854
+    },
+    "BRA_TRANS::opposition": {
+      "authority": 0.3681469701453312,
+      "information_quality": 0.6638084163795702,
+      "risk_tolerance": 0.391641989222297
+    },
+    "BRE::government": {
+      "authority": 0.7656770656935099,
+      "information_quality": 0.6886053983840162,
+      "risk_tolerance": 0.4678655826624196
+    },
+    "BRE::military": {
+      "authority": 0.44188114480632684,
+      "information_quality": 0.6361801238813147,
+      "risk_tolerance": 0.5716823449358869
+    },
+    "BRE::opposition": {
+      "authority": 0.34191325166887554,
+      "information_quality": 0.6720707572549849,
+      "risk_tolerance": 0.3605378398741808
+    },
+    "BRU::government": {
+      "authority": 0.722528467460594,
+      "information_quality": 0.7102787142099847,
+      "risk_tolerance": 0.5013307515602097
+    },
+    "BRU::military": {
+      "authority": 0.45138090102563344,
+      "information_quality": 0.5686350635262243,
+      "risk_tolerance": 0.5612964003081385
+    },
+    "BRU::opposition": {
+      "authority": 0.3580267498042638,
+      "information_quality": 0.5991280735402188,
+      "risk_tolerance": 0.3949042071880653
+    },
+    "BUL::government": {
+      "authority": 0.8167432708398504,
+      "information_quality": 0.7273417904093169,
+      "risk_tolerance": 0.46506254500589883
+    },
+    "BUL::military": {
+      "authority": 0.4816381061330268,
+      "information_quality": 0.5796272493124792,
+      "risk_tolerance": 0.6614775060786398
+    },
+    "BUL::opposition": {
+      "authority": 0.31471565323849665,
+      "information_quality": 0.674440478579483,
+      "risk_tolerance": 0.42373043189521525
+    },
+    "CHE::government": {
+      "authority": 0.7996126760613869,
+      "information_quality": 0.7357925557412579,
+      "risk_tolerance": 0.47396514981114546
+    },
+    "CHE::military": {
+      "authority": 0.42495780881235523,
+      "information_quality": 0.5796466386739424,
+      "risk_tolerance": 0.6114045949192205
+    },
+    "CHE::opposition": {
+      "authority": 0.37333585092531485,
+      "information_quality": 0.6791764926577304,
+      "risk_tolerance": 0.45803796303785266
+    },
+    "CSA::government": {
+      "authority": 0.7770827197269399,
+      "information_quality": 0.7287118675718429,
+      "risk_tolerance": 0.5142446020013768
+    },
+    "CSA::military": {
+      "authority": 0.4651911350335527,
+      "information_quality": 0.5604452397369193,
+      "risk_tolerance": 0.6342534566185117
+    },
+    "CSA::opposition": {
+      "authority": 0.3324737690284831,
+      "information_quality": 0.656961658209979,
+      "risk_tolerance": 0.4774831636131059
+    },
+    "DNK::government": {
+      "authority": 0.7958253827130535,
+      "information_quality": 0.7361249650363835,
+      "risk_tolerance": 0.4286346279862077
+    },
+    "DNK::military": {
+      "authority": 0.4676294100700777,
+      "information_quality": 0.6275977122601316,
+      "risk_tolerance": 0.6021333028921569
+    },
+    "DNK::opposition": {
+      "authority": 0.2901899359930123,
+      "information_quality": 0.6349947279282424,
+      "risk_tolerance": 0.48914464385862827
+    },
+    "EGY::government": {
+      "authority": 0.5568581679332822,
+      "information_quality": 0.6608416229364411,
+      "risk_tolerance": 0.46202755169819937
+    },
+    "EGY::military": {
+      "authority": 0.18533598479285496,
+      "information_quality": 0.6131777893568245,
+      "risk_tolerance": 0.6092338574415967
+    },
+    "EGY::opposition": {
+      "authority": 0.321570125398767,
+      "information_quality": 0.7066769397123214,
+      "risk_tolerance": 0.3818829458561685
+    },
+    "ELB::crown": {
+      "authority": 0.9242386749937554,
+      "information_quality": 0.8271860116837688,
+      "risk_tolerance": 0.345725665758451
+    },
+    "ELB::government": {
+      "authority": 0.8319694615623738,
+      "information_quality": 0.7219812121665196,
+      "risk_tolerance": 0.3456150151654825
+    },
+    "ELB::military": {
+      "authority": 0.41138580466249347,
+      "information_quality": 0.6137041233904852,
+      "risk_tolerance": 0.4895126137804952
+    },
+    "ELB::opposition": {
+      "authority": 0.256150664134414,
+      "information_quality": 0.6489244617437953,
+      "risk_tolerance": 0.44844533957329324
+    },
+    "ESP::crown": {
+      "authority": 0.9409218043632537,
+      "information_quality": 0.8569464083176976,
+      "risk_tolerance": 0.4288244083217463
+    },
+    "ESP::government": {
+      "authority": 0.8371113191486421,
+      "information_quality": 0.7359930328743843,
+      "risk_tolerance": 0.4496397304857493
+    },
+    "ESP::military": {
+      "authority": 0.4767887621235453,
+      "information_quality": 0.6506073049170897,
+      "risk_tolerance": 0.6214077905854458
+    },
+    "ESP::opposition": {
+      "authority": 0.31837837833461363,
+      "information_quality": 0.6405966448551862,
+      "risk_tolerance": 0.39434615191210187
+    },
+    "ESP::senate": {
+      "authority": 0.5792670159602802,
+      "information_quality": 0.6969978071166186,
+      "risk_tolerance": 0.330997731958233
+    },
+    "FRA_2E::government": {
+      "authority": 0.885404294987353,
+      "information_quality": 0.7195722547461914,
+      "risk_tolerance": 0.5366046209901151
+    },
+    "FRA_2E::military": {
+      "authority": 0.5823643652955298,
+      "information_quality": 0.6261503750971715,
+      "risk_tolerance": 0.681925917885147
+    },
+    "FRA_2E::opposition": {
+      "authority": 0.29864217998271875,
+      "information_quality": 0.5906275324977053,
+      "risk_tolerance": 0.364328053778401
+    },
+    "FRA_CITY::government": {
+      "authority": 0.7601218501724676,
+      "information_quality": 0.765363162947015,
+      "risk_tolerance": 0.436160846210187
+    },
+    "FRA_CITY::military": {
+      "authority": 0.43261745851014105,
+      "information_quality": 0.5701362381697357,
+      "risk_tolerance": 0.5891447057474269
+    },
+    "FRA_CITY::opposition": {
+      "authority": 0.312032309996943,
+      "information_quality": 0.6297695050646384,
+      "risk_tolerance": 0.4553789448964092
+    },
+    "GBR::government": {
+      "authority": 0.8358524672397297,
+      "information_quality": 0.762282010333286,
+      "risk_tolerance": 0.48517787676403595
+    },
+    "GBR::military": {
+      "authority": 0.47448780417458913,
+      "information_quality": 0.6441692994329853,
+      "risk_tolerance": 0.5504173979155724
+    },
+    "GBR::opposition": {
+      "authority": 0.27177676360771047,
+      "information_quality": 0.6354723529572542,
+      "risk_tolerance": 0.3480703503351897
+    },
+    "GBR_CAN::government": {
+      "authority": 0.8271606254170454,
+      "information_quality": 0.7171198506371133,
+      "risk_tolerance": 0.4399275859795437
+    },
+    "GBR_CAN::military": {
+      "authority": 0.4673088171561119,
+      "information_quality": 0.5512176991505743,
+      "risk_tolerance": 0.5647288642946247
+    },
+    "GBR_CAN::opposition": {
+      "authority": 0.34000844021801657,
+      "information_quality": 0.6604585854002447,
+      "risk_tolerance": 0.4567195155302595
+    },
+    "GRC::government": {
+      "authority": 0.7888454856602907,
+      "information_quality": 0.725714681480875,
+      "risk_tolerance": 0.4567358580599562
+    },
+    "GRC::military": {
+      "authority": 0.5083634247262652,
+      "information_quality": 0.661479387334602,
+      "risk_tolerance": 0.5781487468368186
+    },
+    "GRC::opposition": {
+      "authority": 0.3081667766412392,
+      "information_quality": 0.6361098423380495,
+      "risk_tolerance": 0.43082025176524075
+    },
+    "HAM::government": {
+      "authority": 0.7858493967111565,
+      "information_quality": 0.7511627154300222,
+      "risk_tolerance": 0.422807062409969
+    },
+    "HAM::military": {
+      "authority": 0.4120088109750693,
+      "information_quality": 0.6153726599555285,
+      "risk_tolerance": 0.5904080331568599
+    },
+    "HAM::opposition": {
+      "authority": 0.30148224615363733,
+      "information_quality": 0.6610306596130708,
+      "risk_tolerance": 0.3727975782941112
+    },
+    "HAN::government": {
+      "authority": 0.7542742931083998,
+      "information_quality": 0.7741630895238799,
+      "risk_tolerance": 0.4407745576287487
+    },
+    "HAN::military": {
+      "authority": 0.41667857660252894,
+      "information_quality": 0.5884770325579549,
+      "risk_tolerance": 0.6052525261326885
+    },
+    "HAN::opposition": {
+      "authority": 0.31641896129691294,
+      "information_quality": 0.5853681999187087,
+      "risk_tolerance": 0.46765802329284667
+    },
+    "HES_DAR::government": {
+      "authority": 0.7678639107187945,
+      "information_quality": 0.7638809689425268,
+      "risk_tolerance": 0.46576857265461596
+    },
+    "HES_DAR::military": {
+      "authority": 0.4250179153082811,
+      "information_quality": 0.6337693632196075,
+      "risk_tolerance": 0.5892231277927902
+    },
+    "HES_DAR::opposition": {
+      "authority": 0.28486591604453027,
+      "information_quality": 0.6948595576805654,
+      "risk_tolerance": 0.3865492703799722
+    },
+    "HES_KAS::government": {
+      "authority": 0.7324214778371309,
+      "information_quality": 0.750586617827885,
+      "risk_tolerance": 0.45736378006563827
+    },
+    "HES_KAS::military": {
+      "authority": 0.4298993487964782,
+      "information_quality": 0.5894194405131125,
+      "risk_tolerance": 0.5651657698220444
+    },
+    "HES_KAS::opposition": {
+      "authority": 0.30542526153772676,
+      "information_quality": 0.6560451693920872,
+      "risk_tolerance": 0.3966982738964622
+    },
+    "HUN_KINGDOM::government": {
+      "authority": 0.5571534259392702,
+      "information_quality": 0.6488952888948839,
+      "risk_tolerance": 0.42900823141470135
+    },
+    "HUN_KINGDOM::military": {
+      "authority": 0.17872929683535022,
+      "information_quality": 0.5348187265555471,
+      "risk_tolerance": 0.5852369921161462
+    },
+    "HUN_KINGDOM::opposition": {
+      "authority": 0.33942846794416803,
+      "information_quality": 0.6761504327818185,
+      "risk_tolerance": 0.447446593325677
+    },
+    "LIE::government": {
+      "authority": 0.7993773052081692,
+      "information_quality": 0.7117162414930747,
+      "risk_tolerance": 0.45276430267123335
+    },
+    "LIE::military": {
+      "authority": 0.3859084482103137,
+      "information_quality": 0.6273740042942012,
+      "risk_tolerance": 0.5997012200853485
+    },
+    "LIE::opposition": {
+      "authority": 0.27005964970032553,
+      "information_quality": 0.6471333587495901,
+      "risk_tolerance": 0.39409413769887713
+    },
+    "LIP::government": {
+      "authority": 0.7386535703742833,
+      "information_quality": 0.724964194263035,
+      "risk_tolerance": 0.5159589081663858
+    },
+    "LIP::military": {
+      "authority": 0.45052668732568135,
+      "information_quality": 0.5723799248229199,
+      "risk_tolerance": 0.5806039112010445
+    },
+    "LIP::opposition": {
+      "authority": 0.29608007452639695,
+      "information_quality": 0.6304164581676781,
+      "risk_tolerance": 0.40663496224202716
+    },
+    "LUB::government": {
+      "authority": 0.7267808898272389,
+      "information_quality": 0.7397890683580773,
+      "risk_tolerance": 0.4997659211348737
+    },
+    "LUB::military": {
+      "authority": 0.4188469696154755,
+      "information_quality": 0.6268433559250824,
+      "risk_tolerance": 0.6176291770914777
+    },
+    "LUB::opposition": {
+      "authority": 0.32618792749886816,
+      "information_quality": 0.5997016221677506,
+      "risk_tolerance": 0.4010171157098589
+    },
+    "LUX::government": {
+      "authority": 0.8477644677747069,
+      "information_quality": 0.7788104149559298,
+      "risk_tolerance": 0.5093608381307368
+    },
+    "LUX::military": {
+      "authority": 0.4753764233536716,
+      "information_quality": 0.6264916518753103,
+      "risk_tolerance": 0.5692325656937536
+    },
+    "LUX::opposition": {
+      "authority": 0.30820818192343435,
+      "information_quality": 0.6384186690537721,
+      "risk_tolerance": 0.435946994839603
+    },
+    "MAH_SDN::government": {
+      "authority": 0.8351504510781597,
+      "information_quality": 0.6875100932247892,
+      "risk_tolerance": 0.45402515791930487
+    },
+    "MAH_SDN::military": {
+      "authority": 0.5154458589751651,
+      "information_quality": 0.549578093584496,
+      "risk_tolerance": 0.7182775890667223
+    },
+    "MAH_SDN::opposition": {
+      "authority": 0.2646577635318298,
+      "information_quality": 0.6374312770521513,
+      "risk_tolerance": 0.4364021691658916
+    },
+    "MEC_SCH::government": {
+      "authority": 0.801834247081087,
+      "information_quality": 0.7372979023224363,
+      "risk_tolerance": 0.468955730147836
+    },
+    "MEC_SCH::military": {
+      "authority": 0.4666492394289728,
+      "information_quality": 0.595017988133171,
+      "risk_tolerance": 0.5869959703279409
+    },
+    "MEC_SCH::opposition": {
+      "authority": 0.29997965901314433,
+      "information_quality": 0.6752315155881754,
+      "risk_tolerance": 0.4028906305594696
+    },
+    "MEC_STR::government": {
+      "authority": 0.7474607104329233,
+      "information_quality": 0.8198533057210445,
+      "risk_tolerance": 0.4589771110524115
+    },
+    "MEC_STR::military": {
+      "authority": 0.3846347556847132,
+      "information_quality": 0.5994974160005673,
+      "risk_tolerance": 0.5468537645246317
+    },
+    "MEC_STR::opposition": {
+      "authority": 0.28029655044113116,
+      "information_quality": 0.6697639898257418,
+      "risk_tolerance": 0.3719006024188889
+    },
+    "MEX_EMP::government": {
+      "authority": 0.8500431957253384,
+      "information_quality": 0.658134576657173,
+      "risk_tolerance": 0.47913595241838236
+    },
+    "MEX_EMP::military": {
+      "authority": 0.5461988912411841,
+      "information_quality": 0.6107481552824658,
+      "risk_tolerance": 0.663406693008647
+    },
+    "MEX_EMP::opposition": {
+      "authority": 0.2552619707184245,
+      "information_quality": 0.6290572714252327,
+      "risk_tolerance": 0.3933817658489714
+    },
+    "MNE::government": {
+      "authority": 0.813128341142522,
+      "information_quality": 0.6900018088004793,
+      "risk_tolerance": 0.4242445111348329
+    },
+    "MNE::military": {
+      "authority": 0.47698383763154695,
+      "information_quality": 0.6699503230330794,
+      "risk_tolerance": 0.6224119253178506
+    },
+    "MNE::opposition": {
+      "authority": 0.3189173994295801,
+      "information_quality": 0.5961041712553669,
+      "risk_tolerance": 0.4432578782740589
+    },
+    "MUR_SOUTH::government": {
+      "authority": 0.8275272910892839,
+      "information_quality": 0.655414605887665,
+      "risk_tolerance": 0.5016364828475766
+    },
+    "MUR_SOUTH::military": {
+      "authority": 0.4371278005417278,
+      "information_quality": 0.6652639174844659,
+      "risk_tolerance": 0.6680391343881905
+    },
+    "MUR_SOUTH::opposition": {
+      "authority": 0.26842188468242156,
+      "information_quality": 0.6062813450404093,
+      "risk_tolerance": 0.4516825507316409
+    },
+    "NAS::government": {
+      "authority": 0.7242756284302281,
+      "information_quality": 0.7588887709973685,
+      "risk_tolerance": 0.4831689721205328
+    },
+    "NAS::military": {
+      "authority": 0.40440027518370647,
+      "information_quality": 0.569467951037837,
+      "risk_tolerance": 0.5510233143692671
+    },
+    "NAS::opposition": {
+      "authority": 0.31170827142102503,
+      "information_quality": 0.6136533992474088,
+      "risk_tolerance": 0.43732681774977566
+    },
+    "NLD::government": {
+      "authority": 0.7769649482186121,
+      "information_quality": 0.7890416139227515,
+      "risk_tolerance": 0.4672565375521284
+    },
+    "NLD::military": {
+      "authority": 0.45643841021542975,
+      "information_quality": 0.6116989431647575,
+      "risk_tolerance": 0.5657574943153534
+    },
+    "NLD::opposition": {
+      "authority": 0.34755392008672,
+      "information_quality": 0.6382764913210325,
+      "risk_tolerance": 0.40287039294384647
+    },
+    "NOR::government": {
+      "authority": 0.8761069372004464,
+      "information_quality": 0.7067176570033322,
+      "risk_tolerance": 0.49227731546504894
+    },
+    "NOR::military": {
+      "authority": 0.46103513890969716,
+      "information_quality": 0.5686106851617297,
+      "risk_tolerance": 0.6277674998935524
+    },
+    "NOR::opposition": {
+      "authority": 0.2895217670066146,
+      "information_quality": 0.5895525696490359,
+      "risk_tolerance": 0.39818686661906366
+    },
+    "OLD::government": {
+      "authority": 0.7661526566051091,
+      "information_quality": 0.7047271955170733,
+      "risk_tolerance": 0.44918336854933416
+    },
+    "OLD::military": {
+      "authority": 0.46302545937119327,
+      "information_quality": 0.5989656994293109,
+      "risk_tolerance": 0.5820194890639212
+    },
+    "OLD::opposition": {
+      "authority": 0.33739268352001,
+      "information_quality": 0.6526958122162068,
+      "risk_tolerance": 0.38822294082728526
+    },
+    "OTT::government": {
+      "authority": 0.8355734733784976,
+      "information_quality": 0.6367990089528414,
+      "risk_tolerance": 0.49845180622857505
+    },
+    "OTT::military": {
+      "authority": 0.5191754487665478,
+      "information_quality": 0.5431756573926139,
+      "risk_tolerance": 0.6133478106486308
+    },
+    "OTT::opposition": {
+      "authority": 0.27103324536361073,
+      "information_quality": 0.6474375561892902,
+      "risk_tolerance": 0.40086900176779633
+    },
+    "PAP::government": {
+      "authority": 0.8526210368317078,
+      "information_quality": 0.7972707714471051,
+      "risk_tolerance": 0.44609208794581406
+    },
+    "PAP::military": {
+      "authority": 0.48686773583873627,
+      "information_quality": 0.6380963000294394,
+      "risk_tolerance": 0.5982302343273177
+    },
+    "PAP::opposition": {
+      "authority": 0.3435621599186009,
+      "information_quality": 0.6420796268573283,
+      "risk_tolerance": 0.4365657856349578
+    },
+    "PRT::government": {
+      "authority": 0.8152932725198232,
+      "information_quality": 0.7133069489999774,
+      "risk_tolerance": 0.5417102358705606
+    },
+    "PRT::military": {
+      "authority": 0.45975349387359876,
+      "information_quality": 0.5816634043375184,
+      "risk_tolerance": 0.5781805865917883
+    },
+    "PRT::opposition": {
+      "authority": 0.3259357073206445,
+      "information_quality": 0.6648722503554176,
+      "risk_tolerance": 0.3864736740250203
+    },
+    "PRU::government": {
+      "authority": 0.8162541272243431,
+      "information_quality": 0.7039713842199318,
+      "risk_tolerance": 0.43033375541954766
+    },
+    "PRU::military": {
+      "authority": 0.39024407025027175,
+      "information_quality": 0.5768777271625707,
+      "risk_tolerance": 0.6252087312026977
+    },
+    "PRU::opposition": {
+      "authority": 0.3217375764814034,
+      "information_quality": 0.631159030225774,
+      "risk_tolerance": 0.4185428049961837
+    },
+    "REU_ELD::government": {
+      "authority": 0.8199948411738656,
+      "information_quality": 0.7419108450013414,
+      "risk_tolerance": 0.4261750180094693
+    },
+    "REU_ELD::military": {
+      "authority": 0.45351337979420303,
+      "information_quality": 0.6114896569808985,
+      "risk_tolerance": 0.5501357787401161
+    },
+    "REU_ELD::opposition": {
+      "authority": 0.31404466907345124,
+      "information_quality": 0.6895229370338584,
+      "risk_tolerance": 0.41607614686168387
+    },
+    "REU_YNG::government": {
+      "authority": 0.7694679510143582,
+      "information_quality": 0.776645051986136,
+      "risk_tolerance": 0.39731136645362825
+    },
+    "REU_YNG::military": {
+      "authority": 0.4026733651068174,
+      "information_quality": 0.6187091910077672,
+      "risk_tolerance": 0.5733791443043386
+    },
+    "REU_YNG::opposition": {
+      "authority": 0.2870695220472068,
+      "information_quality": 0.6735008408876293,
+      "risk_tolerance": 0.4241216852043216
+    },
+    "RHE_SYS::government": {
+      "authority": 0.8284875893207416,
+      "information_quality": 0.6907552058316632,
+      "risk_tolerance": 0.48108091649815404
+    },
+    "RHE_SYS::military": {
+      "authority": 0.4754157224247355,
+      "information_quality": 0.6305871458292296,
+      "risk_tolerance": 0.6690579265309519
+    },
+    "RHE_SYS::opposition": {
+      "authority": 0.3311990752453363,
+      "information_quality": 0.6681676915778669,
+      "risk_tolerance": 0.4848580933299835
+    },
+    "ROU::government": {
+      "authority": 0.8336429906302795,
+      "information_quality": 0.7755198282922053,
+      "risk_tolerance": 0.4754128292239612
+    },
+    "ROU::military": {
+      "authority": 0.46053128586376857,
+      "information_quality": 0.6114451215624257,
+      "risk_tolerance": 0.6111221486395246
+    },
+    "ROU::opposition": {
+      "authority": 0.3157830437000717,
+      "information_quality": 0.5945470319841609,
+      "risk_tolerance": 0.3778548612714792
+    },
+    "RUS::government": {
+      "authority": 0.8495857268947659,
+      "information_quality": 0.657679388214141,
+      "risk_tolerance": 0.4618959934534354
+    },
+    "RUS::military": {
+      "authority": 0.5733520973166142,
+      "information_quality": 0.6496059786200205,
+      "risk_tolerance": 0.6585822026358857
+    },
+    "RUS::opposition": {
+      "authority": 0.2750667086144571,
+      "information_quality": 0.5743609720002636,
+      "risk_tolerance": 0.41120522787175556
+    },
+    "SAV_ITA::government": {
+      "authority": 0.8454868188306223,
+      "information_quality": 0.7420839496113976,
+      "risk_tolerance": 0.49865920671129327
+    },
+    "SAV_ITA::military": {
+      "authority": 0.5039316901300531,
+      "information_quality": 0.6479751536888155,
+      "risk_tolerance": 0.5338861052093296
+    },
+    "SAV_ITA::opposition": {
+      "authority": 0.32543610732498574,
+      "information_quality": 0.5910025462507845,
+      "risk_tolerance": 0.45501733684338275
+    },
+    "SAX::government": {
+      "authority": 0.7864964829386173,
+      "information_quality": 0.8028266431850178,
+      "risk_tolerance": 0.44675645983769774
+    },
+    "SAX::military": {
+      "authority": 0.4563799854910434,
+      "information_quality": 0.5394611034333302,
+      "risk_tolerance": 0.5651939098757502
+    },
+    "SAX::opposition": {
+      "authority": 0.3567305554863997,
+      "information_quality": 0.6251180870836611,
+      "risk_tolerance": 0.42464248072453925
+    },
+    "SAX_ALT::government": {
+      "authority": 0.7576962172730064,
+      "information_quality": 0.7091363474218024,
+      "risk_tolerance": 0.5091244927723574
+    },
+    "SAX_ALT::military": {
+      "authority": 0.4211188498264377,
+      "information_quality": 0.5479404229789585,
+      "risk_tolerance": 0.5174942401083702
+    },
+    "SAX_ALT::opposition": {
+      "authority": 0.3460904129709898,
+      "information_quality": 0.6196088408178897,
+      "risk_tolerance": 0.4373977685088635
+    },
+    "SAX_COB_GOT::government": {
+      "authority": 0.8026493112929353,
+      "information_quality": 0.7591793058624876,
+      "risk_tolerance": 0.47063575867833884
+    },
+    "SAX_COB_GOT::military": {
+      "authority": 0.47631527404147395,
+      "information_quality": 0.6293983812584601,
+      "risk_tolerance": 0.5397790470126155
+    },
+    "SAX_COB_GOT::opposition": {
+      "authority": 0.3228862722876013,
+      "information_quality": 0.6375906134101542,
+      "risk_tolerance": 0.4352372103657129
+    },
+    "SAX_MEI::government": {
+      "authority": 0.7810781049908955,
+      "information_quality": 0.7656227076857125,
+      "risk_tolerance": 0.46467464214916626
+    },
+    "SAX_MEI::military": {
+      "authority": 0.43830609753455674,
+      "information_quality": 0.6292963343870623,
+      "risk_tolerance": 0.6232917298200447
+    },
+    "SAX_MEI::opposition": {
+      "authority": 0.3127157087190743,
+      "information_quality": 0.6481114504600776,
+      "risk_tolerance": 0.41357767289243125
+    },
+    "SAX_WEI::government": {
+      "authority": 0.7749678200392933,
+      "information_quality": 0.6997579666355114,
+      "risk_tolerance": 0.48799417407608114
+    },
+    "SAX_WEI::military": {
+      "authority": 0.4417838841253804,
+      "information_quality": 0.653354292886188,
+      "risk_tolerance": 0.5885148094810094
+    },
+    "SAX_WEI::opposition": {
+      "authority": 0.28667190567006084,
+      "information_quality": 0.6626797509838691,
+      "risk_tolerance": 0.44688554521068347
+    },
+    "SCH_LIP::government": {
+      "authority": 0.8034816435797838,
+      "information_quality": 0.7840458331103854,
+      "risk_tolerance": 0.41349850194149396
+    },
+    "SCH_LIP::military": {
+      "authority": 0.3858075471018104,
+      "information_quality": 0.6062451523867264,
+      "risk_tolerance": 0.6322417225234265
+    },
+    "SCH_LIP::opposition": {
+      "authority": 0.329764185401886,
+      "information_quality": 0.6554067221516191,
+      "risk_tolerance": 0.38454891030552557
+    },
+    "SCH_RUD::government": {
+      "authority": 0.7948086156017367,
+      "information_quality": 0.7085904313679376,
+      "risk_tolerance": 0.4675761454903538
+    },
+    "SCH_RUD::military": {
+      "authority": 0.39668899704237115,
+      "information_quality": 0.5840132539671675,
+      "risk_tolerance": 0.6349367040903892
+    },
+    "SCH_RUD::opposition": {
+      "authority": 0.3031812777918422,
+      "information_quality": 0.6343916003065209,
+      "risk_tolerance": 0.39751505792698777
+    },
+    "SCH_SON::government": {
+      "authority": 0.7981898758902203,
+      "information_quality": 0.7615918979332769,
+      "risk_tolerance": 0.4379623485298994
+    },
+    "SCH_SON::military": {
+      "authority": 0.43670963685399095,
+      "information_quality": 0.616567967185174,
+      "risk_tolerance": 0.5452963272894091
+    },
+    "SCH_SON::opposition": {
+      "authority": 0.3473819187990739,
+      "information_quality": 0.6764120372044056,
+      "risk_tolerance": 0.38051127956146635
+    },
+    "SHL_DUCHIES::government": {
+      "authority": 0.7416680242296337,
+      "information_quality": 0.7014697922288279,
+      "risk_tolerance": 0.47123501798260997
+    },
+    "SHL_DUCHIES::military": {
+      "authority": 0.4057515535600971,
+      "information_quality": 0.6694953162677475,
+      "risk_tolerance": 0.6006482267161326
+    },
+    "SHL_DUCHIES::opposition": {
+      "authority": 0.29917644051454334,
+      "information_quality": 0.6472493690785781,
+      "risk_tolerance": 0.3830453680247714
+    },
+    "SMR::government": {
+      "authority": 0.8508562800165325,
+      "information_quality": 0.7440413727466222,
+      "risk_tolerance": 0.5203721373182487
+    },
+    "SMR::military": {
+      "authority": 0.44777645745759626,
+      "information_quality": 0.5518891988639523,
+      "risk_tolerance": 0.6118957921715675
+    },
+    "SMR::opposition": {
+      "authority": 0.33816677207851276,
+      "information_quality": 0.6815124836111252,
+      "risk_tolerance": 0.4775355895905457
+    },
+    "SRB::government": {
+      "authority": 0.8183653468936409,
+      "information_quality": 0.7248831068982118,
+      "risk_tolerance": 0.5077470046257957
+    },
+    "SRB::military": {
+      "authority": 0.5004532921066687,
+      "information_quality": 0.6666021571493046,
+      "risk_tolerance": 0.5896545779702232
+    },
+    "SRB::opposition": {
+      "authority": 0.29450517351374217,
+      "information_quality": 0.5903509133814818,
+      "risk_tolerance": 0.410286457241338
+    },
+    "SWE::government": {
+      "authority": 0.8198414776233874,
+      "information_quality": 0.7191196746090242,
+      "risk_tolerance": 0.4849658008859371
+    },
+    "SWE::military": {
+      "authority": 0.45776511906815864,
+      "information_quality": 0.6822582938199384,
+      "risk_tolerance": 0.6575072671221359
+    },
+    "SWE::opposition": {
+      "authority": 0.303713111029014,
+      "information_quality": 0.5964716540087339,
+      "risk_tolerance": 0.4539147256156393
+    },
+    "USA::government": {
+      "authority": 0.7892769361420087,
+      "information_quality": 0.7661647712315998,
+      "risk_tolerance": 0.5480200529028224
+    },
+    "USA::military": {
+      "authority": 0.44584475896310605,
+      "information_quality": 0.6097873654429343,
+      "risk_tolerance": 0.5876465404649406
+    },
+    "USA::opposition": {
+      "authority": 0.3452347624920549,
+      "information_quality": 0.6329384184368103,
+      "risk_tolerance": 0.45940249370477204
+    },
+    "WAL_PYR::government": {
+      "authority": 0.7659543032750659,
+      "information_quality": 0.78496971556537,
+      "risk_tolerance": 0.4352784710660937
+    },
+    "WAL_PYR::military": {
+      "authority": 0.3797497544855964,
+      "information_quality": 0.5465562612289354,
+      "risk_tolerance": 0.6130980921476951
+    },
+    "WAL_PYR::opposition": {
+      "authority": 0.30450626361450966,
+      "information_quality": 0.658722000946829,
+      "risk_tolerance": 0.3957762229479512
+    },
+    "WUR::government": {
+      "authority": 0.76201495964105,
+      "information_quality": 0.7928649403572054,
+      "risk_tolerance": 0.4369070403851345
+    },
+    "WUR::military": {
+      "authority": 0.4209817673181045,
+      "information_quality": 0.6399652857066158,
+      "risk_tolerance": 0.5927321127506937
+    },
+    "WUR::opposition": {
+      "authority": 0.35362465616738226,
+      "information_quality": 0.6377652395752792,
+      "risk_tolerance": 0.4456992613008051
+    }
+  },
+  "actual_project_tick_count": 0,
+  "artifact_id": "EUROPE1890-DAY0-ACTUAL-REALIZATION-OVERLAY",
+  "artifact_version": "1.0.0",
+  "base_day0_hard_state": {
+    "modified": false,
+    "path": "initialization/DAY0_HWS35_STATIC_STATE.json",
+    "sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+  },
+  "day0_actor_perception_state_sha256_after": "0e4bdfc6f2e864f890546ba68c7082c5747dc79998bccab0f5c69876f0342ace",
+  "day0_actor_perception_state_sha256_before": "0e4bdfc6f2e864f890546ba68c7082c5747dc79998bccab0f5c69876f0342ace",
+  "generated_on": "2026-08-14",
+  "model_forms": {
+    "actors": "softmax_bounded_rationality",
+    "conflict": "misperception_escalation",
+    "demography": "shock_sensitive_cohort",
+    "diplomacy": "security_dilemma",
+    "economy": "hybrid_stock_flow",
+    "finance": "gold_constraint",
+    "fiscal": "balanced_budget",
+    "health": "network_import_pressure",
+    "politics": "structural_pressure",
+    "technology": "capability_diffusion"
+  },
+  "parameter_draw": {
+    "actors.choice_temperature": 0.1051167713935727,
+    "actors.foreign_observation_noise": 0.07909751462948764,
+    "actors.memory_decay": 0.9015457524206434,
+    "actors.observation_noise": 0.03756094664342978,
+    "actors.perception_persistence": 0.6721948709097247,
+    "actors.policy_inertia": 0.2602437865737191,
+    "conflict.crisis_threshold": 0.6349615126080814,
+    "conflict.deescalation_threshold": 0.38916995934043697,
+    "conflict.monthly_shock_sd": 0.023303133459869937,
+    "conflict.termination_exhaustion": 0.6986499161752393,
+    "conflict.war_threshold": 0.7783399186808739,
+    "diplomacy.armament_threat": 0.1627771554622982,
+    "diplomacy.cooperation_trust": 0.042537124473332986,
+    "diplomacy.dispute_threat": 0.10726075601847662,
+    "diplomacy.hostility_trust": 0.07874255326020768,
+    "diplomacy.threat_persistence": 0.7219489504849135,
+    "diplomacy.trade_trust": 0.017002728857166322,
+    "diplomacy.trust_persistence": 0.7538740874510871,
+    "economy.base_investment_rate": 0.1917476689019545,
+    "economy.capital_elasticity": 0.31454528074204263,
+    "economy.demand_energy_drag": 0.07812697560446984,
+    "economy.demand_finance_drag": 0.13444726408671992,
+    "economy.demand_food_drag": 0.08250646516633785,
+    "economy.demand_health_drag": 0.1409544865718533,
+    "economy.demand_war_drag": 0.1725446274835339,
+    "economy.depreciation_rate": 0.04948845722832651,
+    "economy.energy_inflation_response": 0.07433167053903791,
+    "economy.food_inflation_response": 0.11103166824514075,
+    "economy.inflation_persistence": 0.8514028322088834,
+    "economy.inflation_target": 0.010074620973883966,
+    "economy.investment_output_response": 0.06344665231560916,
+    "economy.investment_stress_response": 0.08296484272447993,
+    "economy.money_inflation_response": 0.1932758939277015,
+    "economy.okun_response": 0.268364607656603,
+    "economy.output_adjustment": 0.571062875262056,
+    "economy.output_shock_sd": 0.001790380174650843,
+    "economy.phillips_response": 0.1911772150303016,
+    "economy.reconstruction_impulse": 0.08440870135155801,
+    "economy.tfp_base_growth": 0.0059822598514675755,
+    "economy.tfp_knowledge_response": 0.008668281401415064,
+    "finance.bank_recapitalization": 0.04147672491102513,
+    "finance.crisis_rate_relief": 0.06731921440142974,
+    "finance.debt_response": 0.04131752453431341,
+    "finance.money_persistence": 0.727229204592868,
+    "finance.money_potential_growth": 0.020697284385165847,
+    "finance.money_stress_response": 0.05257794938252976,
+    "finance.neutral_real_rate": 0.018374906167550165,
+    "finance.npl_recession_response": 0.09789741100222468,
+    "finance.npl_resolution_rate": 0.02491549919040322,
+    "finance.npl_response": 0.028706053405599924,
+    "finance.output_gap_response": 0.07592968544895988,
+    "finance.policy_adjustment": 0.37297952792816885,
+    "finance.stress_persistence": 0.7035930919506129,
+    "finance.stress_shock_sd": 0.0031282609619268415,
+    "finance.taylor_inflation": 1.2110049342601412,
+    "finance.taylor_output": 0.31721517019532275,
+    "fiscal.cyclical_stabilizer": 0.07395174144235386,
+    "fiscal.debt_feedback_threshold": 0.9226191823583008,
+    "fiscal.distress_threshold": 2.466084185699641,
+    "fiscal.health_cost": 0.015153598728829185,
+    "fiscal.military_cost": 0.04421568675327154,
+    "fiscal.reconstruction_cost": 0.04268111435884979,
+    "fiscal.restructuring_haircut": 0.2491548881482093,
+    "fiscal.revenue_feedback": 0.02650794549055338,
+    "fiscal.spending_feedback": 0.031507945490553385,
+    "military.mobilization_adjustment": 0.08928003685920315,
+    "military.peacetime_personnel_share": 0.004138857957902744,
+    "military.personnel_adjustment": 0.10928003685920315,
+    "military.threat_personnel_response": 0.012002701149066824,
+    "peace.demobilization_pace": 0.07332530596893781,
+    "peace.execution_base": 0.032582747127836674,
+    "peace.execution_capacity": 0.05635281588958971,
+    "peace.execution_transport": 0.018482352858942626,
+    "politics.crisis_cooldown": 20.422301579999566,
+    "politics.crisis_threshold": 0.6177236937242679,
+    "politics.resolution_threshold": 0.41907451368578164,
+    "politics.transition_temperature": 0.1371059744475989
+  },
+  "perception_state_changed": false,
+  "post_day0_outcomes_consulted": false,
+  "qualified_campaign_overlay_sha256": "9a8778b149b0bd174dc612221dbb837889f553eff11ec29b08b40eb2194b4fa9",
+  "runtime_future_processes_predrawn": false,
+  "schema": "EUROPE1890-DAY0-ACTUAL-REALIZATION-OVERLAY-1",
+  "status": "MATERIALIZED_AT_FROZEN_DAY0"
+}

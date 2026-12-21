@@ -1,0 +1,16 @@
+{
+  "schema": "HWSCTL-JOB-1",
+  "job_id": "EUROPE1890-REPLAY-CURRENT-EXAMPLE",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "operation": "REPLAY",
+  "scope": {
+    "month": "1891-01",
+    "months": 0
+  },
+  "authority": null,
+  "policy": {
+    "automatic_retry": false,
+    "reroll": false,
+    "canon_authority": false
+  }
+}

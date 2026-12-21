@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.TimelineCausalityView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Timeline events processes causal links delays and feedback">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Timeline and causal sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition Width="2*"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <controls:CausalGraph/>
+      <GroupBox Grid.Column="1" Header="Ordering, feedback, and path dependence" Margin="8,0,0,0"><StackPanel><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="Timeline ordering objects"/><TextBlock Text="Occurrence time and deterministic execution order are displayed independently." TextWrapping="Wrap"/></StackPanel></GroupBox>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

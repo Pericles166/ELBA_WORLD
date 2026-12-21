@@ -1,0 +1,192 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/harm-process.schema.json",
+  "title": "ELBA WORLD V3 Harm Process",
+  "type": "object",
+  "required": [
+    "harm_process_id",
+    "harm_type",
+    "event_or_process_refs",
+    "affected_person_or_population_refs",
+    "responsible_entity_assertions",
+    "command_participation_facilitation_refs",
+    "coercive_institution_refs",
+    "spatial_extent_refs",
+    "valid_interval",
+    "dimensions",
+    "uncertainty_refs",
+    "contested_attribution_refs",
+    "source_refs",
+    "source_silence_or_suppression_refs",
+    "memory_and_aftereffect_refs",
+    "claim_restrictions",
+    "accountable_owner_ref",
+    "review_profile_ref"
+  ],
+  "properties": {
+    "harm_process_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "harm_type": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_or_process_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "affected_person_or_population_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "responsible_entity_assertions": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "command_participation_facilitation_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "coercive_institution_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "spatial_extent_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "valid_interval": {
+      "type": "object",
+      "required": [
+        "start",
+        "end"
+      ],
+      "properties": {
+        "start": {
+          "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+        },
+        "end": {
+          "oneOf": [
+            {
+              "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "dimensions": {
+      "type": "object",
+      "required": [
+        "mortality",
+        "injury",
+        "displacement",
+        "deprivation",
+        "coercion",
+        "material_loss",
+        "cultural_loss",
+        "long_tail_effects"
+      ],
+      "properties": {
+        "mortality": {
+          "type": "object"
+        },
+        "injury": {
+          "type": "object"
+        },
+        "displacement": {
+          "type": "object"
+        },
+        "deprivation": {
+          "type": "object"
+        },
+        "coercion": {
+          "type": "object"
+        },
+        "material_loss": {
+          "type": "object"
+        },
+        "cultural_loss": {
+          "type": "object"
+        },
+        "long_tail_effects": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "contested_attribution_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "source_silence_or_suppression_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "memory_and_aftereffect_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "claim_restrictions": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "accountable_owner_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "review_profile_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

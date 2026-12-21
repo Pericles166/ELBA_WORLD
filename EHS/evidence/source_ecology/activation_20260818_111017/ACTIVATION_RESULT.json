@@ -1,0 +1,29 @@
+{
+  "schema": "ELBA-SEB-LOCAL-ACTIVATION-RESULT-1",
+  "classification": "PASS_EUROPE1890_SOURCE_ECOLOGY_BASELINE_V1_INSTALLED_AND_HWS_NONINTERFERENCE_VERIFIED",
+  "version": "1.0.0",
+  "release_sha256": "14d880e3c54189d93a715eacbc9173e845e40abf7dbd52cffa481a96aea5b3c5",
+  "path": "D:\\ELBA_WORLD\\EHS\\baselines\\source_ecology\\Europe-1890\\v1.0.0",
+  "pointer": "D:\\ELBA_WORLD\\EHS\\state\\source_ecology_current.json",
+  "pre_hws_identity": {
+    "boundary": "1891-02-28T24:00:00",
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  },
+  "post_hws_identity": {
+    "boundary": "1891-02-28T24:00:00",
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  },
+  "parent_ehs": "1.0.0_ACTIVE",
+  "hws_core": "3.5.0_UNCHANGED",
+  "capability_pack": "1.3.1_UNCHANGED",
+  "canon_modified": false,
+  "simulation_invocations_by_installer": 0,
+  "march_1891_authorized": false,
+  "march_1891_executed": false,
+  "policy_tests": "9/9 PASS",
+  "synthetic_document_factory": "PROHIBITED"
+}

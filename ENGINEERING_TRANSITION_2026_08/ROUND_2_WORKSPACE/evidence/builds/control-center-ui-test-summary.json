@@ -1,0 +1,1023 @@
+{
+  "acceptance_tag": "round2/wp16-control-center-complete",
+  "acceptance_tag_binding": "FINAL_ACCEPTANCE_COMMIT_CONTAINS_THIS_EVIDENCE_NOT_A_BUILD_INPUT",
+  "authority_effect": "NONE",
+  "canon_effect": "NONE",
+  "harness_count": 4,
+  "harnesses": [
+    {
+      "assembly_sha256": "39f90b559b563cfb00f6f4d2fc88a3159428ff92dcd60585a4a3dce2d41cfdbf",
+      "assertion_lines_sha256": "e3d530320184bea88b5caa1986fc23a5379001cecb238ec5b603610ac1b219e8",
+      "assertions_passed": 103,
+      "command": [
+        "dotnet",
+        "<DOTNET_BUILD_ROOT>/bin/ElbaWorld.ControlCenter.UnitTests/Release/net10.0-windows/ElbaWorld.ControlCenter.UnitTests.dll"
+      ],
+      "completion_marker": "UNIT TEST HARNESS PASSED",
+      "diagnostic_stderr_empty": true,
+      "exit_code": 0,
+      "kind": "UNIT",
+      "project": "ElbaWorld.ControlCenter.UnitTests",
+      "pytest_failed": 0,
+      "pytest_passed": null,
+      "pytest_skipped": 0
+    },
+    {
+      "assembly_sha256": "4db91a486c82ede98a16b912ed08c8d667a80f8d7ab0f046286926021291acd5",
+      "assertion_lines_sha256": "0163e217d024453a773a5dd7f0aa5d729b52bd825cda85ec442f26220236b968",
+      "assertions_passed": 48,
+      "command": [
+        "dotnet",
+        "<DOTNET_BUILD_ROOT>/bin/ElbaWorld.ControlCenter.ContractTests/Release/net10.0-windows/ElbaWorld.ControlCenter.ContractTests.dll"
+      ],
+      "completion_marker": "CONTRACT TEST HARNESS PASSED",
+      "diagnostic_stderr_empty": true,
+      "exit_code": 0,
+      "kind": "CONTRACT",
+      "project": "ElbaWorld.ControlCenter.ContractTests",
+      "pytest_failed": 0,
+      "pytest_passed": null,
+      "pytest_skipped": 0
+    },
+    {
+      "assembly_sha256": "a7585bc7b6db29f50c0e5a2e896fff618e4f1ee2fd2b0efbb0db68cae901190a",
+      "assertion_lines_sha256": "744a36252885ced54d8e81534f1b9b71951917c1f4514a4071af4d4b05728b61",
+      "assertions_passed": 27,
+      "command": [
+        "dotnet",
+        "<DOTNET_BUILD_ROOT>/bin/ElbaWorld.ControlCenter.AccessibilityTests/Release/net10.0-windows/ElbaWorld.ControlCenter.AccessibilityTests.dll"
+      ],
+      "completion_marker": "ACCESSIBILITY TEST HARNESS PASSED",
+      "diagnostic_stderr_empty": true,
+      "exit_code": 0,
+      "kind": "ACCESSIBILITY",
+      "project": "ElbaWorld.ControlCenter.AccessibilityTests",
+      "pytest_failed": 0,
+      "pytest_passed": null,
+      "pytest_skipped": 0
+    },
+    {
+      "assembly_sha256": "1b89f0b42e5af3503494c9d7444c1749add0e2fcf15bbd862d704b80142f0582",
+      "assertion_lines_sha256": "30ff659cc09ab0d7b4a85704c7c00f1256f30061a2b08fe35de4f610174a9bdc",
+      "assertions_passed": 116,
+      "command": [
+        "dotnet",
+        "<DOTNET_BUILD_ROOT>/bin/ElbaWorld.ControlCenter.IntegrationTests/Release/net10.0-windows/ElbaWorld.ControlCenter.IntegrationTests.dll"
+      ],
+      "completion_marker": "INTEGRATION TEST HARNESS PASSED",
+      "diagnostic_stderr_empty": true,
+      "exit_code": 0,
+      "kind": "INTEGRATION",
+      "project": "ElbaWorld.ControlCenter.IntegrationTests",
+      "pytest_failed": 0,
+      "pytest_passed": null,
+      "pytest_skipped": 0
+    }
+  ],
+  "implementation_source_commit": "a8b4ee27ad498fbfe813e0d83fc8b0a952642802",
+  "implementation_source_tree": "54d2cfd50078ea554507441e55860834e44677fb",
+  "official_run_executed": false,
+  "predecessor_commit": "acbc07e266adbb62281e6748fe21aa84b0451c0c",
+  "predecessor_tag": "round2/wp15-control-plane-integration-hardened",
+  "production_activation_performed": false,
+  "python_gui_protocol": {
+    "assertion_lines_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "assertions_passed": 0,
+    "command": [
+      "python",
+      "-B",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/python/integration/test_gui_protocol_end_to_end.py",
+      "--basetemp",
+      "<ROUND2_SCRATCH>/wp16-python-gui-basetemp"
+    ],
+    "completion_marker": null,
+    "diagnostic_stderr_empty": true,
+    "exit_code": 0,
+    "failed": 0,
+    "kind": "PYTHON_GUI_PROTOCOL",
+    "passed": 4,
+    "skipped": 0
+  },
+  "qualification_effect": "NONE",
+  "requalification_performed": false,
+  "schema": "ELBA-V3-WP16-UI-TEST-SUMMARY-2",
+  "simulation_executed": false,
+  "source_manifest": {
+    "commit": "a8b4ee27ad498fbfe813e0d83fc8b0a952642802",
+    "file_count": 179,
+    "files": [
+      {
+        "bytes": 1079,
+        "path": "Directory.Build.props",
+        "sha256": "e31845d01d07447544a9452ba9ab3ff9d58b7f5655bba4695895fcbb45cba2bd"
+      },
+      {
+        "bytes": 837,
+        "path": "packaging/windows/ElbaWorld.ControlCenter.Installer.wixproj",
+        "sha256": "ea3aa783d38008c15161ca0192a61e4c6bbe9614939dbb6df37adadb7a3d46af"
+      },
+      {
+        "bytes": 1516,
+        "path": "packaging/windows/Package.wxs",
+        "sha256": "4996da2b37425d1a2656341212a46198435991c58462d32543cef10082d41899"
+      },
+      {
+        "bytes": 2229,
+        "path": "packaging/windows/README.md",
+        "sha256": "e959471eb4436e6f24499f91a8d361db89a7cde032f99030ee97ff4ca31d8d90"
+      },
+      {
+        "bytes": 781,
+        "path": "packaging/windows/THIRD_PARTY_NOTICES.md",
+        "sha256": "48ccb3285f2de4d9c01a19e4f0ebf07a5e673b916daf7b0f2ed26006a87d1f00"
+      },
+      {
+        "bytes": 85400,
+        "path": "packaging/windows/build_installer.ps1",
+        "sha256": "dc6217e71a5e2419924856b57331c5beb483052148b218d6ce1a1e3fce8b76d4"
+      },
+      {
+        "bytes": 2184,
+        "path": "packaging/windows/rehearse_installer.ps1",
+        "sha256": "612aa29c9a852f26a9729805911b64f7777db314ab1157bd331e68173d6747f4"
+      },
+      {
+        "bytes": 528,
+        "path": "packaging/windows/release-signing-trust-policy.json",
+        "sha256": "69e3254e4e9fb7c805decafaa50136737b234f8c6c633e95de07515e52c6cd23"
+      },
+      {
+        "bytes": 22717,
+        "path": "packaging/windows/test_installer_security.ps1",
+        "sha256": "83dc9d5d5ce410f204fb00433d4578d5070351c59cf89bab3682fe2810989ba5"
+      },
+      {
+        "bytes": 78839,
+        "path": "packaging/windows/verify_installer.ps1",
+        "sha256": "ade676aa69a884eb86d82b2259f8a212c732705ab28eebd0b7adb15409eb155c"
+      },
+      {
+        "bytes": 3201,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/ElbaWorld.ControlCenter.sln",
+        "sha256": "e7b71699f780175eb90c913db11b27d926bb1748eca7989176cb2df33e45e559"
+      },
+      {
+        "bytes": 684,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Accessibility/AccessibilityPolicy.cs",
+        "sha256": "9d84cf1c07ea2fa8d2e107d641e350cf1f3945a878c350582d59640b9491a5f1"
+      },
+      {
+        "bytes": 3050,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/App.xaml",
+        "sha256": "e4008be7155ebfa05559922265bc2cee84e29e5eeda36d2d37c657f932c74c36"
+      },
+      {
+        "bytes": 1808,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/App.xaml.cs",
+        "sha256": "9fd78174f6c8f1a9343acda0e4b367cae294656ca3ece20b2a1e6e2c755063e9"
+      },
+      {
+        "bytes": 369,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/ArtifactRefLink.xaml",
+        "sha256": "816fd6d31685fd9e995fd8a7f67eb16492c1a5ab7c89c101b4240e2f3c4ed1eb"
+      },
+      {
+        "bytes": 522,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/CausalGraph.xaml",
+        "sha256": "bb4e23519df81b66a15539e3895015051acc72a99e6322540475497f29c17681"
+      },
+      {
+        "bytes": 7937,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/CommandBoundaryPanel.xaml",
+        "sha256": "541fa6dcb83e0d4ab221e3a2004db1ef34948bec1b475bdbd27372459316263f"
+      },
+      {
+        "bytes": 927,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/ControlInitializers.xaml.cs",
+        "sha256": "48e1790589a7ac6f66318b32e9f3857a96b1b387e41b70c53952b82d790ae763"
+      },
+      {
+        "bytes": 8076,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/DomainPageHeader.xaml",
+        "sha256": "bd9cb475fd7f2ef0ebe14649e95db27f89d55b7a7c69b7ed39a8a5d0f664fad9"
+      },
+      {
+        "bytes": 353,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/IntegrityBadge.xaml",
+        "sha256": "cb139bf3637848f5d0e7d19d909cd0c86825629f2fc8965307117099f9713f69"
+      },
+      {
+        "bytes": 1353,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/LaneRibbon.xaml",
+        "sha256": "77342fee2a99f07df6db60fcde86e179ac2f73cf2ae748cbb6b07893a9cbfdd0"
+      },
+      {
+        "bytes": 519,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/LaneRibbon.xaml.cs",
+        "sha256": "55498dca365ba56ec013a59e55a7277269dcd91e08ccf74167d13d0012c8cdee"
+      },
+      {
+        "bytes": 596,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/LoadStatePanel.xaml",
+        "sha256": "b1bd0798b7719d00dd9be76ce1653726c463ad4fa5945c58a00035e8ccc38be7"
+      },
+      {
+        "bytes": 2552,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/OperationalPage.xaml",
+        "sha256": "36bc99ed94db31aace95e4ed2cd9fa8d29cd2d035c2669f9ab3e2ad7266ba5a9"
+      },
+      {
+        "bytes": 185,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/OperationalPage.xaml.cs",
+        "sha256": "40dae47c58c831247a814e87fc7916b740d7aa19214fa022888d6b7665ab5659"
+      },
+      {
+        "bytes": 512,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/PermissionBadge.xaml",
+        "sha256": "0aa9c47a3bf7f88e70e4591631a887a0f9868c376be7a1563f9d9ab66cc320a0"
+      },
+      {
+        "bytes": 525,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/ResolutionMatrix.xaml",
+        "sha256": "cf85c1fdb249832b52653f2a25b885dae9212d2522302cd8913db7eaa87a0949"
+      },
+      {
+        "bytes": 4480,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/StructuredQueryWorkbench.xaml",
+        "sha256": "8e4170cfa661f10be68bd0dbe3d5e528ac833602f4f7e03f3abf95527461dde4"
+      },
+      {
+        "bytes": 205,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Controls/StructuredQueryWorkbench.xaml.cs",
+        "sha256": "acdcc29b3981f00ab836b860343fe386a145616b7e9bfb47811810ee2fac7a9b"
+      },
+      {
+        "bytes": 1390,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ElbaWorld.ControlCenter.csproj",
+        "sha256": "d16c4ae5584101f6a2f84e7de9b7fd2a5cf7e647dc417ece13c2d49eb2e7b27f"
+      },
+      {
+        "bytes": 54,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/GlobalUsings.cs",
+        "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+      },
+      {
+        "bytes": 338,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/LocExtension.cs",
+        "sha256": "0421a43928d45e6c585bd8a7f33c2eb87b5a3a7881a74bb9732cdb666c77c1a2"
+      },
+      {
+        "bytes": 1589,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/LocalizationCatalog.cs",
+        "sha256": "ed765f33c3faa53681901597386bbfbecf1787620fbbe592db95421655b9bae3"
+      },
+      {
+        "bytes": 3106,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/Strings.en-US.resx",
+        "sha256": "e1a2d8fa5e905eb237e7bdcf9d828d1a400d499de4f972ee25cb4ccb03244b70"
+      },
+      {
+        "bytes": 3106,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/Strings.resx",
+        "sha256": "e1a2d8fa5e905eb237e7bdcf9d828d1a400d499de4f972ee25cb4ccb03244b70"
+      },
+      {
+        "bytes": 3041,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Localization/Strings.zh-CN.resx",
+        "sha256": "87d597eb9a15043e1b7478afde84636413855e3cdf08ad4e89163e381533c5d4"
+      },
+      {
+        "bytes": 77987,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Generated/ContractCatalog.g.cs",
+        "sha256": "0e5184832ba3793783fe22222f73a3db3621884b51470a73af525caead03738c"
+      },
+      {
+        "bytes": 3312,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Presentation/ControlCenterPresentationModels.cs",
+        "sha256": "8b5d759a0cf700ccfaa82ca6005725feadb105644f9d1680d0ac642e5f74453c"
+      },
+      {
+        "bytes": 10078,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Models/Protocol/ProtocolModels.cs",
+        "sha256": "4684d8f1613657914bc3b9021be6b042d5d17f5506a531f1a2beadccc18fe1c4"
+      },
+      {
+        "bytes": 116,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IArtifactExportService.cs",
+        "sha256": "2fe5ff7e579da64baeb26271352d955121fa2f4b2558a4891f9105648969df88"
+      },
+      {
+        "bytes": 249,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IAuditReceiptService.cs",
+        "sha256": "bb2d2da19dcecb93107480bf480c6dd1834a7e0a9e37852809ad58f14817304e"
+      },
+      {
+        "bytes": 218,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IAuthorizationEvaluator.cs",
+        "sha256": "d82542f702c62503f6716103905a03839020e64a83f01abccc702034824f3317"
+      },
+      {
+        "bytes": 480,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IBranchReadService.cs",
+        "sha256": "fe956b03242d8a240fc5da6b5d204803baa6c774f5bc1c0c2cae8bbc5893308e"
+      },
+      {
+        "bytes": 115,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ICanonDeliveryGateway.cs",
+        "sha256": "e7d6f3a3ca618c844c2a27d6e73757764084b80a5cb8e1ae2c419d9f87767139"
+      },
+      {
+        "bytes": 1260,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ICommandDraftProvider.cs",
+        "sha256": "06c20012bc49b1db77bb0c4d3ab9c94c82d3956c4a3ac14ea22f7a461678ad51"
+      },
+      {
+        "bytes": 508,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IComponentIdentityService.cs",
+        "sha256": "c62f340969fb997334ba5ab015761cbf4d91ba490a96df5ad8c1ca64d984a09d"
+      },
+      {
+        "bytes": 712,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IControlPlaneClient.cs",
+        "sha256": "17da31325bc5821c135668522bc415337437db6f63d832e5117e107fb04029c7"
+      },
+      {
+        "bytes": 225,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IDialogService.cs",
+        "sha256": "f61758b4e82476debae73d0b566349e1fb8eba222dca641a026d418c99f8c996"
+      },
+      {
+        "bytes": 112,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IEhsCommandGateway.cs",
+        "sha256": "0d851002a10ac49a522ae5d64d93ed3ad7dbae51501e2038f39a963f250ce436"
+      },
+      {
+        "bytes": 2215,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IEhsQueryService.cs",
+        "sha256": "281e22c4f34909481ff0f20b9c1e8a38dc823122a8c444839a1cb63a4fd0fa75"
+      },
+      {
+        "bytes": 729,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IEntityReadService.cs",
+        "sha256": "2425a2847ced0935476d3a7a16a019980f629adaa6fcaf97fcd19f2e3ff5198e"
+      },
+      {
+        "bytes": 119,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IGovernancePackageGateway.cs",
+        "sha256": "22293244d138e28e21f74d0884f7c2c208f80788390f51067dae91dc3e23b8ff"
+      },
+      {
+        "bytes": 594,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IGovernanceReadService.cs",
+        "sha256": "5165d1884f18359d039ebbe7773d8a35208657a740fd8e4d5ef904aea5e0bbdc"
+      },
+      {
+        "bytes": 643,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IHwsReadService.cs",
+        "sha256": "5d8db43c5bd2ca35121e2e96463b84badab364bcb21e189a4264684e580e3e90"
+      },
+      {
+        "bytes": 198,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IIndependenceEvaluator.cs",
+        "sha256": "ef24aed32e1e69d602d6ea9e2f567f6b8760e5d98c4f201e21684eb1ab90ac3f"
+      },
+      {
+        "bytes": 233,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IIntegrityVerifier.cs",
+        "sha256": "a469a9419da305a710634b4d845b8f2856772c89134dae50ca6b222a10f530eb"
+      },
+      {
+        "bytes": 180,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/INavigationService.cs",
+        "sha256": "f22ce2c75c3cd7fa3feddc9f6c85e3d15c10c4b52acf3b60cf4a2b6f07bb50c1"
+      },
+      {
+        "bytes": 119,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IOperationsCommandGateway.cs",
+        "sha256": "d8e9a5248a93fd88858f61c3a2d97048c695097c37282ca3780df9713a570a26"
+      },
+      {
+        "bytes": 409,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProjectStatusAggregator.cs",
+        "sha256": "86e314db227982a4e06cf5209e428ea5caceee4ea6293050f97039284d35e32f"
+      },
+      {
+        "bytes": 117,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProposalCommandGateway.cs",
+        "sha256": "f7d0d9018c51951d4649b795c99e8671fec4a6e465559f05309e08e8238b36ac"
+      },
+      {
+        "bytes": 408,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProposalQueryService.cs",
+        "sha256": "63921ca31f8540c649739fedbf0aaa7c172238d97287dd62cb6eb485cdbdebe6"
+      },
+      {
+        "bytes": 922,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IProvenanceGraphService.cs",
+        "sha256": "69c683b16cda9994c409a5be0cb5e9d00294162dec1137e472b4a9bce7f2e502"
+      },
+      {
+        "bytes": 497,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IQualificationReadService.cs",
+        "sha256": "edd8f9208e5a0616cb703f69c01da98bd99e8e7586b69a6a957968a4d871f335"
+      },
+      {
+        "bytes": 198,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IStalenessEvaluator.cs",
+        "sha256": "2354946dc6f2d6fb6f3962f6e004ce387e2b024b6ea9ba18ecd6cbb3eca04d61"
+      },
+      {
+        "bytes": 727,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ITimelineCausalReadService.cs",
+        "sha256": "e2e847e51f1595401bb10921230c7136b0dfc5fd75c9ce29ff078f5a5152d782"
+      },
+      {
+        "bytes": 569,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IWorldReadService.cs",
+        "sha256": "b1ccd8ffcfcc2f87e0ef51e83fa3984b785b5c8d08e27d2cdde00ad52a0ecf0b"
+      },
+      {
+        "bytes": 153,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/IWriteBoundaryPolicy.cs",
+        "sha256": "a2ab9c1a1233b0c0d17988f3869b55ec90c021c3c5489e48734075ee9c545494"
+      },
+      {
+        "bytes": 18351,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/SchemaBoundCommandIntentProvider.cs",
+        "sha256": "aaf5d4f75ec8c357f0515c4f13376fb030e269f96e2e2ecaa455ea77791b76c7"
+      },
+      {
+        "bytes": 420,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Contracts/ServicePrimitives.cs",
+        "sha256": "fd0bef69dee23536cbbacd1245827ed87c9779520cab99daf407164703dd459f"
+      },
+      {
+        "bytes": 25871,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/ControlPlaneBootstrap.cs",
+        "sha256": "abcd11d1fcf6e802ea2da6b49508b93a4deb10c1453bb331fdea4123a1ab2bb4"
+      },
+      {
+        "bytes": 19371,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/ControlPlaneFacade.cs",
+        "sha256": "681ee3dce715d23f0226294275bbb8b39a7c896c54a94399c069439c81a9a0f2"
+      },
+      {
+        "bytes": 16874,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Diagnostics/PrincipalViewCaptureRunner.cs",
+        "sha256": "5e8fbefb5aff0762b1ffa7e9cf10164e6cfd92fb00bac5a03ab4f2dbcb8b39d1"
+      },
+      {
+        "bytes": 1232,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/IControlPlaneFacade.cs",
+        "sha256": "498f58cdc8690c8b9af12658185e1506ad9e20dce41801ac2e662caf7b4b598b"
+      },
+      {
+        "bytes": 1400,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Navigation/InAppNavigationSession.cs",
+        "sha256": "22fa8417271b344b493b8f603b9d0b3cd926a637a5f5025821e7be1cc9c2b851"
+      },
+      {
+        "bytes": 2814,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Navigation/NavigationService.cs",
+        "sha256": "4f5d85d9d80d07b71931907deddb6977d5c1430d97caa9507aa572f6764d7226"
+      },
+      {
+        "bytes": 10008,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/PackageSmokeVerifier.cs",
+        "sha256": "c878b8edaac41ba8500b54bbd6722be59fabee63478a0c996b5ed0aeef303754"
+      },
+      {
+        "bytes": 16846,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/PackagedControlBindingValidator.cs",
+        "sha256": "b7a1f680794da66e68d038957e2fad8f39865fc8148c565a1c86d3015bc00099"
+      },
+      {
+        "bytes": 627,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/ArtifactNavigationService.cs",
+        "sha256": "21477defbfa0048551606eca5d85641bdc15b44e51104e09e7d0c8780f754f06"
+      },
+      {
+        "bytes": 377,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/CommandConfirmationService.cs",
+        "sha256": "8fcee710053364dbd577f3c00758b09118050096d48d97fb94f9e53d9750bcc7"
+      },
+      {
+        "bytes": 1248,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/StatusPresentationPolicy.cs",
+        "sha256": "4f3eec2454076cca1c29791205646572c1e70fa3d51b685a9eefdf6101957663"
+      },
+      {
+        "bytes": 10625,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Presentation/StructuredProjectionFactory.cs",
+        "sha256": "7e2fef8aba6d8664491361b9b714adaf83055eea60f16e7c2c3b3669a39f64c4"
+      },
+      {
+        "bytes": 5805,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/CanonicalJson.cs",
+        "sha256": "2825da7fc1e40e92cf312c0121e4f15de179cee1a63e7c88cec025d80c2913cf"
+      },
+      {
+        "bytes": 4198,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ClientRouteCatalog.cs",
+        "sha256": "0b763e607a8654d3c1f9baf6a2623bed8dbcf646b39e58d3124c71e7679e4e30"
+      },
+      {
+        "bytes": 6854,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ControlPlaneClient.cs",
+        "sha256": "29c40fb527babea2e6205328a5157c30afa07f127b5fecd1a1026d48466d7d85"
+      },
+      {
+        "bytes": 17019,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ControlPlaneProcessHost.cs",
+        "sha256": "19f0d1c780fc78f5432c82a524065c3104c0fd27f70f5463834fe81b46d3e507"
+      },
+      {
+        "bytes": 10968,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ExternalCommandDraftProvider.cs",
+        "sha256": "ceb7f19e583f4456e8bf14c8b4a0f02a5c1530407d26e7934a29398e10cecb5e"
+      },
+      {
+        "bytes": 2370,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/FrameCodec.cs",
+        "sha256": "f6ed6de5c01b995010bde1ef66c8b82a85aa21a6faa7a89f0f0838ec5db2bc6b"
+      },
+      {
+        "bytes": 2609,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Services/Transport/ProtocolHandshake.cs",
+        "sha256": "0fccfad61483947c260694319b636dc1667dae8e96599a6947054a677dea58e2"
+      },
+      {
+        "bytes": 2254,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/NavigationRegistry.cs",
+        "sha256": "28749ba62e4d0c1899c68b06f838f891167a326cc732c03dc78720d5e37c1d95"
+      },
+      {
+        "bytes": 8802,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/ShellViewModel.cs",
+        "sha256": "a350d4a3d8b972094aebfd35eaea30a04cbb1e6404b25aed1bae85a5c9f5730d"
+      },
+      {
+        "bytes": 7713,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/ShellWindow.xaml",
+        "sha256": "c640a15b127d0dd532dd327b276f8c78353faa68b68a1907f93d308efb4616d9"
+      },
+      {
+        "bytes": 497,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Shell/ShellWindow.xaml.cs",
+        "sha256": "052b8c0863d0afeb1ac2e9d392bcd46b6b4c3ad98e24e3841779cdd8b38ceb2f"
+      },
+      {
+        "bytes": 560,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Themes/HighContrast.xaml",
+        "sha256": "9e93c13f5bb9606cba660de1a40394aa0fee25f5ba8e7d6e30d6897cd3e4dff1"
+      },
+      {
+        "bytes": 713,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/BranchUncertaintyViewModel.cs",
+        "sha256": "8e7cc3a297d7a73e546665a7714a239bd9d3ecff109f3e44fdd412e9f3047141"
+      },
+      {
+        "bytes": 18496,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ControlCenterQueryMap.cs",
+        "sha256": "dfad8e26306ce8c47e1dac04d97401c6178a7619959ae8d489b0c4dc334dd136"
+      },
+      {
+        "bytes": 722,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/DiagnosticsSettingsViewModel.cs",
+        "sha256": "513f59a0423a5f7072a8f04b876e6037fe77304507dbb3afdb581fb473568a8d"
+      },
+      {
+        "bytes": 290,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ActivityPlanViewModel.cs",
+        "sha256": "178876f2da9076ca005797004a3cf0fb2dcb4b4a54b860bba5c1a4b11efca217"
+      },
+      {
+        "bytes": 306,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/AdjudicationViewModel.cs",
+        "sha256": "f772ebbdb202b71d6eaf99d69e46ad640f30ccca5c5d58a2497e80bfa43d50eb"
+      },
+      {
+        "bytes": 346,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/AgentRunProvenanceViewModel.cs",
+        "sha256": "95d55a6e96c9f3756cc9282b8d53f6e2c04989207c3797bca9931880a82f19be"
+      },
+      {
+        "bytes": 344,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ArtifactVerificationViewModel.cs",
+        "sha256": "06f8f8711c6ec7621f3342113e081be19f0305222da607943b596d04d6ebdb11"
+      },
+      {
+        "bytes": 298,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CausalExplanationViewModel.cs",
+        "sha256": "4037481d2b2b2e50604b2911c417739c0d26e3366f3497a5f54d8c096b6338d3"
+      },
+      {
+        "bytes": 295,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CitationBindingViewModel.cs",
+        "sha256": "1d29e68227fc762ae47edc746fdc8b5ff10d048838ad54582e77a156068de3cd"
+      },
+      {
+        "bytes": 624,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CommandConfirmationViewModel.cs",
+        "sha256": "d96cb2d48bb51295593adef8a357e86bebda6a5ac381b4f5c93e32c7dfc6c558"
+      },
+      {
+        "bytes": 315,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/CounterfactualComparisonViewModel.cs",
+        "sha256": "1c9ae5e0083b4a41e766e8f30ccbd79dcdf6f38fb9817168f3e59aa80505ffa5"
+      },
+      {
+        "bytes": 4888,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/DetailWorkbenchRegistry.cs",
+        "sha256": "d77cc6dbf26d6adc7c704e27a0b1bf1da5b4414dd6e788860267235741c820b6"
+      },
+      {
+        "bytes": 3157,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/DialogViewModelBase.cs",
+        "sha256": "0d1f2b0e85d8b71bba4777cc2a8aec0243b46f75d1fe99ece1ac469e5826b451"
+      },
+      {
+        "bytes": 350,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ErrorDetailViewModel.cs",
+        "sha256": "3626c059f399dc60da1867fd226f5f5df529bd901b5ec7fd577136580e03cc0c"
+      },
+      {
+        "bytes": 310,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/EvidenceAdmissionViewModel.cs",
+        "sha256": "04b47128c8d1002398a683ed2a54aee634109da7df004e5e66c1e70650884589"
+      },
+      {
+        "bytes": 292,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/EvidenceItemViewModel.cs",
+        "sha256": "daeb642eb88ff35b446ed29146d3823c24f66191c3a1de94c237248fff1154dd"
+      },
+      {
+        "bytes": 324,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/IndependenceAssessmentViewModel.cs",
+        "sha256": "4e0357a84c9949e149859869a1c8a6190cbec34c0865e46b530fe845a03f1160"
+      },
+      {
+        "bytes": 290,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/PackageValidationViewModel.cs",
+        "sha256": "e34c1da4f2cf5278d054504d0a1105334ab22805c9dbafb1cc92720463ebaee6"
+      },
+      {
+        "bytes": 368,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/PermissionDecisionViewModel.cs",
+        "sha256": "cf5796fecaede82d147d6335a476853e058f8fcec7015324a0adcdc878d78597"
+      },
+      {
+        "bytes": 331,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ProposalDetailViewModel.cs",
+        "sha256": "9b8693fe79e2092df0574afd5b52babd8a81bcbf68caa2b33d78143c7d23b607"
+      },
+      {
+        "bytes": 312,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ResearchQuestionViewModel.cs",
+        "sha256": "277e6699f107f54c2bb58b7a746017bca349ad746a318cff1b825701c9a218c0"
+      },
+      {
+        "bytes": 304,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ReviewAssignmentViewModel.cs",
+        "sha256": "1d8b80e5894618db03a46e840e59a45f87f30758543a3f879be8bd6376f746bf"
+      },
+      {
+        "bytes": 300,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/ReviewReportViewModel.cs",
+        "sha256": "86a7ef2a871037b14ac1af70d818a21a24b0370973e1659c3ceba026b6fa109e"
+      },
+      {
+        "bytes": 288,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/RevisionImpactViewModel.cs",
+        "sha256": "aecf21593167d7b1632be5a3e06abf1ec92fd5c10bb7d3ede4e756c74d43b2d6"
+      },
+      {
+        "bytes": 312,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/RevisionWorkbenchViewModel.cs",
+        "sha256": "ce940e2d853225ead12524d4b94ec059ea20475d64551db315b6d4879b859eb0"
+      },
+      {
+        "bytes": 297,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/Dialogs/SynthesisWorkbenchViewModel.cs",
+        "sha256": "ccb74c044fae6364118f9f556fff3dbe419c958a9bf34bbb086b84966f1ec5c8"
+      },
+      {
+        "bytes": 709,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/EntityExplorerViewModel.cs",
+        "sha256": "61ba04bf92c46b2e836d6bdd46e278da5386c01230677b773e18155c56faac97"
+      },
+      {
+        "bytes": 737,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/GovernanceQualificationViewModel.cs",
+        "sha256": "c21e458b34f946cc358ed12fe94e2828cd2dfc70a412bf0dec765d0b06289256"
+      },
+      {
+        "bytes": 888,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/OperationsViewModel.cs",
+        "sha256": "5be12fbc6030e907d527bf0d8d502ab90c09b7b74fab512c16b9426951c0469e"
+      },
+      {
+        "bytes": 732,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/OverviewViewModel.cs",
+        "sha256": "5c40531c8667f13f3bddc66edf4ad408d9a70f8c31ed642abb712ea25685511c"
+      },
+      {
+        "bytes": 689,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ProvenanceIntegrityViewModel.cs",
+        "sha256": "037ed755dc83118b7004b4a8fa980443879ef2bf92c1a199de8b835299ebb104"
+      },
+      {
+        "bytes": 1358,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ResearchClaimsViewModel.cs",
+        "sha256": "621f566ee64fb15ffb6f698216d80a60551cfe71c154f743f533f1d496ab4540"
+      },
+      {
+        "bytes": 1038,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ReviewProductsViewModel.cs",
+        "sha256": "e6f98a852f8712cf96fef6eaaaa34fa9b65298aa9655662245b5c4b00aebebcc"
+      },
+      {
+        "bytes": 691,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/SourcesObservationsViewModel.cs",
+        "sha256": "257fa65da1f8b60d0264e8110de1383094b3eebcbf44185a8362d65d10047946"
+      },
+      {
+        "bytes": 632,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/TimelineCausalityViewModel.cs",
+        "sha256": "fc10f90cd0e21c339f2b56f0f19a250fa3ba57d9395e9cfc9735cec21b1fd479"
+      },
+      {
+        "bytes": 60178,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/ViewModelBase.cs",
+        "sha256": "309d7fff6b25b9182498ece4535574ddc7e1ab300e90c9d46081379f8b07ff6c"
+      },
+      {
+        "bytes": 596,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/ViewModels/WorldExplorerViewModel.cs",
+        "sha256": "57111529d6c921f1d11b01043bcef47d8bb48d5a589f8e6996ef1c0a04ef4251"
+      },
+      {
+        "bytes": 1463,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/BranchUncertaintyView.xaml",
+        "sha256": "f972a9c6565db4e1b9854dff9384e972192ba88cfbc60632ebfbc0cfbe0350b8"
+      },
+      {
+        "bytes": 1711,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/DiagnosticsSettingsView.xaml",
+        "sha256": "9eaef1c300d80ca9406795832456fc88bc5f6832cce90fe64b503ea83a309615"
+      },
+      {
+        "bytes": 1564,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/EntityExplorerView.xaml",
+        "sha256": "0f69f54c681dfed2730f2b5348cacb2b8d32ec1fca6058b1bfb2df23bb881b97"
+      },
+      {
+        "bytes": 1543,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/GovernanceQualificationView.xaml",
+        "sha256": "d7af0ae5f10737f5faef8a51fbb6159f5f788c19e541af6de4f4ec248b8212d9"
+      },
+      {
+        "bytes": 1774,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/OperationsView.xaml",
+        "sha256": "e1135a55af58b6b57425d258bbff08253507b9164f2998c3fe8f58de0e6e9c17"
+      },
+      {
+        "bytes": 1465,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/OverviewView.xaml",
+        "sha256": "c37e03f49301ee891d69c8fa6e04b8679a61f81cae48d4a66e5e2c766df17546"
+      },
+      {
+        "bytes": 1456,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/PrincipalViewInitializers.xaml.cs",
+        "sha256": "e0facad7e322397b99c4f486c33f56fc279a4ad9325c0b166e259664e61b8682"
+      },
+      {
+        "bytes": 1244,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/ProvenanceIntegrityView.xaml",
+        "sha256": "ae5056da318288a56a5d3d6866d174a501d973d2010490f32d6f34aefcd682ba"
+      },
+      {
+        "bytes": 1386,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/ResearchClaimsView.xaml",
+        "sha256": "f7a8e641f9e5bd69d453250a0d8ee90065580187c387cc6bc7b8f49f86171926"
+      },
+      {
+        "bytes": 1509,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/ReviewProductsView.xaml",
+        "sha256": "19fe672e822404dbd8adcbd209111a67129ca41e3467703c6b90188781445afc"
+      },
+      {
+        "bytes": 1508,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/SourcesObservationsView.xaml",
+        "sha256": "5f19254c447d54376f70823b5ee8a4f361fe043c9324107b75d2280be1d5e0f3"
+      },
+      {
+        "bytes": 1266,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/TimelineCausalityView.xaml",
+        "sha256": "08d67c048fe06574e713b1b02ad93e3c4e249b4f5b9d6fd6e1b7b6e1b0185c1f"
+      },
+      {
+        "bytes": 1341,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/Views/WorldExplorerView.xaml",
+        "sha256": "dd7f2aba8057bd3e191914e33d0e885086bca055ed908fa245169290ed8cb74e"
+      },
+      {
+        "bytes": 580,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/app.manifest",
+        "sha256": "becc609477a7cd3015d5c2abfb9f5a83cb0ef1b5fbf583d6b4273db89d9e87ed"
+      },
+      {
+        "bytes": 72,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/src/ElbaWorld.ControlCenter/packages.lock.json",
+        "sha256": "f41632af8219dafb29467f732cadc0f71e810ca29374fbd3ffaa8bb02d02260e"
+      },
+      {
+        "bytes": 4156,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/AccessibilityTests.cs",
+        "sha256": "caef3ab7ac380b0234957e2c52ece62930f1808dbf1c4d3087751da56b42a55e"
+      },
+      {
+        "bytes": 639,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/ElbaWorld.ControlCenter.AccessibilityTests.csproj",
+        "sha256": "0e0af7cf8abc9dfdee18fb44d07cbee9769f7ff6685a1401fb761942049590ef"
+      },
+      {
+        "bytes": 1998,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/Program.cs",
+        "sha256": "a7bc3744df62594cf0e332a88735548bdb2670bb123cdf9bfca1ae0b68b4282d"
+      },
+      {
+        "bytes": 149,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/packages.lock.json",
+        "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+      },
+      {
+        "bytes": 6533,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/CommandIntentContractTests.cs",
+        "sha256": "4cef2788143d3a13083189fd5ebb2a872930e957f142a719da789e44e6a545c8"
+      },
+      {
+        "bytes": 634,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/ElbaWorld.ControlCenter.ContractTests.csproj",
+        "sha256": "ee81979fa3b41483e48edc081bf5a5af35e6280debba00b0d03740d587b4bac7"
+      },
+      {
+        "bytes": 2243,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/GeneratedContractTests.cs",
+        "sha256": "26772d548e356afb34efa779b89fa2633e8edd3764ef7a08cfac123e89fb9251"
+      },
+      {
+        "bytes": 54,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/GlobalUsings.cs",
+        "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+      },
+      {
+        "bytes": 12017,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/PackagedBootstrapSecurityTests.cs",
+        "sha256": "e37177b00739db02b51d189f781298252ff2e609850ec5ba839f2cf08caae278"
+      },
+      {
+        "bytes": 1820,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/Program.cs",
+        "sha256": "d890b938893e589ef2385ec6f9b42e5194c653a8ddb3101f811b1db2db963ed9"
+      },
+      {
+        "bytes": 8525,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/TransportProtocolTests.cs",
+        "sha256": "9475825a5d8ffb101331e541630e58a41916ec19fc1abe4ee74f3dabb089fa71"
+      },
+      {
+        "bytes": 149,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/packages.lock.json",
+        "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+      },
+      {
+        "bytes": 2854,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/CommandBrokerFixture.cs",
+        "sha256": "7065b44558a6a8ba1227f66044814899d6846ebbdd8f521eb13366dc8be335f7"
+      },
+      {
+        "bytes": 7437,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/CommandSignatureIntegrationTests.cs",
+        "sha256": "6d4e7355205ab559ea9a7ec8a74dccbeb676ff80b6f2a8ca361ab20a4374f4db"
+      },
+      {
+        "bytes": 441,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ControlPlaneIntegrationTests.cs",
+        "sha256": "b75bf692b0b8f5808003b283ec598dc31b6ed696a7dce9901d8b3d00302a5fe2"
+      },
+      {
+        "bytes": 637,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ElbaWorld.ControlCenter.IntegrationTests.csproj",
+        "sha256": "12e267a2216b6975388763e8c0c91432e778857a146706d5a49ee7414529a05e"
+      },
+      {
+        "bytes": 54,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/GlobalUsings.cs",
+        "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+      },
+      {
+        "bytes": 4193,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/LifecycleIntegrationTests.cs",
+        "sha256": "3fe5bfb7c606bd8266082eca7be247831b729aa31c49471df4567850ade42ab4"
+      },
+      {
+        "bytes": 11577,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/Program.cs",
+        "sha256": "866441a54d09a29516831abc821398857862cdf4ea332472283de63b7a2fa35c"
+      },
+      {
+        "bytes": 149,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/packages.lock.json",
+        "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+      },
+      {
+        "bytes": 437,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CanonBindingTests.cs",
+        "sha256": "8d50752c40eb4aff6d7a50ad464b065172db3ba47e78fd593415e92fd39c2f23"
+      },
+      {
+        "bytes": 412,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CommandGateTests.cs",
+        "sha256": "e2b9a4aed858129e971ebc29f21415a2fd25356d21e7f6d8ece2db5a67d16eef"
+      },
+      {
+        "bytes": 19675,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CommandWorkflowTests.cs",
+        "sha256": "852ffdab355bc3e1b5f0ca966d11b6590af32fbb52f05f456e7b6ad3784ef6d9"
+      },
+      {
+        "bytes": 630,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ElbaWorld.ControlCenter.UnitTests.csproj",
+        "sha256": "bceacee934aed3f15f054cf01e881fca41e2452dd81fb7a40fd2f4e92c97432f"
+      },
+      {
+        "bytes": 12102,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/FunctionalGuiWorkflowTests.cs",
+        "sha256": "71bc3275ee208618d354fa01b0129222b897031ebac980e4a25251a989c2e140"
+      },
+      {
+        "bytes": 54,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/GlobalUsings.cs",
+        "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+      },
+      {
+        "bytes": 488,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/LaneSeparationTests.cs",
+        "sha256": "d5d3a0dc0cd327dcd6fe0cbc52242d5a60be305ce2c59483d55ace08770a93d7"
+      },
+      {
+        "bytes": 1964,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/Program.cs",
+        "sha256": "a99ecf14bcc39f91f32829a000ad45df545641784af9e62619c47d7dbfcd49d6"
+      },
+      {
+        "bytes": 402,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/StatusPresentationTests.cs",
+        "sha256": "91b6ada8fa66b98694f4577e5846eb013385662a629d0a81745de1786deb8365"
+      },
+      {
+        "bytes": 1714,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ViewModelStateTests.cs",
+        "sha256": "dfbd797b1fe36f5daf26a847f7dadcf241bac4734ffa583493e529ed6f42e5f1"
+      },
+      {
+        "bytes": 149,
+        "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/packages.lock.json",
+        "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+      },
+      {
+        "bytes": 4701,
+        "path": "tests/python/integration/gui_command_signature_probe.py",
+        "sha256": "6ebad1964d88063226db47097493c2883bf2babe454a7a3560082791b144b086"
+      },
+      {
+        "bytes": 12929,
+        "path": "tests/python/integration/test_gui_protocol_end_to_end.py",
+        "sha256": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5"
+      },
+      {
+        "bytes": 28245,
+        "path": "tools/generate_control_center_acceptance_evidence.py",
+        "sha256": "780b3a3414e20ccbac7bbbb531700a99f9195e3af248e862015879d4b7cf9751"
+      }
+    ],
+    "manifest_sha256": "d64c8ce74192ee4211715ade9c7c1d8150490a6f305ddb2ce90c9728573f663f",
+    "selection": [
+      "Directory.Build.props",
+      "src/dotnet/ElbaWorld.ControlCenter",
+      "packaging/windows",
+      "tests/python/integration/gui_command_signature_probe.py",
+      "tests/python/integration/test_gui_protocol_end_to_end.py",
+      "tools/generate_control_center_acceptance_evidence.py"
+    ],
+    "tree": "54d2cfd50078ea554507441e55860834e44677fb"
+  },
+  "source_manifest_sha256": "d64c8ce74192ee4211715ade9c7c1d8150490a6f305ddb2ce90c9728573f663f",
+  "status": "PASS_NONOFFICIAL_GUI_ACCEPTANCE",
+  "total_assertions_passed": 294,
+  "work_package": "WP16"
+}

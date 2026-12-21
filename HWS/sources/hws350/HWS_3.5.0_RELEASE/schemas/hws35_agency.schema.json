@@ -1,0 +1,259 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws35_agency.schema.json",
+  "title": "HWS 3.5 compound-procedure historical-agency graph",
+  "type": "object",
+  "required": [
+    "schema",
+    "profile_status",
+    "persons",
+    "offices",
+    "institutions",
+    "factions",
+    "organizations",
+    "members",
+    "authority_edges",
+    "procedures",
+    "action_contracts",
+    "proposal_ledger",
+    "proposal_archive_count",
+    "proposal_archive_hash",
+    "lifecycle_history",
+    "protected_target_registry",
+    "temporary_authorizations",
+    "deadline_queue",
+    "authorization_lifecycle_history"
+  ],
+  "properties": {
+    "schema": {"const": "HWS35-AGENCY-1"},
+    "profile_status": {
+      "enum": [
+        "SYNTHETIC_SMOKE_ONLY",
+        "HISTORICAL_EVIDENCE_BOUND",
+        "CAMPAIGN_QUALIFIED"
+      ]
+    },
+    "persons": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "offices": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "institutions": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "factions": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "organizations": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "members": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["member_id", "country", "status", "offices", "consent_offices"],
+        "properties": {
+          "member_id": {"type": "string", "minLength": 1},
+          "country": {"type": "string", "minLength": 1},
+          "status": {"enum": ["active", "inactive", "dissolved"]},
+          "offices": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "consent_offices": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+        }
+      }
+    },
+    "authority_edges": {"type": "array", "items": {"type": "object"}},
+    "procedures": {
+      "type": "object",
+      "additionalProperties": {
+        "oneOf": [
+          {"$ref": "#/$defs/legacyProcedure"},
+          {"$ref": "#/$defs/compoundProcedure"}
+        ]
+      }
+    },
+    "action_contracts": {"type": "object", "minProperties": 1},
+    "proposal_ledger": {"type": "object"},
+    "proposal_archive_count": {"type": "integer", "minimum": 0},
+    "proposal_archive_hash": {
+      "anyOf": [
+        {"const": "GENESIS"},
+        {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      ]
+    },
+    "lifecycle_history": {"type": "array"},
+    "protected_target_registry": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["target_id", "target_type", "affected_member_ids", "status"],
+        "properties": {
+          "target_id": {"type": "string", "minLength": 1},
+          "target_type": {"type": "string", "minLength": 1},
+          "affected_member_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "status": {"const": "active"}
+        }
+      }
+    },
+    "temporary_authorizations": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/temporaryAuthorization"}
+    },
+    "deadline_queue": {
+      "type": "object",
+      "additionalProperties": {"$ref": "#/$defs/deadline"}
+    },
+    "authorization_lifecycle_history": {"type": "array"}
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": ["country", "status"],
+      "properties": {
+        "country": {"type": "string", "minLength": 1},
+        "status": {
+          "enum": ["active", "inactive", "vacant", "split", "merged", "dissolved"]
+        }
+      }
+    },
+    "ratio": {
+      "type": "object",
+      "required": ["numerator", "denominator"],
+      "additionalProperties": false,
+      "properties": {
+        "numerator": {"type": "integer", "minimum": 1},
+        "denominator": {"type": "integer", "minimum": 1}
+      }
+    },
+    "procedureBase": {
+      "type": "object",
+      "required": [
+        "procedure_id",
+        "country",
+        "status",
+        "institution_id",
+        "family",
+        "eligible_offices",
+        "authorized_scopes"
+      ],
+      "properties": {
+        "procedure_id": {"type": "string", "minLength": 1},
+        "country": {"type": "string", "minLength": 1},
+        "status": {"const": "active"},
+        "family": {
+          "enum": [
+            "executive_council",
+            "parliamentary_vote",
+            "monarchical_assent",
+            "military_command",
+            "bureaucratic_rule"
+          ]
+        },
+        "eligible_offices": {
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "authorized_scopes": {"type": "array", "minItems": 1, "uniqueItems": true}
+      }
+    },
+    "legacyProcedure": {
+      "allOf": [
+        {"$ref": "#/$defs/procedureBase"},
+        {
+          "type": "object",
+          "required": [
+            "vote_weights", "quorum", "approval_threshold", "veto_offices"
+          ],
+          "properties": {
+            "procedure_semantics": {"enum": ["HWS34-LEGACY-1"]},
+            "vote_weights": {"type": "object"},
+            "quorum": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+            "approval_threshold": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+            "veto_offices": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+          },
+          "not": {"required": ["threshold_clauses"]}
+        }
+      ]
+    },
+    "compoundProcedure": {
+      "allOf": [
+        {"$ref": "#/$defs/procedureBase"},
+        {
+          "type": "object",
+          "required": [
+            "procedure_semantics",
+            "conjunction",
+            "eligible_members",
+            "member_identity_by_office",
+            "member_vote_weights",
+            "threshold_clauses"
+          ],
+          "properties": {
+            "procedure_semantics": {"const": "HWS35-COMPOUND-1"},
+            "conjunction": {"const": "ALL"},
+            "eligible_members": {
+              "type": "array", "minItems": 1, "uniqueItems": true,
+              "items": {"type": "string", "minLength": 1}
+            },
+            "member_identity_by_office": {"type": "object"},
+            "member_vote_weights": {
+              "type": "object", "additionalProperties": {"$ref": "#/$defs/ratio"}
+            },
+            "threshold_clauses": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "required": ["clause_id", "basis", "denominator", "threshold"],
+                "properties": {
+                  "clause_id": {"type": "string", "minLength": 1},
+                  "basis": {"enum": ["APPROVAL_WEIGHT", "APPROVING_MEMBER_COUNT"]},
+                  "denominator": {"enum": ["ELIGIBLE", "PARTICIPATING"]},
+                  "threshold": {"$ref": "#/$defs/ratio"}
+                }
+              }
+            },
+            "affected_member_consent": {"type": "object"},
+            "authorization_lifecycle": {"type": "object"},
+            "initiation_constraints": {"type": "object"}
+          },
+          "not": {
+            "anyOf": [
+              {"required": ["quorum"]},
+              {"required": ["approval_threshold"]},
+              {"required": ["veto_offices"]},
+              {"required": ["member_count_threshold"]}
+            ]
+          }
+        }
+      ]
+    },
+    "temporaryAuthorization": {
+      "type": "object",
+      "required": [
+        "schema",
+        "temporary_authorization_id",
+        "source_proposal_id",
+        "source_procedure_id",
+        "status",
+        "effective_time",
+        "expiry_deadline",
+        "ratification_procedure_id",
+        "deadline_id",
+        "effect_application_id",
+        "history"
+      ],
+      "properties": {
+        "schema": {"const": "HWS35-TEMPORARY-AUTHORIZATION-1"},
+        "status": {"enum": ["TEMPORARY_ACTIVE", "RATIFIED", "EXPIRED"]},
+        "effective_time": {"type": "string"},
+        "expiry_deadline": {"type": "string"},
+        "history": {"type": "array", "minItems": 1}
+      }
+    },
+    "deadline": {
+      "type": "object",
+      "required": ["deadline_id", "kind", "target_id", "deadline", "status", "causal_proposal_id"],
+      "properties": {
+        "kind": {"const": "TEMPORARY_AUTHORIZATION_EXPIRY"},
+        "status": {"enum": ["PENDING", "FIRED", "CANCELLED_RATIFIED"]},
+        "deadline": {"type": "string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "account_or_hostname_bound": false,
+  "artifact_id": "EUROPE1890-EXECUTION-IDENTITY",
+  "artifact_version": "1.0.2",
+  "authoritative_realization_seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+  "authority_admission_hardening_authorization_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+  "campaign_adapters": [
+    {
+      "id": "EUROPE1890_AUTHORITY_ADMISSION_FINANCE_PERCEPTION_ADAPTER_SOURCE",
+      "sha256": "dc4bdf5902ab2ce631e4aa55497d3afc27aada7dba656a7134004bc54fa858a4"
+    },
+    {
+      "id": "EUROPE1890_DYNAMIC_QUALIFICATION_OVERLAY_V1_3_0",
+      "sha256": "9a8778b149b0bd174dc612221dbb837889f553eff11ec29b08b40eb2194b4fa9"
+    },
+    {
+      "id": "EUROPE1890_HWS35_COMPOSITE_RUNTIME_BINDING",
+      "sha256": "540abed33f7204f371967acf8f770e756111dd998b8dd2309b9db49d2acd7f49"
+    }
+  ],
+  "campaign_qualification_acceptance_sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458",
+  "campaign_qualified_v1_3_1": false,
+  "capability_pack_v1_3_1_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+  "day0_actor_perception_state_sha256": "0e4bdfc6f2e864f890546ba68c7082c5747dc79998bccab0f5c69876f0342ace",
+  "day0_preparation_authorization_sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82",
+  "day1_launch_authorized": false,
+  "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+  "frozen_realization_source_capability_v1_3_0_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+  "future_rng_address_schema": "HWS-RNG-ADDRESS-1",
+  "generated_on": "2026-08-14",
+  "hws_3_5_0_release_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+  "hws_execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+  "hws_realization_id": "a157930c46953f002846d9a583178ecd1701fc255da20502f08517d81009bce7",
+  "hws_scenario_id": "734cf1a2bd44b727df48b6d96eda90671d886b04ec87a32845c977ca60ce0abd",
+  "input_hash_tree_artifact_sha256": "6c177efacd26cc3a2566c0846788ab04c630ad76130c693a5749aa314ad079ce",
+  "input_hash_tree_root_sha256": "8e32155401b79cdc586979fbabad4d66324c05eb6c1946af0e17f987d59e9322",
+  "launch_configuration_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f",
+  "mutable_local_path_bound": false,
+  "prelaunch_rng_address_schema": "EUROPE1890-SEMANTIC-RNG-ADDRESS-1",
+  "realization_policy_precommit_sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0",
+  "realized_overlay_sha256": "cb11cf30a666a116867b2a5b92db9f5b48a22a67ad8d2eaa12d6abfb67a2875d",
+  "schema": "EUROPE1890-EXECUTION-IDENTITY-1",
+  "status": "CANDIDATE_PRELAUNCH_IDENTITY_PENDING_MAIN_GOVERNANCE",
+  "technical_failure_002_main_governance_review_sha256": "a8de7f1434920e8cf3fae45629ce2a2d3eba7b7d6d06c95532e423a2c02ebeab",
+  "wall_clock_bound": false
+}

@@ -1,0 +1,545 @@
+{
+  "artifact_id": "EUROPE1890-AUTHORITY-ADMISSION-TARGETED-REGRESSION",
+  "artifact_version": "1.3.1",
+  "authority_admission_policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+  "boundaries": {
+    "campaign_qualification_self_granted": false,
+    "canonical_freeze": "DISABLED",
+    "day1_launch_authority_self_granted": false,
+    "hws_core_modified": false,
+    "official_1891_plus_result_count": 0,
+    "official_checkpoint_loaded_or_modified": false,
+    "official_launcher_invoked": false,
+    "official_project_event_count": 0,
+    "official_project_tick_count": 0,
+    "official_seed_used": false,
+    "run_001_attempt_3_started": false
+  },
+  "check_total": 11,
+  "checks": [
+    {
+      "check_id": "EXACT_V1_3_0_PREDECESSOR_BINDING",
+      "evidence": {
+        "archive_member_byte_identical": true,
+        "archive_verified": true,
+        "fixture_source_sha256": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+        "predecessor_archive_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "V1_3_0_NEGATIVE_CONTROL_REPRODUCES_TF002",
+      "evidence": {
+        "committed_events": 0,
+        "observed_error": "Europe-1890 authority guard rejected action ledger: HUN_KINGDOM:independent_external_force:arm",
+        "transaction_rolled_back": true
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "MANDATORY_PRE_REGISTRATION_REJECTIONS",
+      "evidence": {
+        "cases": [
+          {
+            "case_id": "HUN-EXTERNAL-ARM",
+            "classification": {
+              "action_type": "arm",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_force:arm",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_EXTERNAL_FORCE_TARGET_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "FRA_2E"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "HUN-EXTERNAL-DEESCALATE",
+            "classification": {
+              "action_type": "deescalate",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_force:deescalate",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_EXTERNAL_FORCE_TARGET_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "FRA_2E"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "HUN-EXTERNAL-MOBILIZE",
+            "classification": {
+              "action_type": "mobilize",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_force:mobilize",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_EXTERNAL_FORCE_TARGET_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "FRA_2E"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "HUN-INTERVENE",
+            "classification": {
+              "action_type": "intervene",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_force:intervene",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_INHERENTLY_EXTERNAL_FORCE_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "HUN_KINGDOM"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "HUN-OPEN-HOSTILITIES",
+            "classification": {
+              "action_type": "open_hostilities",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_force:open_hostilities",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_INHERENTLY_EXTERNAL_FORCE_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "HUN_KINGDOM"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "HUN-ARMISTICE",
+            "classification": {
+              "action_type": "armistice",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_force:armistice",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_INHERENTLY_EXTERNAL_FORCE_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "HUN_KINGDOM"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "HUN-FOREIGN-POLICY",
+            "classification": {
+              "action_type": "conciliate",
+              "admissible": false,
+              "authority_code": "HUN_KINGDOM:independent_external_diplomacy:conciliate",
+              "country": "HUN_KINGDOM",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "HUN_FOREIGN_POLICY_RESERVED_TO_AUT",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "foreign_policy",
+              "target": "FRA_2E"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "EGY-EXTERNAL",
+            "classification": {
+              "action_type": "conciliate",
+              "admissible": false,
+              "authority_code": "EGY:unauthorized_external_scope:conciliate",
+              "country": "EGY",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "LIMITED_ACTOR_EXTERNAL_DIPLOMACY_PROHIBITED",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "foreign_policy",
+              "target": "FRA_2E"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "GBR-CAN-EXTERNAL",
+            "classification": {
+              "action_type": "conciliate",
+              "admissible": false,
+              "authority_code": "GBR_CAN:unauthorized_external_scope:conciliate",
+              "country": "GBR_CAN",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "LIMITED_ACTOR_EXTERNAL_DIPLOMACY_PROHIBITED",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "foreign_policy",
+              "target": "USA"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "ELB-NO-TRIGGER",
+            "classification": {
+              "action_type": "intervene",
+              "admissible": false,
+              "authority_code": "ELB:external_force_without_lawful_defense:intervene",
+              "country": "ELB",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "ELB_EXTERNAL_FORCE_REQUIRES_VERIFIED_DEFENSE",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "SAV_ITA"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          },
+          {
+            "case_id": "ELB-NO-EVIDENCE",
+            "classification": {
+              "action_type": "intervene",
+              "admissible": false,
+              "authority_code": "ELB:external_force_without_lawful_defense:intervene",
+              "country": "ELB",
+              "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+              "retargeted": false,
+              "rule_id": "ELB_EXTERNAL_FORCE_REQUIRES_VERIFIED_DEFENSE",
+              "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+              "scope": "force",
+              "target": "SAV_ITA"
+            },
+            "passed": true,
+            "proposal_registered": false,
+            "protected_execution_ledger_entry": false,
+            "warning_count": 1
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "TF002_PIPELINE_NOW_COMMITS_WITH_PRE_ADMISSION_REJECTION",
+      "evidence": {
+        "event_count": 5,
+        "official_project_tick_count": 0,
+        "replay_verified": true,
+        "synthetic_month_index": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "LAWFUL_HOME_DEFENSE_AND_AUT_HUN_CHAIN_PRESERVED",
+      "evidence": {
+        "cases": [
+          {
+            "aut_hun_chain_linked": true,
+            "case_id": "HUN-SELF-ARM",
+            "execution_ledger_count": 1,
+            "passed": true,
+            "proposal_status": "effect_applied"
+          },
+          {
+            "aut_hun_chain_linked": true,
+            "case_id": "HUN-SELF-MOBILIZE",
+            "execution_ledger_count": 1,
+            "passed": true,
+            "proposal_status": "effect_applied"
+          },
+          {
+            "aut_hun_chain_linked": true,
+            "case_id": "AUT-TO-HUN-MOBILIZE",
+            "execution_ledger_count": 1,
+            "passed": true,
+            "proposal_status": "effect_applied"
+          }
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "ELB_VERIFIED_DEFENSIVE_EVIDENCE_ADMITTED",
+      "evidence": {
+        "classification": {
+          "action_type": "intervene",
+          "admissible": true,
+          "authority_code": null,
+          "country": "ELB",
+          "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1",
+          "retargeted": false,
+          "rule_id": "ELB_VERIFIED_DEFENSIVE_EMERGENCY",
+          "schema": "EUROPE1890-ACTION-ADMISSIBILITY-1",
+          "scope": "force",
+          "target": "SAV_ITA"
+        },
+        "proposal_count": 1
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "ADMISSION_AND_DOWNSTREAM_GUARD_SHARE_NORMATIVE_CLASSIFICATION",
+      "evidence": {
+        "cases": [
+          {
+            "admission_admissible": false,
+            "authority_code": "HUN_KINGDOM:independent_external_force:arm",
+            "case_id": "HUN-EXT-ARM",
+            "consistent": true,
+            "expected_admissible": false,
+            "guard_admissible": false
+          },
+          {
+            "admission_admissible": true,
+            "authority_code": null,
+            "case_id": "HUN-SELF-ARM",
+            "consistent": true,
+            "expected_admissible": true,
+            "guard_admissible": true
+          },
+          {
+            "admission_admissible": true,
+            "authority_code": null,
+            "case_id": "HUN-SELF-MOBILIZE",
+            "consistent": true,
+            "expected_admissible": true,
+            "guard_admissible": true
+          },
+          {
+            "admission_admissible": false,
+            "authority_code": "HUN_KINGDOM:independent_external_diplomacy:conciliate",
+            "case_id": "HUN-FOREIGN",
+            "consistent": true,
+            "expected_admissible": false,
+            "guard_admissible": false
+          },
+          {
+            "admission_admissible": false,
+            "authority_code": "EGY:unauthorized_force_scope:arm",
+            "case_id": "EGY-FORCE",
+            "consistent": true,
+            "expected_admissible": false,
+            "guard_admissible": false
+          },
+          {
+            "admission_admissible": false,
+            "authority_code": "GBR_CAN:unauthorized_external_scope:conciliate",
+            "case_id": "GBR-CAN-FOREIGN",
+            "consistent": true,
+            "expected_admissible": false,
+            "guard_admissible": false
+          },
+          {
+            "admission_admissible": false,
+            "authority_code": "ELB:external_force_without_lawful_defense:intervene",
+            "case_id": "ELB-UNVERIFIED",
+            "consistent": true,
+            "expected_admissible": false,
+            "guard_admissible": false
+          },
+          {
+            "admission_admissible": true,
+            "authority_code": null,
+            "case_id": "ELB-VERIFIED",
+            "consistent": true,
+            "expected_admissible": true,
+            "guard_admissible": true
+          },
+          {
+            "admission_admissible": true,
+            "authority_code": null,
+            "case_id": "AUT-HUN",
+            "consistent": true,
+            "expected_admissible": true,
+            "guard_admissible": true
+          }
+        ],
+        "policy_version": "EUROPE1890-AUTHORITY-ADMISSION-1.3.1"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "DOWNSTREAM_GUARD_REJECTS_ARTIFICIALLY_INJECTED_LEDGER",
+      "evidence": {
+        "observed_error": "Europe-1890 authority guard rejected action ledger: HUN_KINGDOM:independent_external_force:arm"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "EXACT_RUNTIME_SCHEDULER_STRUCTURAL_SHADOW_TICK",
+      "evidence": {
+        "federate_roster_count": 31,
+        "final_nonproject_time": "1889-01-31T24:00:00",
+        "producers": [
+          "CORE",
+          "PEACE_IMPLEMENTATION",
+          "ENVIRONMENT",
+          "AGRICULTURE",
+          "HEALTH",
+          "DEMOGRAPHY",
+          "ECONOMY",
+          "LABOR",
+          "FINANCE",
+          "FISCAL",
+          "PERCEPTION",
+          "ACTOR_DECISIONS",
+          "INSTITUTION_PROPOSAL",
+          "INSTITUTION_PROCEDURE",
+          "AUTHORIZED_ACTION_EXECUTION",
+          "EUROPE1890_AUTHORITY_GUARD",
+          "POLITICS",
+          "POLITICAL_TRANSITION",
+          "MULTILATERAL_DIPLOMACY",
+          "MULTILATERAL_CONFLICT",
+          "MILITARY",
+          "CONTINGENCY"
+        ],
+        "replay_verified": true,
+        "scheduled_transition_count": 21
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "FULL_31_FEDERATE_NONPROJECT_STRUCTURAL_SHADOW_TICK",
+      "evidence": {
+        "deterministic_replay_contributions_sha256": "8107a9d6529a316e1c846d254f560d2ee646bd77fc9aad0b71d38accc51c495b",
+        "deterministic_replay_events_sha256": "06f2c86e4ac661a1f54ae3dac449de561ff35f9126e5f75dd294407dcb414adc",
+        "deterministic_replay_state_sha256": "959cea17a575b0d2ee53466ef353e66631fe05369be44f578c25c3f035bab026",
+        "event_count": 32,
+        "event_producers": [
+          "CORE",
+          "PEACE_IMPLEMENTATION",
+          "ENVIRONMENT",
+          "AGRICULTURE",
+          "HEALTH",
+          "DEMOGRAPHY",
+          "MIGRATION",
+          "EDUCATION",
+          "TECHNOLOGY",
+          "INFRASTRUCTURE",
+          "ENERGY_RESOURCES",
+          "INDUSTRY",
+          "ECONOMY",
+          "LABOR",
+          "TRADE",
+          "FINANCE",
+          "FISCAL",
+          "SOCIAL",
+          "CULTURE_INFO",
+          "PERCEPTION",
+          "ACTOR_DECISIONS",
+          "INSTITUTION_PROPOSAL",
+          "INSTITUTION_PROCEDURE",
+          "AUTHORIZED_ACTION_EXECUTION",
+          "EUROPE1890_AUTHORITY_GUARD",
+          "POLITICS",
+          "POLITICAL_TRANSITION",
+          "MULTILATERAL_DIPLOMACY",
+          "MULTILATERAL_CONFLICT",
+          "INTERNATIONAL_ORDER",
+          "MILITARY",
+          "CONTINGENCY"
+        ],
+        "execution_id": "02b7e5d51ad359579b0bc72a793746cdef9bab4a8bab0e43e913077ce05aa278",
+        "final_nonproject_time": "1889-01-31T24:00:00",
+        "implementation_module_hash_matches": "31/31",
+        "implementation_runtime_hash_matches": "31/31",
+        "official_launcher_invoked": false,
+        "official_seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+        "official_seed_used": false,
+        "replay_verified": true,
+        "roster": [
+          "PEACE_IMPLEMENTATION",
+          "ENVIRONMENT",
+          "AGRICULTURE",
+          "HEALTH",
+          "DEMOGRAPHY",
+          "MIGRATION",
+          "EDUCATION",
+          "TECHNOLOGY",
+          "INFRASTRUCTURE",
+          "ENERGY_RESOURCES",
+          "INDUSTRY",
+          "ECONOMY",
+          "LABOR",
+          "TRADE",
+          "FINANCE",
+          "FISCAL",
+          "SOCIAL",
+          "CULTURE_INFO",
+          "PERCEPTION",
+          "ACTOR_DECISIONS",
+          "INSTITUTION_PROPOSAL",
+          "INSTITUTION_PROCEDURE",
+          "AUTHORIZED_ACTION_EXECUTION",
+          "EUROPE1890_AUTHORITY_GUARD",
+          "POLITICS",
+          "POLITICAL_TRANSITION",
+          "MULTILATERAL_DIPLOMACY",
+          "MULTILATERAL_CONFLICT",
+          "INTERNATIONAL_ORDER",
+          "MILITARY",
+          "CONTINGENCY"
+        ],
+        "test_only_seed": 1890131
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "NO_OFFICIAL_HISTORY_OR_CORE_MUTATION",
+      "evidence": {
+        "canonical_freeze": "DISABLED",
+        "hws_core_expected_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+        "hws_core_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+        "official_1891_plus_results": 0,
+        "official_checkpoint_expected_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+        "official_checkpoint_loaded": false,
+        "official_launcher_invoked": false,
+        "official_project_events": 0,
+        "official_project_ticks": 0,
+        "official_seed_used": false
+      },
+      "status": "PASS"
+    }
+  ],
+  "fail_count": 0,
+  "generated_on": "2026-08-14",
+  "pass_count": 11,
+  "schema": "EUROPE1890-AUTHORITY-ADMISSION-TARGETED-REGRESSION-1",
+  "scope": "NONPROJECT_SYNTHETIC_AND_SANITIZED_STRUCTURAL_ENGINEERING_ONLY",
+  "status": "PASS"
+}

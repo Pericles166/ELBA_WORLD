@@ -1,0 +1,11 @@
+{
+  "schema": "ELBA-EHRP-CURRENT-POINTER-1",
+  "pilot": "EHRP-1891-01-02",
+  "version": "1.0.0",
+  "status": "ACTIVE_QUALIFIED_RESEARCH_PILOT",
+  "release_sha256": "84b77e87ed84d060b22972db50e498282599575b46f48972859ef37e1b87e235",
+  "path": "D:\\ELBA_WORLD\\EHS\\research\\pilots\\evidence_horizon\\1891-01_02\\v1.0.0",
+  "canonical_frontier": "1891-02-28T24:00:00",
+  "general_history_triggered": false,
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED"
+}

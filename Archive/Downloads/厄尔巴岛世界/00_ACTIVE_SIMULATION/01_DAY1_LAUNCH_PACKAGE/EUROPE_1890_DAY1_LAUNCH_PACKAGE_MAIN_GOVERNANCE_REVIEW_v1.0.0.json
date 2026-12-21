@@ -1,0 +1,71 @@
+{
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-MAIN-GOVERNANCE-REVIEW-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T08:39:00+08:00",
+  "review_target": {
+    "package": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip",
+    "package_bytes": 21957367,
+    "package_sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b",
+    "manifest_sha256": "7f7913615393b44a94eeb109d6b80a27828a04a6d5402909edc07bf5b94448e1",
+    "packaging_audit_sha256": "1eb23a9e740c82a086111c4a678a693e6234b07389ddbcb6333c8a9e25c7a40d",
+    "manifest_members": 42
+  },
+  "independent_review": {
+    "package_sha256_recomputed": "PASS",
+    "detached_manifest_sha256_recomputed": "PASS",
+    "detached_packaging_audit_sha256_recomputed": "PASS",
+    "archive_zip_integrity": "PASS",
+    "archive_member_path_bytes_sha256": "42/42 PASS",
+    "primary_prelaunch_validator_rerun": "21/21 PASS; 6/6 negative controls rejected",
+    "independent_prelaunch_validator_rerun": "12/12 PASS",
+    "authoritative_seed_derivation_recomputed": {
+      "status": "PASS",
+      "sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620"
+    },
+    "execution_identity_canonical_hash_recomputed": {
+      "status": "PASS",
+      "sha256": "2188fdb0d87e4a55d713416586762e03009e57583f07846cf056254070a67356"
+    },
+    "actual_day0_state_boundary_checked": {
+      "state_time": "1890-12-31T23:59:59",
+      "month_index": 0,
+      "event_sequence": 0,
+      "actual_project_tick_count": 0
+    },
+    "draw_trace_checked": {
+      "total_records": 679,
+      "parameter_draws": 77,
+      "model_form_selections": 10,
+      "actor_residual_draws": 585,
+      "group_latents": 7,
+      "future_runtime_draws": 0
+    },
+    "realization_classification_checked": {
+      "blocked": 0,
+      "actor_epistemic_states_retained": 14912,
+      "runtime_stochastic_processes_not_predrawn": 12
+    },
+    "unauthorized_launch_probe": "FAIL_CLOSED_BEFORE_OUTPUT_CREATION",
+    "full_clean_stage_dual_archive_rebuild_repeated_in_main_governance_runtime": false,
+    "full_clean_stage_dual_archive_rebuild_note": "Not independently recomputed within the main-governance interactive runtime; packaged deterministic-build evidence and exact 42-member archive verification were reviewed."
+  },
+  "boundary_review": {
+    "campaign_capability": "CAMPAIGN_QUALIFIED",
+    "day0_actual_realization": "MATERIALIZED_AND_VALIDATED",
+    "actual_1891_plus_simulation": "NOT_STARTED",
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "day1_launch_authorization": "NOT_GRANTED",
+    "canonical_freeze": "DISABLED",
+    "future_outcomes_inspected": false
+  },
+  "decision": {
+    "prelaunch_engineering": "PASS",
+    "day1_launch_package": "ACCEPT_FOR_PRE_SIMULATION_BASELINE_ARCHIVING",
+    "release_blocking_defects_found": [],
+    "day1_launch_authority": "NOT_GRANTED_BY_THIS_REVIEW",
+    "canonical_freeze": "DISABLED",
+    "next_stage": "CREATE_AND_FREEZE_ELBA_WORLD_PRE_SIMULATION_BASELINE_v1.0"
+  },
+  "governance_rule": "Do not rebuild or alter the accepted launch package merely to record review status. The existing package is identified by its exact SHA-256. Create the formal project/pre-simulation archive before any separate authorial DAY-1 LAUNCH AUTHORIZED decision."
+}

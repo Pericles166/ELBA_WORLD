@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/authority/trust-root-update-envelope.schema.json",
+  "title": "ELBA WORLD V3 Trust Root Update Envelope",
+  "type": "object",
+  "required": [
+    "update_id",
+    "revision_id",
+    "predecessor_trust_policy_ref",
+    "successor_trust_policy_ref",
+    "recovery_procedure_ref",
+    "status",
+    "authority_ref",
+    "signature"
+  ],
+  "properties": {
+    "update_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "predecessor_trust_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "successor_trust_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "recovery_procedure_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "CANDIDATE",
+        "AUTHORIZED",
+        "REJECTED",
+        "COMMITTED"
+      ]
+    },
+    "authority_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "signature": {
+      "$ref": "https://schemas.elba.world/v3/authority/signature-envelope.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Research Question",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "question",
+    "status",
+    "historiographical_present",
+    "retrospective_horizon",
+    "evidence_horizon",
+    "why_it_matters"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-RESEARCH-QUESTION-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "question": {
+      "type": "string",
+      "minLength": 10
+    },
+    "status": {
+      "enum": [
+        "DORMANT",
+        "WATCHING",
+        "ACTIVE",
+        "CLOSED",
+        "REVISION_TRIGGERED"
+      ]
+    },
+    "historiographical_present": {
+      "type": "string"
+    },
+    "retrospective_horizon": {
+      "type": "string"
+    },
+    "evidence_horizon": {
+      "type": "string"
+    },
+    "why_it_matters": {
+      "type": "string"
+    },
+    "candidate_scope": {
+      "type": "object"
+    },
+    "rivals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

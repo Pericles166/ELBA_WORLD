@@ -1,0 +1,151 @@
+{
+  "artifact_id": "EUROPE1890-CAMPAIGN-QUALIFICATION-CANDIDATE-PACKAGING-AUDIT",
+  "artifact_version": "1.1.0",
+  "generated_on": "2026-08-13",
+  "status": "PASS_PACKAGE_CONFORMANT",
+  "package_release_status": "RELEASE_COMPLETE_PACKAGE_CONFORMANT_CAMPAIGN_CANDIDATE",
+  "campaign_authority": "NOT_GRANTED",
+  "archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_CAMPAIGN_CANDIDATE_v1.1.0.zip",
+    "bytes": 16774734,
+    "sha256": "74f6725ddaceec994cef50c173572aa7017e5023587280c067a9d480204501a8"
+  },
+  "manifest": {
+    "filename": "EUROPE_1890_CAMPAIGN_CANDIDATE_MANIFEST_1.1.0.json",
+    "bytes": 50334,
+    "sha256": "0276b53ad97d0029ad4c3b8aba3c50f956c8e495aa512283691ec2b66ab1c88d",
+    "file_count": 275,
+    "total_uncompressed_bytes": 35747260
+  },
+  "clean_staging": {
+    "status": "PASS",
+    "regular_file_count": 275,
+    "excluded": [
+      "node_modules"
+    ],
+    "fixed_mtime": "1980-01-01T00:00:00Z",
+    "mode": "0644"
+  },
+  "deterministic_dual_build": {
+    "status": "PASS_BYTE_IDENTICAL",
+    "build_one_sha256": "74f6725ddaceec994cef50c173572aa7017e5023587280c067a9d480204501a8",
+    "build_two_sha256": "74f6725ddaceec994cef50c173572aa7017e5023587280c067a9d480204501a8",
+    "build_one_bytes": 16774734,
+    "build_two_bytes": 16774734
+  },
+  "archive_manifest_verification": {
+    "result": "PASS",
+    "manifest_version": "1.1.0",
+    "archive": "/workspace/scratch/9405f9a538f4/deliverables/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_CAMPAIGN_CANDIDATE_v1.1.0.zip",
+    "declared_file_count": 275,
+    "archive_file_count": 275,
+    "path_set_match": true,
+    "member_bytes_and_sha256_match": true,
+    "failures": []
+  },
+  "extraction_before_validation": {
+    "stage": "AFTER_EXTRACTION_BEFORE_VALIDATION",
+    "status": "PASS",
+    "file_count": 275,
+    "failures": []
+  },
+  "clean_copy_commands": [
+    {
+      "label": "NPM_CLEAN_INSTALL",
+      "command": [
+        "npm",
+        "--cache",
+        "/tmp/europe1890-campaign-candidate-cD0Daj/npm-cache",
+        "ci",
+        "--ignore-scripts"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_tail": "\nadded 5 packages in 833ms\n",
+      "stderr_tail": "npm warn Unknown env config \"http-proxy\". This will stop working in the next major version of npm.\nnpm notice\nnpm notice New minor version of npm available! 11.9.0 -> 11.19.0\nnpm notice Changelog: https://github.com/npm/cli/releases/tag/v11.19.0\nnpm notice To update run: npm install -g npm@11.19.0\nnpm notice\n"
+    },
+    {
+      "label": "GOVERNANCE_FRESHNESS",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/validate_governance_freshness.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_tail": "{\n  \"artifact_id\": \"EUROPE1890-CAMPAIGN-CLOSURE-GOVERNANCE-FRESHNESS-VALIDATION\",\n  \"artifact_version\": \"1.1.0\",\n  \"generated_on\": \"2026-08-13\",\n  \"status\": \"PASS\",\n  \"check_total\": 16,\n  \"pass_count\": 16,\n  \"fail_count\": 0,\n  \"checks\": [\n    {\n      \"id\": \"current_context_declares_hws35\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"current_context_supersedes_hws341\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"current_state_queue\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"current_state_no_simulation\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"current_state_freeze_disabled\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"authority_precedence_valid\",\n      \"status\": \"PASS\",\n      \"detail\": []\n    },\n    {\n      \"id\": \"old_snapshots_explicitly_nonliving\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"legacy_hws341_only_in_explicit_legacy_fields_claims\",\n      \"status\": \"PASS\",\n      \"detail\": {\n        \"occurrence_count\": 642,\n        \"disallowed_paths\": []\n      }\n    },\n    {\n      \"id\": \"legacy_hws341_only_in_explicit_legacy_fields_uncertainty\",\n      \"status\": \"PASS\",\n      \"detail\": {\n        \"occurrence_count\": 642,\n        \"disallowed_paths\": []\n      }\n    },\n    {\n      \"id\": \"claim_current_mapping_authority_hws35\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"uncertainty_current_mapping_authority_hws35\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"historical_mapping_remains_nonbinding_claims\",\n      \"status\": \"PASS\",\n      \"detail\": null\n    },\n    {\n      \"id\": \"red_team_stale_current_hws_injection\",\n      \"status\": \"PASS\",\n      \"detail\": [\n        \"CURRENT_HWS\"\n      ]\n    },\n    {\n      \"id\": \"red_team_stale_current_ep_queue_injection\",\n      \"status\": \"PASS\",\n      \"detail\": [\n        \"PACK_STATUS\"\n      ]\n    },\n    {\n      \"id\": \"red_team_stale_pack_status_injection\",\n      \"status\": \"PASS\",\n      \"detail\": [\n        \"PACK_STATUS\"\n      ]\n    },\n    {\n      \"id\": \"red_team_ambiguous_authority_precedence_injection\",\n      \"status\": \"PASS\",\n      \"detail\": [\n        \"AMBIGUOUS_PRECEDENCE\"\n      ]\n    }\n  ]\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "label": "PRIMARY_CLOSURE",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/validate_campaign_closure.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_tail": "{\n  \"status\": \"PASS\",\n  \"check_total\": 90,\n  \"schema_check_count\": 46,\n  \"semantic_check_count\": 44,\n  \"pass_count\": 90,\n  \"fail_count\": 0,\n  \"failures\": []\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "label": "CLOSURE_RED_TEAM",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+        "tests/run_campaign_closure_red_team.mjs"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_tail": "{\n  \"status\": \"PASS_ALL_ATTACKS_DETECTED\",\n  \"baseline_status\": \"PASS\",\n  \"attack_count\": 35,\n  \"detected_attack_count\": 35,\n  \"undetected_attack_count\": 0,\n  \"baseline_failures\": [],\n  \"failed\": []\n}\n",
+      "stderr_tail": ""
+    },
+    {
+      "label": "INDEPENDENT_SECOND_PASS",
+      "command": [
+        "python",
+        "tests/validate_campaign_second_pass.py"
+      ],
+      "exit_code": 0,
+      "status": "PASS",
+      "stdout_tail": "{\n  \"status\": \"PASS\",\n  \"check_total\": 39,\n  \"pass_count\": 39,\n  \"fail_count\": 0,\n  \"failures\": []\n}\n",
+      "stderr_tail": ""
+    }
+  ],
+  "clean_copy_results": {
+    "governance": {
+      "status": "PASS",
+      "pass_count": 16,
+      "check_total": 16
+    },
+    "primary": {
+      "status": "PASS",
+      "pass_count": 90,
+      "check_total": 90,
+      "schema_check_count": 46
+    },
+    "red_team": {
+      "status": "PASS_ALL_ATTACKS_DETECTED",
+      "detected": 35,
+      "attack_count": 35
+    },
+    "independent_second_pass": {
+      "status": "PASS",
+      "pass_count": 39,
+      "check_total": 39
+    }
+  },
+  "extraction_after_validation": {
+    "stage": "AFTER_CLEAN_COPY_FULL_VALIDATION",
+    "status": "PASS",
+    "file_count": 275,
+    "failures": []
+  },
+  "temporary_work_root": "/tmp/europe1890-campaign-candidate-cD0Daj",
+  "conformance_rule": "Archive path set, every member byte size and every member SHA-256 exactly match the detached Manifest; dual builds are byte-identical; extracted clean copy validates without mutating Manifest-bound files.",
+  "boundaries": {
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_core_modified": false,
+    "simulation_1891_plus_started": false,
+    "canonical_freeze": "DISABLED",
+    "campaign_qualification_self_granted": false
+  }
+}

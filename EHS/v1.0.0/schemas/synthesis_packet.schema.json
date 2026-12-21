@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Synthesis / Writer Packet",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "product_class",
+    "status",
+    "research_question_ids",
+    "thesis",
+    "selected_claims",
+    "red_team_decision",
+    "writer_firewall"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-SYNTHESIS-PACKET-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "product_class": {
+      "enum": [
+        "CHRONICLE",
+        "ANALYTICAL_HISTORY",
+        "GENERAL_HISTORY",
+        "SPECIALIZED_HISTORY"
+      ]
+    },
+    "status": {
+      "enum": [
+        "PROVISIONAL",
+        "READY_FOR_WRITER",
+        "PUBLISHED",
+        "SUPERSEDED"
+      ]
+    },
+    "research_question_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "thesis": {
+      "type": "string"
+    },
+    "selected_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "narrative_details": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "causal_relationships": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "periodization": {
+      "type": "object"
+    },
+    "red_team_decision": {
+      "enum": [
+        "PASS_FOR_DESIGNATED_PRODUCT",
+        "PASS_WITH_EXPLICIT_LIMITS"
+      ]
+    },
+    "writer_firewall": {
+      "const": "ENFORCED"
+    },
+    "forbidden_claims": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "retrospective_horizon": {
+      "type": "string"
+    },
+    "evidence_horizon": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

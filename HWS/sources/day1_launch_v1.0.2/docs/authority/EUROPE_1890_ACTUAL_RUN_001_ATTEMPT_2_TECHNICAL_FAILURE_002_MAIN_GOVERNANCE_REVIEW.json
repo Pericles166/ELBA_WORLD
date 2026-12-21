@@ -1,0 +1,100 @@
+{
+  "schema": "EUROPE1890-ACTUAL-RUN-001-ATTEMPT-2-TECHNICAL-FAILURE-002-MAIN-GOVERNANCE-REVIEW-1",
+  "artifact_id": "EUROPE1890-ACTUAL-RUN-001-ATTEMPT-2-TECHNICAL-FAILURE-002-MAIN-GOVERNANCE-REVIEW",
+  "artifact_version": "1.0",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T15:32:00+08:00",
+  "review_target": {
+    "technical_failure_package": "ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_2_TECHNICAL_FAILURE_002_v1.0.0.zip",
+    "technical_failure_package_sha256": "24ef8fd3922928fe0ff45560956021ed745ffce86f094405cbfa5e974082873d",
+    "launch_package_v1_0_1_sha256": "00b4fbde6a93d04f12a5da6b350541249956a45f64ba7b5b635ab43e2c904e37",
+    "capability_pack_v1_3_0_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "attempt_2_launch_authority_sha256": "bc2082e5a98f8caf1e835aabd4efbc1f89cfdeb559970dcc336797d45539799a",
+    "attempt_2_authorization_sha256": "5fe6a9bd01835493e002064792307210be57506a3625f3ba822647879ae3da43"
+  },
+  "independent_integrity_review": {
+    "failure_package_sha256_recomputed": "PASS",
+    "zip_crc_integrity": "PASS",
+    "archive_entry_count": 38,
+    "payload_manifest_entries": "35/35 PASS",
+    "internal_sha256sum_entries": "36/36 PASS",
+    "unsafe_paths": 0,
+    "symlinks": 0,
+    "transaction_output_files": 0
+  },
+  "historical_boundary": {
+    "valid_completed_batch": false,
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "state_time": "1890-12-31T23:59:59",
+    "first_month_transaction": "ROLLED_BACK",
+    "simulation_1891_plus": "NOT_STARTED",
+    "canonical_freeze": "DISABLED",
+    "canonical_timeline_promotion": false,
+    "assessment": "NO VALID HISTORICAL OUTPUT EXISTS FROM ATTEMPT 2"
+  },
+  "root_cause": {
+    "status": "CONFIRMED",
+    "classification": "CAMPAIGN_RUNTIME_AUTHORITY_ADMISSION_QUALIFICATION_REGRESSION",
+    "not_a_launcher_representation_defect": true,
+    "not_an_hws_core_transaction_defect": true,
+    "exception": "Europe-1890 authority guard rejected action ledger: HUN_KINGDOM:independent_external_force:arm",
+    "mechanism": [
+      "HWS generic military actor choice can select arm/deescalate against the perceived foreign military target.",
+      "The qualified HUN_KINGDOM security-council procedure retains force scope to represent local/home-defense competence.",
+      "Generic proposal admission validates authority scope and procedure eligibility but the HUN procedure has no target-sensitive initiation constraint.",
+      "Therefore a HUN external-target force proposal can be admitted, approved, and executed into the transient force-action ledger.",
+      "The campaign-specific Europe1890AuthorityGuard correctly rejects that external force ledger entry because international/imperial military competence is reserved to AUT/Vienna.",
+      "The HWS transaction then rolls back before commit."
+    ],
+    "governance_semantics": {
+      "international_sovereign": "AUT",
+      "hun_local_competence": [
+        "administration",
+        "budget",
+        "legislation",
+        "home_defense"
+      ],
+      "vienna_reserved": [
+        "foreign_policy",
+        "war_peace",
+        "imperial_military",
+        "currency_debt",
+        "customs_external_trade",
+        "strategic_rail"
+      ]
+    },
+    "test_coverage_gap": [
+      "Qualification tested HUN independent foreign-policy denial.",
+      "Qualification tested injected forbidden HUN/limited-sovereign ledgers at the downstream authority guard.",
+      "Qualification tested AUT→HUN lawful unified mobilization propagation.",
+      "Qualification did not test the full actor-decision→proposal-admission→procedure→execution→authority-guard path for a HUN external-target force action."
+    ]
+  },
+  "decision": {
+    "run_001_status": "INCOMPLETE",
+    "attempt_2_status": "PERMANENTLY_SEALED_TECHNICAL_FAILURE_002",
+    "hws_3_5_0_status": "FROZEN AUTHORITATIVE CORE / NOT IMPLICATED",
+    "capability_pack_v1_3_0_historical_qualification_record": "PRESERVED",
+    "capability_pack_v1_3_0_execution_eligibility": "SUSPENDED_PENDING_TARGETED_CORRECTIVE_REQUALIFICATION",
+    "launch_package_v1_0_1_execution_status": "RETIRED_FOR_EXECUTION_PRESERVED_AS_ATTEMPT_2_EVIDENCE",
+    "project_author_day1_decision": "REMAINS GRANTED IN SUBSTANCE",
+    "package_specific_execution_authority": "SUSPENDED",
+    "next_required_engineering": "EUROPE-1890 CAPABILITY PACK v1.3.1 TARGETED AUTHORITY-ADMISSION HARDENING + DAY1 LAUNCH PACKAGE v1.0.2",
+    "release_blocking_defect": "HUN external-target force proposal admission is inconsistent with frozen AUT/HUN authority semantics"
+  },
+  "correction_principles": {
+    "foundational_canon_change": "PROHIBITED",
+    "hws_core_change": "PROHIBITED_UNLESS_WORK_PROVES_EXISTING_CAMPAIGN_LAYER_CANNOT_ENFORCE_THE_RULE_AND_STOPS",
+    "official_seed_change": "PROHIBITED",
+    "parameter_draw_change": "PROHIBITED",
+    "model_form_change": "PROHIBITED",
+    "actor_residual_change": "PROHIBITED",
+    "perception_state_change": "PROHIBITED",
+    "day0_structural_historical_state_change": "PROHIBITED",
+    "day0_checkpoint": "PREFER_BYTE_IDENTICAL; any claimed necessity to alter it requires STOP_FOR_MAIN_GOVERNANCE",
+    "execution_manifest_and_execution_id": "EXPECTED_TO_CHANGE_IF_A_CAMPAIGN-SPECIFIC FEDERATE IMPLEMENTATION CHANGES",
+    "no_future_peek": true,
+    "no_official_tick_during_repair": true
+  }
+}

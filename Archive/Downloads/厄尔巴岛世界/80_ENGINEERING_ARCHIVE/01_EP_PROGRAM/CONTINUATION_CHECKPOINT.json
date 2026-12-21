@@ -1,0 +1,25 @@
+{
+  "artifact_id": "EUROPE1890-EP7-CONTINUATION-CHECKPOINT",
+  "artifact_version": "0.9.0",
+  "generated_on": "2026-08-13",
+  "status": "HWS_CORE_CHANGE_REQUIRED",
+  "completed": [
+    "EP1 v3.6 persistent evidence layer",
+    "EP2 v1.2 political/institutional ontology",
+    "EP3 v1.1 upstream-rebound diplomatic system",
+    "EP4 v1.1 economic layer",
+    "EP5 v1.1 military layer",
+    "EP6 v1.0 spatial/operational layer",
+    "Europe-wide evidence coverage closure",
+    "HWS 3.4.1 static compatibility audit"
+  ],
+  "pending": [
+    "Governance-approved HWS Core extension satisfying minimal_core_change_contract",
+    "EP7 executable mapping and adapter qualification",
+    "EP8 validation/calibration",
+    "EP9 red-team",
+    "EP10 release assembly"
+  ],
+  "exact_resume_instruction": "Do not rebuild EP1-EP6. Validate the approved successor HWS Core archive at file level; rerun tests/HWS_STATIC_CAPABILITY_PROBE.py against it; require dual weighted-and-member-count thresholds, dynamic affected-member consent, and staged emergency expiry/ratification to pass; then resume EP7 mapping qualification and continue EP8-EP10 under Program Master Authorization.",
+  "stop_condition": "HWS CORE CHANGE REQUIRED"
+}

@@ -1,0 +1,52 @@
+{
+  "schema": "ELBA-WORLD-HWSCTL-OFFICIAL-MODE-POLICY-ACTIVATION-AUTHORITY-1",
+  "artifact_id": "ELBA_WORLD_HWSCTL_V1_1_OFFICIAL_MODE_POLICY_ACTIVATION_AUTHORITY",
+  "artifact_version": "1.0",
+  "project": "厄尔巴岛世界 / ELBA_WORLD_EUROPE_1890",
+  "status": "CURRENT_SCOPED_CONTROLLER_CHANGE_AUTHORITY",
+  "issuer": "MAIN_GOVERNANCE",
+  "issuer_basis": {
+    "standing_delegation": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0",
+    "standing_delegation_sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6"
+  },
+  "authorized_change": {
+    "from_controller": "hwsctl v1.0.0 QUALIFIED",
+    "to_controller": "hwsctl v1.1.0 official-mode policy capability",
+    "scope": "CONTROLLER_POLICY_AND_AUTHORITY_VALIDATION_ONLY",
+    "hws_simulation_semantics_change": false,
+    "windows_execution_profile_change": false,
+    "capability_pack_change": false,
+    "official_realization_change": false,
+    "seed_draw_model_form_change": false
+  },
+  "qualification_authorized": {
+    "method": "CONTROLLER_POLICY_ONLY_ZERO_FUTURE_PEEK_QUALIFICATION",
+    "may_run_doctor": true,
+    "may_replay_current_january": true,
+    "may_run_unit_and_negative_controls": true,
+    "may_execute_post_january_tick": false,
+    "may_inspect_february_outcome": false,
+    "may_requalify_windows_or_hws": false
+  },
+  "capability_after_pass": {
+    "official_month_run_capability": "ENABLED_ONLY_WITH_EXACT_SINGLE_USE_SCOPED_RUN_AUTHORITY",
+    "automatic_future_execution": false,
+    "automatic_retry": false,
+    "reroll": false,
+    "outcome_selection": false,
+    "self_grant_canon": false
+  },
+  "not_granted": [
+    "February 1891 run authority",
+    "official second tick execution",
+    "automatic future execution",
+    "Canon for future output",
+    "HWS/Capability/Windows requalification",
+    "reroll/replacement"
+  ],
+  "failure_policy": {
+    "fail_closed": true,
+    "no_automatic_retry": true,
+    "restore_previous_qualified_controller_if_activation_fails": true
+  }
+}

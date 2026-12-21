@@ -1,0 +1,821 @@
+{
+  "audit_id": "ELBA_WORLD_ARCH_REVIEW_2026_08_PHASE_1B_RECONCILIATION_AND_DRIFT",
+  "phase": "PHASE_1B",
+  "audit_mode": "READ_ONLY_STATIC_FORENSICS",
+  "workspace": "D:\\ELBA_WORLD",
+  "audit_date": "2026-08-20",
+  "remediation_performed": false,
+  "methods": [
+    "filesystem_inventory",
+    "static_text_and_json_parse",
+    "sha256",
+    "zip_entry_streaming",
+    "source_diff",
+    "timestamp_and_supersession_analysis"
+  ],
+  "state_clock_policy": {
+    "merged_current_month_field_used": false,
+    "rule": "Execution, Canon, local governance availability, EHS knowledge, tranche review, display state, and historical snapshots are independent clocks. Embedded issued/effective/generated times outrank filesystem mtime; mtime is corroborating evidence only."
+  },
+  "authority_reconciliation": {
+    "clocks": {
+      "actual_execution_frontier": {
+        "value": "1891-08-31T24:00:00",
+        "canon": false,
+        "status": "TERMINAL_PASS",
+        "stage": "STOP_FOR_MAIN_GOVERNANCE_TRANCHE_REVIEW",
+        "completed_tranche_months": 6,
+        "local_official_result_count_including_february": 7,
+        "output_disposition": "VALID_ACTUAL_OUTPUT_PENDING_FREEZE_GATE",
+        "evidence": [
+          "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_STATE.json",
+          "HWS/official_runs/hwsctl/*/evidence/RESULT.json"
+        ]
+      },
+      "local_canon_frontier": {
+        "value": "1891-02-28T24:00:00",
+        "status": "CANON_FROZEN",
+        "current_config_sha256": "e0c395bc146e2922b321cc0eda426293c708a699db7042c3591f8360750daf52",
+        "canonical_source": "HWS/sources/canonical_1891_02",
+        "newer_local_canon_found": false,
+        "evidence": [
+          "HWS/config/hwsctl/europe1890.json",
+          "Governance/ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json",
+          "Archive/CanonicalReleases/1891_02"
+        ]
+      },
+      "governance_artifacts_present_locally": {
+        "governance_file_count": 41,
+        "hws_governance_file_count": 27,
+        "empty_expected_post_tranche_locations": [
+          "Governance/Tranches/1891_03_08",
+          "Archive/CanonicalReleases/1891_03_08"
+        ],
+        "interpretation": "Local inventory only; absence of a local artifact is not a finding that external authority does not exist."
+      },
+      "ehs_epistemic_research_frontier": {
+        "canon_evidence_through": "1891-02",
+        "ehs": "1.0.0_ACTIVE",
+        "source_ecology": "1.0.0_ACTIVE",
+        "ehrp_pilot": "1.0.0_ACTIVE_QUALIFIED",
+        "evidence_horizons": {
+          "H0_public_evidence": 0,
+          "H1_institutional_episodes": 8,
+          "H2": "PENDING_FUTURE_CANON"
+        },
+        "research_questions": {
+          "RQ1": "WATCHING_NO_ADVANCE",
+          "RQ2": "WATCHING_NO_ADVANCE",
+          "RQ3": "WATCHING_NO_ADVANCE",
+          "RQ4": "WATCHING_PROVISIONAL_H1_SIGNAL"
+        },
+        "mature_general_history": "NONE"
+      },
+      "tranche_review_state": {
+        "status": "TERMINAL_PASS",
+        "stage": "STOP_FOR_MAIN_GOVERNANCE_TRANCHE_REVIEW",
+        "canon_granted": false,
+        "completed_months": 6,
+        "review_export_present": true,
+        "post_tranche_governance_or_ehs_delta_present_locally": false
+      },
+      "control_center_displayed_current_state": {
+        "basis": "STATIC_CODE_INFERENCE_GUI_NOT_EXECUTED",
+        "installed_product_version": "1.2.0",
+        "installed_exe_sha256": "5b6ce69daaa1f7e228651e3bab0b21f207360e340c0202d7367d408ecbfad4ed",
+        "displayed_canon": "1891-02",
+        "displayed_tranche": "1891-03_THROUGH_1891-08_COMPLETED_WAITING_CANON",
+        "displayed_ehs": "EHS_1.0_AND_SOURCE_ECOLOGY_ACTIVE",
+        "reads_stale_ehs_march_flags": false,
+        "evidence": [
+          "HWS/apps/HWSControlCenter/current/HWSControlCenter.exe",
+          "HWS/apps/HWSControlCenter/src/v1.2.0/HWSControlCenter/ViewModels/MainViewModel.cs",
+          "HWS/apps/HWSControlCenter/src/v1.2.0/HWSControlCenter/Services/HwsctlAndSystemServices.cs",
+          "HWS/apps/HWSControlCenter/src/v1.2.0/HWSControlCenter/Services/PackageAndProductServices.cs"
+        ]
+      },
+      "stale_historical_snapshots": {
+        "value": "MULTIPLE_TIME_SCOPED_OR_PARTIALLY_STALE_DECLARATIONS",
+        "rule": "An immutable issued, input, release, or evidence snapshot is not treated as a present-state authority merely because it contains CURRENT, ACTIVE, CANON, NOT_EXECUTED, or NOT_AUTHORIZED text."
+      }
+    },
+    "authority_chain": [
+      {
+        "chain": "JAN_TO_FEB_CANON",
+        "artifacts": [
+          "January Project Author freeze decision",
+          "Main Governance standing delegation",
+          "February single-use authority",
+          "consumed execution latch",
+          "February RESULT",
+          "February Main Governance freeze decision",
+          "February live-state/config/canonical_1891_02"
+        ],
+        "effect": "LOCAL_CANON_FRONTIER_1891_02"
+      },
+      {
+        "chain": "EHS_AND_SOURCE_ECOLOGY",
+        "artifacts": [
+          "EHS 15 activation",
+          "EHS/current",
+          "EHS 14 supersession",
+          "Source Ecology activation authority",
+          "source_ecology_current",
+          "EHRP package and active pointer"
+        ],
+        "effect": "RESEARCH_EVIDENCE_ADVANCE_ONLY_NO_CANON_ADVANCE"
+      },
+      {
+        "chain": "MARCH_AUGUST_TRANCHE",
+        "artifacts": [
+          "standing delegation base",
+          "Project Author tranche workflow decision",
+          "Main Governance addendum v1.1",
+          "tranche SOP",
+          "Architecture addendum v3.1",
+          "parent tranche authority",
+          "six child authorities and latches",
+          "six official results",
+          "terminal tranche state"
+        ],
+        "effect": "ACTUAL_EXECUTION_THROUGH_1891_08_PENDING_CANON"
+      }
+    ],
+    "control_surfaces": [
+      {
+        "path": "Governance/ELBA_WORLD_CURRENT_PRODUCTION_LIVE_STATE_v1.0.json",
+        "mtime_local": "2026-08-17T18:42:30.1848403+08:00",
+        "sha256": "6ccca4a97fe0c32a63f6d5f2b96d02a685d5285133e28a38fac38692ccc87590",
+        "disposition": "STALE_HISTORICAL_SNAPSHOT",
+        "reason": "Declares January current and February not executed; later February Canon and seven official results supersede it as a present-state source."
+      },
+      {
+        "path": "Governance/ELBA_WORLD_LIVE_STATE_1891_02_CANON_v1.0.json",
+        "mirror": "Governance/Monthly/1891_02/ELBA_WORLD_LIVE_STATE_1891_02_CANON_v1.0.json",
+        "generated_at": "2026-08-17T23:35:00+08:00",
+        "mtime_local": "2026-08-18T00:01:58.4222391+08:00",
+        "sha256": "d696a4c5fbb686feba7308b8bc9b4477cd4c2e93324334cb04107d72209c6b05",
+        "disposition": "PARTIALLY_STALE_CURRENT_DECLARATION",
+        "current_fields": ["February Canon boundary"],
+        "stale_fields": ["two-tick execution count", "February General History CURRENT", "GUI 1.0.3", "March NOT_AUTHORIZED", "March NOT_EXECUTED"]
+      },
+      {
+        "path": "Governance/ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json",
+        "mtime_local": "2026-08-18T00:01:58.4199015+08:00",
+        "sha256": "17d353c44ff1591d494d9ec4cdd91d91d64dcad14669fb551418a48296bd52e1",
+        "disposition": "CURRENT_CANON_DECISION",
+        "scope_note": "Its statement that this decision does not authorize March is a scoped limitation, not a stale factual claim."
+      },
+      {
+        "path": "HWS/config/hwsctl/europe1890.json",
+        "mtime_local": "2026-08-20T19:04:19.3781193+08:00",
+        "sha256": "e0c395bc146e2922b321cc0eda426293c708a699db7042c3591f8360750daf52",
+        "disposition": "CURRENT_LOCAL_CONFIG_CANON_FEBRUARY",
+        "note": "Bytes equal February sync CONFIG_AFTER and both import-attempt CONFIG_BEFORE files; mtime alone is not a Canon advance."
+      },
+      {
+        "path": "EHS/current.json",
+        "mtime_local": "2026-08-18T10:37:27.1522748+08:00",
+        "sha256": "e46c89c3da1d1cfa9fe8853feffdf1fe837491b6b60699a0b16d8032de8374e6",
+        "disposition": "PARTIALLY_STALE_CURRENT_DECLARATION",
+        "current_fields": ["EHS identity", "February epistemic boundary"],
+        "stale_fields": ["March NOT_AUTHORIZED", "March NOT_EXECUTED"],
+        "legal_pause_disposition": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED"
+      },
+      {
+        "path": "EHS/state/source_ecology_current.json",
+        "mtime_local": "2026-08-18T11:10:18.3108811+08:00",
+        "sha256": "1705fa30efbd509204cdba033473df7211aaf5aef453e8a327a830ec8a3dd14b",
+        "disposition": "PARTIALLY_STALE_CURRENT_DECLARATION"
+      },
+      {
+        "path": "EHS/state/ehrp_1891_01_02_current.json",
+        "mtime_local": "2026-08-18T11:47:29.2829208+08:00",
+        "sha256": "423266ca32d58fce5caa1f5272e36b2ce1460e2a49308f48c461420b7891fa4b",
+        "disposition": "PARTIALLY_STALE_CURRENT_DECLARATION"
+      },
+      {
+        "path": "Governance/Methodology/Tranche/ELBA_WORLD_PROJECT_AUTHOR_TRANCHE_WORKFLOW_DECISION_v1.0.json",
+        "effective_local": "2026-08-18T12:53:12+08:00",
+        "mtime_local": "2026-08-18T13:40:29.7361826+08:00",
+        "sha256": "5b936557be36b6a3d7511ec7a74a80ba815fc732a7ee9a477824ea5a3a4f80ac",
+        "disposition": "ACTIVE_AUTHORITY_CHAIN_INPUT"
+      },
+      {
+        "path": "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_AUTHORITY.json",
+        "mtime_local": "2026-08-18T13:50:50.0535321+08:00",
+        "sha256": "0a454f3cc5d9239737b57af63d92debaab196cd6eebe9a1925e91234bc3c890f",
+        "disposition": "HISTORICAL_ISSUED_SINGLE_USE_AUTHORITY"
+      },
+      {
+        "path": "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_STATE.json",
+        "mtime_local": "2026-08-18T14:24:42.6093891+08:00",
+        "sha256": "1542f96a8fbdbab5e2d381fcb645883bb834f0ef4a13bd76ffc83cc98db7d27e",
+        "disposition": "TERMINAL_PASS_WAITING_MAIN_GOVERNANCE_REVIEW"
+      }
+    ],
+    "stale_declaration_dispositions": [
+      {
+        "family": "January current production live state",
+        "disposition": "STALE_HISTORICAL_SNAPSHOT"
+      },
+      {
+        "family": "February live-state mirrors",
+        "disposition": "PARTIALLY_STALE_CURRENT_DECLARATION",
+        "note": "Canon section remains controlling; execution count, General History, GUI version and March status are stale."
+      },
+      {
+        "family": "EHS current and research pointers",
+        "disposition": "PARTIALLY_STALE_CURRENT_DECLARATION",
+        "note": "EHS identity and February epistemic frontier remain current; March not-executed facts are stale."
+      },
+      {
+        "family": "Source Ecology and EHRP internal pending-activation package files",
+        "disposition": "IMMUTABLE_PREACTIVATION_SNAPSHOT"
+      },
+      {
+        "family": "February and tranche ACTIVE_SINGLE_USE authorities",
+        "disposition": "HISTORICAL_ISSUED_AUTHORITY_NOT_CURRENTLY_ADMISSIBLE",
+        "note": "Consumption and terminal latches establish lifecycle completion."
+      },
+      {
+        "family": "official run, qualification, migration and installer evidence",
+        "disposition": "TIME_SCOPED_EVIDENCE_SNAPSHOT"
+      },
+      {
+        "family": "controller bundled January and standing defaults",
+        "disposition": "DORMANT_FALLBACK_SNAPSHOT",
+        "note": "Stale-risk only if live overrides disappear and fallback is used."
+      }
+    ],
+    "external_authority_reconciliation": [
+      {
+        "subject": "ELBA_WORLD_1891_03_08_CANON_DELIVERY_v1.0.elbacanon",
+        "package_sha256": "550c9806f99f2bc8279927ec726221640363627a71812493dd5d38c1f1010f2",
+        "local_attempts": [
+          "HWS/evidence/canon_delivery_import/import_20260818_165057",
+          "HWS/evidence/canon_delivery_import/import_20260820_190418"
+        ],
+        "local_evidence_state": "PRE_ONLY_NO_POST_OR_IMPORT_RESULT_PACKAGE_NOT_PRESENT_LOCALLY",
+        "classification": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+        "constraint": "Do not infer that external authority is nonexistent or invalid."
+      },
+      {
+        "subject": "Legal relation between generic EHS pause and later bounded tranche authorization",
+        "local_evidence_state": "NO_EXPLICIT_SUPERSESSION_EDGE_FOUND",
+        "classification": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED"
+      },
+      {
+        "subject": "EHRP activation authority basis",
+        "local_evidence_state": "ACTIVE_POINTER_AND_PASS_RESULT_PRESENT_EXPLICIT_STANDALONE_AUTHORITY_NOT_FOUND_LOCALLY",
+        "classification": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED"
+      }
+    ]
+  },
+  "status_declaration_inventory": {
+    "corpus_extensions": ["json", "md", "txt", "yaml", "yml", "toml"],
+    "excluded_trees": [
+      "HWS/envs/**",
+      "HWS/apps/HWSControlCenter/**/bin/**",
+      "HWS/apps/HWSControlCenter/**/obj/**",
+      "ARCH_REVIEW_2026_08/**"
+    ],
+    "broad_regex": "CURRENT|ACTIVE|CANON|NOT_EXECUTED|NOT_AUTHORIZED|NOT_GRANTED|PENDING|PAUSE|TERMINAL|AUTHORIZED|EXECUTED|SUPERSED|CONSUMED|FINAL|QUALIFIED",
+    "broad_candidate_file_count": 805,
+    "strict_regex": "CURRENT_LIVE_STATE|ACTIVE_CURRENT|ACTIVE_SINGLE_USE|CANON_FROZEN|NOT_EXECUTED|NOT_AUTHORIZED|NOT_GRANTED|PAUSED_NOT_AUTHORIZED|TERMINAL_(PASS|STOP)|VALID_ACTUAL_OUTPUT_PENDING|IMMUTABLE_OFFICIAL_ACTUAL_OUTPUT_PENDING|SUPERSEDED_(METHOD|PROSE|HISTORIOGRAPHICAL)|CONSUMED_FOR_SINGLE_INVOCATION|QUALIFIED_PENDING_LOCAL_ACTIVATION|CURRENT_(EHS_)?STATE|CURRENT_METHODOLOGY|FINAL_(MAIN_GOVERNANCE|PROJECT_AUTHOR)",
+    "regex_case_sensitive": false,
+    "strict_unique_file_count": 318,
+    "family_counts": {
+      "official_run_input_snapshots": 126,
+      "hws_source_snapshots": 32,
+      "ehs_evidence": 18,
+      "control_center_evidence": 16,
+      "official_run_evidence": 14,
+      "official_run_output": 14,
+      "canon_publication_sync": 11,
+      "hws_governance_root": 9,
+      "ehs_release": 7,
+      "governance_methodology": 7,
+      "hwsctl_execution_latches": 7,
+      "official_authority_latches": 7,
+      "controller": 6,
+      "canon_delivery_import": 6,
+      "tranche_children": 6,
+      "production_root_migration": 6,
+      "governance_root": 5,
+      "ehrp_pilot": 5,
+      "governance_monthly": 4,
+      "ehs_baselines": 3,
+      "ehs_state": 2,
+      "tranche_root": 2,
+      "history": 2,
+      "hws_config": 1,
+      "monthly_authority": 1,
+      "ehs_current": 1
+    },
+    "exact_path_inventory": {
+      "encoding": "CARTESIAN_PATH_GROUPS_V1",
+      "expansion_rule": "For a group with paths, each value is one exact workspace-relative path. For a group with base_paths and member_paths, form every base/member pair with one slash. No glob expansion or filesystem discovery is required.",
+      "expanded_unique_count": 318,
+      "groups": [
+        {
+          "id": "official_runs_7_by_22",
+          "count": 154,
+          "base_paths": [
+            "HWS/official_runs/hwsctl/ELBA1890_1891_02_OFFICIAL_RUN_001",
+            "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_03_M01",
+            "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_04_M02",
+            "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_05_M03",
+            "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_06_M04",
+            "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_07_M05",
+            "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06"
+          ],
+          "member_paths": [
+            "evidence/AUTHORITY.json",
+            "evidence/RESULT.json",
+            "input_extracted/audit/EUROPE1890_AUTHORITY_ADMISSION_PRELAUNCH_ENGINEERING_AUDIT_v1.0.2.json",
+            "input_extracted/audit/EUROPE1890_NO_FUTURE_PEEK_ATTESTATION.json",
+            "input_extracted/audit/EUROPE1890_PRELAUNCH_ENGINEERING_AUDIT.json",
+            "input_extracted/audit/EUROPE1890_PRELAUNCH_INDEPENDENT_VALIDATION.json",
+            "input_extracted/audit/EUROPE1890_PRELAUNCH_VALIDATION.json",
+            "input_extracted/baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.0.json",
+            "input_extracted/baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.1.json",
+            "input_extracted/checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+            "input_extracted/CONTINUATION_CHECKPOINT.json",
+            "input_extracted/docs/authority/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json",
+            "input_extracted/docs/authority/EUROPE_1890_DAY0_ACTUAL_REALIZATION_PREPARATION_AUTHORIZATION.md",
+            "input_extracted/docs/authority/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0_GOVERNANCE_REVIEW.json",
+            "input_extracted/launch/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+            "input_extracted/realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.json",
+            "input_extracted/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+            "input_extracted/release_config.json",
+            "input_extracted/reports/EUROPE1890_PRE_SIMULATION_ARTIFACT_REGISTRY.json",
+            "input_extracted/STATUS.json",
+            "output/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json",
+            "output/EUROPE1890_DAY1_POST_BATCH_STATE.json"
+          ]
+        },
+        {
+          "id": "hws_sources",
+          "count": 32,
+          "paths": [
+            "HWS/sources/canonical_1891_02/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json",
+            "HWS/sources/canonical_1891_02/EUROPE1890_DAY1_POST_BATCH_STATE.json",
+            "HWS/sources/day1_launch_v1.0.2/audit/EUROPE1890_AUTHORITY_ADMISSION_PRELAUNCH_ENGINEERING_AUDIT_v1.0.2.json",
+            "HWS/sources/day1_launch_v1.0.2/audit/EUROPE1890_NO_FUTURE_PEEK_ATTESTATION.json",
+            "HWS/sources/day1_launch_v1.0.2/audit/EUROPE1890_PRELAUNCH_ENGINEERING_AUDIT.json",
+            "HWS/sources/day1_launch_v1.0.2/audit/EUROPE1890_PRELAUNCH_INDEPENDENT_VALIDATION.json",
+            "HWS/sources/day1_launch_v1.0.2/audit/EUROPE1890_PRELAUNCH_VALIDATION.json",
+            "HWS/sources/day1_launch_v1.0.2/baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.0.json",
+            "HWS/sources/day1_launch_v1.0.2/baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.1.json",
+            "HWS/sources/day1_launch_v1.0.2/checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+            "HWS/sources/day1_launch_v1.0.2/CONTINUATION_CHECKPOINT.json",
+            "HWS/sources/day1_launch_v1.0.2/docs/authority/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json",
+            "HWS/sources/day1_launch_v1.0.2/docs/authority/EUROPE_1890_DAY0_ACTUAL_REALIZATION_PREPARATION_AUTHORIZATION.md",
+            "HWS/sources/day1_launch_v1.0.2/docs/authority/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0_GOVERNANCE_REVIEW.json",
+            "HWS/sources/day1_launch_v1.0.2/launch/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+            "HWS/sources/day1_launch_v1.0.2/realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.json",
+            "HWS/sources/day1_launch_v1.0.2/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+            "HWS/sources/day1_launch_v1.0.2/release_config.json",
+            "HWS/sources/day1_launch_v1.0.2/reports/EUROPE1890_PRE_SIMULATION_ARTIFACT_REGISTRY.json",
+            "HWS/sources/day1_launch_v1.0.2/STATUS.json",
+            "HWS/sources/run001_attempt3/00_AUTHORITY/ELBA_WORLD_PRE_SIMULATION_BASELINE_ACCEPTANCE_v1.0.json",
+            "HWS/sources/run001_attempt3/00_AUTHORITY/ELBA_WORLD_PRIVATE_ACCOUNT_MIGRATION_STATE_v1.0.json",
+            "HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.1.json",
+            "HWS/sources/run001_attempt3/01_IDENTITIES/EUROPE_1890_DAY1_LAUNCH_PACKAGE_AUTHORITY_ADMISSION_AUDIT_1.0.2.json",
+            "HWS/sources/run001_attempt3/01_IDENTITIES/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+            "HWS/sources/run001_attempt3/03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json",
+            "HWS/sources/run001_attempt3/03_RAW_OUTPUT/EUROPE1890_DAY1_POST_BATCH_STATE.json",
+            "HWS/sources/run001_attempt3/05_AUDIT/EUROPE1890_RUN001_ATTEMPT3_EXECUTION_AUDIT_v1.0.0.json",
+            "HWS/sources/run001_attempt3/05_AUDIT/EUROPE1890_RUN001_ATTEMPT3_RESULT_VALIDATION_v1.0.0.json",
+            "HWS/sources/run001_attempt3/05_AUDIT/POSTBATCH_VALIDATION_STDOUT.txt",
+            "HWS/sources/run001_attempt3/README.md",
+            "HWS/sources/run001_attempt3/STATUS.json"
+          ]
+        },
+        {
+          "id": "ehs",
+          "count": 36,
+          "paths": [
+            "EHS/baselines/source_ecology/Europe-1890/v1.0.0/17_SOURCE_ECOLOGY_BASELINE_STATUS_v1.0.json",
+            "EHS/baselines/source_ecology/Europe-1890/v1.0.0/18_SOURCE_ECOLOGY_ACTIVATION_AUTHORITY_v1.0.json",
+            "EHS/baselines/source_ecology/Europe-1890/v1.0.0/MANIFEST.json",
+            "EHS/current.json",
+            "EHS/evidence/activation_20260818_103726/DOCTOR_POST.json",
+            "EHS/evidence/activation_20260818_103726/DOCTOR_POST.stdout.txt",
+            "EHS/evidence/activation_20260818_103726/DOCTOR_PRE.json",
+            "EHS/evidence/activation_20260818_103726/DOCTOR_PRE.stdout.txt",
+            "EHS/evidence/activation_20260818_103726/STATUS_POST.json",
+            "EHS/evidence/activation_20260818_103726/STATUS_POST.stdout.txt",
+            "EHS/evidence/activation_20260818_103726/STATUS_PRE.json",
+            "EHS/evidence/activation_20260818_103726/STATUS_PRE.stdout.txt",
+            "EHS/evidence/ehrp_1891_01_02/activation_20260818_114728/EHS_POINTER.json",
+            "EHS/evidence/ehrp_1891_01_02/activation_20260818_114728/SOURCE_ECOLOGY_POINTER.json",
+            "EHS/evidence/source_ecology/activation_20260818_111017/DOCTOR_POST.json",
+            "EHS/evidence/source_ecology/activation_20260818_111017/DOCTOR_POST.stdout.txt",
+            "EHS/evidence/source_ecology/activation_20260818_111017/DOCTOR_PRE.json",
+            "EHS/evidence/source_ecology/activation_20260818_111017/DOCTOR_PRE.stdout.txt",
+            "EHS/evidence/source_ecology/activation_20260818_111017/STATUS_POST.json",
+            "EHS/evidence/source_ecology/activation_20260818_111017/STATUS_POST.stdout.txt",
+            "EHS/evidence/source_ecology/activation_20260818_111017/STATUS_PRE.json",
+            "EHS/evidence/source_ecology/activation_20260818_111017/STATUS_PRE.stdout.txt",
+            "EHS/research/pilots/evidence_horizon/1891-01_02/v1.0.0/12_RESEARCH_AGENDA_DELTA_AFTER_PILOT_v1.0.json",
+            "EHS/research/pilots/evidence_horizon/1891-01_02/v1.0.0/16_EHS_CURRENT_STATE_DELTA_AFTER_EHRP_v1.0.json",
+            "EHS/research/pilots/evidence_horizon/1891-01_02/v1.0.0/19_PILOT_STATUS_v1.0.json",
+            "EHS/research/pilots/evidence_horizon/1891-01_02/v1.0.0/MANIFEST.json",
+            "EHS/research/pilots/evidence_horizon/1891-01_02/v1.0.0/SHA256SUMS.txt",
+            "EHS/state/ehrp_1891_01_02_current.json",
+            "EHS/state/source_ecology_current.json",
+            "EHS/v1.0.0/00_START_HERE_EHS_v1.0.md",
+            "EHS/v1.0.0/13_EHS_CURRENT_STATE_AND_RESEARCH_AGENDA_1891_02_v1.0.json",
+            "EHS/v1.0.0/14_EHS_SUPERSESSION_AND_PROSE_DISPOSITION_v1.0.json",
+            "EHS/v1.0.0/15_EHS_AUTHORITY_AND_ACTIVATION_v1.0.json",
+            "EHS/v1.0.0/19_EHS_PACKAGE_QUALIFICATION_v1.0.json",
+            "EHS/v1.0.0/MANIFEST.json",
+            "EHS/v1.0.0/SHA256SUMS.txt"
+          ]
+        },
+        {
+          "id": "governance_and_history",
+          "count": 18,
+          "paths": [
+            "Governance/ELBA_WORLD_CURRENT_PRODUCTION_LIVE_STATE_v1.0.json",
+            "Governance/ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json",
+            "Governance/ELBA_WORLD_LIVE_STATE_1891_02_CANON_v1.0.json",
+            "Governance/ELBA_WORLD_SYSTEM_ARCHITECTURE_WORKFLOW_ADDENDUM_v2.0.1.md",
+            "Governance/Methodology/EHS_Source_Ecology_v1.0.0/18_SOURCE_ECOLOGY_ACTIVATION_AUTHORITY_v1.0.json",
+            "Governance/Methodology/EHS_v1.0.0/14_EHS_SUPERSESSION_AND_PROSE_DISPOSITION_v1.0.json",
+            "Governance/Methodology/EHS_v1.0.0/15_EHS_AUTHORITY_AND_ACTIVATION_v1.0.json",
+            "Governance/Methodology/EHS_v1.0.0/19_EHS_PACKAGE_QUALIFICATION_v1.0.json",
+            "Governance/Methodology/Tranche/ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_ADDENDUM_v1.1.json",
+            "Governance/Methodology/Tranche/ELBA_WORLD_OFFICIAL_HISTORICAL_TRANCHE_PRODUCTION_LOOP_v1.0.md",
+            "Governance/Methodology/Tranche/ELBA_WORLD_PROJECT_AUTHOR_TRANCHE_WORKFLOW_DECISION_v1.0.json",
+            "Governance/Monthly/1891_02/01_INDEPENDENT_REPLAY_AUDIT.json",
+            "Governance/Monthly/1891_02/ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json",
+            "Governance/Monthly/1891_02/ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json",
+            "Governance/Monthly/1891_02/ELBA_WORLD_LIVE_STATE_1891_02_CANON_v1.0.json",
+            "Governance/WORKFLOW_CALIBRATION_RESPONSE.md",
+            "History/CanonicalTimeline/ELBA_WORLD_CANONICAL_TIMELINE_1891_01_v1.0.json",
+            "History/CanonicalTimeline/ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json"
+          ]
+        },
+        {
+          "id": "hws_config_and_controller",
+          "count": 7,
+          "paths": [
+            "HWS/config/hwsctl/europe1890.json",
+            "HWS/controller/hwsctl/ARCHITECTURE.md",
+            "HWS/controller/hwsctl/src/hwsctl/defaults/continuation_qualification_v1.0.json",
+            "HWS/controller/hwsctl/src/hwsctl/defaults/europe1890.json",
+            "HWS/controller/hwsctl/src/hwsctl/defaults/january_canon_decision_v1.0.json",
+            "HWS/controller/hwsctl/src/hwsctl/defaults/standing_delegation_v1.0.json",
+            "HWS/controller/hwsctl/src/hwsctl/schemas/official_month_authority.schema.json"
+          ]
+        },
+        {
+          "id": "canon_delivery_import",
+          "count": 6,
+          "base_paths": [
+            "HWS/evidence/canon_delivery_import/import_20260818_165057",
+            "HWS/evidence/canon_delivery_import/import_20260820_190418"
+          ],
+          "member_paths": ["CONFIG_BEFORE.json", "PRE_DOCTOR.json", "PRE_STATUS.json"]
+        },
+        {
+          "id": "canon_publication_sync",
+          "count": 11,
+          "base_paths": ["HWS/evidence/canon_publication_sync/sync_20260818_000158"],
+          "member_paths": [
+            "CONFIG_AFTER.json",
+            "CONFIG_BEFORE.json",
+            "DOCTOR_POST.json",
+            "DOCTOR_POST_STDOUT.txt",
+            "DOCTOR_PRE.json",
+            "DOCTOR_PRE_STDOUT.txt",
+            "STATUS_POST.json",
+            "STATUS_POST_STDOUT.txt",
+            "STATUS_PRE.json",
+            "STATUS_PRE_STDOUT.txt",
+            "SYNC_RESULT.json"
+          ]
+        },
+        {
+          "id": "control_center_evidence",
+          "count": 16,
+          "paths": [
+            "HWS/evidence/control_center/install_20260817_213209/DOCTOR.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_213209/STATUS.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_214350/DOCTOR.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_214350/STATUS.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_215810/DOCTOR.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_215810/STATUS.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_220421/DOCTOR.stdout.txt",
+            "HWS/evidence/control_center/install_20260817_220421/STATUS.stdout.txt",
+            "HWS/evidence/control_center/install_20260818_003525/DOCTOR.stdout.txt",
+            "HWS/evidence/control_center/install_20260818_003525/STATUS.stdout.txt",
+            "HWS/evidence/control_center/install_20260818_004729/DOCTOR.stdout.txt",
+            "HWS/evidence/control_center/install_20260818_004729/STATUS.stdout.txt",
+            "HWS/evidence/control_center/tranche_upgrade_20260818_134009/DOCTOR_POST.stdout.txt",
+            "HWS/evidence/control_center/tranche_upgrade_20260818_134009/DOCTOR_PRE.stdout.txt",
+            "HWS/evidence/control_center/tranche_upgrade_20260818_134009/STATUS_POST.stdout.txt",
+            "HWS/evidence/control_center/tranche_upgrade_20260818_134009/STATUS_PRE.stdout.txt"
+          ]
+        },
+        {
+          "id": "production_root_migration",
+          "count": 6,
+          "base_paths": ["HWS/evidence/production_root_migration/migration_20260817_184143"],
+          "member_paths": [
+            "DOCTOR.txt",
+            "ELBA_WORLD_CLEAN_PRODUCTION_ENVIRONMENT_QUALIFICATION_v1.0.json",
+            "ELBA_WORLD_CURRENT_PRODUCTION_LIVE_STATE_v1.0.json",
+            "SOURCE_PREFLIGHT_SOURCE_DOCTOR.txt",
+            "SOURCE_PREFLIGHT_SOURCE_STATUS.txt",
+            "STATUS.txt"
+          ]
+        },
+        {
+          "id": "hws_governance_root",
+          "count": 9,
+          "paths": [
+            "HWS/governance/ELBA_WORLD_CLEAN_PRODUCTION_ENVIRONMENT_QUALIFICATION_v1.0.json",
+            "HWS/governance/ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json",
+            "HWS/governance/ELBA_WORLD_HWS_LOCALIZATION_AND_CONTROL_PLANE_COMPLETION_v1.0.json",
+            "HWS/governance/ELBA_WORLD_HWSCTL_V1_1_OFFICIAL_MODE_POLICY_ACTIVATION_AUTHORITY_v1.0.json",
+            "HWS/governance/ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+            "HWS/governance/ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+            "HWS/governance/ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION_v1.0.json",
+            "HWS/governance/EUROPE1890_HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_v1.1.0.json",
+            "HWS/governance/HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_LATCH_v1.1.0.json"
+          ]
+        },
+        {
+          "id": "hwsctl_execution_latches",
+          "count": 7,
+          "base_paths": ["HWS/governance/hwsctl_latches"],
+          "member_paths": [
+            "ELBA1890_1891_02_OFFICIAL_RUN_001.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_03_M01.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_04_M02.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_05_M03.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_06_M04.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_07_M05.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06.json"
+          ]
+        },
+        {
+          "id": "official_authority_latches",
+          "count": 7,
+          "base_paths": ["HWS/governance/hwsctl_official_authority_latches"],
+          "member_paths": [
+            "ELBA_WORLD_1891_02_OFFICIAL_MONTH_RUN_AUTHORITY_v1_0.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_03_M01_AUTH.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_04_M02_AUTH.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_05_M03_AUTH.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_06_M04_AUTH.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_07_M05_AUTH.json",
+            "ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06_AUTH.json"
+          ]
+        },
+        {
+          "id": "monthly_and_tranche_authorities",
+          "count": 9,
+          "paths": [
+            "HWS/governance/monthly_authorities/ELBA_WORLD_1891_02_OFFICIAL_MONTH_RUN_AUTHORITY_v1.0.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/children/1891_03/AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/children/1891_04/AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/children/1891_05/AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/children/1891_06/AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/children/1891_07/AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/children/1891_08/AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_AUTHORITY.json",
+            "HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_STATE.json"
+          ]
+        }
+      ]
+    },
+    "container_note": {
+      "counted_in_318": false,
+      "containers": {
+        "elba_or_elbacanon_files": 7,
+        "unique_contents": 3,
+        "canonical_release_zip": "Archive/CanonicalReleases/1891_02"
+      },
+      "rule": "Containers are listed as package evidence; members are not double-counted in the plain-text file total."
+    }
+  },
+  "controller_drift": {
+    "baseline": {
+      "qualified_payload_count": 41,
+      "current_payload_count": 40,
+      "union_count": 41,
+      "qualified_inventory_sha256": "b7687b15acbba58c0934db918530048357323dc243bf71b6c25d3742f2e909a3",
+      "current_inventory_sha256": "a2a1a08440607eaa119efbbf79e84687c22dbd63a6de4b0d9c7c0695a93e8f7d",
+      "qualification_evidence_zip_sha256": "69432ca2740ac31b724390938117013f5f98e90c50554d5f52ea2c3ec348f014",
+      "qualified_hash_mismatches": 0,
+      "current_hash_mismatches": 0,
+      "qualified_source": "D:\\HWS\\controller\\hwsctl",
+      "qualified_source_basis": "Legacy PROJECT_INVENTORY is byte-identical to the inventory member in qualification evidence; all 41 legacy files match it.",
+      "current_source": "HWS/controller/hwsctl",
+      "runtime_pth": "HWS/envs/hwsctl-controller/Lib/site-packages/hwsctl_local_controller.pth",
+      "runtime_loads_current_drifted_source": true
+    },
+    "counts": {
+      "added": 0,
+      "removed": 1,
+      "modified": 4,
+      "unchanged": 36
+    },
+    "semantic_diffs": [
+      {
+        "path": "src/hwsctl/official_policy.py",
+        "qualified_bytes": 23037,
+        "current_bytes": 22268,
+        "diff_lines_added": 0,
+        "diff_lines_removed": 13,
+        "effect": "Removes activation-authority load, exact hash, status, issuer and evidence checks from official admission and removes activation_authority_sha256 from newly generated qualification artifacts.",
+        "impact": "OFFICIAL_EXECUTION_ADMISSION",
+        "classification": "POTENTIAL_MATERIAL_CHANGE"
+      },
+      {
+        "path": "src/hwsctl/doctor.py",
+        "qualified_bytes": 4086,
+        "current_bytes": 3982,
+        "diff_lines_added": 0,
+        "diff_lines_removed": 1,
+        "effect": "Removes the activation-authority governance check tuple.",
+        "impact": "DIAGNOSTICS_AND_ADMISSION_GUARD_VISIBILITY",
+        "classification": "CONFIRMED_DEFECT"
+      },
+      {
+        "path": "src/hwsctl/bootstrap.py",
+        "qualified_bytes": 3284,
+        "current_bytes": 3050,
+        "diff_lines_added": 0,
+        "diff_lines_removed": 4,
+        "effect": "Init no longer provisions the bundled activation authority.",
+        "impact": "BOOTSTRAP_ONLY_FOR_EXISTING_PRODUCTION_ROOT",
+        "classification": "NONMATERIAL_CHANGE"
+      },
+      {
+        "path": "src/hwsctl/defaults/europe1890.json",
+        "qualified_bytes": 5310,
+        "current_bytes": 5069,
+        "diff_lines_added": 2,
+        "diff_lines_removed": 4,
+        "effect": "Fallback/default config removes activation-authority path and hash; active config retains both.",
+        "impact": "FALLBACK_ONLY_FOR_CURRENT_ACTIVE_CONFIG",
+        "classification": "NONMATERIAL_CHANGE"
+      },
+      {
+        "path": "src/hwsctl/defaults/official_mode_activation_authority_v1.0.json",
+        "qualified_bytes": 2002,
+        "current_bytes": null,
+        "effect": "Bundled authority copy removed; active Governance copy of the same qualified hash remains.",
+        "impact": "BOOTSTRAP_RESOURCE_AND_INVENTORY_BINDING",
+        "classification": "NONMATERIAL_CHANGE"
+      }
+    ],
+    "official_admission_call_chain": [
+      "jobs.execute_job",
+      "validate_official_job",
+      "validate_official_authority_document",
+      "verify_governance_prerequisites"
+    ],
+    "unchanged_execution_surface": [
+      "src/hwsctl/execution.py",
+      "src/hwsctl/jobs.py",
+      "src/hwsctl/runtime.py",
+      "src/hwsctl/child/one_month_runner.py",
+      "src/hwsctl/replay.py",
+      "src/hwsctl/compare.py",
+      "src/hwsctl/qualification.py",
+      "src/hwsctl/schemas/*"
+    ],
+    "doctor_drift_detection": {
+      "can_detect_controller_source_drift": false,
+      "classification": "CONFIRMED_DEFECT",
+      "does_not_read_project_inventory": true,
+      "does_not_hash_source_tree": true,
+      "does_not_compare_live_policy_hash_to_qualification": true,
+      "current_doctor_removed_activation_authority_check": true,
+      "observed_blind_spot_in_migration_evidence": true
+    },
+    "qualified_successor": {
+      "automatic_successor_clause_found": false,
+      "exact_current_requalification_or_rebinding_found": false,
+      "classification": "PROVENANCE_UNRESOLVED",
+      "constraint": "This is a local-corpus finding and does not assert that external evidence does not exist."
+    },
+    "migration_provenance": {
+      "timeline_utc": [
+        {"time": "2026-08-17T10:15:36Z/2026-08-17T10:15:58Z", "event": "Qualified 41-file controller staged and zero-tick qualified in legacy origin."},
+        {"time": "2026-08-17T10:15:56Z", "event": "Qualification artifact bound policy SHA 2e767956..."},
+        {"time": "2026-08-17T10:42:02.115Z/2026-08-17T10:42:02.137Z", "event": "Current 40 payload files written; all four modifications occur in this window."},
+        {"time": "2026-08-17T10:42:02.839Z", "event": "Production-root migration authority written."},
+        {"time": "2026-08-17T10:42:03Z", "event": "Runtime .pth bound target source."},
+        {"time": "2026-08-17T10:42:30Z", "event": "Target doctor/replay and clean-environment qualification recorded PASS."}
+      ],
+      "known_method": "ZERO_TICK_RELOCATION_AND_INTEGRITY_QUALIFICATION",
+      "missing_local_provenance": [
+        "41_to_40_file_transformation_manifest",
+        "activation_guard_removal_rationale",
+        "current_inventory_hash_binding",
+        "current_policy_hash_binding",
+        "exact_qualified_successor_declaration"
+      ]
+    },
+    "rebinding_search": {
+      "workspace_readable_archives": 54,
+      "workspace_archive_members": 6105,
+      "legacy_readable_archives": 38,
+      "legacy_archive_members": 6289,
+      "current_hash_hits_in_successor_rebinding_evidence": 0,
+      "classification": "PROVENANCE_UNRESOLVED"
+    },
+    "classifications": [
+      {
+        "id": "B-CTRL-001",
+        "classification": "CONFIRMED_DEFECT",
+        "finding": "Active source differs from the qualified 41-file controller while the version and QUALIFIED flags are unchanged and runtime loads the drifted source."
+      },
+      {
+        "id": "B-CTRL-002",
+        "classification": "POTENTIAL_MATERIAL_CHANGE",
+        "finding": "Removal of the activation-authority prerequisite statically broadens official admission states."
+      },
+      {
+        "id": "B-CTRL-003",
+        "classification": "CONFIRMED_DEFECT",
+        "finding": "Doctor does not validate inventory, source hash or live policy hash and cannot detect the drift."
+      },
+      {
+        "id": "B-CTRL-004",
+        "classification": "NONMATERIAL_CHANGE",
+        "finding": "Bootstrap/default/resource removal does not alter the already provisioned root's HWS execution engine, but changes init/fallback behavior."
+      },
+      {
+        "id": "B-CTRL-005",
+        "classification": "PROVENANCE_UNRESOLVED",
+        "finding": "Timing aligns with production-root migration, but no exact transformation record or successor rebinding was found."
+      },
+      {
+        "id": "B-CTRL-006",
+        "classification": "NONMATERIAL_CHANGE",
+        "finding": "Thirty-six files, including execution, jobs, runtime, runner, replay and schemas, are byte-identical."
+      }
+    ],
+    "files": [
+      [".gitignore", "UNCHANGED", "40caf1bb2cb166b7c487f7ab70149247a8d52fcb7952edc0dcdb41c830843790", "40caf1bb2cb166b7c487f7ab70149247a8d52fcb7952edc0dcdb41c830843790", "2026-08-17T10:15:37.006Z", "2026-08-17T10:42:02.115Z"],
+      ["ARCHITECTURE.md", "UNCHANGED", "0eff189d135e414e18db7d6ffa2793ffe6b80bb692b531dba5faa27eaa4fa377", "0eff189d135e414e18db7d6ffa2793ffe6b80bb692b531dba5faa27eaa4fa377", "2026-08-17T10:15:37.006Z", "2026-08-17T10:42:02.115Z"],
+      ["examples/noncanonical_run_example.json", "UNCHANGED", "dd942a68a0a1b3d4f1cd4b429ccc35ebc2e9b02b8ed24ed3cf28728d10df5bb1", "dd942a68a0a1b3d4f1cd4b429ccc35ebc2e9b02b8ed24ed3cf28728d10df5bb1", "2026-08-17T10:15:37.007Z", "2026-08-17T10:42:02.118Z"],
+      ["examples/replay_current.json", "UNCHANGED", "f4b31a9c7af0800f778c8b6e1a790d70d52463a7772ab187c305e02bc2c3c053", "f4b31a9c7af0800f778c8b6e1a790d70d52463a7772ab187c305e02bc2c3c053", "2026-08-17T10:15:37.008Z", "2026-08-17T10:42:02.119Z"],
+      ["pyproject.toml", "UNCHANGED", "65526538e6a6ae47827415c7e0eed960fcca6001d029213d2246c27c9fc9596f", "65526538e6a6ae47827415c7e0eed960fcca6001d029213d2246c27c9fc9596f", "2026-08-17T10:15:37.008Z", "2026-08-17T10:42:02.119Z"],
+      ["README.md", "UNCHANGED", "a169ee32665e47b3c785bfb2fa97b6f8acc484b467f5c05aaa414f37232ed801", "a169ee32665e47b3c785bfb2fa97b6f8acc484b467f5c05aaa414f37232ed801", "2026-08-17T10:15:37.006Z", "2026-08-17T10:42:02.117Z"],
+      ["scripts/README.md", "UNCHANGED", "4640ea9ee974f7fab83432b7c58eabcf92428afa35f1f50b513a489fcc91d0fd", "4640ea9ee974f7fab83432b7c58eabcf92428afa35f1f50b513a489fcc91d0fd", "2026-08-17T10:15:37.008Z", "2026-08-17T10:42:02.119Z"],
+      ["src/hwsctl/__init__.py", "UNCHANGED", "2c6550c83b1689f7400a8eeacedc1bf115961ddb3513bb90f99a83f12023cb0e", "2c6550c83b1689f7400a8eeacedc1bf115961ddb3513bb90f99a83f12023cb0e", "2026-08-17T10:15:37.009Z", "2026-08-17T10:42:02.122Z"],
+      ["src/hwsctl/__main__.py", "UNCHANGED", "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d", "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d", "2026-08-17T10:15:37.009Z", "2026-08-17T10:42:02.122Z"],
+      ["src/hwsctl/bootstrap.py", "MODIFIED", "bfe0da7b02c6034b07dfaf21b71710e03dfba596040b5d22506dec1cbf888dbd", "9f820788b1b5f0e0705695530403d2177674457f9c81df3c9db250c6ff29a728", "2026-08-17T10:15:37.009Z", "2026-08-17T10:42:02.123Z"],
+      ["src/hwsctl/child/__init__.py", "UNCHANGED", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "2026-08-17T10:15:37.010Z", "2026-08-17T10:42:02.123Z"],
+      ["src/hwsctl/child/one_month_runner.py", "UNCHANGED", "779954fc997b1b3fe21056522964a0e8b0d9097c0110a723657873e979e41d1c", "779954fc997b1b3fe21056522964a0e8b0d9097c0110a723657873e979e41d1c", "2026-08-17T10:15:37.010Z", "2026-08-17T10:42:02.124Z"],
+      ["src/hwsctl/cli.py", "UNCHANGED", "facf81bd41b7c0c7ab8c7882613778e283bed86f23503e08dc730af82e065f87", "facf81bd41b7c0c7ab8c7882613778e283bed86f23503e08dc730af82e065f87", "2026-08-17T10:15:37.010Z", "2026-08-17T10:42:02.125Z"],
+      ["src/hwsctl/compare.py", "UNCHANGED", "80135c4283caf29039948cea77891d99589259b43427e5ae570885896007b38b", "80135c4283caf29039948cea77891d99589259b43427e5ae570885896007b38b", "2026-08-17T10:15:37.010Z", "2026-08-17T10:42:02.125Z"],
+      ["src/hwsctl/config.py", "UNCHANGED", "71ab2c455e59c3b810a3141cdb4b61ab12996c9840860eda98647ea9bc2dcf7b", "71ab2c455e59c3b810a3141cdb4b61ab12996c9840860eda98647ea9bc2dcf7b", "2026-08-17T10:15:37.011Z", "2026-08-17T10:42:02.126Z"],
+      ["src/hwsctl/defaults/__init__.py", "UNCHANGED", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "2026-08-17T10:15:37.011Z", "2026-08-17T10:42:02.126Z"],
+      ["src/hwsctl/defaults/continuation_qualification_v1.0.json", "UNCHANGED", "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f", "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f", "2026-08-17T10:15:37.012Z", "2026-08-17T10:42:02.127Z"],
+      ["src/hwsctl/defaults/controller_qualification_authority_v1.0.0.json", "UNCHANGED", "c628e4a55c78ace3912170b63f2738cb748373c1e31e3845a9f58ba6842108fe", "c628e4a55c78ace3912170b63f2738cb748373c1e31e3845a9f58ba6842108fe", "2026-08-17T10:15:37.012Z", "2026-08-17T10:42:02.127Z"],
+      ["src/hwsctl/defaults/europe1890.json", "MODIFIED", "8b3628bab857d559384c839f7bf9b97c8432842d54cc36bbb6452d6fa055a5bb", "08b06b361bb2082bf269c9c204e1fd64c498412761e10df9f0bc9b566e3477d1", "2026-08-17T10:15:37.012Z", "2026-08-17T10:42:02.127Z"],
+      ["src/hwsctl/defaults/january_canon_decision_v1.0.json", "UNCHANGED", "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859", "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859", "2026-08-17T10:15:37.013Z", "2026-08-17T10:42:02.129Z"],
+      ["src/hwsctl/defaults/official_mode_activation_authority_v1.0.json", "REMOVED", "ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8", null, "2026-08-17T10:15:37.013Z", null],
+      ["src/hwsctl/defaults/standing_delegation_v1.0.json", "UNCHANGED", "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6", "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6", "2026-08-17T10:15:37.013Z", "2026-08-17T10:42:02.130Z"],
+      ["src/hwsctl/defaults/windows_platform_qualification_v1.0.0.json", "UNCHANGED", "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32", "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32", "2026-08-17T10:15:37.015Z", "2026-08-17T10:42:02.130Z"],
+      ["src/hwsctl/doctor.py", "MODIFIED", "eb9104a7f90aa36877e863a357eb0a2700b8b30e401086ebf8443e2d818b6e81", "876205bd3787454c8560047e007d063d929fe7eac1da71e862e8cfd1a7be2a97", "2026-08-17T10:15:37.015Z", "2026-08-17T10:42:02.130Z"],
+      ["src/hwsctl/errors.py", "UNCHANGED", "01cf9c6d9c2696751a189b1a47c40bd7382bfd38bd84bc37a48348c5932b3c9e", "01cf9c6d9c2696751a189b1a47c40bd7382bfd38bd84bc37a48348c5932b3c9e", "2026-08-17T10:15:37.015Z", "2026-08-17T10:42:02.131Z"],
+      ["src/hwsctl/evidence.py", "UNCHANGED", "64c77baf482747a6651f27e7b41471b333bd9b23c8527968bdd7ed4c9abbc6ec", "64c77baf482747a6651f27e7b41471b333bd9b23c8527968bdd7ed4c9abbc6ec", "2026-08-17T10:15:37.016Z", "2026-08-17T10:42:02.131Z"],
+      ["src/hwsctl/execution.py", "UNCHANGED", "ef16444b6d2d3dffd1b42d6ad55789cb645fbdb4e5ced47e2d269833394ff324", "ef16444b6d2d3dffd1b42d6ad55789cb645fbdb4e5ced47e2d269833394ff324", "2026-08-17T10:15:37.016Z", "2026-08-17T10:42:02.131Z"],
+      ["src/hwsctl/jobs.py", "UNCHANGED", "d95b4595fdcdec9d1b00e7e5a685800d4d562f67c277a3e72665cec6d5ce3f49", "d95b4595fdcdec9d1b00e7e5a685800d4d562f67c277a3e72665cec6d5ce3f49", "2026-08-17T10:15:37.016Z", "2026-08-17T10:42:02.132Z"],
+      ["src/hwsctl/official_policy.py", "MODIFIED", "2e7679566b1deedd7aeb53cd1433bf5057b35aa9ae543f0f8f641ef4903509db", "b936785ec5c4b9fd0fa11a89a30ce452318b6cd15d830b3ce34bfe5b532824c3", "2026-08-17T10:15:37.016Z", "2026-08-17T10:42:02.132Z"],
+      ["src/hwsctl/qualification.py", "UNCHANGED", "78649cc29cea266119b7d2f154e8c167267518209fb33ecac3510ddb116c1766", "78649cc29cea266119b7d2f154e8c167267518209fb33ecac3510ddb116c1766", "2026-08-17T10:15:37.017Z", "2026-08-17T10:42:02.133Z"],
+      ["src/hwsctl/replay.py", "UNCHANGED", "2cdf188cda32b833e60fbae86dc5e110cf485c80fac27caa7717d9d14be58e6f", "2cdf188cda32b833e60fbae86dc5e110cf485c80fac27caa7717d9d14be58e6f", "2026-08-17T10:15:37.017Z", "2026-08-17T10:42:02.133Z"],
+      ["src/hwsctl/runtime.py", "UNCHANGED", "6d5594f150970257ff8e5db77ec7b5bf582dcd23aff402dddedd9f24494cb9e5", "6d5594f150970257ff8e5db77ec7b5bf582dcd23aff402dddedd9f24494cb9e5", "2026-08-17T10:15:37.017Z", "2026-08-17T10:42:02.133Z"],
+      ["src/hwsctl/schemas/__init__.py", "UNCHANGED", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855", "2026-08-17T10:15:37.018Z", "2026-08-17T10:42:02.134Z"],
+      ["src/hwsctl/schemas/job.schema.json", "UNCHANGED", "012a33bb0345a361eed07538796d670a72451b2b586c7e7226e6eb15e6a45682", "012a33bb0345a361eed07538796d670a72451b2b586c7e7226e6eb15e6a45682", "2026-08-17T10:15:37.018Z", "2026-08-17T10:42:02.134Z"],
+      ["src/hwsctl/schemas/official_month_authority.schema.json", "UNCHANGED", "b4e8cd790a8ff3ac34e3db9cd7d2cfd61e6854c981446bbb55595dcf72065eda", "b4e8cd790a8ff3ac34e3db9cd7d2cfd61e6854c981446bbb55595dcf72065eda", "2026-08-17T10:15:37.018Z", "2026-08-17T10:42:02.134Z"],
+      ["src/hwsctl/schemas/result.schema.json", "UNCHANGED", "1a10eab8409cf153aff4dadfd74ea8adde28854535787241a203069bff9edc41", "1a10eab8409cf153aff4dadfd74ea8adde28854535787241a203069bff9edc41", "2026-08-17T10:15:37.019Z", "2026-08-17T10:42:02.134Z"],
+      ["src/hwsctl/status.py", "UNCHANGED", "cb4c4eb0fdbe01b8d983a306c1fcd72de3a37c78aabe85246af0e706168767a5", "cb4c4eb0fdbe01b8d983a306c1fcd72de3a37c78aabe85246af0e706168767a5", "2026-08-17T10:15:37.019Z", "2026-08-17T10:42:02.135Z"],
+      ["src/hwsctl/util.py", "UNCHANGED", "c393bad41a6493a67c6e2badab6b97be0059c65f490cdee3cd74c323f80e674e", "c393bad41a6493a67c6e2badab6b97be0059c65f490cdee3cd74c323f80e674e", "2026-08-17T10:15:37.019Z", "2026-08-17T10:42:02.135Z"],
+      ["tests/test_bootstrap.py", "UNCHANGED", "a50208c3fc5741d5588fec48655da3c3119daf41480e3ce7c830cfa4d7046af7", "a50208c3fc5741d5588fec48655da3c3119daf41480e3ce7c830cfa4d7046af7", "2026-08-17T10:15:37.020Z", "2026-08-17T10:42:02.136Z"],
+      ["tests/test_evidence.py", "UNCHANGED", "d3f509ad8eb5088353ae890e054f63e6d039a36a306abd4373e892e8045d5804", "d3f509ad8eb5088353ae890e054f63e6d039a36a306abd4373e892e8045d5804", "2026-08-17T10:15:37.020Z", "2026-08-17T10:42:02.136Z"],
+      ["tests/test_jobs.py", "UNCHANGED", "2f5f2de3b97ce8b07d9fdfb32597538d2e044e0c66b8f52d3e6739da41cffb07", "2f5f2de3b97ce8b07d9fdfb32597538d2e044e0c66b8f52d3e6739da41cffb07", "2026-08-17T10:15:37.021Z", "2026-08-17T10:42:02.137Z"]
+    ],
+    "file_tuple_schema": [
+      "path",
+      "status",
+      "qualified_sha256",
+      "current_sha256",
+      "qualified_mtime_utc",
+      "current_mtime_utc"
+    ]
+  },
+  "final_status": "PHASE 1B COMPLETE — NO REMEDIATION PERFORMED"
+}

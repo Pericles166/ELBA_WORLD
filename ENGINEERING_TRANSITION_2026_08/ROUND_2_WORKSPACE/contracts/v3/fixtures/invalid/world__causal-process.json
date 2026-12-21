@@ -1,0 +1,31 @@
+{
+  "process_type": "fixture",
+  "owner_refs": [],
+  "participant_refs": [],
+  "target_refs": [],
+  "start_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "state_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "scheduled_transition_refs": [],
+  "termination_conditions": [],
+  "feedback_links": [],
+  "resource_account_refs": [],
+  "responsibility_refs": [],
+  "uncertainty_refs": []
+}

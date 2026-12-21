@@ -1,0 +1,218 @@
+{
+  "schema": "ELBA-SEB-SOURCE-FAMILY-TAXONOMY-1",
+  "source_family_count": 13,
+  "records": [
+    {
+      "source_family": "OFFICIAL_ADMINISTRATIVE",
+      "independence_route_default": "ROUTE_EXEC_ADMIN",
+      "production_regime": "ROUTINE_OR_TRANSACTIONAL",
+      "contemporaneous_visibility_default": "MIXED",
+      "common_distortions": [
+        "bureaucratic classification",
+        "self-reporting incentives",
+        "selective recording",
+        "clerical error"
+      ],
+      "evidential_precision_rule": "Exact for the recorded transaction when authentic; not automatically exact for the underlying social reality.",
+      "silence_warning": "Administrative records privilege activities legible to the issuing institution.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "DIPLOMATIC",
+      "independence_route_default": "ROUTE_FOREIGN_SERVICE",
+      "production_regime": "ROUTINE_FOR_EXTERNAL_RELATIONS",
+      "contemporaneous_visibility_default": "RESTRICTED_OR_INSTITUTIONAL",
+      "common_distortions": [
+        "strategic presentation",
+        "selection by reporting officer",
+        "cipher/summary loss",
+        "central filing conventions"
+      ],
+      "evidential_precision_rule": "Exact for what was communicated and when when record integrity is established; truth of reported events requires criticism.",
+      "silence_warning": "Secret or internal correspondence can be invisible to contemporaneous publics and later open only conditionally.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "MILITARY",
+      "independence_route_default": "ROUTE_MILITARY_COMMAND",
+      "production_regime": "ROUTINE_OR_OPERATIONAL",
+      "contemporaneous_visibility_default": "RESTRICTED_OR_INSTITUTIONAL",
+      "common_distortions": [
+        "operational secrecy",
+        "strength-report conventions",
+        "field/administrative mismatch",
+        "loss in conflict"
+      ],
+      "evidential_precision_rule": "Exact for orders/returns as records; personnel/readiness realities may require corroboration and aggregation criticism.",
+      "silence_warning": "Routine rolls and operational files can have very different survival and access paths.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "FISCAL_STATISTICAL",
+      "independence_route_default": "ROUTE_STATS_FISCAL",
+      "production_regime": "PERIODIC_OR_ADMINISTRATIVE",
+      "contemporaneous_visibility_default": "PUBLIC_AGGREGATE_PRIVATE_MICRODATA_MIXED",
+      "common_distortions": [
+        "category construction",
+        "coverage error",
+        "enumerator/reporting error",
+        "aggregation",
+        "revision"
+      ],
+      "evidential_precision_rule": "Exact as a published table or return; underlying population/economy normally supports only the precision justified by collection design.",
+      "silence_warning": "Numbers are institutional products; categories, collection purpose and missingness must be studied.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "LEGAL_JUDICIAL",
+      "independence_route_default": "ROUTE_LEGAL_COURT",
+      "production_regime": "CASE_OR_ENACTMENT_DRIVEN",
+      "contemporaneous_visibility_default": "PUBLIC_OR_INSTITUTIONAL_MIXED",
+      "common_distortions": [
+        "selection into litigation",
+        "legal framing",
+        "procedural exclusions",
+        "unequal access to courts"
+      ],
+      "evidential_precision_rule": "Strong for formal legal acts and cases that reached the institution; weak as census of all social conflict.",
+      "silence_warning": "The archive overrepresents disputes and persons that entered legal process.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "independence_route_default": "ROUTE_PARLIAMENTARY",
+      "production_regime": "SESSION_OR_PROCEDURE_DRIVEN",
+      "contemporaneous_visibility_default": "PUBLIC_OR_INSTITUTIONAL",
+      "common_distortions": [
+        "reporting conventions",
+        "speech editing",
+        "agenda control",
+        "procedural omission"
+      ],
+      "evidential_precision_rule": "Strong for formal votes/proceedings within the recording system; speeches remain situated political acts.",
+      "silence_warning": "Representative institutions create a public trace route distinct from executive files.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "PRESS_PUBLIC",
+      "independence_route_default": "ROUTE_PRESS",
+      "production_regime": "PUBLICATION_CONTINGENT",
+      "contemporaneous_visibility_default": "PUBLIC_CONTEMPORARY",
+      "common_distortions": [
+        "censorship",
+        "ownership",
+        "partisanship",
+        "copying from official/other newspapers",
+        "urban bias",
+        "sensational selection"
+      ],
+      "evidential_precision_rule": "Strong for what circulated publicly; factual propositions require origin tracing and corroboration.",
+      "silence_warning": "Many newspapers repeating one communiqué are one origin route, not many independent witnesses.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "PRIVATE_CORRESPONDENCE_DIARY",
+      "independence_route_default": "ROUTE_PRIVATE",
+      "production_regime": "CONTINGENT_PRIVATE",
+      "contemporaneous_visibility_default": "PRIVATE_OR_LATER_OPEN",
+      "common_distortions": [
+        "self-fashioning",
+        "selective memory",
+        "survival by family/class",
+        "editorial selection"
+      ],
+      "evidential_precision_rule": "Potentially rich for actor meaning and experience; cannot be generalized to populations without independent basis.",
+      "silence_warning": "Existence and survival are highly selective; no specific diary may be invented from a Canon fact.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "ASSOCIATIONAL_COMMERCIAL",
+      "independence_route_default": "ROUTE_COMMERCIAL",
+      "production_regime": "TRANSACTIONAL_OR_ORGANIZATIONAL",
+      "contemporaneous_visibility_default": "PRIVATE_OR_INSTITUTIONAL",
+      "common_distortions": [
+        "proprietary secrecy",
+        "survival bias",
+        "accounting conventions",
+        "firm selection"
+      ],
+      "evidential_precision_rule": "Can be precise for transactions/accounts; broader economic claims require sampling/context.",
+      "silence_warning": "Business records may survive outside state archives and therefore offer useful route independence.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "RELIGIOUS_LOCAL",
+      "independence_route_default": "ROUTE_RELIGIOUS_LOCAL",
+      "production_regime": "ROUTINE_LOCAL_OR_RITUAL",
+      "contemporaneous_visibility_default": "LOCAL_INSTITUTIONAL",
+      "common_distortions": [
+        "confessional coverage",
+        "ritual participation",
+        "local clerical practice",
+        "regional preservation"
+      ],
+      "evidential_precision_rule": "Can support precise local vital/event reconstruction where coverage is established; population inference requires coverage criticism.",
+      "silence_warning": "Potentially crucial for people poorly represented in central state files, but coverage is not universal.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "MATERIAL_SPATIAL",
+      "independence_route_default": "ROUTE_MATERIAL_SURVEY",
+      "production_regime": "SURVEY_PROJECT_OR_PHYSICAL_TRACE",
+      "contemporaneous_visibility_default": "PUBLIC_OR_TECHNICAL_MIXED",
+      "common_distortions": [
+        "survey purpose",
+        "scale/generalization",
+        "cartographic convention",
+        "later alteration",
+        "survival of landscape"
+      ],
+      "evidential_precision_rule": "Strong for mapped/measured features at documented scale/date; absence from a map is not automatic evidence of nonexistence.",
+      "silence_warning": "Maps, plans, cadastral records and material remains are not reducible to textual official records.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "TESTIMONY_MEMORY",
+      "independence_route_default": "ROUTE_TESTIMONY",
+      "production_regime": "RETROSPECTIVE_CONTINGENT",
+      "contemporaneous_visibility_default": "LATER_ACCESS",
+      "common_distortions": [
+        "memory reconstruction",
+        "later identity",
+        "interviewer effects",
+        "public narrative conventions"
+      ],
+      "evidential_precision_rule": "Evidence for remembered experience and later understanding; factual claims require historical criticism and cross-checking.",
+      "silence_warning": "Later testimony is not a transparent replay of contemporaneous perception.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    },
+    {
+      "source_family": "LATER_COMPILATION",
+      "independence_route_default": "ROUTE_LATER_COMPILATION",
+      "production_regime": "DERIVATIVE_RETROSPECTIVE",
+      "contemporaneous_visibility_default": "LATER_PUBLIC_OR_SCHOLARLY",
+      "common_distortions": [
+        "source selection",
+        "editorial synthesis",
+        "citation gaps",
+        "later categories"
+      ],
+      "evidential_precision_rule": "Derivative: evidentiary ceiling depends on recoverable underlying sources and method.",
+      "silence_warning": "A later handbook or history is not independent corroboration when it derives from the same original record route.",
+      "synthetic_document_generation": "PROHIBITED",
+      "baseline_status": "QUALIFIED_FAMILY_TEMPLATE"
+    }
+  ]
+}

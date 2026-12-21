@@ -1,0 +1,41 @@
+{
+  "artifact_id": "EUROPE1890-EP2-AUTHOR-DECISION-CHECKPOINT-PACKAGE-AUDIT",
+  "artifact_version": "0.9.0",
+  "generated_on": "2026-08-13",
+  "status": "PASS",
+  "package_conformant": true,
+  "release_complete": false,
+  "qualification": "NOT_QUALIFIED",
+  "stop_condition": 3,
+  "package": {
+    "filename": "ELBA_WORLD_EUROPE_1890_EP2_AUTHOR_DECISION_CHECKPOINT_v0.9.0.zip",
+    "bytes": 32177,
+    "sha256": "10ab641c27854aac1f433ecbbd61e5f37995b6fd5c47fbfac2aa73aee1bdf657",
+    "regular_file_count": 29,
+    "manifest_filename": "EP2_AUTHOR_DECISION_CHECKPOINT_MANIFEST_v0.9.0.json",
+    "manifest_sha256": "719c6eb8d42f4aa3e02e26e1660e4483af6b3754b89771597a970bcc90ff9346",
+    "sha256_inventory_filename": "EP2_AUTHOR_DECISION_CHECKPOINT_SHA256SUMS_v0.9.0.txt",
+    "sha256_inventory_sha256": "979bcbc8d58caffa0bb9277f67cefd22a8b521e80a7b5cbb3ccc35d6e727c6f6"
+  },
+  "release_discipline": {
+    "clean_staging_build": "PASS",
+    "independent_second_clean_staging_build": "PASS",
+    "independent_archives_byte_identical": true,
+    "archive_path_set_equals_manifest": true,
+    "archive_member_bytes_equal_manifest": true,
+    "archive_member_sha256_equal_manifest": true,
+    "archive_extraction": "PASS",
+    "pinned_dependency_restore": "PASS",
+    "clean_copy_primary_validation": "PASS",
+    "clean_copy_independent_second_pass": "PASS",
+    "manifest_is_detached_control": true
+  },
+  "authority_boundary": {
+    "hard_canon_conflicts": 0,
+    "canon_escalation_required": false,
+    "foundational_canon_modified": false,
+    "day0_hard_state_modified": false,
+    "hws_3_4_1_core_modified": false,
+    "simulation_1891_plus_started": false
+  }
+}

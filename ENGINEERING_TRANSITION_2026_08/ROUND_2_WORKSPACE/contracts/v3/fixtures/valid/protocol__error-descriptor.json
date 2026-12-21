@@ -1,0 +1,14 @@
+{
+  "code": "EW-AUTH-403-ACCESS_DENIED",
+  "reason_key": "ACCESS_DENIED",
+  "correlation_id": "corr:error-fixture:1",
+  "domain": "AUTH",
+  "severity": "ERROR",
+  "retryable": false,
+  "human_summary": "Access Denied.",
+  "machine_details": {
+    "fixture": true
+  },
+  "evidence_refs": [],
+  "remediation_authority_class": "GOVERNANCE"
+}

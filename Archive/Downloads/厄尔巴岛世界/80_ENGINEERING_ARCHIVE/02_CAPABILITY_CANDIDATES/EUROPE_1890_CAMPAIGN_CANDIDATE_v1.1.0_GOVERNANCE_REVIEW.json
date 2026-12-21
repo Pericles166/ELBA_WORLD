@@ -1,0 +1,114 @@
+{
+  "schema": "EUROPE1890-CAMPAIGN-CANDIDATE-GOVERNANCE-REVIEW-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-13T21:31:00+08:00",
+  "review_target": {
+    "archive": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_CAMPAIGN_CANDIDATE_v1.1.0.zip",
+    "archive_sha256": "74f6725ddaceec994cef50c173572aa7017e5023587280c067a9d480204501a8",
+    "archive_bytes": 16774734,
+    "manifest": "EUROPE_1890_CAMPAIGN_CANDIDATE_MANIFEST_1.1.0.json",
+    "manifest_sha256": "0276b53ad97d0029ad4c3b8aba3c50f956c8e495aa512283691ec2b66ab1c88d",
+    "manifest_file_count": 275
+  },
+  "independent_checks": {
+    "archive_sha256_match": true,
+    "archive_regular_files": 275,
+    "manifest_path_set_match": true,
+    "manifest_member_bytes_sha256_match": "275/275",
+    "governance_freshness_validator": "16/16 PASS independently rerun",
+    "stdlib_second_pass": "39/39 PASS independently rerun",
+    "static_candidate_packaging_conformance": "PASS"
+  },
+  "decision": {
+    "package_engineering_integrity": "PASS",
+    "static_day0_candidate_integrity": "PASS",
+    "campaign_qualification": "HOLD_NOT_GRANTED",
+    "day1_preparation": "NOT_AUTHORIZED",
+    "canonical_freeze": "DISABLED",
+    "status": "RETURN_FOR_DYNAMIC_AND_AGENCY_QUALIFICATION_CLOSURE"
+  },
+  "blocking_findings": [
+    {
+      "id": "DQ-01-QUALIFICATION-SURFACE-INCOMPLETE",
+      "severity": "BLOCKING",
+      "finding": "The 6,336 campaign-required records cover 100 structural-country leaves for each of 64 structural countries, but the campaign qualification surface omits dynamic epistemic and agency controls that materially govern post-Day0 behavior: 77 HWS parameters, 10 model-form selections, country-specific actor profiles, institutional runtime mappings, and initial actor perceptions.",
+      "evidence_paths": [
+        "initialization/DAY0_CAMPAIGN_INITIALIZATION_REQUIREMENTS_MATRIX.json",
+        "initialization/DAY0_HWS35_MODEL_CONFIGURATION.json",
+        "initialization/DAY0_HWS35_STATIC_STATE.json"
+      ]
+    },
+    {
+      "id": "DQ-02-CORE-DEFAULT-PARAMETERIZATION",
+      "severity": "BLOCKING",
+      "finding": "All 77/77 HWS epistemic parameters equal the HWS 3.5.0 registry defaults and all 10/10 model forms equal the Core registry defaults. The candidate explicitly labels these selections as Core defaults and not historical evidence. HWS itself classifies these parameters as calibratable/model-form uncertainty; therefore static field closure does not establish historical campaign parameter validity.",
+      "evidence_paths": [
+        "initialization/DAY0_HWS35_MODEL_CONFIGURATION.json",
+        "hws/HWS_3.5.0_RELEASE.zip::config/HWS32_PARAMETER_REGISTRY.json",
+        "hws/HWS_3.5.0_RELEASE.zip::config/HWS32_MODEL_FORM_REGISTRY.json",
+        "hws/HWS_3.5.0_RELEASE.zip::docs/PARAMETERIZATION_AND_UNCERTAINTY.md",
+        "hws/HWS_3.5.0_RELEASE.zip::docs/RESEARCH_BASIS.md"
+      ],
+      "high_priority_example": "finance model form is the global Core default adaptive_taylor_credit; HWS also implements gold_constraint, but the Candidate contains no Europe-1890-specific model-form adjudication."
+    },
+    {
+      "id": "DQ-03-GENERIC-ACTOR-HOMOGENEITY",
+      "severity": "BLOCKING",
+      "finding": "All 64 country government agents share one identical authority/risk/goals/bias/information profile; all 64 military agents share another identical profile; all 64 opposition agents share another. These are HWS bootstrap technical defaults, not Europe-1890 evidence-bound agency profiles. HWS actor decisions, perception quality, institutional voting and conflict logic directly consume these values.",
+      "evidence_paths": [
+        "initialization/DAY0_HWS35_STATIC_STATE.json",
+        "hws/HWS_3.5.0_RELEASE.zip::hws32/bootstrap.py",
+        "hws/HWS_3.5.0_RELEASE.zip::hws32/actors.py",
+        "hws/HWS_3.5.0_RELEASE.zip::hws32/federates/agency.py",
+        "hws/HWS_3.5.0_RELEASE.zip::hws32/federates/conflict.py"
+      ],
+      "measured_result": {
+        "government_agents": 64,
+        "government_unique_behavior_profiles": 1,
+        "military_agents": 64,
+        "military_unique_behavior_profiles": 1,
+        "opposition_agents": 64,
+        "opposition_unique_behavior_profiles": 1
+      }
+    },
+    {
+      "id": "DQ-04-INSTITUTIONAL-RUNTIME-MISMATCH",
+      "severity": "BLOCKING",
+      "finding": "The static HWS runtime uses the same generic cabinet/security-council/parliament procedure shell for ordinary structural countries. This does not faithfully implement several author-locked Day0 constitutional structures. Concrete examples include Elba (Crown-led dualistic monarchy with King, ministerial countersignature, Representative Chamber and King-in-Council emergency powers), Spain (King plus bicameral Cortes and ministerial countersignature), and the Austrian Empire/Hungary competence split. HUN_KINGDOM and other subordinated polities also require explicit non-sovereign action-scope controls.",
+      "evidence_paths": [
+        "docs/authority/AUTHORIAL_WORLD_STRUCTURE_RESOLUTION_1890_v1.0.md",
+        "initialization/DAY0_HWS35_STATIC_STATE.json",
+        "mappings/EUROPE1890_HWS35_AGENCY_PROFILE.json"
+      ],
+      "specific_runtime_observation": "EUROPE1890_HWS35_AGENCY_PROFILE.json contains the GER_CONF special agency layer but no ELB/ESP/HUN-specific authoritative agency mapping; their runtime falls back to generic HWS shell procedures."
+    },
+    {
+      "id": "DQ-05-DAY0-PERCEPTION-BINDING-MISSING",
+      "severity": "BLOCKING",
+      "finding": "All runtime actor perceptions are empty at static Day0. The HWS PerceptionFederate will therefore construct first-step perceptions from structural true-state values plus generic information-quality/noise parameters, while the pack's historical perceived-state/information-path registries are not bound into actor perceptions. This discards campaign-relevant Day0 information asymmetry unless explicitly repaired.",
+      "evidence_paths": [
+        "initialization/DAY0_HWS35_STATIC_STATE.json",
+        "registries/diplomacy/perceived_states.json",
+        "registries/diplomacy/information_paths.json",
+        "hws/HWS_3.5.0_RELEASE.zip::hws32/actors.py",
+        "hws/HWS_3.5.0_RELEASE.zip::hws32/federates/perception.py"
+      ]
+    },
+    {
+      "id": "DQ-06-DYNAMIC-CAMPAIGN-VALIDATION-NOT-YET-ESTABLISHED",
+      "severity": "BLOCKING",
+      "finding": "The candidate correctly proves static month/event-zero executability, but the recommendation CAMPAIGN_QUALIFIED would authorize a dynamic historical campaign. No campaign-specific qualification has yet demonstrated that the selected model forms, parameter uncertainty, agency profiles and institutional mappings behave plausibly under controlled pre-Day0/backcast or non-project benchmark dynamics. Actual 1891+ project simulation remains prohibited.",
+      "evidence_paths": [
+        "audit/hws/CAMPAIGN_DAY0_HWS35_STATIC_VALIDATION.json",
+        "reports/CAMPAIGN_QUALIFICATION_REPORT.md"
+      ]
+    }
+  ],
+  "nonblocking_observations": [
+    "Governance freshness defect from RC v1.0.0 is repaired in v1.1.0 via current v2.1 overlays and explicit authority precedence.",
+    "The v1.1.0 static initialization, evidence closure, transport/supply graph, diplomacy operational abstractions and package discipline should be preserved; this review does not order a rebuild of completed static work.",
+    "The 12 OPEN_EVIDENCE items and 2 unresolved conflicts may remain if their execution semantics remain explicitly qualified and nonblocking."
+  ],
+  "required_next_stop": "EUROPE-1890 DYNAMIC CAMPAIGN QUALIFICATION CANDIDATE, AUTHORIAL DYNAMIC DECISION REQUIRED, HWS CORE CHANGE REQUIRED, or technical resumable checkpoint",
+  "anti_loop_rule": "Do not return to governance for ordinary parameter research, actor-profile calibration, ontology-runtime mapping, perception initialization, validation failures or package defects. Resolve autonomously and bundle any irreducible authorial items into one docket."
+}

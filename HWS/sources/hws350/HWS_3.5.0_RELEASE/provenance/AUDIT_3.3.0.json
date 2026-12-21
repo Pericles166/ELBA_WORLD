@@ -1,0 +1,229 @@
+{
+  "schema": "HWS33-INDEPENDENT-AUDIT-1",
+  "release": "3.3.0",
+  "audit_passed_for_realization_integrity_release": true,
+  "realization_integrity_qualification": "QUALIFIED",
+  "rom_surrogate_accuracy_qualification": "NOT_QUALIFIED",
+  "canonical_campaigns_permitted": false,
+  "checks": [
+    {
+      "check_id": "version.single_identity",
+      "passed": true,
+      "evidence": {
+        "runtime": "3.3.0",
+        "VERSION": "3.3.0",
+        "pyproject": "3.3.0",
+        "parameter_registry": "3.3.0",
+        "model_form_registry": "3.3.0",
+        "process_registry": "3.3.0",
+        "state_schema": "3.3.0",
+        "scenario_schema": "3.3.0",
+        "validation": "3.3.0",
+        "release_manifest": "3.3.0"
+      }
+    },
+    {
+      "check_id": "qualification.scope_consistent",
+      "passed": true,
+      "evidence": {
+        "validation": "REALIZATION_INTEGRITY_QUALIFIED",
+        "release": "REALIZATION_INTEGRITY_QUALIFIED"
+      }
+    },
+    {
+      "check_id": "freeze.policy_consistent",
+      "passed": true,
+      "evidence": "DISABLED_PENDING_HWS_3_4_HISTORICAL_AGENCY"
+    },
+    {
+      "check_id": "release.referenced_artifact_hashes",
+      "passed": true,
+      "evidence": {
+        "validation": true,
+        "package_validation": true,
+        "wheel": true,
+        "parameter_registry": true,
+        "model_form_registry": true,
+        "process_registry": true,
+        "issue_ledger": true
+      }
+    },
+    {
+      "check_id": "registries.complete_and_executable",
+      "passed": true,
+      "evidence": {
+        "parameters": 77,
+        "model_forms": 10,
+        "processes": 12,
+        "parameter_export_equal": true,
+        "model_form_export_equal": true,
+        "process_export_equal": true
+      }
+    },
+    {
+      "check_id": "validation.release_passed",
+      "passed": true,
+      "evidence": {
+        "tests": "............................................                             [100%]\n44 passed in 65.28s (0:01:05)",
+        "identified_coverage": {
+          "status": "QUALIFIED",
+          "parameter_count": 77,
+          "parameter_registry_count": 77,
+          "model_form_domain_count": 10,
+          "model_form_registry_domain_count": 10,
+          "stochastic_process_count": 12,
+          "complete": true
+        }
+      }
+    },
+    {
+      "check_id": "validation.identity_and_primitives",
+      "passed": true,
+      "evidence": {
+        "seconds": 3.3746118545532227,
+        "identity_passed": true,
+        "trajectory_comparison_passed": false,
+        "trajectory_comparison_count": 32,
+        "trajectory_failed_count": 8,
+        "trajectory_failed_by_variable": {
+          "population": 4,
+          "unemployment": 4
+        },
+        "trajectory_max_relative_error": 0.4966652801430366,
+        "same_scenario_id": true,
+        "same_realization_id": true,
+        "same_parameter_values": true,
+        "same_model_forms": true,
+        "execution_ids_distinct": true,
+        "rom_execution_id": "97b7edf953655141004c8543e9f1eb61b5ab8454b85f6cba09c1875c16a060ee",
+        "detailed_execution_id": "8c30a9655cf1d58f4d5dece6ec8875a311e37e62bfc201c316d130c81f9a721a",
+        "rng_coupling": {
+          "schema": "HWS33-RNG-COUPLING-REPORT-1",
+          "passed": true,
+          "realization_id": "24711e379056f520748c52e9759309b1cc5a8736043e3de810f4e8291615c9d3",
+          "required_shared_processes": [
+            "economy.output",
+            "finance.stress"
+          ],
+          "observed_shared_processes": [
+            "economy.output",
+            "finance.stress"
+          ],
+          "shared_access_count": 960,
+          "missing_in_detailed": [],
+          "extra_in_detailed": [],
+          "primitive_mismatches": [],
+          "missing_required_processes": [],
+          "report_sha256": "3068459cfe70426685fe2555a4d21922018152df441da9ef656de11e232e5f53"
+        },
+        "detailed_trace_manifest": {
+          "schema": "HWS33-TRACE-MANIFEST-1",
+          "model_version": "3.3.0",
+          "master_seed": 3300001,
+          "realization_id": "24711e379056f520748c52e9759309b1cc5a8736043e3de810f4e8291615c9d3",
+          "execution_id": "8c30a9655cf1d58f4d5dece6ec8875a311e37e62bfc201c316d130c81f9a721a",
+          "genesis_state_sha256": "ac6f5a5ecd37fcdbe1b80ee702f88a944a04e9246c31898fdface271b13a5c57",
+          "final_state_sha256": "74301514f5ed03c16664b327dfa20bfb75a70a74871a584e291ee7e32970f856",
+          "event_count": 480,
+          "final_event_sha256": "72dad757e71d41e8367072c351e5fa49a997052a200d95da327f31c3796eba85",
+          "replay_verified": true,
+          "rng_access_trace_sha256": "2b760922aacf9574ed21f4702c4c901257232de0ec495a8f2d1f9df3c5060cc0",
+          "trace_id": "b40e3ae4e4c2e132e51f2a702cfc2096ab09a29deb1ebba8c062407fff22571b"
+        }
+      }
+    },
+    {
+      "check_id": "validation.trajectory_nonimplication_disclosed",
+      "passed": true,
+      "evidence": {
+        "trajectory": false,
+        "release_status": {
+          "status": "NOT_QUALIFIED",
+          "configured_120_month_trajectory_tolerance_passed": false,
+          "failed_comparisons": 8,
+          "total_comparisons": 32,
+          "failed_variables": [
+            "population",
+            "unemployment"
+          ],
+          "maximum_relative_error": 0.4966652801430366,
+          "note": "Identity and exact stochastic coupling pass; observable trajectory accuracy remains a separate disclosed limitation."
+        }
+      }
+    },
+    {
+      "check_id": "independent.actual_row_and_lift",
+      "passed": true,
+      "evidence": {
+        "candidate": {
+          "passed": true,
+          "candidate_sha256": "af9c6488be6df9c15b0ff267de6d8273885ab53bb84afedbcfce7971312ac482",
+          "realization_id": "9f78205b3422f3fafb82b67844e00dfd1422a83e67433523cf0564f127ed05e4",
+          "execution_id": "cd76a452792cdd8b95e20a96b6f76ec60adc9f366bae54e632b3baafc56f702b"
+        },
+        "same_realization": true,
+        "shared_accesses": 16,
+        "replay": true
+      }
+    },
+    {
+      "check_id": "freeze.interlock_cannot_be_omitted",
+      "passed": true,
+      "evidence": {
+        "passed": false,
+        "missing": [
+          "release_manifest",
+          "campaign_manifest",
+          "scenario_state",
+          "rom_candidate",
+          "detailed_trace_bundle",
+          "evidence_coverage_report",
+          "model_form_report",
+          "epistemic_report",
+          "rdm_report",
+          "confidence_report",
+          "issue_ledger",
+          "canonical_freeze_disabled_pending_hws_3_4_historical_agency"
+        ],
+        "checks": [
+          {
+            "check_id": "release.canonical_freeze_policy",
+            "passed": false,
+            "detail": "DISABLED_PENDING_HWS_3_4_HISTORICAL_AGENCY"
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "freeze.forged_certificate_rejected",
+      "passed": true,
+      "evidence": "HWS 3.3 cannot issue a Canonical certificate: DISABLED_PENDING_HWS_3_4_HISTORICAL_AGENCY"
+    },
+    {
+      "check_id": "issues.counts_not_suppressed",
+      "passed": true,
+      "evidence": {
+        "blockers": 1,
+        "critical": 2
+      }
+    },
+    {
+      "check_id": "source.no_unverified_counter_boolean",
+      "passed": true,
+      "evidence": "searched all hws32 Python sources"
+    },
+    {
+      "check_id": "archive.no_generated_caches",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "finding_counts": {
+    "checks": 14,
+    "failed": 0,
+    "unresolved_blockers": 1,
+    "unresolved_critical": 2
+  },
+  "conclusion": "HWS 3.3 qualifies complete realization identity and exact shared-primitive coupling. Historical agency, ROM trajectory accuracy, historical campaign validity, and Canonical freezing remain unqualified.",
+  "audit_sha256": "a844c6dd69829378e70ddd747d35d5b2fcb58bb05da403a042452417e6819ea0"
+}

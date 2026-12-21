@@ -1,0 +1,46 @@
+{
+  "registry_id": "urn:elba:registry:networks:v1",
+  "version": "1.0.0",
+  "networks": [
+    {
+      "network_id": "network:maritime-trade",
+      "domains": [
+        "trade",
+        "resources",
+        "migration"
+      ],
+      "nodes": [
+        "world-oceans",
+        "european-core-network",
+        "americas",
+        "africa",
+        "asia-outside-europe"
+      ]
+    },
+    {
+      "network_id": "network:finance-credit",
+      "domains": [
+        "finance"
+      ],
+      "nodes": [
+        "european-core-network",
+        "united-states",
+        "americas",
+        "asia-outside-europe"
+      ]
+    },
+    {
+      "network_id": "network:telegraph-media",
+      "domains": [
+        "information-media",
+        "infrastructure-technology"
+      ],
+      "nodes": [
+        "european-core-network",
+        "americas",
+        "africa",
+        "asia-outside-europe"
+      ]
+    }
+  ]
+}

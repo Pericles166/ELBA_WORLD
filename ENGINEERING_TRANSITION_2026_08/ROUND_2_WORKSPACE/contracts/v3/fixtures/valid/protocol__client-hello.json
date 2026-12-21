@@ -1,0 +1,20 @@
+{
+  "protocol_version": "fixture",
+  "component_identity_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "executable_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "schema_catalog_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "supported_capabilities": [
+    "QUERY",
+    "COMMAND"
+  ],
+  "nonce": "fixture"
+}

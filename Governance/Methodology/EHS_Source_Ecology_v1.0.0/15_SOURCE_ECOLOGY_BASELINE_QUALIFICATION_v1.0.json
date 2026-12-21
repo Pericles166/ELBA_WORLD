@@ -1,0 +1,190 @@
+{
+  "schema": "ELBA-SEB-QUALIFICATION-1",
+  "artifact_id": "EUROPE1890_SOURCE_ECOLOGY_BASELINE_QUALIFICATION",
+  "version": "1.0.0",
+  "status": "QUALIFIED",
+  "classification": "PASS_EUROPE1890_SOURCE_ECOLOGY_BASELINE_V1_METHODOLOGY_AND_CONTROL_CONTRACTS",
+  "checks": {
+    "schema_meta:actor_source_ecology_profile.schema.json": "PASS",
+    "schema_meta:evidence_horizon_v2.schema.json": "PASS",
+    "schema_meta:evidence_object.schema.json": "PASS",
+    "schema_meta:silence_diagnostic.schema.json": "PASS",
+    "schema_meta:source_family_profile.schema.json": "PASS",
+    "schema_meta:trace_expectation.schema.json": "PASS",
+    "family_record:0": "PASS",
+    "family_record:1": "PASS",
+    "family_record:2": "PASS",
+    "family_record:3": "PASS",
+    "family_record:4": "PASS",
+    "family_record:5": "PASS",
+    "family_record:6": "PASS",
+    "family_record:7": "PASS",
+    "family_record:8": "PASS",
+    "family_record:9": "PASS",
+    "family_record:10": "PASS",
+    "family_record:11": "PASS",
+    "family_record:12": "PASS",
+    "actor_profile:ANH": "PASS",
+    "actor_profile:ARG": "PASS",
+    "actor_profile:AUT": "PASS",
+    "actor_profile:BAD": "PASS",
+    "actor_profile:BAV": "PASS",
+    "actor_profile:BEL": "PASS",
+    "actor_profile:BIH_PROT": "PASS",
+    "actor_profile:BRA_TRANS": "PASS",
+    "actor_profile:BRE": "PASS",
+    "actor_profile:BRU": "PASS",
+    "actor_profile:BUL": "PASS",
+    "actor_profile:CHE": "PASS",
+    "actor_profile:CSA": "PASS",
+    "actor_profile:DNK": "PASS",
+    "actor_profile:EGY": "PASS",
+    "actor_profile:ELB": "PASS",
+    "actor_profile:ESP": "PASS",
+    "actor_profile:FRA_2E": "PASS",
+    "actor_profile:FRA_CITY": "PASS",
+    "actor_profile:GBR": "PASS",
+    "actor_profile:GBR_CAN": "PASS",
+    "actor_profile:GER_CONF": "PASS",
+    "actor_profile:GRC": "PASS",
+    "actor_profile:HAM": "PASS",
+    "actor_profile:HAN": "PASS",
+    "actor_profile:HES_DAR": "PASS",
+    "actor_profile:HES_KAS": "PASS",
+    "actor_profile:HUN_KINGDOM": "PASS",
+    "actor_profile:ITA_CONF": "PASS",
+    "actor_profile:LIE": "PASS",
+    "actor_profile:LIP": "PASS",
+    "actor_profile:LUB": "PASS",
+    "actor_profile:LUX": "PASS",
+    "actor_profile:MAH_SDN": "PASS",
+    "actor_profile:MEC_SCH": "PASS",
+    "actor_profile:MEC_STR": "PASS",
+    "actor_profile:MEX_EMP": "PASS",
+    "actor_profile:MNE": "PASS",
+    "actor_profile:MUR_SOUTH": "PASS",
+    "actor_profile:NAS": "PASS",
+    "actor_profile:NLD": "PASS",
+    "actor_profile:NOR": "PASS",
+    "actor_profile:OLD": "PASS",
+    "actor_profile:OTT": "PASS",
+    "actor_profile:PAP": "PASS",
+    "actor_profile:PRT": "PASS",
+    "actor_profile:PRU": "PASS",
+    "actor_profile:REU_ELD": "PASS",
+    "actor_profile:REU_YNG": "PASS",
+    "actor_profile:RHE_SYS": "PASS",
+    "actor_profile:ROU": "PASS",
+    "actor_profile:RUS": "PASS",
+    "actor_profile:SAV_ITA": "PASS",
+    "actor_profile:SAX": "PASS",
+    "actor_profile:SAX_ALT": "PASS",
+    "actor_profile:SAX_COB_GOT": "PASS",
+    "actor_profile:SAX_MEI": "PASS",
+    "actor_profile:SAX_WEI": "PASS",
+    "actor_profile:SCH_LIP": "PASS",
+    "actor_profile:SCH_RUD": "PASS",
+    "actor_profile:SCH_SON": "PASS",
+    "actor_profile:SHL_DUCHIES": "PASS",
+    "actor_profile:SMR": "PASS",
+    "actor_profile:SRB": "PASS",
+    "actor_profile:SWE": "PASS",
+    "actor_profile:USA": "PASS",
+    "actor_profile:WAL_PYR": "PASS",
+    "actor_profile:WUR": "PASS",
+    "actor_count_68": "PASS",
+    "structural_count_64": "PASS",
+    "institution_count_45": "PASS",
+    "source_calibration_count_67": "PASS",
+    "source_family_count_13": "PASS",
+    "all_actor_families_13": "PASS",
+    "model_only_evidence_prohibited": "PASS",
+    "no_named_archive_inference": "PASS",
+    "hws_core_unchanged": "PASS",
+    "capability_unchanged": "PASS",
+    "simulation_ticks_zero": "PASS",
+    "policy:baseline_positive": "PASS",
+    "policy:trace_positive": "PASS",
+    "policy:trace_negative_synthetic": "PASS",
+    "policy:evidence_positive": "PASS",
+    "policy:evidence_negative_model_only": "PASS",
+    "policy:evidence_negative_future": "PASS",
+    "policy:corroboration_negative_copying": "PASS",
+    "policy:silence_positive": "PASS",
+    "policy:silence_negative": "PASS"
+  },
+  "policy_test_details": {
+    "baseline_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "trace_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "trace_negative_synthetic": {
+      "passed": false,
+      "errors": [
+        "synthetic_document_field_prohibited:fabricated_title"
+      ]
+    },
+    "evidence_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "evidence_negative_model_only": {
+      "passed": false,
+      "errors": [
+        "model_only_prohibited"
+      ]
+    },
+    "evidence_negative_future": {
+      "passed": false,
+      "errors": [
+        "future_source_outside_horizon",
+        "not_open_at_horizon"
+      ]
+    },
+    "corroboration_negative_copying": {
+      "passed": false,
+      "errors": [
+        "false_independence_count",
+        "multi_route_required"
+      ]
+    },
+    "silence_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "silence_negative": {
+      "passed": false,
+      "errors": [
+        "silence_conditions_insufficient"
+      ]
+    }
+  },
+  "scope": {
+    "methodology": "QUALIFIED",
+    "actor_ecology_profiles": "QUALIFIED_AS_NON_EVIDENTIARY_TRACE_INFRASTRUCTURE_MODEL",
+    "institution_trace_map": "QUALIFIED",
+    "future_actual_source_corpus": "NOT_CREATED",
+    "endogenous_record_simulation": "NOT_IMPLEMENTED_NOT_REQUIRED_FOR_V1"
+  },
+  "simulation_effect": {
+    "ticks_executed": 0,
+    "march_authorized": false,
+    "march_executed": false,
+    "canon_modified": false
+  },
+  "limitations": [
+    "Actor-level qualitative expectations partly use Day-0 HWS variables as MODEL_ONLY priors; these are not historian evidence.",
+    "Most polities lack fully qualified named archival/statistical/press institutions; generic trace routes remain intentionally non-specific.",
+    "The baseline models trace-production ecology and admissibility rules, not a fabricated 1891+ document corpus.",
+    "Future source-production institutions may require a Capability extension only if they become causal world-state mechanisms."
+  ],
+  "document_qa": {
+    "master_dossier_pages": 6,
+    "rendered_visual_inspection": "PASS_6_OF_6",
+    "table_row_split_defects_corrected": true
+  }
+}

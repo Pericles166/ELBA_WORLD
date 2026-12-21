@@ -1,0 +1,5 @@
+{
+  "status": "PASS",
+  "passed": "11/11",
+  "output": "/workspace/scratch/9405f9a538f4/attempt3_operator.kJErOO/preflight_logs/AUTHORITY_ADMISSION_TARGETED_REGRESSION_v1.3.1_FRESH.json"
+}

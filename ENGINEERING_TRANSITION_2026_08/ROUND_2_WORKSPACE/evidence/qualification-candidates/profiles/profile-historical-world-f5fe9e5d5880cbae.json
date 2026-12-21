@@ -1,0 +1,226 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historical-world.global-causal-coverage.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historical-world.global-causal-coverage"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historical-world.dynamic-resolution.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historical-world.dynamic-resolution"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historical-world.entity-lifecycle-lineage.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historical-world.entity-lifecycle-lineage"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historical-world.semantic-continuity.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historical-world.semantic-continuity"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historical-world.long-horizon-evolution.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historical-world.long-horizon-evolution"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historical-world.harm-preserving-retention.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historical-world.harm-preserving-retention"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.global-causal-coverage"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.dynamic-resolution"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.entity-lifecycle-lineage"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.semantic-continuity"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.long-horizon-evolution"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.harm-preserving-retention"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "intended_uses": [
+    "Named world/question/horizon global causal-presence assessment",
+    "Named world/question/horizon resolution-validity assessment",
+    "Named world/question/horizon entity-ecology assessment",
+    "Named world/question/horizon time-valid semantic assessment",
+    "Named world/question/horizon 10-, 50- and 100+-year evolution, readability and migration assessment",
+    "Named world/question/horizon harm-retention assessment"
+  ],
+  "primary_family": [
+    "Historical World Qualification"
+  ],
+  "profile_id": "urn:elba:v3:qualification-profile:historical-world",
+  "profile_revision": "5ba8c884634af7370b7283a8fd2d701bb4173db2f4b8c35689008767aef3f994",
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.global-causal-coverage"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historical-world.global-causal-coverage.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.dynamic-resolution"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historical-world.dynamic-resolution.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.entity-lifecycle-lineage"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historical-world.entity-lifecycle-lineage.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.semantic-continuity"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historical-world.semantic-continuity.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.long-horizon-evolution"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historical-world.long-horizon-evolution.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historical-world.harm-preserving-retention"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historical-world.harm-preserving-retention.exact-binding-drift"
+    }
+  ],
+  "status": "CANDIDATE",
+  "subject_types": [
+    "historical-world.global-causal-coverage",
+    "historical-world.dynamic-resolution",
+    "historical-world.entity-lifecycle-lineage",
+    "historical-world.semantic-continuity",
+    "historical-world.long-horizon-evolution",
+    "historical-world.harm-preserving-retention"
+  ]
+}

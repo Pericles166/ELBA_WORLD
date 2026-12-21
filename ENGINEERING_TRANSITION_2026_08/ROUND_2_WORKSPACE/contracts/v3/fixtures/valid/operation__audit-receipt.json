@@ -1,0 +1,42 @@
+{
+  "receipt_id": "fixture",
+  "revision_id": "fixture",
+  "command_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "action": "fixture",
+  "target_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "input_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "status": "ACCEPTED",
+  "error_code": null,
+  "authority_path": [],
+  "changed_destinations": [],
+  "recorded_at": "2026-08-25T00:00:00Z",
+  "executor_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}

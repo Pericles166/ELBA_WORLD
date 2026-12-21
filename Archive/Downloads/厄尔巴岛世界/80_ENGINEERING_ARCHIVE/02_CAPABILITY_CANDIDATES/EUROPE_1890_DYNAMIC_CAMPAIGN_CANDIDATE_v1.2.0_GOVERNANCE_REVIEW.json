@@ -1,0 +1,144 @@
+{
+  "schema": "EUROPE1890-DYNAMIC-CAMPAIGN-GOVERNANCE-REVIEW-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-13T23:20:00+08:00",
+  "review_target": {
+    "archive": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_CANDIDATE_v1.2.0.zip",
+    "archive_bytes": 17052688,
+    "archive_sha256": "740aebcfcf5d84dd30734323d92eeb405c97121a38d8cd8bcadbb6fbf90455be",
+    "manifest_sha256": "efe6f66ee98213d28964408a2fcb03c633168e9833586b60d4201d397c6c5f9d",
+    "packaging_audit_sha256": "f464162ef4b98bae530bb3ad82dab080de8daf941e322f396515e6d1c2cfe692",
+    "manifest_file_count": 309
+  },
+  "independent_review": {
+    "archive_sha256_match": true,
+    "manifest_member_verification": "309/309 path+bytes+SHA-256 PASS",
+    "dynamic_primary_rerun": "54/54 PASS",
+    "dynamic_red_team_rerun": "17/17 detected",
+    "dynamic_independent_second_pass_rerun": "47/47 PASS",
+    "full_16_run_dynamic_ensemble_independent_rerun": "NOT_COMPLETED_IN_REVIEWER_RUNTIME_WINDOW; packaged evidence retained",
+    "candidate_boundary_respected": {
+      "actual_1891_plus_project_simulation_started": false,
+      "canonical_actual_realization_created": false,
+      "canonical_freeze": "DISABLED"
+    }
+  },
+  "governance_decision": {
+    "package_engineering_integrity": "PASS",
+    "static_day0_predecessor_integrity": "PASS",
+    "dynamic_qualification_candidate_integrity": "RETURN_FOR_TARGETED_HARDENING",
+    "campaign_qualified": "NOT_GRANTED",
+    "day1_preparation": "NOT_AUTHORIZED",
+    "canonical_freeze": "DISABLED",
+    "hws_core_change_required": false
+  },
+  "blocking_findings": [
+    {
+      "id": "DQ12-01-AFFIRMATIVE-COUNTERSIGNATURE-NOT-ENFORCED",
+      "severity": "BLOCKING",
+      "affected_authority": [
+        "ELB",
+        "ESP"
+      ],
+      "finding": "The runtime procedures include the minister/PM as an eligible participant, but do not require affirmative ministerial countersignature. With quorum=1.0 the minister must participate, yet a negative ministerial vote can still be outvoted.",
+      "independent_reproduction": [
+        {
+          "case": "ELB ordinary parliamentary path",
+          "approvals": [
+            "ELB::crown",
+            "ELB::opposition"
+          ],
+          "rejection": [
+            "ELB::government"
+          ],
+          "observed": "AUTHORIZED",
+          "required": "REJECT"
+        },
+        {
+          "case": "ESP parliamentary path",
+          "approvals": [
+            "ESP::crown",
+            "ESP::opposition",
+            "ESP::senate"
+          ],
+          "rejection": [
+            "ESP::government"
+          ],
+          "observed": "AUTHORIZED",
+          "required": "REJECT"
+        }
+      ],
+      "root_cause": "Legacy weighted procedure + quorum participation is not equivalent to affirmative countersignature. ELB approval weight is 0.67 with government rejecting; ESP approval weight is 0.75 with PM rejecting.",
+      "required_fix": "Encode ministerial/PM countersignature as affirmative required consent/veto-equivalent semantics, then add negative-vote probes. Do not change HWS Core unless pack-side HWS35 procedure/configuration cannot express it."
+    },
+    {
+      "id": "DQ12-02-FIRST-UPDATE-INFORMATION-ASYMMETRY-ERASURE",
+      "severity": "BLOCKING",
+      "affected_domain": "DAY0_ACTOR_PERCEPTION_STATE",
+      "finding": "The Candidate initializes only a small subset of foreign actor-target beliefs. On the first HWS PerceptionFederate update, every previously absent foreign pair is created from the target's true structural state plus generic observation noise. Thus most pairwise information asymmetry is not preserved across the first update.",
+      "independent_measurement": {
+        "actors": 233,
+        "structural_countries": 64,
+        "possible_foreign_actor_target_pairs": 14679,
+        "foreign_pairs_initialized_at_day0": 457,
+        "foreign_pairs_after_first_perception_update": 14679,
+        "new_pairs_created_from_true_state_on_first_update": 14222,
+        "share_new_pairs": 0.9688670890387628,
+        "candidate_persistence_values_checked": 1828,
+        "interpretation": "1828 = 457 initialized pairs × 4 foreign observables; the test does not cover the 14222 previously absent pairs."
+      },
+      "required_fix": "Define an explicit epistemic state for every campaign-material actor-target pair (observed/estimated/broad-prior/inaccessible or equivalent) and ensure the first and subsequent perception updates cannot promote inaccessible/unknown pairs to truth-derived observations without a qualified visibility/information rule. Prefer pack-side initialization or a qualified campaign perception adapter before considering Core change."
+    },
+    {
+      "id": "DQ12-03-INDEX-DRIVEN-ACTOR-HETEROGENEITY",
+      "severity": "BLOCKING_FOR_MAXIMUM_QUALITY",
+      "affected_domain": "COUNTRY_AND_REGIME_AGENCY",
+      "finding": "The 64/64 unique government, military and opposition modal profiles are partly manufactured by deterministic country-index phases in build_dynamic_qualification.py. This guarantees uniqueness but is not historical evidence and makes country-specific modal behavior depend on roster ordering.",
+      "implementation_evidence": {
+        "source": "tools/dynamic/build_dynamic_qualification.py",
+        "examples": [
+          "phase = ((index * 13 + len(role)) % 19 - 9) / 500.0",
+          "redistribute_goals(...): phase = ((index * 37) % 17 - 8) / 400.0"
+        ],
+        "problem": "Records are generally labeled EVIDENCE_CONSTRAINED_PRIOR even when the country-specific offset is an index artifact."
+      },
+      "required_fix": "Remove roster/index/ID-driven modal jitter. Use hierarchical regime/actor-kind priors plus evidence-derived country shifts where evidence exists. If residual idiosyncrasy is required, represent it as an explicit realization-level exchangeable random effect with provenance/uncertainty, not a fixed alphabetical-index offset. Validators must not require 64 unique modal profiles."
+    }
+  ],
+  "nonblocking_findings": [
+    {
+      "id": "OBS-01-PARAMETER-MODELFORM-CLOSURE",
+      "finding": "The 77-parameter uncertainty layer and 10-domain model-form adjudication are materially improved over v1.1.0 and need not be reopened absent a concrete defect."
+    },
+    {
+      "id": "OBS-02-AUTHORITY-GUARD",
+      "finding": "AUT/HUN, EGY and GBR_CAN fail-closed authority controls and the per-country finance selector are structurally plausible pack-side solutions; no HWS Core change is presently required."
+    },
+    {
+      "id": "OBS-03-PACKAGE-DISCIPLINE",
+      "finding": "The sealed package and detached manifest are conformant; hardening should preserve completed work and version only affected dynamic artifacts."
+    }
+  ],
+  "anti_loop": {
+    "do_not_restart": [
+      "EP-1",
+      "EP-2",
+      "EP-3",
+      "EP-4",
+      "EP-5",
+      "EP-6",
+      "EP-7",
+      "EP-8",
+      "EP-9",
+      "EP-10",
+      "v1.1 static closure"
+    ],
+    "single_targeted_continuation": true,
+    "next_allowed_stop": [
+      "EUROPE-1890 DYNAMIC CAMPAIGN QUALIFICATION CANDIDATE — HARDENED",
+      "HWS CORE CHANGE REQUIRED",
+      "AUTHORIAL DYNAMIC CAMPAIGN DECISION REQUIRED",
+      "technical interruption with CONTINUATION_CHECKPOINT"
+    ]
+  }
+}

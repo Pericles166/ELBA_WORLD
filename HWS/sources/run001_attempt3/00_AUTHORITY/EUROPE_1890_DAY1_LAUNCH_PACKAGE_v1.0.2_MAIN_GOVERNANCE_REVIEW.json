@@ -1,0 +1,55 @@
+{
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-v1.0.2-MAIN-GOVERNANCE-REVIEW-1",
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-PACKAGE-v1.0.2-MAIN-GOVERNANCE-REVIEW",
+  "artifact_version": "1.0",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T18:50:00+08:00",
+  "review_target": {
+    "package_filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+    "package_sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+    "manifest_sha256": "4965f61fa9263eb60ccbcf8bae4d886d86dcdd7d04700b9f49a1b93caddd05c4",
+    "packaging_audit_sha256": "d1d0b3921cc8602ab1dbcbcd7a0b9c5e5842130cf62f1de90ce8061e9661dd5b",
+    "readiness_report_sha256": "01b55f5b8eaef4c66be1b18ecf1bec3c8529eb0c7c99e1b794ed170b5bb535a7",
+    "continuation_checkpoint_sha256": "48af953e66b1bbf326694241c3ee2906fe748cd5eb317c20b6849e5466530342",
+    "frozen_realization_invariance_sha256": "cabe121964cf6deffac922bf385c84231d0570ef7f8d65c45abf6f3d99ac5f9e",
+    "runtime_representation_regression_sha256": "79defb387c9b3ff176d20595010984220c6f7f74f5dd4140ae7c76363fdb0f2d",
+    "capability_pack_v1_3_1_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "capability_main_governance_review_sha256": "23946006b075675e9f2df5832feaec5c64c8a7ce3fea0b9ebe6d056b0e3b56e0"
+  },
+  "independent_main_governance_checks": {
+    "package_sha256_recomputed": "PASS",
+    "zip_crc_integrity": "PASS",
+    "archive_members_against_manifest": "59/59 PASS; 0 missing; 0 extra; 0 hash mismatch",
+    "nested_v1_3_1_capability_pack_byte_identity": "PASS",
+    "frozen_realization_7_of_7_byte_identity": "PASS",
+    "prelaunch_checkpoint_byte_identity": "PASS / f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+    "sealed_launcher_byte_identity_vs_v1_0_1": "PASS / 092019867a30b3567be0ea2b3d7f474a531beadeaafc54e303b4778a36292159",
+    "hws_execution_manifest_validation": "PASS",
+    "hws_execution_id_recomputed": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "execution_identity_outer_hash_recomputed": "PASS / c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+    "launch_diff_authorized_surface": "PASS; 13 added / 19 modified / 0 removed / 0 unexpected",
+    "prelaunch_evidence": "21/21 mandatory, 6/6 negatives rejected, 12/12 independent, 31/31 module/runtime hashes, 14/14 representation negatives",
+    "full_31_federate_nonproject_shadow_tick": "PASS_DETERMINISTIC_REPLAY",
+    "official_history_boundary": "0 ticks / 0 events / 1890-12-31T23:59:59",
+    "official_launcher_invoked": false,
+    "canonical_freeze": "DISABLED"
+  },
+  "status_snapshot_semantics": {
+    "internal_campaign_qualified_v1_3_1": false,
+    "internal_day1_authorized": false,
+    "assessment": "EXPECTED CANDIDATE SNAPSHOT. Do not rebuild merely to flip governance labels. Promotion should occur through detached Project Author acceptance and a corrective baseline addendum."
+  },
+  "governance_decision": {
+    "technical_candidate_status": "MAIN_GOVERNANCE_REVIEW_PASS",
+    "accepted_for_future_attempt_3": "CONDITIONAL",
+    "conditions": [
+      "Project Author explicitly grants Europe-1890 Capability Pack v1.3.1 = CAMPAIGN_QUALIFIED",
+      "detached v1.3.1 Campaign Qualification Acceptance is created",
+      "frozen Pre-Simulation Baseline v1.0 receives a non-mutating corrective addendum binding v1.3.1 and v1.0.2",
+      "package-specific Day-1 authority for Execution ID 57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec is issued",
+      "Run 001 Attempt 3 receives separate execution authorization"
+    ],
+    "new_launch_package_build_required_after_acceptance": false,
+    "reason": "The exact v1.0.2 candidate is already sealed around the corrected executable graph and intentionally records pre-acceptance governance state."
+  }
+}

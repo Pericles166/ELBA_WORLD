@@ -1,0 +1,86 @@
+{
+  "schema": "HWS350-GOVERNANCE-ACCEPTANCE-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-13T16:43:00+08:00",
+  "governance_decision": "ACCEPT",
+  "decision_authority": "PROJECT_AUTHOR",
+  "author_declaration": "正式接受 HWS 3.5.0。",
+  "accepted_core": {
+    "product": "Historical World Simulator Core",
+    "version": "3.5.0",
+    "status_after_acceptance": "FROZEN AUTHORITATIVE CORE",
+    "archive": {
+      "filename": "HWS_3.5.0_RELEASE.zip",
+      "size_bytes": 499540,
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+      "rebuild_prohibited_for_status_promotion": true
+    },
+    "technical_candidate_record": {
+      "filename": "HWS_3.5.0_ACCEPTANCE_CANDIDATE.json",
+      "sha256": "a394c7fe7233fdfadefb65618fbac2e75277a53420e782ed1f86839bece62597"
+    },
+    "release_manifest": {
+      "filename": "HWS_3.5.0_RELEASE_MANIFEST.json",
+      "sha256": "0b60c2a0937eb18d93dc7f709b313d64dce3d0ff6c7fd8e729e0a20b05a27eb8"
+    },
+    "sha256_inventory": {
+      "filename": "HWS_3.5.0_SHA256SUMS.txt",
+      "sha256": "35fb9eeac44a7b0b59a751881bdd21896aadf2f7184647877f2a888040c0cf0b"
+    }
+  },
+  "predecessor": {
+    "version": "3.4.1",
+    "previous_status": "FROZEN AUTHORITATIVE CORE",
+    "status_after_acceptance": "FROZEN SUPERSEDED AUTHORITATIVE PREDECESSOR",
+    "archive_sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42",
+    "preservation_rule": "Do not delete, overwrite, or repackage HWS 3.4.1."
+  },
+  "governance_scope": {
+    "accepted": [
+      "HWS 3.5.0 generic compound institutional procedure semantics",
+      "exact rational conjunctive threshold clauses",
+      "stable member identity and office de-duplication",
+      "dynamic affected-member affirmative consent",
+      "exact-day temporary authorization expiry and ratification lifecycle",
+      "deterministic procedure reports, replay, and checkpoint persistence",
+      "documented backward-compatible legacy procedure mode"
+    ],
+    "not_accepted_or_not_changed": [
+      "Europe-1890 Capability Pack qualification",
+      "EP-7 completion",
+      "EP-8 through EP-10 completion",
+      "1891+ simulation",
+      "Canonical Freeze Gate",
+      "ROM trajectory accuracy qualification",
+      "Foundational Canon changes",
+      "Day-0 hard-state changes",
+      "Authorial World Structure Resolution changes"
+    ]
+  },
+  "downstream_status": {
+    "HWS_3.5.0": "FROZEN AUTHORITATIVE CORE",
+    "HWS_3.4.1": "FROZEN SUPERSEDED AUTHORITATIVE PREDECESSOR",
+    "Europe_1890_Capability_Pack": "NOT_QUALIFIED / BLOCKED_AT_EP7_PENDING_REINTEGRATION",
+    "1891_plus": "NOT_STARTED",
+    "Canonical_Freeze": "DISABLED",
+    "ROM_trajectory_accuracy": "NOT_QUALIFIED"
+  },
+  "consumer_checkpoint_binding": {
+    "checkpoint": "ELBA_WORLD_EUROPE_1890_EP7_HWS_INTEGRATION_BLOCKER_CHECKPOINT_v0.9.0.zip",
+    "checkpoint_sha256": "7848bbe67d55463701812e145e0d6e457499c140648bc3b201a4d874827f2501",
+    "detached_manifest_sha256": "6b3a149048114d691708f45be4ed6d0279c080c69ce336024296c5d7c9c91ab9",
+    "resume_rule": "Do not rebuild EP1-EP6. Validate this exact HWS 3.5.0 archive at file level, rerun the supplied HWS_STATIC_CAPABILITY_PROBE.py and EP-7 integration tests, then resume EP-7 from the preserved checkpoint."
+  },
+  "promotion_rule": {
+    "archive_bytes_are_authoritative": true,
+    "status_promotion_by_rebuild": false,
+    "new_zip_required": false,
+    "governance_record_binds_existing_sha256": true
+  },
+  "finality": {
+    "decision": "ACCEPTED",
+    "effective_immediately": true,
+    "supersedes_candidate_governance_status": "PENDING_GOVERNANCE_ACCEPTANCE",
+    "does_not_auto_resume_private_account_work": true
+  }
+}

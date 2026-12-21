@@ -1,0 +1,30 @@
+{
+  "schema": "ELBA-V3-LEGACY-LOCAL-INSTALL-BOUNDARY-1",
+  "status": "PASS",
+  "subject_id": "hws-3.5-wheel",
+  "wheel": {
+    "filename": "hws32-3.5.0-py3-none-any.whl",
+    "sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "import_record": "migrations/import-manifests/hws-3.5-wheel.json"
+  },
+  "installation": {
+    "environment": "runtime/scratch/hws35-env",
+    "environment_tracked": false,
+    "workspace_local": true,
+    "python_version": "3.13.2",
+    "pip_version": "24.3.1",
+    "installed_distribution": "hws32",
+    "installed_version": "3.5.0",
+    "no_index": true,
+    "no_dependencies": true
+  },
+  "boundaries": {
+    "legacy_kernel_executed": false,
+    "simulation_executed": false,
+    "official_run_executed": false,
+    "protected_interpreter_executed": false,
+    "protected_root_modified": false,
+    "v3_qualification_inherited": false,
+    "authority_inferred": false
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/authority/signed-envelope.schema.json",
+  "title": "ELBA WORLD V3 Signed Envelope",
+  "type": "object",
+  "required": [
+    "envelope_ref",
+    "unsigned_content_sha256",
+    "signature",
+    "trust_policy_ref",
+    "verification_status"
+  ],
+  "properties": {
+    "envelope_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "unsigned_content_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "signature": {
+      "$ref": "https://schemas.elba.world/v3/authority/signature-envelope.schema.json"
+    },
+    "trust_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": [
+        "VALID",
+        "INVALID",
+        "UNVERIFIED",
+        "UNTRUSTED",
+        "REVOKED"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

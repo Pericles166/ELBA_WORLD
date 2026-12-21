@@ -1,0 +1,21 @@
+{
+  "revision_id": "fixture",
+  "harm_process_refs": [],
+  "affected_population_refs": [],
+  "responsibility_assertion_refs": [],
+  "aggregation_rules": {},
+  "source_condition_refs": [],
+  "access_policy_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "claim_restrictions": [],
+  "status": "DRAFT",
+  "provenance_refs": []
+}

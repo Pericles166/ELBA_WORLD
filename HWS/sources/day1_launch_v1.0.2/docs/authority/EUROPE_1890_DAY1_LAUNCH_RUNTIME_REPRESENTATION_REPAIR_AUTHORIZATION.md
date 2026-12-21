@@ -1,0 +1,172 @@
+# EUROPE-1890 DAY-1 LAUNCH PACKAGE v1.0.1 TARGETED RUNTIME REPRESENTATION REPAIR AUTHORIZATION
+
+Project: 厄尔巴岛世界
+
+Authority scope: **technical repair only — NO HISTORICAL EXECUTION**
+
+This authorization follows the independently verified technical failure package:
+
+`ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_TECHNICAL_FAILURE_001_v1.0.0(1).zip`  
+SHA-256: `5b88b9888b9558789333dede6dcfd6f22307c10f237fbe90c04374ae38cda6a1`
+
+Main Governance failure review:
+
+`EUROPE_1890_ACTUAL_RUN_001_TECHNICAL_FAILURE_MAIN_GOVERNANCE_REVIEW_v1.0.json`  
+SHA-256: `f31954da28b189c5a40f3bc7532d28daee2752a5f291de2278561ea8f32f237d`
+
+Defective predecessor Launch Package:
+
+`ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip`  
+SHA-256: `344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b`
+
+The failed attempt generated **0 valid ticks and 0 events**. Run 001 remains incomplete.
+
+## 1. Exact repair objective
+
+Produce a corrected sealed patch release:
+
+`ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.1.zip`
+
+The repair MUST address only the JSON↔runtime representation mismatch in the execution-manifest federate descriptor guard.
+
+The frozen HWS 3.5.0 Core MUST NOT be modified.
+
+The existing Launch Config MUST NOT be modified.
+
+The following identities MUST remain byte-for-byte / value-identical to v1.0.0:
+
+- HWS 3.5.0 release bytes and SHA;
+- Europe-1890 Capability Pack v1.3.0 bytes and SHA;
+- Day-0 actual realization;
+- Day-0 checkpoint;
+- authoritative seed;
+- parameters and parameter draws;
+- model-form selections;
+- actor residuals;
+- actor/perception state;
+- realization manifest;
+- HWS execution ID;
+- Execution Identity;
+- Launch Config and Launch Config SHA;
+- one-month first-batch scope.
+
+## 2. Required repair semantics
+
+Implement the compatibility repair at the sealed launcher boundary, not in HWS Core.
+
+The repair MUST be fail-closed and representation-only.
+
+Before constructing/running HWS Core, the launcher must:
+
+1. Construct the 31 runtime federates using the existing sealed `actual_federates()` path.
+2. Construct their runtime descriptors using the frozen HWS `federate_descriptor`.
+3. Compare each runtime descriptor against the stored `hws_execution_manifest.federates` descriptor.
+4. Permit normalization **only** for the known JSON container representation difference:
+   - `contract.reads`: JSON list ↔ runtime tuple
+   - `contract.writes`: JSON list ↔ runtime tuple
+5. All descriptor values and all other fields MUST match exactly, including:
+   - name and order;
+   - domain;
+   - module;
+   - class;
+   - cadence;
+   - implementation module SHA-256;
+   - implementation runtime SHA-256;
+   - stochastic_entities;
+   - canonical_status;
+   - every reads/writes member and order.
+6. If any mismatch exists beyond list-versus-tuple container type for those two fields, fail closed before constructing or advancing the official core.
+7. After the strict comparison passes, create an in-memory runtime-compatible execution-manifest copy whose only representation change is converting the two stored contract arrays to tuples, and pass that copy to HWS32Core.
+8. Prove that canonical JSON serialization of the runtime-compatible manifest is byte/semantic-equivalent to the original stored execution manifest and that its Execution ID remains unchanged.
+
+Do NOT solve this by replacing stored descriptors wholesale with newly generated runtime descriptors. That could mask a changed implementation hash or environment mismatch.
+
+## 3. Runtime environment hardening
+
+The repair audit must record:
+
+- Python implementation and exact version;
+- NumPy version;
+- operating platform;
+- all 31 runtime implementation hashes;
+- whether they match the frozen execution manifest.
+
+The current Launch Config says `CPython 3.11+`. Because `implementation_runtime_sha256` is derived from Python code-object bytecode, do not assume all CPython minor versions necessarily reproduce the same runtime hash.
+
+For v1.0.1 readiness, require the actual operator runtime to reproduce all frozen implementation-runtime hashes exactly. If it does not, STOP; do not normalize or bypass those differences.
+
+Do not change the frozen Execution ID merely to accommodate a different interpreter.
+
+## 4. Validator hardening
+
+Add a targeted pre-launch regression test that exercises the exact descriptor-comparison semantics used immediately before HWS32Core.tick, **without advancing the official project scheduler**.
+
+At minimum prove:
+
+- all 31 descriptors pass the representation-only compatibility bridge;
+- raw list/tuple mismatch is detected and classified;
+- changing a federate name is rejected;
+- changing order is rejected;
+- changing cadence is rejected;
+- changing module/class identity is rejected;
+- changing implementation module/runtime hash is rejected;
+- changing a reads/writes member is rejected;
+- adding/removing a reads/writes member is rejected;
+- changing stochastic_entities/canonical_status is rejected;
+- no actual project tick/event is generated by the validator.
+
+The exact defect that escaped v1.0.0 qualification must become a permanent regression test.
+
+## 5. Packaging
+
+Update only package metadata/build tooling as required for a patch release.
+
+Produce:
+
+- `ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.1.zip`
+- detached Manifest
+- detached Packaging/Repair Audit
+- detached SHA256SUMS
+- continuation checkpoint
+- readiness report
+- targeted repair regression report
+
+Clean-stage deterministic dual-build is required.
+
+The v1.0.1 audit must contain an explicit predecessor binding to:
+
+`344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b`
+
+and failure evidence binding to:
+
+`5b88b9888b9558789333dede6dcfd6f22307c10f237fbe90c04374ae38cda6a1`
+
+## 6. Hard prohibitions
+
+During this repair turn:
+
+- DO NOT invoke the official launcher in authorized execution mode.
+- DO NOT advance the official project scheduler.
+- DO NOT generate any 1891+ historical event.
+- DO NOT retry Run 001.
+- DO NOT modify HWS Core.
+- DO NOT modify Launch Config.
+- DO NOT modify seed/checkpoint/realization/actors/perceptions/parameters/model forms.
+- DO NOT reroll.
+- DO NOT grant or infer Canon.
+- DO NOT open Canonical Freeze.
+- DO NOT self-issue a new Day-1 Launch Authority.
+
+Synthetic/unit-level validator fixtures are permitted only if they do not advance the official actual-project state.
+
+## 7. Stop condition
+
+Normal successful stop:
+
+`EUROPE-1890 DAY-1 LAUNCH PACKAGE v1.0.1 REPAIRED — STOP FOR MAIN GOVERNANCE REVIEW`
+
+Return the sealed v1.0.1 package and all detached evidence to Main Governance.
+
+Do not execute Run 001 attempt 2.
+
+The original project-author `DAY-1 LAUNCH AUTHORIZED` decision remains substantively granted, but a new package-specific technical reauthorization will be issued only after Main Governance accepts the exact v1.0.1 SHA.

@@ -1,0 +1,99 @@
+{
+  "schema": "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION",
+  "version": "1.0",
+  "date": "2026-08-13",
+  "status": "PASS_ARCHITECTURE_BASELINE_COMPLETE",
+  "architecture_baseline": "FROZEN_FOR_EP1",
+  "pack_status": "NOT_QUALIFIED",
+  "canonical_freeze_gate": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+  "post_1890_simulation": "PROHIBITED",
+  "upstream": {
+    "boundary_state": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0",
+    "hws_core": "HWS_3.4.1"
+  },
+  "constraints": [
+    "CANON_PRECEDENCE",
+    "UNKNOWN_PRESERVATION",
+    "UNCERTAINTY_PRESERVATION",
+    "POST_1890_CONTAMINATION_BAN",
+    "INVALID_GERMAN_EMPIRE_TEMPLATE_BAN",
+    "INVALID_AUSTRIA_HUNGARY_TEMPLATE_BAN",
+    "INFLUENCE_NOT_SOVEREIGNTY",
+    "LEADERSHIP_NOT_OWNERSHIP",
+    "ACTOR_OFFICE_INSTITUTION_SEPARATION",
+    "EVIDENCE_BEFORE_PRECISION",
+    "HWS_FAIL_CLOSED"
+  ],
+  "vertical_slices": {
+    "VS1": {
+      "name": "Elba 1890 End-to-End Reference Slice",
+      "status": "NOT_YET_RUN"
+    },
+    "VS2": {
+      "name": "Central European Sovereignty Complex",
+      "actors": [
+        "AUT",
+        "PRU",
+        "GER_CONF",
+        "RHE_SYS",
+        "FRA_2E",
+        "BAV",
+        "SAX",
+        "WUR",
+        "HAN"
+      ],
+      "status": "NOT_YET_RUN"
+    }
+  },
+  "work_packages": [
+    "EP-0 Architecture & Qualification Specification",
+    "EP-1 Historical Evidence Base",
+    "EP-2 Political / Institutional Ontology",
+    "EP-3 Diplomatic System",
+    "EP-4 Economic / Fiscal / Industrial",
+    "EP-5 Military Capability",
+    "EP-6 Spatial / Operational",
+    "EP-7 HWS 3.4.1 Integration",
+    "EP-8 Historical Calibration / Day-0 Consistency",
+    "EP-9 Red-team & Independent Audit",
+    "EP-10 Release Gate"
+  ],
+  "qualification_pipeline": [
+    "NOT_BUILT",
+    "SCHEMA_DEFINED",
+    "EVIDENCE_INGESTED",
+    "PROVENANCE_VALIDATED",
+    "UNCERTAINTY_VALIDATED",
+    "CANON_CONSISTENT",
+    "HWS_INTEGRATED",
+    "TESTED",
+    "AUDITED",
+    "QUALIFIED"
+  ],
+  "release_levels": [
+    "NOT_QUALIFIED",
+    "PILOT_QUALIFIED",
+    "CAMPAIGN_CANDIDATE",
+    "CAMPAIGN_QUALIFIED"
+  ],
+  "ep0_exit_checks": {
+    "upstream_authority_fixed": true,
+    "invalid_old_pilot_removed": true,
+    "scope_defined": true,
+    "vertical_slices_defined": true,
+    "source_claim_schemas_specified": true,
+    "uncertainty_semantics_defined": true,
+    "identity_family_defined": true,
+    "authority_contract_defined": true,
+    "diplomatic_contract_defined": true,
+    "domain_contracts_defined": true,
+    "reality_inheritance_protocol_defined": true,
+    "qualification_matrix_defined": true,
+    "release_levels_defined": true,
+    "manifest_build_discipline_defined": true,
+    "test_architecture_defined": true,
+    "fail_closed_defined": true,
+    "simulation_remains_prohibited": true
+  },
+  "next_work_package": "EP-1_HISTORICAL_EVIDENCE_BASE"
+}

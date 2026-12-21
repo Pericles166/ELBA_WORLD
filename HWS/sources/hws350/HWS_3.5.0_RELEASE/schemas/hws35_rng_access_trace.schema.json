@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws35_rng_access_trace.schema.json",
+  "title": "HWS 3.4 semantic RNG access trace",
+  "type": "object",
+  "required": ["schema", "address_schema", "fidelity", "realization_id", "accesses", "trace_sha256"],
+  "properties": {
+    "schema": {"const": "HWS35-RNG-ACCESS-TRACE-1"},
+    "address_schema": {"const": "HWS-RNG-ADDRESS-1"},
+    "fidelity": {"enum": ["ROM", "DETAILED"]},
+    "realization_id": {"$ref": "#/$defs/sha256"},
+    "accesses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "address", "primitive", "primitive_value_sha256", "address_sha256",
+          "primitive_address_sha256"
+        ],
+        "properties": {
+          "address": {
+            "type": "object",
+            "required": [
+              "schema", "realization_id", "process", "process_version", "entity",
+              "counterparty", "time", "event", "channel", "draw_index"
+            ],
+            "properties": {
+              "schema": {"const": "HWS-RNG-ADDRESS-1"},
+              "realization_id": {"$ref": "#/$defs/sha256"},
+              "process": {"type": "string", "minLength": 1},
+              "process_version": {"type": "string", "minLength": 1},
+              "entity": {"type": "string"},
+              "counterparty": {"type": ["string", "null"]},
+              "time": {"type": "integer", "minimum": 0},
+              "event": {"type": "string", "minLength": 1},
+              "channel": {"type": "string", "minLength": 1},
+              "draw_index": {"type": "integer", "minimum": 0}
+            },
+            "additionalProperties": false
+          },
+          "primitive": {"type": "string", "minLength": 1},
+          "primitive_value_sha256": {"$ref": "#/$defs/sha256"},
+          "address_sha256": {"$ref": "#/$defs/sha256"},
+          "primitive_address_sha256": {"$ref": "#/$defs/sha256"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "trace_sha256": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+  "additionalProperties": false
+}

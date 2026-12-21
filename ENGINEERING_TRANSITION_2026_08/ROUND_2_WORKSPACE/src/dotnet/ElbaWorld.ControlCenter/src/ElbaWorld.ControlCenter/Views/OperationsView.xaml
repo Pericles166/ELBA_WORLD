@@ -1,0 +1,18 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.OperationsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Operations package validation execution admission receipts and Canon delivery">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Operations workflow sections"/>
+    <Grid Grid.Row="2"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+      <controls:LaneRibbon ItemsSource="{Binding Lanes}"/>
+      <TabControl Grid.Row="1" Margin="0,8,0,0" AutomationProperties.Name="Operations workbench tabs">
+        <TabItem Header="Package Intake"><ListBox ItemsSource="{Binding Items}"/></TabItem>
+        <TabItem Header="Validation Plan"><controls:PermissionBadge/></TabItem>
+        <TabItem Header="Execution"><TextBlock Text="Exact runtime, authority, branch, profile, input checkpoint, horizon, and live receipts." TextWrapping="Wrap"/></TabItem>
+        <TabItem Header="Review Export"><controls:ArtifactRefLink/></TabItem>
+        <TabItem Header="Canon Delivery"><TextBlock Text="Signed decision and exact branch/run/input/output hashes are required; naming never confers Canon." TextWrapping="Wrap"/></TabItem>
+        <TabItem Header="History"><ListBox ItemsSource="{Binding Items}"/></TabItem>
+      </TabControl>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

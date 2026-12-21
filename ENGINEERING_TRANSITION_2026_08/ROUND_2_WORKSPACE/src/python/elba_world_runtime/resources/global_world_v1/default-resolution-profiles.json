@@ -1,0 +1,153 @@
+{
+  "registry_id": "urn:elba:registry:resolution:v1",
+  "version": "1.0.0",
+  "dimensions": [
+    "temporal",
+    "spatial",
+    "actor",
+    "institutional",
+    "material",
+    "informational",
+    "causal",
+    "observational"
+  ],
+  "profiles": [
+    {
+      "id": "regional-internal-v1",
+      "vector": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "evidence_ceiling": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "causal_floor": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "global-aggregate-v1",
+      "vector": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "evidence_ceiling": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "causal_floor": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "global-latent-v1",
+      "vector": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "evidence_ceiling": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "causal_floor": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "boundary-exogenous-v1",
+      "vector": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "evidence_ceiling": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "causal_floor": [
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    }
+  ],
+  "hysteresis": {
+    "promotion_threshold": 0.75,
+    "demotion_threshold": 0.25,
+    "minimum_dwell_days": 90
+  }
+}

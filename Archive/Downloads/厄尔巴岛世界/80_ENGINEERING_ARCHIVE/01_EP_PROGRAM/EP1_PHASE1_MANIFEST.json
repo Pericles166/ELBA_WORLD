@@ -1,0 +1,151 @@
+{
+  "package": "ELBA_WORLD_EUROPE_1890_EP1_PHASE1",
+  "version": "1.0.1",
+  "build_date": "2026-08-13",
+  "status": "EP1_PHASE1_HARDENING_PASS",
+  "work_package": "EP-1_HISTORICAL_EVIDENCE_BASE",
+  "phase": "PHASE_1_HARDENING",
+  "authority": [
+    "PROJECT_CANON_CONTEXT.md@2026-08-13",
+    "PROJECT_STATE_2026-08-13.md",
+    "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0",
+    "EUROPE_1890_ROADMAP_v2.0",
+    "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0",
+    "EUROPE_1890_WORK_HANDOFF_v1.0",
+    "HWS_3.4.1_FINAL_ACCEPTANCE.json",
+    "CONTROLLED_TERMINOLOGY.md"
+  ],
+  "counts": {
+    "schemas": 6,
+    "empty_baselines": 6,
+    "acquisition_plans": 2,
+    "sources": 0,
+    "claims": 0,
+    "uncertainties": 0,
+    "entity_identities": 0,
+    "provenance_records": 0,
+    "reality_inheritance_reviews": 0,
+    "unresolved_conflicts": 0,
+    "canon_conflicts": 0
+  },
+  "qualification": {
+    "phase_1": "PASS",
+    "phase_1_hardening": "PASS",
+    "europe_1890_pack": "NOT_QUALIFIED",
+    "pilot_qualification": "NOT_YET_RUN",
+    "canonical_freeze_gate": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+    "post_1890_simulation": "PROHIBITED"
+  },
+  "files": [
+    {
+      "path": "EP1_PHASE1_STATUS.json",
+      "bytes": 3265,
+      "sha256": "2366b293c2e6a1e732e85210f6172ec9e21f5c9db8d041a4264a1038d2bf926c"
+    },
+    {
+      "path": "EP1_PHASE1_STATUS.md",
+      "bytes": 3587,
+      "sha256": "51c656b9a91b2e86ea6274b4aa7b29c06e62596b60676a350ac106b18b3fc5fb"
+    },
+    {
+      "path": "EP1_PHASE1_VALIDATION.json",
+      "bytes": 1306,
+      "sha256": "2e2194ebdd04ee10100b6613082dc66ffe081d1776be91269390f359c88c06d3"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2033,
+      "sha256": "da52a2aa44b65799157354dfa957f7d0f398ce82c7d5305ff2138c95f9251b20"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "44e161e4495cac2cf7858043e9e6418e9579f0ddcfae826f9a372622968ce066"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 2475,
+      "sha256": "aaaa8d19b7f81d03caeaa7d67ef1b1fae93817d279fb72c83a91bee3e1d89d4e"
+    },
+    {
+      "path": "package.json",
+      "bytes": 539,
+      "sha256": "c62c36b79f79a9357e28355cac6e4cff199e697d1c4eac81543e9292bd0d2881"
+    },
+    {
+      "path": "plans/VS-1_ELBA_1890_EVIDENCE_ACQUISITION_PLAN_v1.0.md",
+      "bytes": 8016,
+      "sha256": "42db5aa27e74030a77e88b100c79b15b0bab4132691f1ccf3f546c3882e25039"
+    },
+    {
+      "path": "plans/VS-2_CENTRAL_EUROPE_SOVEREIGNTY_COMPLEX_EVIDENCE_ACQUISITION_PLAN_v1.0.md",
+      "bytes": 9897,
+      "sha256": "654548d1c89d76437506225d1cee050234bc2948cc4a1267341e902aff5932a3"
+    },
+    {
+      "path": "registries/claim_ledger.json",
+      "bytes": 867,
+      "sha256": "67561553a772995f45394ff8f24cbe985f480cd98260a43d46c726f9b7643da2"
+    },
+    {
+      "path": "registries/entity_identity_registry.json",
+      "bytes": 522,
+      "sha256": "8897978cdef4a573b35d3f1939d710be8db0d7a2042bc6764f5d6c43ccdfa498"
+    },
+    {
+      "path": "registries/provenance_registry.json",
+      "bytes": 842,
+      "sha256": "522d1dfda093a40c95d94fd76df46918dd80917c5e585700d1a057dbc991458c"
+    },
+    {
+      "path": "registries/reality_inheritance_review_ledger.json",
+      "bytes": 654,
+      "sha256": "8c264a9d543b9f986c00cdd28bc8dffef0bede894964869e5d3b8e5115fee7e9"
+    },
+    {
+      "path": "registries/source_registry.json",
+      "bytes": 504,
+      "sha256": "8dc678bb829d95b82b9cf6454565880cd32740f50fdd31f402b777d112fcce39"
+    },
+    {
+      "path": "registries/uncertainty_registry.json",
+      "bytes": 840,
+      "sha256": "34618394b56994e2ed2e0c7db15fb166ce32309cc13f44b88d2e1b6ab7ed3d71"
+    },
+    {
+      "path": "schemas/claim.schema.json",
+      "bytes": 9307,
+      "sha256": "797317844f1d8b7bf5f4e64acb374d32c98635f14f85d371ecec4712a6aa5ba4"
+    },
+    {
+      "path": "schemas/entity_identity.schema.json",
+      "bytes": 5682,
+      "sha256": "39bd2cae890f3c49cd0e574530ce3fc7c59c24db734453ae52e8da933d8ef349"
+    },
+    {
+      "path": "schemas/provenance.schema.json",
+      "bytes": 8497,
+      "sha256": "91fe796200d0d9506f13452c4ac6f49e5377a29edef3d7e21bac0d20184d08dd"
+    },
+    {
+      "path": "schemas/reality_inheritance_review.schema.json",
+      "bytes": 7164,
+      "sha256": "b13098f931689e054480c84e07c746c2038f298b1a6f1fcf7dfffd1a3ee2324e"
+    },
+    {
+      "path": "schemas/source.schema.json",
+      "bytes": 7443,
+      "sha256": "d1ae263029755ba40ad96bdc2c1adc68bd877c5802c739bb9805250d6c7e33ed"
+    },
+    {
+      "path": "schemas/uncertainty.schema.json",
+      "bytes": 12879,
+      "sha256": "e1826b055ad4fbaaeaeefac73782a294a014665a8f045cd2be952f10380acf85"
+    },
+    {
+      "path": "tests/validate_ep1_phase1.mjs",
+      "bytes": 35039,
+      "sha256": "a14eba15f65bd1b85d61ec3727f5d13a2df92bf364e45a56b1ff0f084153460c"
+    }
+  ]
+}

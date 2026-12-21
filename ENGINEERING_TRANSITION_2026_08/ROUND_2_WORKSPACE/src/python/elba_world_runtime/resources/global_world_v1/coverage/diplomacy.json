@@ -1,0 +1,230 @@
+{
+  "coverage_manifest_id": "urn:elba:coverage:diplomacy:v1",
+  "version": "1.0.0",
+  "domain": "diplomacy",
+  "valid_interval": {
+    "start": "1891-01-01",
+    "end": null
+  },
+  "covered_nodes": [
+    {
+      "node_id": "european-core-network",
+      "representation_class": "INTERNAL",
+      "resolution_profile_id": "regional-internal-v1"
+    },
+    {
+      "node_id": "qing-china",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "japan",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "korea-joseon",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "united-states",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "canada",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "mexico",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "brazil",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "southern-cone",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "andean-america",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "caribbean",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "americas",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "north-africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "west-africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "central-africa",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "east-africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "southern-africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "ottoman-middle-east",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "persia",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "british-india",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "southeast-asia",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "maritime-asia",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "central-asia",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "asia-outside-europe",
+      "representation_class": "AGGREGATE",
+      "resolution_profile_id": "global-aggregate-v1"
+    },
+    {
+      "node_id": "oceania",
+      "representation_class": "LATENT",
+      "resolution_profile_id": "global-latent-v1"
+    },
+    {
+      "node_id": "world-oceans",
+      "representation_class": "EXOGENOUS",
+      "resolution_profile_id": "boundary-exogenous-v1"
+    }
+  ],
+  "covered_edges": [
+    {
+      "edge_id": "diplomacy:europe-americas",
+      "source_id": "european-core-network",
+      "target_id": "americas",
+      "representation_class": "ADAPTER",
+      "reciprocity_rule_id": "diplomacy:reciprocal-v1",
+      "direction": "BIDIRECTIONAL"
+    },
+    {
+      "edge_id": "diplomacy:europe-africa",
+      "source_id": "european-core-network",
+      "target_id": "africa",
+      "representation_class": "ADAPTER",
+      "reciprocity_rule_id": "diplomacy:reciprocal-v1",
+      "direction": "BIDIRECTIONAL"
+    },
+    {
+      "edge_id": "diplomacy:europe-asia",
+      "source_id": "european-core-network",
+      "target_id": "asia-outside-europe",
+      "representation_class": "ADAPTER",
+      "reciprocity_rule_id": "diplomacy:reciprocal-v1",
+      "direction": "BIDIRECTIONAL"
+    }
+  ],
+  "boundary_interfaces": [
+    {
+      "flow_id": "diplomacy:europe-americas",
+      "source_id": "european-core-network",
+      "target_id": "americas",
+      "direction": "BIDIRECTIONAL",
+      "units": "diplomacy:governed-unit-v1",
+      "cadence": "EVENT_OR_MONTHLY",
+      "reciprocity_rule_id": "diplomacy:reciprocal-v1",
+      "uncertainty_id": "uncertainty:diplomacy:boundary",
+      "residual_account_id": "residual:diplomacy:global",
+      "promotion_trigger": "trigger:diplomacy:materiality"
+    },
+    {
+      "flow_id": "diplomacy:europe-africa",
+      "source_id": "european-core-network",
+      "target_id": "africa",
+      "direction": "BIDIRECTIONAL",
+      "units": "diplomacy:governed-unit-v1",
+      "cadence": "EVENT_OR_MONTHLY",
+      "reciprocity_rule_id": "diplomacy:reciprocal-v1",
+      "uncertainty_id": "uncertainty:diplomacy:boundary",
+      "residual_account_id": "residual:diplomacy:global",
+      "promotion_trigger": "trigger:diplomacy:materiality"
+    },
+    {
+      "flow_id": "diplomacy:europe-asia",
+      "source_id": "european-core-network",
+      "target_id": "asia-outside-europe",
+      "direction": "BIDIRECTIONAL",
+      "units": "diplomacy:governed-unit-v1",
+      "cadence": "EVENT_OR_MONTHLY",
+      "reciprocity_rule_id": "diplomacy:reciprocal-v1",
+      "uncertainty_id": "uncertainty:diplomacy:boundary",
+      "residual_account_id": "residual:diplomacy:global",
+      "promotion_trigger": "trigger:diplomacy:materiality"
+    }
+  ],
+  "residual_accounts": [
+    "residual:diplomacy:global"
+  ],
+  "known_omissions": [
+    {
+      "description": "Sub-aggregate historical detail is incomplete by design",
+      "causal_effect": "Potential initiation/feedback within aggregate",
+      "treatment": "Explicit aggregate or latent boundary with uncertainty and promotion trigger",
+      "uncertainty_id": "uncertainty:diplomacy:boundary"
+    }
+  ],
+  "closure_metrics": {
+    "unresolved_material_flow": 0,
+    "unrepresented_actor_initiation": 1,
+    "unclosed_feedback": 1,
+    "unknown_reciprocity": 0,
+    "residual_magnitude": 0,
+    "evidence_limitation": 1
+  },
+  "qualification_ref": null
+}

@@ -1,0 +1,108 @@
+{
+  "artifact_id": "EUROPE1890-RUN001-ATTEMPT3-INPUT-HASH-TREE",
+  "artifact_version": "1.0.0",
+  "attempt": 3,
+  "leaves": [
+    {
+      "bytes": 80329373,
+      "id": "migration_package",
+      "included_in_result_package": false,
+      "path": "ELBA_WORLD_PRIVATE_ACCOUNT_CANONICAL_SIMULATION_HANDOFF_v1.0.zip",
+      "sha256": "54133b93ee12fcab461f4c816570e041c12141a94b7d50c232f4f5fb51dfaab9"
+    },
+    {
+      "bytes": 58039511,
+      "id": "attempt3_handoff",
+      "included_in_result_package": false,
+      "path": "ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_3_WORK_HANDOFF.zip",
+      "sha256": "e13db8eb58e46b5753d8c9b926101304caaebd2273bd51a78b6d661c9b29e094"
+    },
+    {
+      "bytes": 499540,
+      "id": "hws_core",
+      "included_in_result_package": false,
+      "path": "HWS_3.5.0_RELEASE.zip",
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+    },
+    {
+      "bytes": 18436228,
+      "id": "capability_pack",
+      "included_in_result_package": false,
+      "path": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d"
+    },
+    {
+      "bytes": 40234686,
+      "id": "launch_package",
+      "included_in_result_package": false,
+      "path": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+      "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c"
+    },
+    {
+      "bytes": 2431,
+      "id": "campaign_acceptance",
+      "included_in_result_package": true,
+      "path": "00_AUTHORITY/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.1.json",
+      "sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b"
+    },
+    {
+      "bytes": 3990,
+      "id": "corrective_addendum",
+      "included_in_result_package": true,
+      "path": "00_AUTHORITY/ELBA_WORLD_PRE_SIMULATION_BASELINE_CORRECTIVE_ADDENDUM_v1.0.1.json",
+      "sha256": "81c4312664a1bd91831b0246b1d9be86a9b103b6aa2bc07d433e053b8cf25a27"
+    },
+    {
+      "bytes": 2567,
+      "id": "launch_authority",
+      "included_in_result_package": true,
+      "path": "00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_AUTHORITY_v1.0.2.json",
+      "sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a"
+    },
+    {
+      "bytes": 6241,
+      "id": "attempt3_authorization",
+      "included_in_result_package": true,
+      "path": "00_AUTHORITY/EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_3_AUTHORIZATION.md",
+      "sha256": "28540993203bdbfebf56fb3bbbbd5affa5f876a8e92065d6fc732de445450227"
+    },
+    {
+      "bytes": 2950,
+      "id": "execution_identity",
+      "included_in_result_package": true,
+      "path": "01_IDENTITIES/EUROPE1890_EXECUTION_IDENTITY.json",
+      "sha256": "f2519785cab73892db9bdd05c7c38e46ce3e19db4a6a41dca1319f4090c9efe1"
+    },
+    {
+      "bytes": 41317,
+      "id": "launch_config",
+      "included_in_result_package": true,
+      "path": "01_IDENTITIES/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+      "sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+    },
+    {
+      "bytes": 33932262,
+      "id": "prelaunch_checkpoint",
+      "included_in_result_package": false,
+      "path": "checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+      "sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0"
+    },
+    {
+      "bytes": 1066,
+      "id": "authoritative_seed",
+      "included_in_result_package": true,
+      "path": "01_IDENTITIES/EUROPE1890_ACTUAL_REALIZATION_SEED.json",
+      "sha256": "ce75955b65d265332ae0b52f87fd1213b04113e9bd6d48a4baebe3a585cdb662"
+    },
+    {
+      "bytes": 9653,
+      "id": "sealed_launcher",
+      "included_in_result_package": false,
+      "path": "tools/prelaunch/launch_actual_realization.py",
+      "sha256": "092019867a30b3567be0ea2b3d7f474a531beadeaafc54e303b4778a36292159"
+    }
+  ],
+  "root_sha256": "b4acb219aece9d7213b3065292db52a606bdd0fbfd534bb468a5e12d9469676a",
+  "run_id": "EUROPE1890-ACTUAL-RUN-001",
+  "schema": "EUROPE1890-RUN001-ATTEMPT3-INPUT-HASH-TREE-1"
+}

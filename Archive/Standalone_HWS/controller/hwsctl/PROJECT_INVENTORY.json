@@ -1,0 +1,212 @@
+{
+  "schema": "HWSCTL-PROJECT-INVENTORY-1",
+  "version": "1.1.0",
+  "file_count": 41,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 55,
+      "sha256": "40caf1bb2cb166b7c487f7ab70149247a8d52fcb7952edc0dcdb41c830843790"
+    },
+    {
+      "path": "ARCHITECTURE.md",
+      "bytes": 590,
+      "sha256": "0eff189d135e414e18db7d6ffa2793ffe6b80bb692b531dba5faa27eaa4fa377"
+    },
+    {
+      "path": "README.md",
+      "bytes": 485,
+      "sha256": "a169ee32665e47b3c785bfb2fa97b6f8acc484b467f5c05aaa414f37232ed801"
+    },
+    {
+      "path": "examples/noncanonical_run_example.json",
+      "bytes": 1029,
+      "sha256": "dd942a68a0a1b3d4f1cd4b429ccc35ebc2e9b02b8ed24ed3cf28728d10df5bb1"
+    },
+    {
+      "path": "examples/replay_current.json",
+      "bytes": 322,
+      "sha256": "f4b31a9c7af0800f778c8b6e1a790d70d52463a7772ab187c305e02bc2c3c053"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 496,
+      "sha256": "65526538e6a6ae47827415c7e0eed960fcca6001d029213d2246c27c9fc9596f"
+    },
+    {
+      "path": "scripts/README.md",
+      "bytes": 526,
+      "sha256": "4640ea9ee974f7fab83432b7c58eabcf92428afa35f1f50b513a489fcc91d0fd"
+    },
+    {
+      "path": "src/hwsctl/__init__.py",
+      "bytes": 22,
+      "sha256": "2c6550c83b1689f7400a8eeacedc1bf115961ddb3513bb90f99a83f12023cb0e"
+    },
+    {
+      "path": "src/hwsctl/__main__.py",
+      "bytes": 48,
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "path": "src/hwsctl/bootstrap.py",
+      "bytes": 3284,
+      "sha256": "bfe0da7b02c6034b07dfaf21b71710e03dfba596040b5d22506dec1cbf888dbd"
+    },
+    {
+      "path": "src/hwsctl/child/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hwsctl/child/one_month_runner.py",
+      "bytes": 3099,
+      "sha256": "779954fc997b1b3fe21056522964a0e8b0d9097c0110a723657873e979e41d1c"
+    },
+    {
+      "path": "src/hwsctl/cli.py",
+      "bytes": 3537,
+      "sha256": "facf81bd41b7c0c7ab8c7882613778e283bed86f23503e08dc730af82e065f87"
+    },
+    {
+      "path": "src/hwsctl/compare.py",
+      "bytes": 1297,
+      "sha256": "80135c4283caf29039948cea77891d99589259b43427e5ae570885896007b38b"
+    },
+    {
+      "path": "src/hwsctl/config.py",
+      "bytes": 2012,
+      "sha256": "71ab2c455e59c3b810a3141cdb4b61ab12996c9840860eda98647ea9bc2dcf7b"
+    },
+    {
+      "path": "src/hwsctl/defaults/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hwsctl/defaults/continuation_qualification_v1.0.json",
+      "bytes": 8488,
+      "sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f"
+    },
+    {
+      "path": "src/hwsctl/defaults/controller_qualification_authority_v1.0.0.json",
+      "bytes": 1221,
+      "sha256": "c628e4a55c78ace3912170b63f2738cb748373c1e31e3845a9f58ba6842108fe"
+    },
+    {
+      "path": "src/hwsctl/defaults/europe1890.json",
+      "bytes": 5310,
+      "sha256": "8b3628bab857d559384c839f7bf9b97c8432842d54cc36bbb6452d6fa055a5bb"
+    },
+    {
+      "path": "src/hwsctl/defaults/january_canon_decision_v1.0.json",
+      "bytes": 6903,
+      "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859"
+    },
+    {
+      "path": "src/hwsctl/defaults/official_mode_activation_authority_v1.0.json",
+      "bytes": 2002,
+      "sha256": "ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8"
+    },
+    {
+      "path": "src/hwsctl/defaults/standing_delegation_v1.0.json",
+      "bytes": 5857,
+      "sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6"
+    },
+    {
+      "path": "src/hwsctl/defaults/windows_platform_qualification_v1.0.0.json",
+      "bytes": 6094,
+      "sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32"
+    },
+    {
+      "path": "src/hwsctl/doctor.py",
+      "bytes": 4086,
+      "sha256": "eb9104a7f90aa36877e863a357eb0a2700b8b30e401086ebf8443e2d818b6e81"
+    },
+    {
+      "path": "src/hwsctl/errors.py",
+      "bytes": 424,
+      "sha256": "01cf9c6d9c2696751a189b1a47c40bd7382bfd38bd84bc37a48348c5932b3c9e"
+    },
+    {
+      "path": "src/hwsctl/evidence.py",
+      "bytes": 2555,
+      "sha256": "64c77baf482747a6651f27e7b41471b333bd9b23c8527968bdd7ed4c9abbc6ec"
+    },
+    {
+      "path": "src/hwsctl/execution.py",
+      "bytes": 12812,
+      "sha256": "ef16444b6d2d3dffd1b42d6ad55789cb645fbdb4e5ced47e2d269833394ff324"
+    },
+    {
+      "path": "src/hwsctl/jobs.py",
+      "bytes": 5326,
+      "sha256": "d95b4595fdcdec9d1b00e7e5a685800d4d562f67c277a3e72665cec6d5ce3f49"
+    },
+    {
+      "path": "src/hwsctl/official_policy.py",
+      "bytes": 23037,
+      "sha256": "2e7679566b1deedd7aeb53cd1433bf5057b35aa9ae543f0f8f641ef4903509db"
+    },
+    {
+      "path": "src/hwsctl/qualification.py",
+      "bytes": 8469,
+      "sha256": "78649cc29cea266119b7d2f154e8c167267518209fb33ecac3510ddb116c1766"
+    },
+    {
+      "path": "src/hwsctl/replay.py",
+      "bytes": 1277,
+      "sha256": "2cdf188cda32b833e60fbae86dc5e110cf485c80fac27caa7717d9d14be58e6f"
+    },
+    {
+      "path": "src/hwsctl/runtime.py",
+      "bytes": 1907,
+      "sha256": "6d5594f150970257ff8e5db77ec7b5bf582dcd23aff402dddedd9f24494cb9e5"
+    },
+    {
+      "path": "src/hwsctl/schemas/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/hwsctl/schemas/job.schema.json",
+      "bytes": 1622,
+      "sha256": "012a33bb0345a361eed07538796d670a72451b2b586c7e7226e6eb15e6a45682"
+    },
+    {
+      "path": "src/hwsctl/schemas/official_month_authority.schema.json",
+      "bytes": 1871,
+      "sha256": "b4e8cd790a8ff3ac34e3db9cd7d2cfd61e6854c981446bbb55595dcf72065eda"
+    },
+    {
+      "path": "src/hwsctl/schemas/result.schema.json",
+      "bytes": 183,
+      "sha256": "1a10eab8409cf153aff4dadfd74ea8adde28854535787241a203069bff9edc41"
+    },
+    {
+      "path": "src/hwsctl/status.py",
+      "bytes": 1419,
+      "sha256": "cb4c4eb0fdbe01b8d983a306c1fcd72de3a37c78aabe85246af0e706168767a5"
+    },
+    {
+      "path": "src/hwsctl/util.py",
+      "bytes": 1985,
+      "sha256": "c393bad41a6493a67c6e2badab6b97be0059c65f490cdee3cd74c323f80e674e"
+    },
+    {
+      "path": "tests/test_bootstrap.py",
+      "bytes": 798,
+      "sha256": "a50208c3fc5741d5588fec48655da3c3119daf41480e3ce7c830cfa4d7046af7"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "bytes": 687,
+      "sha256": "d3f509ad8eb5088353ae890e054f63e6d039a36a306abd4373e892e8045d5804"
+    },
+    {
+      "path": "tests/test_jobs.py",
+      "bytes": 2123,
+      "sha256": "2f5f2de3b97ce8b07d9fdfb32597538d2e044e0c66b8f52d3e6739da41cffb07"
+    }
+  ]
+}

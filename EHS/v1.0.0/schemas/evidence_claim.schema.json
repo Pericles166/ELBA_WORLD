@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHS Historical Evidence Claim",
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "research_question_id",
+    "claim",
+    "epistemic_class",
+    "evidence_refs",
+    "precision"
+  ],
+  "properties": {
+    "schema": {
+      "const": "EHS-EVIDENCE-CLAIM-1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "research_question_id": {
+      "type": "string"
+    },
+    "claim": {
+      "type": "string"
+    },
+    "epistemic_class": {
+      "enum": [
+        "DOCUMENTED",
+        "CORROBORATED",
+        "STRONGLY_INFERRED",
+        "PROVISIONAL_INFERENCE",
+        "UNAVAILABLE",
+        "MODEL_ONLY"
+      ]
+    },
+    "evidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "counterevidence_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "precision": {
+      "type": "object",
+      "required": [
+        "ontic",
+        "evidential",
+        "narrative"
+      ],
+      "properties": {
+        "ontic": {
+          "type": "string"
+        },
+        "evidential": {
+          "type": "string"
+        },
+        "narrative": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "actor_horizon_relevant": {
+      "type": "boolean"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

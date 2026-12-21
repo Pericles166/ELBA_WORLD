@@ -1,0 +1,112 @@
+{
+  "actual_project_tick_count": 0,
+  "artifact_id": "EUROPE1890-PRELAUNCH-INDEPENDENT-VALIDATION",
+  "artifact_version": "1.0.2",
+  "check_count": 12,
+  "checks": [
+    {
+      "check_id": "X-01",
+      "evidence": {
+        "hws_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+        "members_verified": 328
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-02",
+      "evidence": {
+        "authority_admission_authorization_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+        "day0_authorization_sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82",
+        "historical_v1_3_0_acceptance_sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458",
+        "technical_failure_002_review_sha256": "a8de7f1434920e8cf3fae45629ce2a2d3eba7b7d6d06c95532e423a2c02ebeab"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-03",
+      "evidence": {
+        "full_integer": true,
+        "seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-04",
+      "evidence": {
+        "precommit_sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-05",
+      "evidence": {
+        "draw_records": 679,
+        "future_draws": 0
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-06",
+      "evidence": {
+        "actor_residuals": 585,
+        "forms": 10,
+        "parameters": 77
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-07",
+      "evidence": {
+        "events": 0,
+        "ticks": 0,
+        "time": "1890-12-31T23:59:59"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-08",
+      "evidence": {
+        "checkpoint_file_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+        "restore_semantics": "GENESIS_IDENTICAL"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-09",
+      "evidence": {
+        "authorization": "NOT_GRANTED",
+        "launch_config_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-10",
+      "evidence": {
+        "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+        "input_tree_root_sha256": "8e32155401b79cdc586979fbabad4d66324c05eb6c1946af0e17f987d59e9322"
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-11",
+      "evidence": {
+        "candidate_seed_count": 1,
+        "no_future_peek": true
+      },
+      "status": "PASS"
+    },
+    {
+      "check_id": "X-12",
+      "evidence": {
+        "materializer_scheduler_tokens": 0
+      },
+      "status": "PASS"
+    }
+  ],
+  "future_outcomes_inspected": false,
+  "generated_on": "2026-08-14",
+  "independence": "STANDARD_LIBRARY_ONLY_NO_PROJECT_HELPER_IMPORTS",
+  "pass_count": 12,
+  "schema": "EUROPE1890-PRELAUNCH-INDEPENDENT-VALIDATION-1",
+  "status": "PASS_INDEPENDENT_STDLIB_VALIDATION"
+}

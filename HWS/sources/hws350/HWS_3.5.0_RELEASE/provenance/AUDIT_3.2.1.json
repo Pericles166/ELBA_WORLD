@@ -1,0 +1,240 @@
+{
+  "schema": "HWS321-INDEPENDENT-AUDIT-1",
+  "release": "3.2.1",
+  "audit_passed_for_corrective_release": true,
+  "canonical_qualification": "NOT_QUALIFIED",
+  "canonical_campaigns_permitted": false,
+  "checks": [
+    {
+      "check_id": "version.single_identity",
+      "passed": true,
+      "evidence": {
+        "runtime": "3.2.1",
+        "VERSION": "3.2.1",
+        "pyproject": "3.2.1",
+        "parameter_registry": "3.2.1",
+        "model_form_registry": "3.2.1",
+        "state_schema": "3.2.1",
+        "partial_plan_schema": "3.2.1",
+        "release_validation": "3.2.1",
+        "release_manifest": "3.2.1"
+      }
+    },
+    {
+      "check_id": "qualification.withdrawn",
+      "passed": true,
+      "evidence": {
+        "validation": "NOT_QUALIFIED",
+        "manifest": "NOT_QUALIFIED"
+      }
+    },
+    {
+      "check_id": "freeze.policy",
+      "passed": true,
+      "evidence": "DISABLED_PENDING_HWS_3_3_REALIZATION_INTEGRITY"
+    },
+    {
+      "check_id": "partial_plan.parameter_coverage",
+      "passed": true,
+      "evidence": {
+        "registered_count": 77,
+        "explicit_count": 6,
+        "missing": [
+          "actors.foreign_observation_noise",
+          "actors.memory_decay",
+          "actors.observation_noise",
+          "actors.perception_persistence",
+          "actors.policy_inertia",
+          "conflict.crisis_threshold",
+          "conflict.deescalation_threshold",
+          "conflict.monthly_shock_sd",
+          "conflict.termination_exhaustion",
+          "conflict.war_threshold",
+          "diplomacy.armament_threat",
+          "diplomacy.cooperation_trust",
+          "diplomacy.dispute_threat",
+          "diplomacy.hostility_trust",
+          "diplomacy.threat_persistence",
+          "diplomacy.trade_trust",
+          "diplomacy.trust_persistence",
+          "economy.capital_elasticity",
+          "economy.demand_energy_drag",
+          "economy.demand_finance_drag",
+          "economy.demand_food_drag",
+          "economy.demand_health_drag",
+          "economy.demand_war_drag",
+          "economy.depreciation_rate",
+          "economy.energy_inflation_response",
+          "economy.food_inflation_response",
+          "economy.inflation_persistence",
+          "economy.inflation_target",
+          "economy.investment_output_response",
+          "economy.investment_stress_response",
+          "economy.money_inflation_response",
+          "economy.okun_response",
+          "economy.output_shock_sd",
+          "economy.phillips_response",
+          "economy.reconstruction_impulse",
+          "economy.tfp_knowledge_response",
+          "finance.bank_recapitalization",
+          "finance.crisis_rate_relief",
+          "finance.debt_response",
+          "finance.money_persistence",
+          "finance.money_potential_growth",
+          "finance.money_stress_response",
+          "finance.neutral_real_rate",
+          "finance.npl_recession_response",
+          "finance.npl_resolution_rate",
+          "finance.npl_response",
+          "finance.output_gap_response",
+          "finance.policy_adjustment",
+          "finance.stress_shock_sd",
+          "finance.taylor_inflation",
+          "finance.taylor_output",
+          "fiscal.cyclical_stabilizer",
+          "fiscal.debt_feedback_threshold",
+          "fiscal.distress_threshold",
+          "fiscal.health_cost",
+          "fiscal.military_cost",
+          "fiscal.reconstruction_cost",
+          "fiscal.restructuring_haircut",
+          "fiscal.spending_feedback",
+          "military.mobilization_adjustment",
+          "military.peacetime_personnel_share",
+          "military.personnel_adjustment",
+          "military.threat_personnel_response",
+          "peace.demobilization_pace",
+          "peace.execution_base",
+          "peace.execution_capacity",
+          "peace.execution_transport",
+          "politics.crisis_cooldown",
+          "politics.crisis_threshold",
+          "politics.resolution_threshold",
+          "politics.transition_temperature"
+        ],
+        "unknown": [],
+        "coverage_fraction": 0.07792207792207792
+      }
+    },
+    {
+      "check_id": "partial_plan.model_form_coverage",
+      "passed": true,
+      "evidence": {
+        "registered_domain_count": 10,
+        "explicit_domain_count": 1,
+        "missing_domains": [
+          "actors",
+          "conflict",
+          "demography",
+          "diplomacy",
+          "finance",
+          "fiscal",
+          "health",
+          "politics",
+          "technology"
+        ],
+        "unknown_domains": [],
+        "coverage_fraction": 0.1
+      }
+    },
+    {
+      "check_id": "partial_plan.rng_trace_absent",
+      "passed": true,
+      "evidence": {
+        "detailed_inventory_count": 10,
+        "rom_shared_mapping_count": 2,
+        "rom_shared_mappings": [
+          "economy.output",
+          "finance.stress"
+        ],
+        "without_rom_shared_mapping": [
+          "actors.choice",
+          "actors.observation",
+          "agriculture.harvest",
+          "conflict.escalation",
+          "enterprise.innovation",
+          "environment.weather",
+          "technology.adoption",
+          "technology.knowledge"
+        ],
+        "complete_access_trace": "ABSENT",
+        "counter_schema_version": "UNBOUND"
+      }
+    },
+    {
+      "check_id": "source.no_declared_counter_identity",
+      "passed": true,
+      "evidence": "searched all hws32 Python sources"
+    },
+    {
+      "check_id": "source.no_implicit_qualified_federate_default",
+      "passed": true,
+      "evidence": "FederateContract defaults to unassessed"
+    },
+    {
+      "check_id": "freeze.interlock_cannot_be_omitted",
+      "passed": true,
+      "evidence": {
+        "passed": false,
+        "missing": [
+          "release_manifest",
+          "campaign_manifest",
+          "realization_plan",
+          "detailed_trace_manifest",
+          "replay_report",
+          "state_audit_report",
+          "evidence_coverage_report",
+          "model_form_report",
+          "epistemic_report",
+          "rdm_report",
+          "rom_detailed_consistency",
+          "confidence_report",
+          "issue_ledger",
+          "final_state",
+          "canonical_freeze_disabled_pending_hws_3_3_realization_integrity"
+        ],
+        "checks": [
+          {
+            "check_id": "release.canonical_freeze_policy",
+            "passed": false,
+            "detail": "DISABLED_PENDING_HWS_3_3_REALIZATION_INTEGRITY"
+          }
+        ]
+      }
+    },
+    {
+      "check_id": "freeze.forged_certificate_rejected",
+      "passed": true,
+      "evidence": "HWS 3.2.1 cannot issue a Canonical certificate: DISABLED_PENDING_HWS_3_3_REALIZATION_INTEGRITY"
+    },
+    {
+      "check_id": "issues.counts_not_suppressed",
+      "passed": true,
+      "evidence": {
+        "blockers": 3,
+        "critical": 2
+      }
+    },
+    {
+      "check_id": "archive.no_generated_caches",
+      "passed": true,
+      "evidence": []
+    },
+    {
+      "check_id": "release.validation_passed",
+      "passed": true,
+      "evidence": {
+        "tests": "..................................                                       [100%]\n34 passed in 63.33s (0:01:03)",
+        "detailed_replay": true
+      }
+    }
+  ],
+  "finding_counts": {
+    "checks": 13,
+    "failed": 0,
+    "unresolved_blockers": 3,
+    "unresolved_critical": 2
+  },
+  "conclusion": "HWS 3.2.1 is qualified only as a corrective non-Canonical release; HWS 3.3 remains blocked on complete realization integrity.",
+  "audit_sha256": "a7415048f6531ab9b69a157d08ab42aa428bd9b4decf93d451ea7629ddfe7ee2"
+}

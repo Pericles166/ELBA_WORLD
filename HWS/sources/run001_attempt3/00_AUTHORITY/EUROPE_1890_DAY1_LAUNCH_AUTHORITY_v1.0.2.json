@@ -1,0 +1,52 @@
+{
+  "schema": "EUROPE1890-DAY1-LAUNCH-AUTHORITY-1",
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-AUTHORITY",
+  "artifact_version": "1.0.2",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "decision": "DAY-1 LAUNCH AUTHORIZED",
+  "authority_class": "PROJECT_AUTHOR_OR_DELEGATED_MAIN_GOVERNANCE",
+  "status": "FORMAL_PROJECT_AUTHORITY_GRANT",
+  "self_granted": false,
+  "generated_on": "2026-08-14T19:34:00+08:00",
+  "effective_not_before": "1891-01-01T00:00:00",
+  "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+  "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+  "launch_config_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f",
+  "launch_package": {
+    "filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+    "version": "1.0.2",
+    "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c"
+  },
+  "authority_basis": {
+    "project_author_original_day1_declaration": "DAY-1 LAUNCH AUTHORIZED",
+    "project_author_campaign_qualification_declaration": "Europe-1890 Capability Pack v1.3.1 = CAMPAIGN_QUALIFIED",
+    "campaign_qualification_acceptance_sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b",
+    "pre_simulation_baseline_corrective_addendum_sha256": "81c4312664a1bd91831b0246b1d9be86a9b103b6aa2bc07d433e053b8cf25a27",
+    "capability_main_governance_review_sha256": "23946006b075675e9f2df5832feaec5c64c8a7ce3fea0b9ebe6d056b0e3b56e0",
+    "launch_main_governance_review_sha256": "2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4"
+  },
+  "technical_history": {
+    "attempt_1": "TECHNICAL_FAILURE_001_PRE_FIRST_TICK",
+    "attempt_2": "TECHNICAL_FAILURE_002_FIRST_TICK_TRANSACTION_ROLLED_BACK",
+    "valid_historical_ticks_from_prior_attempts": 0,
+    "valid_historical_events_from_prior_attempts": 0
+  },
+  "scope": {
+    "run_id": "EUROPE1890-ACTUAL-RUN-001",
+    "next_attempt": 3,
+    "authorized_batch_months": 1,
+    "official_actual_realization_may_begin": true,
+    "one_launcher_invocation_only": true,
+    "second_month_or_second_batch_authorized": false,
+    "seed_or_realization_substitution": false,
+    "input_mutation": false,
+    "canonical_freeze": "DISABLED",
+    "canonical_timeline_promotion": false
+  },
+  "boundary_before_execution": {
+    "state_time": "1890-12-31T23:59:59",
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "prelaunch_checkpoint_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0"
+  }
+}

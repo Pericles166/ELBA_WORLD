@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws33_realization_manifest.schema.json",
+  "title": "HWS 3.3 Realization Manifest",
+  "type": "object",
+  "required": [
+    "schema", "model_version", "scenario", "scenario_id", "parameters",
+    "parameter_registry_sha256", "realization_initial_structural_sha256",
+    "model_forms", "model_form_registry_sha256", "exogenous_inputs",
+    "actor_policy", "stochastic_root", "coverage", "realization_id"
+  ],
+  "properties": {
+    "schema": {"const": "HWS33-REALIZATION-MANIFEST-1"},
+    "model_version": {"const": "3.3.0"},
+    "scenario": {"$ref": "hws33_scenario_manifest.schema.json"},
+    "scenario_id": {"$ref": "#/$defs/sha256"},
+    "parameters": {
+      "type": "object", "minProperties": 77, "maxProperties": 77,
+      "additionalProperties": {"type": "number"}
+    },
+    "parameter_registry_sha256": {"$ref": "#/$defs/sha256"},
+    "realization_initial_structural_sha256": {"$ref": "#/$defs/sha256"},
+    "model_forms": {
+      "type": "object", "minProperties": 10, "maxProperties": 10,
+      "additionalProperties": {"type": "string", "minLength": 1}
+    },
+    "model_form_registry_sha256": {"$ref": "#/$defs/sha256"},
+    "exogenous_inputs": {"type": "array", "items": {"type": "object"}},
+    "actor_policy": {"type": "object"},
+    "stochastic_root": {
+      "type": "object",
+      "required": ["master_seed", "sample_index", "address_schema", "process_registry_sha256", "process_versions"],
+      "properties": {
+        "master_seed": {"type": "integer"},
+        "sample_index": {"type": "integer", "minimum": 0},
+        "address_schema": {"const": "HWS-RNG-ADDRESS-1"},
+        "process_registry_sha256": {"$ref": "#/$defs/sha256"},
+        "process_versions": {"type": "object", "minProperties": 12, "maxProperties": 12}
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": ["status", "parameter_count", "parameter_registry_count", "model_form_domain_count", "model_form_registry_domain_count", "stochastic_process_count", "complete"],
+      "properties": {
+        "status": {"const": "QUALIFIED"},
+        "parameter_count": {"const": 77},
+        "parameter_registry_count": {"const": 77},
+        "model_form_domain_count": {"const": 10},
+        "model_form_registry_domain_count": {"const": 10},
+        "stochastic_process_count": {"const": 12},
+        "complete": {"const": true}
+      },
+      "additionalProperties": false
+    },
+    "realization_id": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {"sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}},
+  "additionalProperties": false
+}

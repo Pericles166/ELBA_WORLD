@@ -1,0 +1,55 @@
+{
+  "audit": {
+    "errors": [],
+    "metrics": {
+      "actors": 12,
+      "countries": 4,
+      "max_abs_inflation": 0.029304130220452904,
+      "max_debt_ratio": 0.6503637600715716
+    },
+    "passed": true
+  },
+  "coverage": {
+    "complete": true,
+    "model_form_domain_count": 10,
+    "model_form_registry_domain_count": 10,
+    "parameter_count": 77,
+    "parameter_registry_count": 77,
+    "status": "QUALIFIED",
+    "stochastic_process_count": 12
+  },
+  "execution_id": "699ad6fd869664c246d38da632d1d8be057329aa5aa1d75fe5c753008f935175",
+  "months": 24,
+  "observed_processes": [
+    "actors.choice",
+    "actors.observation",
+    "agriculture.harvest",
+    "conflict.escalation",
+    "economy.output",
+    "environment.weather",
+    "finance.stress",
+    "technology.adoption",
+    "technology.knowledge"
+  ],
+  "realization_id": "c3f060f87115d8a6ba2d9a3076479898ab9eb60d4b8fe6c1491c10d822f0f767",
+  "rng_access_count": 8720,
+  "rng_access_trace_sha256": "d3fdcf76e01d445528082b5cbffe6101f46c46b09ba68c8530747c68e12bf234",
+  "scenario_id": "9dd075d9ce6474fc92323754b8c1998b42ebbc21086ec346ed1cab89586b4e1a",
+  "schema": "HWS350-IDENTIFIED-DETAILED-EVIDENCE-1",
+  "semantic_event_count": 909,
+  "trace_manifest": {
+    "event_count": 578,
+    "execution_id": "699ad6fd869664c246d38da632d1d8be057329aa5aa1d75fe5c753008f935175",
+    "final_event_sha256": "0ab8ec7e3dd1e8b505accdf55417090d283feae085ce0d39b209940fbcfc866f",
+    "final_state_sha256": "b0f09085661440da761d06b285012106969858445779c1a22f0f7a7c86ee5645",
+    "genesis_state_sha256": "a6a6f0181400c85cc5725663fd9373028407c7f9fa3e7ec7c89ddcdfd02f3803",
+    "master_seed": 3500001,
+    "model_version": "3.5.0",
+    "realization_id": "c3f060f87115d8a6ba2d9a3076479898ab9eb60d4b8fe6c1491c10d822f0f767",
+    "replay_verified": true,
+    "rng_access_trace_sha256": "d3fdcf76e01d445528082b5cbffe6101f46c46b09ba68c8530747c68e12bf234",
+    "schema": "HWS35-TRACE-MANIFEST-1",
+    "trace_id": "a1b8f3a8a12ebf6fe32a85298cb6627d4c0435396c116b62f7c327dc37613a1d"
+  },
+  "version": "3.5.0"
+}

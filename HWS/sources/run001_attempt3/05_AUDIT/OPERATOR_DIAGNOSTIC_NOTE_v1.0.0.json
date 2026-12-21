@@ -1,0 +1,14 @@
+{
+  "schema": "EUROPE1890-OPERATOR-DIAGNOSTIC-NOTE-1",
+  "artifact_id": "EUROPE1890-ATTEMPT3-OPERATOR-DIAGNOSTIC-NOTE",
+  "artifact_version": "1.0.0",
+  "status": "RESOLVED_BEFORE_FORMAL_PREFLIGHT",
+  "issue": "An operator-authored preliminary cross-check initially compared the execution-identity canonical semantic hash and authoritative-seed semantic hash to whole-file hashes.",
+  "classification": "OPERATOR_CHECK_SEMANTIC_MISINTERPRETATION_NOT_PACKAGE_NONCONFORMANCE",
+  "resolution": "The check was superseded by canonical JSON recomputation for the execution identity and UTF-8 seed-material hashing for the authoritative seed. The corrected authority-chain validation passed 50/50. The sealed preflight validators subsequently passed in full.",
+  "official_launcher_invocations_at_resolution": 0,
+  "official_checkpoint_loaded_or_modified": false,
+  "official_seed_used": false,
+  "formal_preflight_failure": false,
+  "original_diagnostic_preserved_at": "05_AUDIT/superseded_operator_diagnostic/diagnostic_semantic_hash_misclassification_SUPERSEDED.txt"
+}

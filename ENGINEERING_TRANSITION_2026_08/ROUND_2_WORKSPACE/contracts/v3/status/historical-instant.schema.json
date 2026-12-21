@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/status/historical-instant.schema.json",
+  "title": "ELBA WORLD V3 Historical Instant",
+  "type": "object",
+  "required": [
+    "calendar_id",
+    "original_label",
+    "normalized_ordinal",
+    "subday_fraction",
+    "precision",
+    "boundary_convention",
+    "uncertainty"
+  ],
+  "properties": {
+    "calendar_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "original_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "normalized_ordinal": {
+      "type": "integer"
+    },
+    "subday_fraction": {
+      "type": "number",
+      "minimum": 0,
+      "exclusiveMaximum": 1
+    },
+    "precision": {
+      "type": "string",
+      "enum": [
+        "INSTANT",
+        "DAY",
+        "MONTH",
+        "YEAR",
+        "INTERVAL",
+        "UNKNOWN"
+      ]
+    },
+    "boundary_convention": {
+      "type": "string",
+      "enum": [
+        "START_INCLUSIVE",
+        "END_EXCLUSIVE",
+        "LEGACY_24_HOUR_NORMALIZED",
+        "UNCERTAIN"
+      ]
+    },
+    "uncertainty": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

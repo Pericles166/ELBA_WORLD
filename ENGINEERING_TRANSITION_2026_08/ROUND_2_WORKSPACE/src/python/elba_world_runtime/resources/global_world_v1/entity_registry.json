@@ -1,0 +1,222 @@
+{
+  "registry_id": "urn:elba:registry:global-entities:v1",
+  "version": "1.0.0",
+  "entities": [
+    {
+      "id": "european-core-network",
+      "kind": "aggregate-external-system",
+      "name": "Europe focal configuration",
+      "representation_class": "INTERNAL",
+      "resolution_profile": "regional-internal-v1",
+      "agency_resolution": "MIXED"
+    },
+    {
+      "id": "qing-china",
+      "kind": "empire",
+      "name": "Qing / China",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "BOUNDARY_ACTOR"
+    },
+    {
+      "id": "japan",
+      "kind": "state",
+      "name": "Japan",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "BOUNDARY_ACTOR"
+    },
+    {
+      "id": "korea-joseon",
+      "kind": "polity",
+      "name": "Korea / Joseon",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "united-states",
+      "kind": "state",
+      "name": "United States",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "BOUNDARY_ACTOR"
+    },
+    {
+      "id": "canada",
+      "kind": "dependency",
+      "name": "Canada",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "mexico",
+      "kind": "state",
+      "name": "Mexico",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "brazil",
+      "kind": "state",
+      "name": "Brazil",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "BOUNDARY_ACTOR"
+    },
+    {
+      "id": "southern-cone",
+      "kind": "aggregate-external-system",
+      "name": "Southern Cone",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "andean-america",
+      "kind": "aggregate-external-system",
+      "name": "Andean America",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "caribbean",
+      "kind": "aggregate-external-system",
+      "name": "Caribbean",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "americas",
+      "kind": "aggregate-external-system",
+      "name": "Americas boundary system",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "north-africa",
+      "kind": "aggregate-external-system",
+      "name": "North Africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "west-africa",
+      "kind": "aggregate-external-system",
+      "name": "West Africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "central-africa",
+      "kind": "aggregate-external-system",
+      "name": "Central Africa",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "east-africa",
+      "kind": "aggregate-external-system",
+      "name": "East Africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "southern-africa",
+      "kind": "aggregate-external-system",
+      "name": "Southern Africa",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "africa",
+      "kind": "aggregate-external-system",
+      "name": "Africa boundary system",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "ottoman-middle-east",
+      "kind": "empire",
+      "name": "Ottoman Middle East",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "BOUNDARY_ACTOR"
+    },
+    {
+      "id": "persia",
+      "kind": "state",
+      "name": "Persia",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "british-india",
+      "kind": "dependency",
+      "name": "British India",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "DELEGATED_AND_BOUNDARY"
+    },
+    {
+      "id": "southeast-asia",
+      "kind": "aggregate-external-system",
+      "name": "Southeast Asia",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "maritime-asia",
+      "kind": "aggregate-external-system",
+      "name": "Maritime Asia",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "central-asia",
+      "kind": "aggregate-external-system",
+      "name": "Central Asia",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "asia-outside-europe",
+      "kind": "aggregate-external-system",
+      "name": "Asia outside Europe boundary system",
+      "representation_class": "AGGREGATE",
+      "resolution_profile": "global-aggregate-v1",
+      "agency_resolution": "AGGREGATE"
+    },
+    {
+      "id": "oceania",
+      "kind": "aggregate-external-system",
+      "name": "Oceania",
+      "representation_class": "LATENT",
+      "resolution_profile": "global-latent-v1",
+      "agency_resolution": "LATENT"
+    },
+    {
+      "id": "world-oceans",
+      "kind": "material-system",
+      "name": "World oceans and maritime routes",
+      "representation_class": "EXOGENOUS",
+      "resolution_profile": "boundary-exogenous-v1",
+      "agency_resolution": "NONE"
+    }
+  ]
+}

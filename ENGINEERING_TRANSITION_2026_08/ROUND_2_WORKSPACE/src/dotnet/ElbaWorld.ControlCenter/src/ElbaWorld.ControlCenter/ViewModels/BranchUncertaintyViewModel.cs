@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class BranchUncertaintyViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Branches & Uncertainty", "branch-read-service", "ListBranches", ["branch_proposal.create", "branch_proposal.revise", "branch_comparison.export"], "elba://branches", "Actual, ensemble, forecast, counterfactual, benchmark, sensitivity, and intervention-proposal lanes remain distinct.", ["Branch identity and parentage", "Divergence and intervention", "Seed/random-addressing identity", "Shared baseline and horizon", "Uncertainty carriers", "Claim ceilings and comparison restrictions", "Non-executable proposal history"]);

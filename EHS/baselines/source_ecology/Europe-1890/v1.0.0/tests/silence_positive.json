@@ -1,0 +1,15 @@
+{
+  "schema": "EHS-SILENCE-DIAGNOSTIC-1",
+  "id": "SIL-1",
+  "conditions": {
+    "route_could_know": true,
+    "system_covers_event_class": true,
+    "recording_expected": true,
+    "record_set_survives": true,
+    "horizon_accessible": true,
+    "search_adequate": true,
+    "salient_in_scope": true,
+    "independent_routes_checked": true
+  },
+  "outcome": "SILENCE_PRESUMPTIVE_ALLOWED"
+}

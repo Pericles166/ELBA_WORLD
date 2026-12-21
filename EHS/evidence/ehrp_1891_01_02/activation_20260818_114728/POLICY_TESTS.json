@@ -1,0 +1,65 @@
+{
+  "passed": true,
+  "tests": [
+    {
+      "test": "episode_positive",
+      "passed": true,
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "test": "episode_negative_model",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "test": "episode_negative_document",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "test": "episode_negative_target",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "test": "episode_negative_time",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "test": "episode_negative_public_access",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "test": "horizon_h1_positive",
+      "passed": true,
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "test": "horizon_h1_negative",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    },
+    {
+      "test": "adjudication_positive",
+      "passed": true,
+      "returncode": 0,
+      "expected": 0
+    },
+    {
+      "test": "adjudication_negative_general_history",
+      "passed": true,
+      "returncode": 2,
+      "expected": 2
+    }
+  ]
+}

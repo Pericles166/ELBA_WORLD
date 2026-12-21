@@ -1,0 +1,49 @@
+{
+  "schema": "EUROPE1890-CAPABILITY-PACK-v1.3.1-MAIN-GOVERNANCE-REVIEW-1",
+  "artifact_id": "EUROPE1890-CAPABILITY-PACK-v1.3.1-MAIN-GOVERNANCE-REVIEW",
+  "artifact_version": "1.0",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T18:50:00+08:00",
+  "review_target": {
+    "package_filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+    "package_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "manifest_sha256": "0e5770054558893585913baacc95b856d13420134197608095c1649df588ba77",
+    "packaging_audit_sha256": "5b4120f76907e694afa2d2dfc3e6a71145bc7bcd7e63da4d1f4daf2389325a3a",
+    "continuation_checkpoint_sha256": "6f87cb494423ebbdce3bf99ff1646198742d2e7ff20eb96569669a3c292b35ac",
+    "targeted_regression_sha256": "ee91a2486331bfd43ec2ac9b772b42c65e3159d7999a09402dd6421314f48200",
+    "predecessor_package_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d"
+  },
+  "independent_main_governance_checks": {
+    "package_sha256_recomputed": "PASS",
+    "zip_crc_integrity": "PASS",
+    "archive_members_against_manifest": "328/328 PASS; 0 missing; 0 extra; 0 hash mismatch",
+    "delivery_sha_inventory": "17/17 uploaded delivery entries PASS",
+    "hws_3_5_0_release_invariance": "PASS / 75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "exact_diff_authorized_surface": "PASS; 9 added / 11 modified / 0 removed / 0 unexpected",
+    "authority_admission_patch_code_review": "PASS",
+    "shared_normative_predicate": "PASS: proposal admission and downstream authority guard use europe1890_action_admissibility",
+    "no_retargeting": "PASS",
+    "proposal_semantics_preservation": "PASS: generic frozen HWS proposal flow retained for admissible actions, with campaign admission inserted before submit_proposal",
+    "runtime_roster_composition_probe": "PASS: 31 unique federates; Europe1890InstitutionProposalFederate replaces generic INSTITUTION_PROPOSAL; authority guard remains immediately after AUTHORIZED_ACTION_EXECUTION",
+    "main_governance_classifier_probe": "9/9 PASS under independent CPython 3.13.5 probe",
+    "sealed_targeted_evidence": "11/11 PASS including exact v1.3.0 TF002 reproduction and full 31-federate non-project deterministic shadow tick",
+    "inherited_qualification_evidence": "PASS per sealed packaging audit: governance 22/22, static 90/90, static red team 35/35, static independent 39/39, dynamic primary 61/61, dynamic red team 25/25, dynamic independent 53/53, targeted hardening 6/6, ensemble 16/16",
+    "full_suite_reexecution_note": "Main Governance independently verified sealed evidence, package bytes, code and identity; it does not claim to have reproduced the Work operator's CPython 3.12.13 runtime-hash suite under the Main Governance CPython 3.13.5 environment."
+  },
+  "technical_assessment": {
+    "technical_failure_002_root_cause_corrected_at_campaign_layer": true,
+    "hws_core_change_required": false,
+    "day0_state_change_required": false,
+    "seed_or_realization_change_required": false,
+    "new_execution_graph_required": true,
+    "candidate_execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "known_release_blocking_defects": []
+  },
+  "governance_decision": {
+    "candidate_status": "MAIN_GOVERNANCE_REVIEW_PASS",
+    "recommendation": "GRANT_CAMPAIGN_QUALIFIED",
+    "campaign_qualified": false,
+    "reason_not_self_granted": "Campaign Qualification remains an explicit Project Author governance act.",
+    "v1_3_0_historical_record": "PRESERVED; execution superseded if v1.3.1 is accepted"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": "ELBA-SR6-CANON-CANDIDATE-SCENARIO/1",
+  "name": "sr1-1891-canon-candidate",
+  "title": "SR-1 1891 Canon Integration Candidate",
+  "description": "A deterministic nonofficial scenario loaded through the SR-6 historical world package compatibility boundary.",
+  "classification": "DIAGNOSTIC",
+  "official": false,
+  "start_date": "1891-01-01",
+  "end_date": "1891-12-31",
+  "resolution": "monthly",
+  "seed": 1891,
+  "world_package": "europe-1891-01-01-canon-candidate",
+  "warnings": [
+    "CANDIDATE SCENARIO ONLY: this run is not an official simulation and cannot modify Canon.",
+    "The SR-6 package is a validated conversion envelope, not admission of its sources as runtime truth.",
+    "WorldTrace and Observation outputs remain diagnostic and disconnected from EHS admission."
+  ],
+  "digest": "9b66ee5c0314dc8abb7e525375045eb93130b180f51e70a2067077ec3fee348e"
+}

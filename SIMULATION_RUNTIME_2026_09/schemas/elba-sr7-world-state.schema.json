@@ -1,0 +1,866 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/sr7/world-state.schema.json",
+  "title": "ELBA WORLD SR-7 Nonofficial Full Historical World State",
+  "description": "A provenance-bearing, deterministic candidate representation of the 1890-12-31 Day-0 state. It grants no Actual, Canon, or Publication authority.",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "world_state_id",
+    "title",
+    "valid_time",
+    "next_runtime_date",
+    "classification",
+    "official",
+    "authority",
+    "source_assets",
+    "temporal_guard",
+    "country_domains",
+    "countries",
+    "actors",
+    "institutions",
+    "ontology_actors",
+    "identities",
+    "structural_world",
+    "agency",
+    "source_metadata",
+    "runtime_projection",
+    "reconciliation_sha256",
+    "field_dispositions",
+    "coverage",
+    "warnings",
+    "digest"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ELBA-SR7-WORLD-STATE-1"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "world_state_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "valid_time": {
+      "const": "1890-12-31T23:59:59"
+    },
+    "next_runtime_date": {
+      "const": "1891-01-01"
+    },
+    "classification": {
+      "const": "DERIVED_NONOFFICIAL_HWS35_MODEL_CANDIDATE"
+    },
+    "official": {
+      "const": false
+    },
+    "authority": {
+      "$ref": "#/$defs/authority"
+    },
+    "source_assets": {
+      "type": "array",
+      "minItems": 34,
+      "maxItems": 34,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/sourceAsset"
+      }
+    },
+    "temporal_guard": {
+      "$ref": "#/$defs/temporalGuard"
+    },
+    "country_domains": {
+      "$ref": "#/$defs/countryDomains"
+    },
+    "countries": {
+      "type": "array",
+      "minItems": 64,
+      "maxItems": 64,
+      "items": {
+        "allOf": [
+          { "$ref": "#/$defs/record" },
+          { "properties": { "layer": { "const": "DAY0_STRUCTURAL_COUNTRY" } } }
+        ]
+      }
+    },
+    "actors": {
+      "type": "array",
+      "minItems": 233,
+      "maxItems": 233,
+      "items": {
+        "$ref": "#/$defs/actorRecord"
+      }
+    },
+    "institutions": {
+      "type": "array",
+      "minItems": 262,
+      "maxItems": 262,
+      "items": {
+        "$ref": "#/$defs/institutionRecord"
+      }
+    },
+    "ontology_actors": {
+      "type": "array",
+      "minItems": 68,
+      "maxItems": 68,
+      "items": {
+        "allOf": [
+          { "$ref": "#/$defs/record" },
+          { "properties": { "layer": { "const": "ONTOLOGY_ACTOR_REGISTRY" } } }
+        ]
+      }
+    },
+    "identities": {
+      "type": "array",
+      "minItems": 248,
+      "maxItems": 248,
+      "items": {
+        "allOf": [
+          { "$ref": "#/$defs/record" },
+          { "properties": { "layer": { "const": "IDENTITY_REGISTRY" } } }
+        ]
+      }
+    },
+    "structural_world": {
+      "allOf": [
+        { "$ref": "#/$defs/record" },
+        {
+          "properties": {
+            "record_id": { "const": "WORLD" },
+            "layer": { "const": "DAY0_STRUCTURAL_WORLD" }
+          }
+        }
+      ]
+    },
+    "agency": {
+      "allOf": [
+        { "$ref": "#/$defs/record" },
+        {
+          "properties": {
+            "record_id": { "const": "AGENCY" },
+            "layer": { "const": "DAY0_AGENCY_PLUS_QUALIFIED_ONTOLOGY" }
+          }
+        }
+      ]
+    },
+    "source_metadata": {
+      "allOf": [
+        { "$ref": "#/$defs/record" },
+        {
+          "properties": {
+            "record_id": { "const": "SOURCE-METADATA" },
+            "layer": { "const": "VERIFIED_SOURCE_CONTROL" }
+          }
+        }
+      ]
+    },
+    "runtime_projection": {
+      "$ref": "#/$defs/runtimeProjection"
+    },
+    "reconciliation_sha256": {
+      "$ref": "#/$defs/sha256"
+    },
+    "field_dispositions": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/fieldDisposition"
+      }
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "warnings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "digest": {
+      "$ref": "#/$defs/sha256"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "actual",
+        "canon",
+        "publication",
+        "grants"
+      ],
+      "properties": {
+        "actual": {
+          "const": false
+        },
+        "canon": {
+          "const": false
+        },
+        "publication": {
+          "const": false
+        },
+        "grants": {
+          "type": "array",
+          "maxItems": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "temporalGuard": {
+      "type": "object",
+      "required": [
+        "source_cutoff",
+        "boundary_lift_only",
+        "post_day0_outcomes_consulted",
+        "later_canon_used_as_initial_state"
+      ],
+      "properties": {
+        "source_cutoff": {
+          "const": "1890-12-31T23:59:59"
+        },
+        "boundary_lift_only": {
+          "const": true
+        },
+        "post_day0_outcomes_consulted": {
+          "const": false
+        },
+        "later_canon_used_as_initial_state": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "countryDomains": {
+      "type": "array",
+      "minItems": 18,
+      "maxItems": 18,
+      "prefixItems": [
+        { "const": "agriculture" },
+        { "const": "culture" },
+        { "const": "demography" },
+        { "const": "diplomacy" },
+        { "const": "economy" },
+        { "const": "education" },
+        { "const": "finance" },
+        { "const": "fiscal" },
+        { "const": "health" },
+        { "const": "industry" },
+        { "const": "infrastructure" },
+        { "const": "labor" },
+        { "const": "military" },
+        { "const": "peace" },
+        { "const": "politics" },
+        { "const": "social" },
+        { "const": "technology" },
+        { "const": "trade" }
+      ],
+      "items": false
+    },
+    "unknownStatus": {
+      "enum": [
+        "KNOWN_MODEL_VALUE",
+        "DERIVED_MODEL_VALUE",
+        "EXPLICIT_ZERO_MODEL_VALUE",
+        "EXPLICIT_FALSE_MODEL_VALUE",
+        "EXPLICIT_EMPTY",
+        "EXPLICIT_NULL",
+        "DECLARED_UNKNOWN",
+        "OPEN_EVIDENCE",
+        "PENDING_VALIDATION",
+        "NOT_APPLICABLE_BY_POLICY",
+        "RETAINED_BY_HASH_NOT_EXECUTED",
+        "INITIALIZATION_SENTINEL_NOT_OBSERVATION"
+      ]
+    },
+    "sourcePointer": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "json_pointer"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "json_pointer": {
+          "type": "string",
+          "pattern": "^(?:|/(?:[^~]|~[01])*(?:/(?:[^~]|~[01])*)*)$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "fieldCell": {
+      "type": "object",
+      "required": [
+        "path",
+        "value",
+        "source_pointers",
+        "transform_id",
+        "classification",
+        "unknown_status"
+      ],
+      "properties": {
+        "path": {
+          "type": "string",
+          "pattern": "^/.+"
+        },
+        "value": true,
+        "source_pointers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/sourcePointer"
+          }
+        },
+        "transform_id": {
+          "enum": [
+            "ARITHMETIC_MEAN_SORTED_COUNTRY_UNIVERSE_V1",
+            "ELBA_SR2_SCHEMA_VERSION_1_0",
+            "EMPTY_MEMORY_SENTINEL_ZERO_V1",
+            "EXPLICIT_V3_LEGACY_ID_MAP_V1",
+            "FISCAL_STABILITY_COMPATIBILITY_ALIAS_V1",
+            "IDENTITY_ALIAS_V1",
+            "IDENTITY_COPY_V1",
+            "ONE_MINUS_FINANCE_STRESS_PROXY_V1",
+            "ONE_MINUS_RISK_TOLERANCE_PROXY_V1",
+            "ONE_MINUS_V1",
+            "OPAQUE_SUBTREE_CONTENT_BINDING_V1",
+            "SECURITY_MINUS_PEACE_ORIENTATION_PROXY_V1",
+            "STATE_CAPACITY_PROXY_V1"
+          ]
+        },
+        "classification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unknown_status": {
+          "$ref": "#/$defs/unknownStatus"
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "unknown_status": { "const": "EXPLICIT_NULL" } } },
+          "then": { "properties": { "value": { "type": "null" } } }
+        },
+        {
+          "if": { "properties": { "value": { "type": "null" } } },
+          "then": { "properties": { "unknown_status": { "const": "EXPLICIT_NULL" } } }
+        },
+        {
+          "if": { "properties": { "unknown_status": { "const": "EXPLICIT_FALSE_MODEL_VALUE" } } },
+          "then": { "properties": { "value": { "const": false } } }
+        },
+        {
+          "if": { "properties": { "value": { "const": false } } },
+          "then": { "properties": { "unknown_status": { "const": "EXPLICIT_FALSE_MODEL_VALUE" } } }
+        },
+        {
+          "if": { "properties": { "unknown_status": { "const": "EXPLICIT_ZERO_MODEL_VALUE" } } },
+          "then": { "properties": { "value": { "type": "number", "const": 0 } } }
+        },
+        {
+          "if": { "properties": { "value": { "type": "number", "const": 0 } } },
+          "then": {
+            "properties": {
+              "unknown_status": {
+                "enum": [
+                  "EXPLICIT_ZERO_MODEL_VALUE",
+                  "INITIALIZATION_SENTINEL_NOT_OBSERVATION",
+                  "DERIVED_MODEL_VALUE"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "unknown_status": { "const": "EXPLICIT_EMPTY" } } },
+          "then": {
+            "properties": {
+              "value": {
+                "oneOf": [
+                  { "type": "array", "maxItems": 0 },
+                  { "type": "object", "maxProperties": 0 }
+                ]
+              }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "record": {
+      "type": "object",
+      "required": [
+        "record_id",
+        "layer",
+        "fields"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/fieldCell"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "institutionRecord": {
+      "type": "object",
+      "required": [
+        "record_id",
+        "layer",
+        "institution_kind",
+        "fields"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layer": {
+          "enum": [
+            "ONTOLOGY_INSTITUTION_REGISTRY",
+            "IDENTITY_INSTITUTION_REGISTRY",
+            "DAY0_AGENCY_INSTITUTION"
+          ]
+        },
+        "institution_kind": {
+          "enum": [
+            "ONTOLOGY_INSTITUTION",
+            "IDENTITY_INSTITUTION",
+            "RUNTIME_INSTITUTION"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/fieldCell"
+          }
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "layer": { "const": "ONTOLOGY_INSTITUTION_REGISTRY" } } },
+          "then": {
+            "properties": {
+              "record_id": { "pattern": "^ontology::" },
+              "institution_kind": { "const": "ONTOLOGY_INSTITUTION" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "layer": { "const": "IDENTITY_INSTITUTION_REGISTRY" } } },
+          "then": {
+            "properties": {
+              "record_id": { "pattern": "^identity::" },
+              "institution_kind": { "const": "IDENTITY_INSTITUTION" }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "layer": { "const": "DAY0_AGENCY_INSTITUTION" } } },
+          "then": {
+            "properties": {
+              "record_id": { "pattern": "^runtime::" },
+              "institution_kind": { "const": "RUNTIME_INSTITUTION" }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "opaqueSubtree": {
+      "type": "object",
+      "required": [
+        "path",
+        "content_sha256",
+        "source_pointer",
+        "classification",
+        "unknown_status",
+        "leaf_count"
+      ],
+      "properties": {
+        "path": {
+          "enum": ["/day0_epistemic_binding", "/perceptions"]
+        },
+        "content_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "source_pointer": {
+          "$ref": "#/$defs/sourcePointer"
+        },
+        "classification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unknown_status": {
+          "const": "RETAINED_BY_HASH_NOT_EXECUTED"
+        },
+        "leaf_count": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "actorRecord": {
+      "type": "object",
+      "required": [
+        "record_id",
+        "layer",
+        "country_id",
+        "role",
+        "execution_disposition",
+        "fields",
+        "opaque_subtrees"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "layer": {
+          "const": "DAY0_RUNTIME_ACTOR"
+        },
+        "country_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "execution_disposition": {
+          "enum": [
+            "EXECUTABLE_SR2_CALIBRATED_V1",
+            "RETAINED_NON_EXECUTABLE_COMPOSITE_PROCEDURE_AGENT",
+            "RETAINED_NON_EXECUTABLE_MISSING_SR2_CALIBRATION",
+            "RETAINED_NON_EXECUTABLE_UNSUPPORTED_ROLE"
+          ]
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/fieldCell"
+          }
+        },
+        "opaque_subtrees": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/opaqueSubtree"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtimeActor": {
+      "type": "object",
+      "required": [
+        "actor_id",
+        "fields"
+      ],
+      "properties": {
+        "actor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/fieldCell"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "excludedActor": {
+      "type": "object",
+      "required": [
+        "actor_id",
+        "reason"
+      ],
+      "properties": {
+        "actor_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "transform": {
+      "type": "object",
+      "required": [
+        "transform_id",
+        "operation",
+        "authority_effect",
+        "unknown_policy"
+      ],
+      "properties": {
+        "transform_id": {
+          "enum": [
+            "ARITHMETIC_MEAN_SORTED_COUNTRY_UNIVERSE_V1",
+            "ELBA_SR2_SCHEMA_VERSION_1_0",
+            "EMPTY_MEMORY_SENTINEL_ZERO_V1",
+            "FISCAL_STABILITY_COMPATIBILITY_ALIAS_V1",
+            "IDENTITY_ALIAS_V1",
+            "ONE_MINUS_FINANCE_STRESS_PROXY_V1",
+            "ONE_MINUS_RISK_TOLERANCE_PROXY_V1",
+            "ONE_MINUS_V1",
+            "SECURITY_MINUS_PEACE_ORIENTATION_PROXY_V1",
+            "STATE_CAPACITY_PROXY_V1"
+          ]
+        },
+        "operation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_effect": {
+          "const": "NONE"
+        },
+        "unknown_policy": {
+          "const": "FAIL_CLOSED_NO_UNKNOWN_TO_ZERO"
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtimeProjection": {
+      "type": "object",
+      "required": [
+        "schema",
+        "classification",
+        "world",
+        "actors",
+        "excluded_actors",
+        "transform_registry",
+        "digest"
+      ],
+      "properties": {
+        "schema": {
+          "const": "ELBA-SR7-RUNTIME-PROJECTION/1"
+        },
+        "classification": {
+          "const": "DERIVED_NONOFFICIAL_MODEL_ENCODING"
+        },
+        "world": {
+          "type": "array",
+          "minItems": 9,
+          "maxItems": 9,
+          "items": {
+            "$ref": "#/$defs/fieldCell"
+          }
+        },
+        "actors": {
+          "type": "array",
+          "minItems": 64,
+          "maxItems": 64,
+          "items": {
+            "$ref": "#/$defs/runtimeActor"
+          }
+        },
+        "excluded_actors": {
+          "type": "array",
+          "minItems": 169,
+          "maxItems": 169,
+          "items": {
+            "$ref": "#/$defs/excludedActor"
+          }
+        },
+        "transform_registry": {
+          "type": "array",
+          "minItems": 10,
+          "maxItems": 10,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "#/$defs/transform"
+          }
+        },
+        "digest": {
+          "$ref": "#/$defs/sha256"
+        }
+      },
+      "additionalProperties": false
+    },
+    "fieldDisposition": {
+      "type": "object",
+      "required": [
+        "source_path",
+        "disposition",
+        "target",
+        "reason"
+      ],
+      "properties": {
+        "source_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "disposition": {
+          "enum": [
+            "MAPPED",
+            "PRESERVED_EXTENSION",
+            "EXPLICITLY_DEFERRED_BY_HASH"
+          ]
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "structural_countries_represented",
+        "runtime_actors_represented",
+        "runtime_actors_executable",
+        "runtime_actors_non_executable",
+        "ontology_actors_represented",
+        "identity_records_represented",
+        "institutions_represented",
+        "country_domains_represented",
+        "source_leaf_cells_mapped",
+        "source_leaf_cells_deferred_by_hash"
+      ],
+      "properties": {
+        "structural_countries_represented": {
+          "const": 64
+        },
+        "runtime_actors_represented": {
+          "const": 233
+        },
+        "runtime_actors_executable": {
+          "const": 64
+        },
+        "runtime_actors_non_executable": {
+          "const": 169
+        },
+        "ontology_actors_represented": {
+          "const": 68
+        },
+        "identity_records_represented": {
+          "const": 248
+        },
+        "institutions_represented": {
+          "const": 262
+        },
+        "country_domains_represented": {
+          "const": 18
+        },
+        "source_leaf_cells_mapped": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "source_leaf_cells_deferred_by_hash": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceAsset": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "source_kind",
+        "logical_path",
+        "artifact_sha256",
+        "member_path",
+        "member_sha256",
+        "schema_id",
+        "authority_classification"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logical_path": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*:)(?!.*\\\\)(?!.*(?:^|/)\\.{1,2}(?:/|$))[^/]+(?:/[^/]+)*$"
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "member_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "member_sha256": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_classification": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "x-elba-canonicalization": {
+    "profile": "SORTED_UTF8_JSON_NO_WHITESPACE",
+    "content-digest": "SHA-256",
+    "self-hash-field": "digest"
+  },
+  "x-elba-authority": {
+    "official": false,
+    "actual": false,
+    "canon": false,
+    "publication": false
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "HWS_GATE_L2B2_LIMITED_FIRST_DIVERGENCE_FORENSIC_REPORT_1",
+  "version": "1.0.0",
+  "classification": "CLOSED_NONBLOCKING_STRONG_EVIDENCE_BOX_MULLER_LIBM_ROUNDING",
+  "scope": {
+    "simulation_rerun_performed": false,
+    "new_historical_events_generated": 0,
+    "b1_latch_modified": false,
+    "february_touched": false,
+    "canon_touched": false,
+    "purpose": "limited first-divergence forensic only"
+  },
+  "evidence_identity": {
+    "l2b1_evidence_zip_sha256": "77735ec89ba60d2de465c81a4596de5d2a8038724756f277fc04a92267e91106",
+    "official_detailed_trace_sha256": "6a50774c867c598cff178d11a9d83fd19ec9c4ba2e4cc334141d323263827283",
+    "official_events_sha256": "711542537891908d900db1039533466ac3531bbf4859b0d1f81adf327214e3a3",
+    "environment_py_sha256": "16b08afa9647d082d3c3639139ee7977fce7cd64219a1d41c1c47076a319f33e",
+    "rng_py_sha256": "f90da6de3dc6cb7a630544161beb2c805c3ace13d06851c0b20b93ed6a80cd90",
+    "launch_config_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+  },
+  "first_divergence": {
+    "first_event_hash_mismatch_sequence": 3,
+    "event_type_sequence_exact": true,
+    "event_sequence": 3,
+    "producer": "ENVIRONMENT",
+    "rng_scope": "month:1:federate:ENVIRONMENT",
+    "operation_indexes": [
+      123,
+      124
+    ],
+    "field": "USA weather_anomaly / agriculture.weather_shock",
+    "official_value": -0.08682131467883748,
+    "official_hex": "-0x1.639ebf3242e51p-4",
+    "windows_local_value": -0.0868213146788375,
+    "windows_local_hex": "-0x1.639ebf3242e52p-4",
+    "absolute_difference": 1.3877787807814457e-17,
+    "ulp_distance": 1
+  },
+  "frozen_algorithm": {
+    "environment_expression": "shock = phi*prev + rng.for_entity(name,'weather').normal(0,sigma)",
+    "rng_process": "environment.weather@1",
+    "normal_primitive": "Box-Muller",
+    "normal_expression": "mean + sd * sqrt(-2*log(u1)) * cos(2*pi*u2)",
+    "platform_sensitive_stage": "math.log/math.sqrt/math.cos (host libm/CRT)",
+    "counter_stage": "BLAKE2b + uint64 splitmix-style mixing + 53-bit uniform conversion"
+  },
+  "usa_rng_address": {
+    "schema": "HWS-RNG-ADDRESS-1",
+    "realization_id": "a157930c46953f002846d9a583178ecd1701fc255da20502f08517d81009bce7",
+    "process": "environment.weather",
+    "process_version": "1",
+    "entity": "USA",
+    "counterparty": null,
+    "time": 1,
+    "event": "step",
+    "channel": "weather",
+    "draw_index": 0
+  },
+  "usa_rng_reconstruction": {
+    "master_seed": 14756008541955171393077520398739766798422602378926575426959527898215197771296,
+    "sample_index": 0,
+    "semantic_counter_scope": "process:environment.weather:version:1:time:1:entity:USA:counterparty:None:event:step:channel:weather:draw:0",
+    "lane0_counter_hex": "37f931cc38f5ab36",
+    "lane1_counter_hex": "981e7dd97e334856",
+    "u1": 0.2186461566534123,
+    "u1_hex": "0x1.bfc98e61c7ad6p-3",
+    "u2": 0.5942152648915002,
+    "u2_hex": "0x1.303cfbb2fc66ap-1",
+    "box_muller_standard_normal": -1.4470219113139582,
+    "reconstructed_weather_anomaly": -0.08682131467883748,
+    "reconstructed_hex": "-0x1.639ebf3242e51p-4",
+    "matches_official_exactly": true
+  },
+  "linux_reconstruction_cross_check": {
+    "environment": {
+      "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+      "platform": "Linux-6.18.35-x86_64-with-glibc2.41"
+    },
+    "official_environment_country_count": 64,
+    "exact_reconstruction_count": 64,
+    "mismatch_count": 0,
+    "mismatches": []
+  },
+  "interpretation": {
+    "rng_stream_divergence_supported": false,
+    "host_math_rounding_difference_supported": true,
+    "reasoning": [
+      "The first event mismatch is event 3, produced by ENVIRONMENT; events 1-2 match.",
+      "The event-type sequence remains exact across the complete Windows reproduction.",
+      "The RNG is counter-addressed per realization/month/process/entity/channel/draw_index, not consumed as one shared mutable stream.",
+      "For the exact USA semantic address, deterministic counter reconstruction yields fixed u1/u2 values.",
+      "Applying the frozen Box-Muller expression on a Linux/glibc environment reproduces the official USA value exactly.",
+      "All 64 official ENVIRONMENT country weather values reconstruct exactly with the same frozen algorithm on Linux.",
+      "The Windows value is the immediately adjacent IEEE-754 binary64 value (1 ULP away).",
+      "No direct Windows u1/u2 intermediate trace was persisted by the frozen launcher, so this report does not claim an instrumented capture of those intermediates.",
+      "For project purposes, the evidence is sufficient to classify the legacy Linux→Windows difference as a nonblocking floating-point portability limitation rather than evidence that Windows cannot run HWS correctly."
+    ]
+  },
+  "governance_disposition": {
+    "blocks_windows_localization": false,
+    "requires_linux_container_reconstruction": false,
+    "requires_b1_rerun": false,
+    "next_gate": "L2-C_WINDOWS_NATIVE_DETERMINISM_QUALIFICATION"
+  }
+}

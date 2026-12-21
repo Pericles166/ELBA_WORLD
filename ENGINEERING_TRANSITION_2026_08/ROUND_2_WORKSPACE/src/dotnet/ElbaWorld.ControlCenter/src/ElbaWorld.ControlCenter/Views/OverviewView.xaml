@@ -1,0 +1,14 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.OverviewView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="System overview independent clocks and status lanes">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Overview status sections"/>
+    <Grid Grid.Row="2"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition/></Grid.RowDefinitions>
+      <controls:LaneRibbon ItemsSource="{Binding Lanes}"/>
+      <Grid Grid.Row="1"><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition/></Grid.ColumnDefinitions>
+        <GroupBox Header="Architecture, qualification, and product evidence" Margin="0,8,6,0"><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="Overview evidence objects"/></GroupBox>
+        <GroupBox Grid.Column="1" Header="Staleness and explicit issues" Margin="6,8,0,0"><StackPanel><ListBox ItemsSource="{Binding StalenessReasons}"/><ListBox ItemsSource="{Binding Errors}"/></StackPanel></GroupBox>
+      </Grid>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

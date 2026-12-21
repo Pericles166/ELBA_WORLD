@@ -1,0 +1,15 @@
+{
+  "schema": "ELBA-SEB-STATUS-1",
+  "version": "1.0.0",
+  "status": "QUALIFIED_PENDING_LOCAL_ACTIVATION",
+  "qualification_classification": "PASS_EUROPE1890_SOURCE_ECOLOGY_BASELINE_V1_METHODOLOGY_AND_CONTROL_CONTRACTS",
+  "anchor": "1890-12-31T23:59:59",
+  "current_canonical_frontier_context": "1891-02-28T24:00:00",
+  "hws_core": "3.5.0_UNCHANGED",
+  "capability_pack": "1.3.1_UNCHANGED",
+  "source_ecology_baseline": "READY_FOR_EHS_ACTIVATION",
+  "endogenous_source_generation": "NOT_IMPLEMENTED",
+  "synthetic_document_factory": "PROHIBITED",
+  "march_1891": "PAUSED_NOT_AUTHORIZED_NOT_EXECUTED",
+  "master_dossier_visual_qa": "PASS_6_OF_6"
+}

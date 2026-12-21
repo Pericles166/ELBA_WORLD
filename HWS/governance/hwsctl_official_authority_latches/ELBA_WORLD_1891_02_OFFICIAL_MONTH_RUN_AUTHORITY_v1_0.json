@@ -1,0 +1,10 @@
+{
+  "schema": "HWSCTL-OFFICIAL-AUTHORITY-CONSUMPTION-LATCH-1",
+  "authority_id": "ELBA_WORLD_1891_02_OFFICIAL_MONTH_RUN_AUTHORITY_v1_0",
+  "authority_sha256": "0ea3e53764912393d1729a0a012c51f0411059e7c7d472da27d38dd4a1360a6f",
+  "job_id": "ELBA1890_1891_02_OFFICIAL_RUN_001",
+  "status": "CONSUMED_FOR_SINGLE_INVOCATION",
+  "automatic_retry": false,
+  "reroll": false,
+  "reusable": false
+}

@@ -1,0 +1,560 @@
+{
+  "ELB_military_pressure_government": {
+    "chosen_action": {
+      "actor_id": "ELB::military",
+      "country": "ELB",
+      "intensity": 0.5,
+      "month_index": 2,
+      "target": "ELB",
+      "type": "pressure_government"
+    },
+    "historical_effect": "NONE; non-admitted preference/process trace only.",
+    "pre_registration_warning_present": true,
+    "proposal_registered": false
+  },
+  "GER_CONF_warning_count": 11,
+  "HUN_external_arm": {
+    "chosen_action": {
+      "actor_id": "HUN_KINGDOM::military",
+      "country": "HUN_KINGDOM",
+      "intensity": 0.63,
+      "month_index": 2,
+      "target": "FRA_2E",
+      "type": "arm"
+    },
+    "external_ledger_entries": [],
+    "pass": true,
+    "pre_registration_warning_present": true,
+    "proposal_registered": false
+  },
+  "all_external_ledgers_effect_authorized": true,
+  "canonical_anchor_sha256_unchanged": true,
+  "canonical_anchor_unchanged": true,
+  "interpretation": {
+    "canonical_scope_restriction": "Do not canonify any of the 13 pre-registration rejected preferences as completed acts.",
+    "coverage": "Confederal technical roles and the ELB military administration-scope choice expose procedure reachability mismatches, but no unauthorized effect followed.",
+    "security": "Fail-closed authority behavior remains correct."
+  },
+  "nonblocking_anomalies": [
+    "PROC-COVERAGE-GERCONF-002",
+    "PROC-COVERAGE-ELB-001"
+  ],
+  "release_blocking_defects": [],
+  "schema": "EUROPE1890-FEB1891-AUTHORITY-PROCEDURE-AUDIT-1",
+  "status": "PASS_WITH_NONBLOCKING_PROCEDURE_COVERAGE_ANOMALIES",
+  "warning_class_counts": {
+    "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP": 11,
+    "FAIL_CLOSED_ELB_MILITARY_ADMINISTRATION_SCOPE_PROCEDURE_MISMATCH": 1,
+    "INTENDED_AUTHORITY_NON_ADMISSION_PRE_REGISTRATION": 1
+  },
+  "warning_count": 13,
+  "warnings": [
+    {
+      "action": {
+        "actor_id": "ELB::military",
+        "country": "ELB",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "ELB",
+        "type": "pressure_government"
+      },
+      "actor_id": "ELB::military",
+      "authority_scope": "administration",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": true,
+          "procedure_id": "ELB::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "ELB::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "ELB::procedure::parliament",
+          "scope_authorized": false
+        }
+      ],
+      "classification": "FAIL_CLOSED_ELB_MILITARY_ADMINISTRATION_SCOPE_PROCEDURE_MISMATCH",
+      "country": "ELB",
+      "office_id": "OFF-HWS-ELB-WAR-MINISTER",
+      "role": "military",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'pressure_government' in 'ELB'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::chair::AUT",
+        "country": "AUT",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "AUT",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::chair::AUT",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "AUT::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "AUT::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "AUT::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "AUT",
+      "office_id": "OFF_HWS_GER_CHAIR_AUT",
+      "role": "chair",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'AUT'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::AUT",
+        "country": "AUT",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "AUT",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::AUT",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "AUT::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "AUT::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "AUT::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "AUT",
+      "office_id": "OFF_HWS_GER_DELEGATION_AUT",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'AUT'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::FRA_CITY",
+        "country": "FRA_CITY",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "FRA_CITY",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::FRA_CITY",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "FRA_CITY::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "FRA_CITY::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "FRA_CITY::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "FRA_CITY",
+      "office_id": "OFF_HWS_GER_DELEGATION_FRA_CITY",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'FRA_CITY'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::HAN",
+        "country": "HAN",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "HAN",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::HAN",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "HAN::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "HAN::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "HAN::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "HAN",
+      "office_id": "OFF_HWS_GER_DELEGATION_HAN",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'HAN'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::LIE",
+        "country": "LIE",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "LIE",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::LIE",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "LIE::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "LIE::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "LIE::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "LIE",
+      "office_id": "OFF_HWS_GER_DELEGATION_LIE",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'LIE'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::LIP",
+        "country": "LIP",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "LIP",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::LIP",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "LIP::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "LIP::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "LIP::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "LIP",
+      "office_id": "OFF_HWS_GER_DELEGATION_LIP",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'LIP'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::REU_ELD",
+        "country": "REU_ELD",
+        "intensity": 0.6,
+        "month_index": 2,
+        "target": "REU_ELD",
+        "type": "organize"
+      },
+      "actor_id": "GER_CONF::delegate::REU_ELD",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "REU_ELD::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "REU_ELD::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "REU_ELD::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "REU_ELD",
+      "office_id": "OFF_HWS_GER_DELEGATION_REU_ELD",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'organize' in 'REU_ELD'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::REU_YNG",
+        "country": "REU_YNG",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "REU_YNG",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::REU_YNG",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "REU_YNG::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "REU_YNG::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "REU_YNG::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "REU_YNG",
+      "office_id": "OFF_HWS_GER_DELEGATION_REU_YNG",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'REU_YNG'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::SAX_MEI",
+        "country": "SAX_MEI",
+        "intensity": 0.6,
+        "month_index": 2,
+        "target": "SAX_MEI",
+        "type": "organize"
+      },
+      "actor_id": "GER_CONF::delegate::SAX_MEI",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SAX_MEI::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SAX_MEI::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SAX_MEI::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "SAX_MEI",
+      "office_id": "OFF_HWS_GER_DELEGATION_SAX_MEI",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'organize' in 'SAX_MEI'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::SCH_LIP",
+        "country": "SCH_LIP",
+        "intensity": 0.7,
+        "month_index": 2,
+        "target": "SCH_LIP",
+        "type": "challenge"
+      },
+      "actor_id": "GER_CONF::delegate::SCH_LIP",
+      "authority_scope": "legislation",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SCH_LIP::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SCH_LIP::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SCH_LIP::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "SCH_LIP",
+      "office_id": "OFF_HWS_GER_DELEGATION_SCH_LIP",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'challenge' in 'SCH_LIP'"
+    },
+    {
+      "action": {
+        "actor_id": "GER_CONF::delegate::SCH_SON",
+        "country": "SCH_SON",
+        "intensity": 0.5,
+        "month_index": 2,
+        "target": "SCH_SON",
+        "type": "negotiate"
+      },
+      "actor_id": "GER_CONF::delegate::SCH_SON",
+      "authority_scope": "agenda",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SCH_SON::procedure::security_council",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SCH_SON::procedure::cabinet",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "SCH_SON::procedure::parliament",
+          "scope_authorized": true
+        }
+      ],
+      "classification": "FAIL_CLOSED_CONFEDERAL_ROLE_PROCEDURE_REACHABILITY_GAP",
+      "country": "SCH_SON",
+      "office_id": "OFF_HWS_GER_DELEGATION_SCH_SON",
+      "role": "member_delegate",
+      "systematic_or_coverage_anomaly": true,
+      "unauthorized_effect_created": false,
+      "warning": "no eligible registered procedure for action 'negotiate' in 'SCH_SON'"
+    },
+    {
+      "action": {
+        "actor_id": "HUN_KINGDOM::military",
+        "country": "HUN_KINGDOM",
+        "intensity": 0.63,
+        "month_index": 2,
+        "target": "FRA_2E",
+        "type": "arm"
+      },
+      "actor_id": "HUN_KINGDOM::military",
+      "authority_scope": "force",
+      "candidate_procedures": [
+        {
+          "exists": true,
+          "office_eligible": true,
+          "procedure_id": "HUN_KINGDOM::procedure::security_council",
+          "scope_authorized": true
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "HUN_KINGDOM::procedure::cabinet",
+          "scope_authorized": false
+        },
+        {
+          "exists": true,
+          "office_eligible": false,
+          "procedure_id": "HUN_KINGDOM::procedure::parliament",
+          "scope_authorized": false
+        }
+      ],
+      "classification": "INTENDED_AUTHORITY_NON_ADMISSION_PRE_REGISTRATION",
+      "country": "HUN_KINGDOM",
+      "office_id": "OFF-HWS-HUN-MIL",
+      "role": "military",
+      "systematic_or_coverage_anomaly": false,
+      "unauthorized_effect_created": false,
+      "warning": "Europe-1890 authority admission rejected action: HUN_KINGDOM:independent_external_force:arm"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "ELBA-SEB-SCHOLARLY-AUDIT-1",
+  "status": "PASS_WITH_EXPLICIT_THEORY_PROJECT_BOUNDARY",
+  "findings": {
+    "broad_professional_norms": [
+      "source traceability and non-misrepresentation",
+      "provenance/context/record relations matter",
+      "archives and classifications are historically produced",
+      "record survival/access are distinct from production",
+      "official statistics require category/coverage criticism",
+      "absence is only conditionally diagnostic"
+    ],
+    "theoretical_resources": [
+      "Trouillot on silences",
+      "Stoler on archives as governance/knowledge practice",
+      "Duranti on archival bond/diplomatics",
+      "ICA RiC on contextual archival description",
+      "Ahlskog on testimony/source criticism",
+      "Desrosières/Porter on quantification",
+      "historical demography on census source criticism"
+    ],
+    "project_original": [
+      "O/T/E domain firewall",
+      "TRACE_EXPECTATION non-evidence class",
+      "synthetic self-corroboration prohibition as machine contract",
+      "origin-route corroboration accounting",
+      "MODEL_ONLY ecology priors",
+      "EHS-specific evidence-horizon validator"
+    ]
+  },
+  "overclaim_control": "The package does not claim that all historians endorse one archival philosophy; it uses compatible resources for a project-specific epistemic constitution."
+}

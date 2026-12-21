@@ -1,0 +1,121 @@
+{
+  "acceptance_tag": "round2/wp16-control-center-complete",
+  "acceptance_tag_binding": "FINAL_ACCEPTANCE_COMMIT_CONTAINS_THIS_EVIDENCE_NOT_A_BUILD_INPUT",
+  "activation_gate_status": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+  "authority_effect": "NONE",
+  "candidate_path": "runtime/scratch/install-rehearsal/wp16-acceptance-a8b4ee2-a/candidate/ELBA_WORLD_V3_CONTROL_CENTER_3.0.0_6b4569eb17e78b652e18ebfc3851882b551a9d28090f7f63a20282b18d5ebb24.zip",
+  "candidate_sha256": "d2ff11c9763543e342b81719972d21620b1e68073f9ce5816320853b0a2a7ae6",
+  "canon_effect": "NONE",
+  "content_root_sha256": "2cf66293ec5fc27e41dda045c057dc52e8b33bd2d1853585631b2f1b53ea5ed3",
+  "evidence_file_count": 17,
+  "evidence_files": [
+    {
+      "bytes": 5954,
+      "path": "evidence/builds/control-center-build.json",
+      "sha256": "f59eb4652112b84d7fb63cb065ce8e8830016c6d70d46ff68f1d01eb9e3be7f1"
+    },
+    {
+      "bytes": 7357,
+      "path": "evidence/builds/control-center-gui-protocol-conformance.json",
+      "sha256": "4e4872cc8cebc56cdcf068bc5f8375526333e63b89eb068726c844153b906f6a"
+    },
+    {
+      "bytes": 2199,
+      "path": "evidence/builds/control-center-install-rehearsal.json",
+      "sha256": "b3926a905077dea028826830c566842d93f25e9d2e4c4713445b38b1644e3bd4"
+    },
+    {
+      "bytes": 7608,
+      "path": "evidence/builds/control-center-principal-view-captures.json",
+      "sha256": "8496269ac70df0bd9e9d20f9b57d8a2aba5b5b517a85837d8ca3c1d5a8aa6059"
+    },
+    {
+      "bytes": 48178,
+      "path": "evidence/builds/control-center-ui-test-summary.json",
+      "sha256": "35af87d988ee1423f4f0361c473933bceebf846a8397908f2971e2aa851427ec"
+    },
+    {
+      "bytes": 104724,
+      "path": "evidence/builds/ui-screenshots/01-overview.png",
+      "sha256": "a09009f30f55620c17ae7e9f568d5bf87aecc4aff3fd22fcad8b366461eac2b4"
+    },
+    {
+      "bytes": 79573,
+      "path": "evidence/builds/ui-screenshots/02-world.png",
+      "sha256": "1e333909b4876e1fada591bcf655979d6ea4988abcf46f05dc4e0a2e72191950"
+    },
+    {
+      "bytes": 88328,
+      "path": "evidence/builds/ui-screenshots/03-entities.png",
+      "sha256": "4e56dc18b66fba5c2eb6774b129cd66c29010aee34575b77f0bd1538a99d8a6b"
+    },
+    {
+      "bytes": 81113,
+      "path": "evidence/builds/ui-screenshots/04-events.png",
+      "sha256": "910b6c5356104ef4321a250b20780e957f40299517142550bd76c6279e9cc7ff"
+    },
+    {
+      "bytes": 107194,
+      "path": "evidence/builds/ui-screenshots/05-branches.png",
+      "sha256": "1a0d358f63e28b3958a51489e78d85e68ee661368083217c0f39184acba1fbcf"
+    },
+    {
+      "bytes": 84464,
+      "path": "evidence/builds/ui-screenshots/06-observations.png",
+      "sha256": "774c490e5ec1afebb5758a5db11ce4b9b1d336b3ca38dc617ee2fdabb6dc7911"
+    },
+    {
+      "bytes": 88306,
+      "path": "evidence/builds/ui-screenshots/07-questions.png",
+      "sha256": "7d9d2ad41ac9939cad7684f122d68a7e61d61c40bf926c3c9c4c5dd9d6fe1b04"
+    },
+    {
+      "bytes": 90537,
+      "path": "evidence/builds/ui-screenshots/08-submissions.png",
+      "sha256": "b9e66b919f70dd9b37220ecaf6153623d80fe4dab6e32d616650c15d64e92e96"
+    },
+    {
+      "bytes": 98583,
+      "path": "evidence/builds/ui-screenshots/09-operations.png",
+      "sha256": "c7884c0f7994032e3656736d44ee15a4f689149ebf9f225a7c840db7703513bf"
+    },
+    {
+      "bytes": 91234,
+      "path": "evidence/builds/ui-screenshots/10-governance.png",
+      "sha256": "0de2230d2b6e9f3ec1bed94efc9d5caf092c62c57770afa5ec69e3ce8b7f0975"
+    },
+    {
+      "bytes": 85334,
+      "path": "evidence/builds/ui-screenshots/11-provenance.png",
+      "sha256": "6919e49d6b7a59d7b33872425746427ecae2d832c50687cab810056eb729f6d1"
+    },
+    {
+      "bytes": 91578,
+      "path": "evidence/builds/ui-screenshots/12-diagnostics.png",
+      "sha256": "9eff47a130ef4d72b8d4f951f43eeebb6a8a952bb595c3383696286be812149c"
+    }
+  ],
+  "external_release_blockers": [
+    "EXTERNAL_PYTHON_EXECUTABLE_HASH_PIN_NOT_PROVIDED",
+    "EXTERNAL_DOTNET_EXECUTABLE_HASH_PIN_NOT_PROVIDED",
+    "EXTERNAL_DEPENDENCY_STATE_HASH_PIN_NOT_PROVIDED",
+    "LOCKED_WIN_X64_RUNTIME_PACKS_UNAVAILABLE_APP_LOCAL_BUNDLE_USED",
+    "BLOCKED_EXTERNAL_SIGNING_IDENTITY_AND_TOOL_REQUIRED"
+  ],
+  "implementation_source_commit": "a8b4ee27ad498fbfe813e0d83fc8b0a952642802",
+  "implementation_source_tree": "54d2cfd50078ea554507441e55860834e44677fb",
+  "official_run_executed": false,
+  "predecessor_commit": "acbc07e266adbb62281e6748fe21aa84b0451c0c",
+  "predecessor_tag": "round2/wp15-control-plane-integration-hardened",
+  "production_activation_performed": false,
+  "qualification_effect": "NONE",
+  "rehearsal_status": "INSTALL_ROLLBACK_UNINSTALL_VERIFIED",
+  "release_acceptance": "BLOCKED_EXTERNAL_SIGNING_IDENTITY_AND_TOOL_REQUIRED",
+  "release_eligible": false,
+  "requalification_performed": false,
+  "schema": "ELBA-V3-WP16-EVIDENCE-MANIFEST-2",
+  "simulation_executed": false,
+  "source_manifest_sha256": "d64c8ce74192ee4211715ade9c7c1d8150490a6f305ddb2ce90c9728573f663f",
+  "status": "PASS_IMPLEMENTATION_ACCEPTED_EXTERNAL_RELEASE_AND_A0_GATES_UNGRANTED",
+  "work_package": "WP16"
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": "HWS32-ANCHOR-1",
+  "canonical": false,
+  "status": "SYNTHETIC_NONCANONICAL_TEST_FIXTURE",
+  "freeze_point": "1890-01-31T24:00:00",
+  "state_name": "Synthetic four-state verification system",
+  "major_states": {
+    "Meridian": {"population": 18000000, "regime_type": "constitutional_monarchy"},
+    "Borealis": {"population": 24000000, "regime_type": "bureaucratic_monarchy"},
+    "Cyrenia": {"population": 11500000, "regime_type": "parliamentary_republic"},
+    "Doria": {"population": 7200000, "regime_type": "constitutional_principality"}
+  },
+  "historical_claim": "None. This file exists only to verify HWS 3.2 software behavior."
+}

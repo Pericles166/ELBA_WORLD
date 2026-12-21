@@ -1,0 +1,17 @@
+{
+  "artifact_id": "EUROPE1890-RC-DOWNSTREAM-READINESS-ASSESSMENT",
+  "artifact_version": "1.0.0",
+  "generated_on": "2026-08-13",
+  "status": "PROGRAM_RELEASE_CANDIDATE_READY_CANONICAL_CAMPAIGN_NOT_READY",
+  "ep2_and_later_components_complete": true,
+  "capability_pack_rc_assembled": true,
+  "canonical_campaign_launch_ready": false,
+  "day1_preparation_authorized": false,
+  "blocking_conditions": [
+    "AUTHOR_GOVERNANCE_REVIEW_PENDING",
+    "CANONICAL_FREEZE_GATE_DISABLED",
+    "EUROPE_WIDE_DAY0_NUMERIC_INITIALIZATION_NOT_READY_FAIL_CLOSED",
+    "INCOMPLETE_DIPLOMATIC_HWS_OBJECTS_BLOCKED"
+  ],
+  "safe_next_action": "AUTHOR_OR_MASTER_GOVERNANCE_REVIEW_OF_THIS_RELEASE_CANDIDATE_ONLY_NO_1891_SIMULATION"
+}

@@ -1,0 +1,20 @@
+{
+  "event_type": "FORM",
+  "occurrence_interval": {
+    "start": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "end": null
+  },
+  "participant_refs": [],
+  "effect_refs": [],
+  "process_refs": [],
+  "uncertainty_refs": [],
+  "provenance_refs": []
+}

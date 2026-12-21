@@ -1,0 +1,189 @@
+{
+  "registry_id": "urn:elba:registry:populations:v1",
+  "version": "1.0.0",
+  "aggregation_safeguard": "Affected populations remain referenced through promotion/demotion and harm aggregation",
+  "populations": [
+    {
+      "population_id": "population:european-core-network",
+      "residence_region_id": "european-core-network",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "regional-internal-v1"
+    },
+    {
+      "population_id": "population:qing-china",
+      "residence_region_id": "qing-china",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:japan",
+      "residence_region_id": "japan",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:korea-joseon",
+      "residence_region_id": "korea-joseon",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    },
+    {
+      "population_id": "population:united-states",
+      "residence_region_id": "united-states",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:canada",
+      "residence_region_id": "canada",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    },
+    {
+      "population_id": "population:mexico",
+      "residence_region_id": "mexico",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    },
+    {
+      "population_id": "population:brazil",
+      "residence_region_id": "brazil",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:southern-cone",
+      "residence_region_id": "southern-cone",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:andean-america",
+      "residence_region_id": "andean-america",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:caribbean",
+      "residence_region_id": "caribbean",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:americas",
+      "residence_region_id": "americas",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:north-africa",
+      "residence_region_id": "north-africa",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:west-africa",
+      "residence_region_id": "west-africa",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:central-africa",
+      "residence_region_id": "central-africa",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    },
+    {
+      "population_id": "population:east-africa",
+      "residence_region_id": "east-africa",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:southern-africa",
+      "residence_region_id": "southern-africa",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:africa",
+      "residence_region_id": "africa",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:ottoman-middle-east",
+      "residence_region_id": "ottoman-middle-east",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:persia",
+      "residence_region_id": "persia",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    },
+    {
+      "population_id": "population:british-india",
+      "residence_region_id": "british-india",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:southeast-asia",
+      "residence_region_id": "southeast-asia",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:maritime-asia",
+      "residence_region_id": "maritime-asia",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:central-asia",
+      "residence_region_id": "central-asia",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    },
+    {
+      "population_id": "population:asia-outside-europe",
+      "residence_region_id": "asia-outside-europe",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-aggregate-v1"
+    },
+    {
+      "population_id": "population:oceania",
+      "residence_region_id": "oceania",
+      "identity_status": "UNKNOWN_OR_OVERLAPPING",
+      "language_status": "UNKNOWN_OR_AGGREGATE",
+      "resolution_profile": "global-latent-v1"
+    }
+  ]
+}

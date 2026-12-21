@@ -1,0 +1,196 @@
+{
+  "artifact_id": "EUROPE1890-EP2-AUTHOR-DECISION-DOSSIER",
+  "artifact_version": "0.9.0",
+  "generated_on": "2026-08-13",
+  "status": "AUTHORIAL_WORLD_STRUCTURE_DECISION_REQUIRED",
+  "stop_condition": 3,
+  "why_stop_is_permitted": "The readable evidence/uncertainty framework cannot select these counterfactual outcomes, and each selection materially changes the Foundational world structure or mandatory executable authority graph.",
+  "decision_count": 7,
+  "decisions": [
+    {
+      "decision_id": "ADR-EP2-01-GER-MEMBERSHIP",
+      "question": "What is the complete Day-0 membership roster of GER_CONF beyond BAV, SAX, WUR and HAN?",
+      "why_framework_cannot_decide": "Historical 1815 membership proves a real-world baseline only. Divergence changed German territorial survival, Prussian borders and Austrian leadership; no readable authorial instrument fixes the alternate roster.",
+      "core_world_impact": [
+        "actor scope",
+        "territory",
+        "population",
+        "tax base",
+        "military forces",
+        "rail topology",
+        "confederal voting"
+      ],
+      "hard_constraints": [
+        "No 1871 German Empire",
+        "AUT leads GER_CONF",
+        "PRU lacks Silesia and Rhine-Ruhr",
+        "BAV/SAX/WUR/HAN exist"
+      ],
+      "author_input_required": "Exact actor IDs/names and membership, or explicit authorization for an aggregate minor-state actor with its territorial rule.",
+      "downstream_blocked": [
+        "EP-2 final actor freeze",
+        "EP-4",
+        "EP-5",
+        "EP-6",
+        "EP-7"
+      ]
+    },
+    {
+      "decision_id": "ADR-EP2-02-ITALIAN-MEMBERSHIP",
+      "question": "What is the complete Day-0 membership and territorial division of ITA_CONF beyond SAV_ITA, MUR_SOUTH and PAP?",
+      "why_framework_cannot_decide": "Pre-unification duchies and kingdoms provide possibilities, not evidence of which alternate states survived or how their borders evolved after the divergence.",
+      "core_world_impact": [
+        "actor scope",
+        "Italian territory",
+        "population",
+        "ports",
+        "navies",
+        "confederal voting"
+      ],
+      "hard_constraints": [
+        "No unified Savoy Italy",
+        "SAV_ITA/MUR_SOUTH/PAP survive",
+        "ELB is separate and sovereign"
+      ],
+      "author_input_required": "Exact remaining member roster/borders, or an explicitly authorized aggregate representation.",
+      "downstream_blocked": [
+        "EP-2 final actor freeze",
+        "EP-4",
+        "EP-5",
+        "EP-6",
+        "EP-7"
+      ]
+    },
+    {
+      "decision_id": "ADR-EP2-03-CENTRAL-AUTHORITY-GRAPH",
+      "question": "What enumerated military, fiscal, rail, customs, diplomatic and ratification powers belong to GER_CONF, AUT and its highly autonomous Hungary?",
+      "why_framework_cannot_decide": "The Canon fixes Austrian leadership and high Hungarian autonomy while rejecting both the real German Empire and real 1867 Austria-Hungary. Historical constitutions constrain grammar but select no unique alternate allocation.",
+      "core_world_impact": [
+        "sovereignty",
+        "mobilization command",
+        "budget control",
+        "rail authorization",
+        "treaty capacity",
+        "HWS executable actions"
+      ],
+      "hard_constraints": [
+        "Leadership is not ownership",
+        "member sovereignty survives",
+        "real 1867 dualist template invalid"
+      ],
+      "author_input_required": "An enumerated competency allocation and veto/counterauthority rules, including emergency powers.",
+      "downstream_blocked": [
+        "EP-2 authority qualification",
+        "EP-3 ratification",
+        "EP-5 command",
+        "EP-6 rail control",
+        "EP-7"
+      ]
+    },
+    {
+      "decision_id": "ADR-EP2-04-RHE-SOVEREIGNTY",
+      "question": "Is RHE_SYS a single sovereign actor, a confederation of sovereign actors, or another protected/influenced structure?",
+      "why_framework_cannot_decide": "Canon establishes non-Prussian status and strong French influence without annexation, but explicitly leaves exact sovereignty OPEN_EVIDENCE. Real Rhine structures are invalid after the divergence.",
+      "core_world_impact": [
+        "actor identity",
+        "territory",
+        "legal authority",
+        "taxation",
+        "rail control",
+        "military command"
+      ],
+      "hard_constraints": [
+        "No PRU sovereignty",
+        "No French annexation",
+        "Influence is not sovereignty"
+      ],
+      "author_input_required": "Select the sovereignty form, constituent actors if any, and the legal scope of French influence.",
+      "downstream_blocked": [
+        "EP-2 final actor freeze",
+        "EP-3",
+        "EP-4",
+        "EP-5",
+        "EP-6",
+        "EP-7"
+      ]
+    },
+    {
+      "decision_id": "ADR-EP2-05-ITALIAN-COMMON-POWERS",
+      "question": "Which competencies and institutions belong to ITA_CONF rather than its sovereign members?",
+      "why_framework_cannot_decide": "Canon fixes a confederal system but explicitly leaves common powers open. Historical Italian projects provide multiple incompatible designs.",
+      "core_world_impact": [
+        "diplomacy",
+        "customs",
+        "naval command",
+        "war authorization",
+        "budget",
+        "rail interoperability"
+      ],
+      "hard_constraints": [
+        "Members remain sovereign",
+        "No unified Savoy state over the peninsula"
+      ],
+      "author_input_required": "Enumerated common powers, organs, voting and veto rules.",
+      "downstream_blocked": [
+        "EP-2 authority qualification",
+        "EP-3",
+        "EP-4",
+        "EP-5",
+        "EP-6",
+        "EP-7"
+      ]
+    },
+    {
+      "decision_id": "ADR-EP2-06-ELBA-INSTITUTIONS",
+      "question": "What is the exact 1890 pre-revision Elban executive, representative, fiscal, military-command and countersignature structure?",
+      "why_framework_cannot_decide": "The Canon proves Crown, administration, representative continuity and armed-neutrality institutions, while explicitly banning leakage from the 1892 revision. No readable pre-1892 authorial instrument supplies the missing powers.",
+      "core_world_impact": [
+        "reference-slice executability",
+        "budget",
+        "mobilization",
+        "port restrictions",
+        "treaty ratification",
+        "HWS actions"
+      ],
+      "hard_constraints": [
+        "Napoleon II reigns",
+        "institutions predate 1892",
+        "no 1892 responsible-cabinet leakage",
+        "armed neutrality and no foreign bases are enforceable"
+      ],
+      "author_input_required": "Pre-1892 organ list and enumerated Crown/cabinet/representative/military competencies, including veto and emergency rules.",
+      "downstream_blocked": [
+        "EP-2 VS-1 qualification",
+        "EP-3",
+        "EP-4",
+        "EP-5",
+        "EP-7"
+      ]
+    },
+    {
+      "decision_id": "ADR-EP2-07-SPAIN-SETTLEMENT",
+      "question": "Who holds or exercises the Spanish Crown at Day-0, and what post-war regency/constitutional settlement applies?",
+      "why_framework_cannot_decide": "Canon excludes Umberto I and specifies only another Savoy branch while leaving the exact head open. Real 1890 succession cannot be imported automatically.",
+      "core_world_impact": [
+        "person/office identity",
+        "diplomacy",
+        "treaty authority",
+        "military command",
+        "dynastic relations"
+      ],
+      "hard_constraints": [
+        "Umberto I is not King of Spain",
+        "Crown branch is another Savoy branch"
+      ],
+      "author_input_required": "Named holder/regent and the constitutional office arrangement at 1890-12-31.",
+      "downstream_blocked": [
+        "EP-2 office qualification",
+        "EP-3 diplomacy",
+        "EP-5 command",
+        "EP-7"
+      ]
+    }
+  ],
+  "not_a_canon_conflict": true,
+  "canon_escalation_required": false
+}

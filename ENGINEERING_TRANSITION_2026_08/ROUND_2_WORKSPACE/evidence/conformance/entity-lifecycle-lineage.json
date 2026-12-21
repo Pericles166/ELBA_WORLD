@@ -1,0 +1,188 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP08-A01",
+      "statement": "Lifecycle transitions validate complete allocations before constructing any successor state.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+        "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+        "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+        "tests/python/long_horizon/test_century_entity_ecology.py"
+      ]
+    },
+    {
+      "assertion_id": "WP08-A02",
+      "statement": "Lineage remains acyclic, predecessor records remain available and balanced continuity items bind exact targets.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+        "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+        "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+        "tests/python/long_horizon/test_century_entity_ecology.py"
+      ]
+    },
+    {
+      "assertion_id": "WP08-A03",
+      "statement": "Office succession closes the predecessor episode and binds the successor at one effective time.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+        "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+        "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+        "tests/python/long_horizon/test_century_entity_ecology.py"
+      ]
+    },
+    {
+      "assertion_id": "WP08-A04",
+      "statement": "Century split/merge ecology retains source and successor identities without rewriting history.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+        "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+        "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+        "tests/python/long_horizon/test_century_entity_ecology.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-007",
+    "DEC-ARCH-014",
+    "DEC-ARCH-016"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 9142,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/lifecycle.py",
+        "sha256": "c7cd99a2d9d070e1c1c47fab2e04f9694450de1c8dcd361f7bcbf3554c490c2c"
+      },
+      {
+        "bytes": 4052,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/lineage.py",
+        "sha256": "684e873afd117ceef1419b90be6c4512d2e4a9652cd0311dd3cab9571146b14d"
+      },
+      {
+        "bytes": 552,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/federates/entity_lifecycle.py",
+        "sha256": "3f866337b6a36b706206562ef670432a61c29150c19e090a20a4b0fbd12d5da4"
+      }
+    ],
+    "source_set_sha256": "e711d4ae8455b0e623184842ab43dd7be3b1c14c76b1a10b308c14ee61488221",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 4965,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+        "sha256": "0d1dd0a3cb7411d3492a6966d99ef76de0a29f2bbde801d92f8f0b0bb2ed582b"
+      },
+      {
+        "bytes": 897,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+        "sha256": "0f3ab8bbc821c9d2ccf33a3ae5779831d61b9dfd8afe57241b140c40c3b9557b"
+      },
+      {
+        "bytes": 1177,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+        "sha256": "09a71be5ac50f924bff45f02cbcbcf5c25aa040f47d2ebaf45a039032ad1db0f"
+      },
+      {
+        "bytes": 3196,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/long_horizon/test_century_entity_ecology.py",
+        "sha256": "e4e51aac98f6916ad26890bdb29f82c81b6d762ba725e1f58793380f9a0b0188"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp08-lifecycle-complete",
+    "exact_predecessor_tag": "round2/wp07-agency-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp08:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+    "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+    "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+    "tests/python/long_horizon/test_century_entity_ecology.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/lifecycle.py",
+    "src/python/elba_world_runtime/lineage.py",
+    "src/python/elba_world_runtime/federates/entity_lifecycle.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Entity lifecycle and lineage",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP08"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "ELBA-WORLD-CURRENT-PRODUCTION-LIVE-STATE-1",
+  "status": "CURRENT_LIVE_STATE",
+  "production_root": "D:\\ELBA_WORLD",
+  "legacy_validated_origin": "D:\\HWS",
+  "canonical_boundary": "1891-01-31T24:00:00",
+  "january_1891": "CANON_FROZEN",
+  "standing_delegation": "ACTIVE_CURRENT_AUTHORITY",
+  "hwsctl": "1.1.0 QUALIFIED",
+  "official_execution_capability": "ENABLED_REQUIRES_SINGLE_USE_SCOPED_AUTHORITY",
+  "february_1891": "NOT_EXECUTED",
+  "automatic_future_execution": false,
+  "next_product_phase": "HWS_CONTROL_CENTER_GUI_AND_MONTHLY_CANONICAL_PRODUCTION"
+}

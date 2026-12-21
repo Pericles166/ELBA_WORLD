@@ -1,0 +1,14 @@
+{
+  "schema": "EHS-TRACE-EXPECTATION-1",
+  "trace_id": "TR-T2",
+  "occurrence_ref": "CANON:EXAMPLE",
+  "source_family": "DIPLOMATIC",
+  "creator_institution_id": "INS_EXAMPLE",
+  "production_status": "ROUTINE_EXPECTED",
+  "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+  "origin_route_ids": [
+    "ROUTE_FOREIGN_SERVICE"
+  ],
+  "fabricated_title": "Secret Telegram No. 7",
+  "notes": "Must fail."
+}

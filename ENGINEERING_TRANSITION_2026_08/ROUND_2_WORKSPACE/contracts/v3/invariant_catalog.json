@@ -1,0 +1,147 @@
+{
+  "catalog_id": "urn:elba:contracts:invariants:v3.0.0",
+  "version": "1.0.0",
+  "invariants": [
+    {
+      "id": "INV-IDENTITY-001",
+      "rule": "Immutable identifiers are never recycled or mutated.",
+      "error": "EW-STATE-409-PARENT_CHANGED"
+    },
+    {
+      "id": "INV-REF-001",
+      "rule": "Authority, evidence, causality, migration, qualification, Canon, and publication references include a SHA-256 content binding.",
+      "error": "EW-HASH-422-CONTENT_MISMATCH"
+    },
+    {
+      "id": "INV-TIME-001",
+      "rule": "The eight approved clocks remain separate and no current_month projection is allowed.",
+      "error": "EW-SCHEMA-422-INCOMPATIBLE_REVISION"
+    },
+    {
+      "id": "INV-WORLD-001",
+      "rule": "Every active reference resolves in the same world/branch and at the referenced valid time.",
+      "error": "EW-STATE-409-SNAPSHOT_STALE"
+    },
+    {
+      "id": "INV-LIFE-001",
+      "rule": "Lifecycle allocation covers every declared continuity item exactly once.",
+      "error": "EW-LIFE-422-INCOMPLETE_ALLOCATION"
+    },
+    {
+      "id": "INV-SCHED-001",
+      "rule": "Components read and write only declared selectors; unresolved conflicts and undeclared cycles fail atomically.",
+      "error": "EW-SCHED-409-WRITE_CONFLICT"
+    },
+    {
+      "id": "INV-RES-001",
+      "rule": "Promotion cannot exceed evidence ceiling and demotion cannot exceed loss budget.",
+      "error": "EW-RES-422-EVIDENCE_CEILING"
+    },
+    {
+      "id": "INV-COVER-001",
+      "rule": "Missing boundary nodes or edges are unknown/explicit residuals and never silent zero.",
+      "error": "EW-COVER-422-SILENT_BOUNDARY"
+    },
+    {
+      "id": "INV-BRANCH-001",
+      "rule": "Branches are immutable, lanes cannot be relabeled, and branch merge is unsupported.",
+      "error": "EW-STATE-409-PARENT_CHANGED"
+    },
+    {
+      "id": "INV-OBS-001",
+      "rule": "Actors and EHS cannot read world truth except separately labeled diagnostic activities.",
+      "error": "EW-OBS-403-TRUTH_ACCESS_DENIED"
+    },
+    {
+      "id": "INV-PROPOSAL-001",
+      "rule": "Proposal command type, kind, payload schema, and logical store match exactly and proposal writes cannot mutate runtime state.",
+      "error": "EW-SCHEMA-422-PROPOSAL_KIND_MISMATCH"
+    },
+    {
+      "id": "INV-SIGNATURE-001",
+      "rule": "Only ED25519/JCS-SHA256/v1 over context, NUL, and the raw canonical SHA-256 digest verifies; incompatible profiles, messages, keys, signatures, or trust state fail closed.",
+      "error": "EW-TRUST-422-SIGNATURE_INVALID"
+    },
+    {
+      "id": "INV-EVIDENCE-001",
+      "rule": "An EvidenceItem or Citation requires a non-empty governed selector and exact source/evidence content binding; a missing span or hash mismatch is inadmissible.",
+      "error": "EW-EVIDENCE-422-SPAN_REQUIRED"
+    },
+    {
+      "id": "INV-REVISION-001",
+      "rule": "A successor revision binds the exact current predecessor revision and content hash; stale or forked revisions conflict with zero writes.",
+      "error": "EW-STATE-409-REVISION_CONFLICT"
+    },
+    {
+      "id": "INV-LIFE-002",
+      "rule": "Formation cannot fabricate pre-formation state, and split, merge, transformation, absorption, and dissolution allocate every continuity item exactly once.",
+      "error": "EW-LIFE-422-INCOMPLETE_ALLOCATION"
+    },
+    {
+      "id": "INV-SCHED-002",
+      "rule": "Federate results and RNG addresses are independent of collection order, thread timing, and unrelated entity or component insertion.",
+      "error": "EW-SCHED-422-ORDER_DEPENDENCE"
+    },
+    {
+      "id": "INV-REVIEW-001",
+      "rule": "A submitter, authoring agent, or conflicted principal cannot satisfy an independent-review assignment for its own immutable submission.",
+      "error": "EW-REVIEW-422-INDEPENDENCE_FAILED"
+    },
+    {
+      "id": "INV-QUAL-001",
+      "rule": "Qualification is exact-subject, exact-version, exact-profile, exact-environment, exact-scope, exact-use, and non-transitive; successors remain unqualified absent separate evidence.",
+      "error": "EW-QUAL-422-SUBJECT_MISMATCH"
+    },
+    {
+      "id": "INV-CANON-001",
+      "rule": "Canon requires an exact authenticated decision, branch, run, checkpoint, and object binding; a month, filename, path, or frontier alone never implies Canon.",
+      "error": "EW-CANON-422-BINDING_MISSING"
+    },
+    {
+      "id": "INV-ACTUAL-001",
+      "rule": "Actual identity is immutable; reruns create new attempts and realizations, and no non-Actual lane can be promoted by rename or copy.",
+      "error": "EW-STATE-409-LANE_CONFLICT"
+    },
+    {
+      "id": "INV-CLAIM-001",
+      "rule": "Claims cannot exceed evidence, observation, coverage, resolution, uncertainty, qualification, or publication ceilings and must downgrade, narrow, abstain, or deny when a ceiling is exceeded.",
+      "error": "EW-CLAIM-422-CEILING_EXCEEDED"
+    }
+  ],
+  "proposal_dispatch_contract": [
+    {
+      "command_types": [
+        "resolution_proposal.create",
+        "resolution_proposal.revise"
+      ],
+      "proposal_kind": "RESOLUTION_CHANGE",
+      "payload_schema": "https://schemas.elba.world/v3/proposal/resolution-change-proposal.schema.json",
+      "logical_store": "PROPOSAL_RESOLUTION_STORE",
+      "runtime_mutation_permitted": false
+    },
+    {
+      "command_types": [
+        "entity_change_proposal.create",
+        "entity_change_proposal.revise"
+      ],
+      "proposal_kind": "ENTITY_CHANGE",
+      "payload_schema": "https://schemas.elba.world/v3/proposal/entity-change-proposal.schema.json",
+      "logical_store": "PROPOSAL_ENTITY_STORE",
+      "runtime_mutation_permitted": false
+    },
+    {
+      "command_types": [
+        "branch_proposal.create",
+        "branch_proposal.revise"
+      ],
+      "proposal_kind": "BRANCH_INTERVENTION",
+      "payload_schema": "https://schemas.elba.world/v3/proposal/branch-intervention-proposal.schema.json",
+      "logical_store": "PROPOSAL_BRANCH_STORE",
+      "runtime_mutation_permitted": false
+    }
+  ],
+  "canonicalization": {
+    "profile": "RFC8785",
+    "content_digest": "SHA-256"
+  }
+}

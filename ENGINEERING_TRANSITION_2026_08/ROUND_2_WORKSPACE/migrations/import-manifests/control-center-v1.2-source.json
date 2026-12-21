@@ -1,0 +1,135 @@
+{
+  "bytes": 140037,
+  "canonical_state_sha256": null,
+  "content_sha256": "79d4b57a65628636507c630ea410047647508920dc7ac72f8ad746e0a5134825",
+  "copy": {
+    "destination": "runtime/scratch/protected-imports/control-center-v1.2-source/79d4b57a65628636507c630ea410047647508920dc7ac72f8ad746e0a5134825",
+    "performed": true,
+    "tracked": false
+  },
+  "files": [
+    {
+      "bytes": 1038,
+      "path": "docs/ELBA_CANON_DELIVERY_PACKAGE_SPEC_v1.0.md",
+      "sha256": "12cc0d74c9af05f4ef4dd6c3a8c25583a6b10d176537b7af2e12c32cad4df277"
+    },
+    {
+      "bytes": 951,
+      "path": "docs/ELBA_RUN_PACKAGE_SPEC_v1.0.md",
+      "sha256": "a9c3effde2375ef3eebbf8d1940eaeaf8f620d42355a441d1fa14df3e1cae65c"
+    },
+    {
+      "bytes": 943,
+      "path": "docs/ELBA_TRANCHE_RUN_PACKAGE_SPEC_v1.0.md",
+      "sha256": "cd1aa1dc01ced83a710db468e24a4cc541edfc618a1cd12d721b39e7b6e8c066"
+    },
+    {
+      "bytes": 948,
+      "path": "HWSControlCenter.sln",
+      "sha256": "24ca3510160bfdeb9f46fbd79589a0e82b341d97238d12c86f1be138776a6678"
+    },
+    {
+      "bytes": 329,
+      "path": "HWSControlCenter/App.xaml",
+      "sha256": "0dfbb98d77b65c5fb16af0661ab8dae0488b49b910cf3fd2718a11ac03fcb88f"
+    },
+    {
+      "bytes": 3418,
+      "path": "HWSControlCenter/App.xaml.cs",
+      "sha256": "4c082bc804a929a4a98c01ad81c876dc8112da7e6931a730cac216ac9ee3217e"
+    },
+    {
+      "bytes": 149,
+      "path": "HWSControlCenter/GlobalUsings.cs",
+      "sha256": "9cbf6386abdf1b10e19e330cd8f9b5933b5520ee1ee850b62b197762222c6db8"
+    },
+    {
+      "bytes": 893,
+      "path": "HWSControlCenter/HWSControlCenter.csproj",
+      "sha256": "7343f15107c6a70cf394cceb4c0799ef25c2ada388e4bdfb7eed043e8d325a92"
+    },
+    {
+      "bytes": 1880,
+      "path": "HWSControlCenter/Infrastructure/Mvvm.cs",
+      "sha256": "9d121efad313b3aebb0af142d31ff6b1a1d2fecaff4fb2b72053db64d98eadc9"
+    },
+    {
+      "bytes": 26268,
+      "path": "HWSControlCenter/MainWindow.xaml",
+      "sha256": "132d3cbb67002522f84f9082a46bb335aca9ac2304cf6bba65d59efd322b4501"
+    },
+    {
+      "bytes": 2021,
+      "path": "HWSControlCenter/MainWindow.xaml.cs",
+      "sha256": "56ead98a762f5906693156568a53525702369d48ab15adf86b1b363747da5915"
+    },
+    {
+      "bytes": 4483,
+      "path": "HWSControlCenter/Models/AppModels.cs",
+      "sha256": "190199faf655b3f9e3c68c5d93f157e97ddad13937653b964e6dc420947a4a66"
+    },
+    {
+      "bytes": 29865,
+      "path": "HWSControlCenter/Services/CanonDeliveryService.cs",
+      "sha256": "ed7742d06a2a6149c2ce606f584d0dba51de76720222a3ea6cb470e1474c224c"
+    },
+    {
+      "bytes": 12653,
+      "path": "HWSControlCenter/Services/HwsctlAndSystemServices.cs",
+      "sha256": "19e832e1dd4fd21c3ce22e57966ced52066725bc2c106f1cb3b9753d0b3921fe"
+    },
+    {
+      "bytes": 2475,
+      "path": "HWSControlCenter/Services/MonthUtil.cs",
+      "sha256": "5ad9406c288c4cf2a2898dac35e1d1933d715d5abc410fa1aa554d974572e04f"
+    },
+    {
+      "bytes": 19492,
+      "path": "HWSControlCenter/Services/PackageAndProductServices.cs",
+      "sha256": "6a548dd8d4a35b7b0f906ca892ecbf45bd0a4b8ce868f1a59bf6794150a2dbab"
+    },
+    {
+      "bytes": 25901,
+      "path": "HWSControlCenter/ViewModels/MainViewModel.cs",
+      "sha256": "317a5ef33dd49749f57922dd70740f0111df82d64dfcb180e8b6e66cb8ee4299"
+    },
+    {
+      "bytes": 1805,
+      "path": "README.md",
+      "sha256": "5a943e7d5e2a7e93c4e0ddaa468067393460e69af75ba04463524f7ce7377b38"
+    },
+    {
+      "bytes": 1173,
+      "path": "tools/BUILD_AND_INSTALL.ps1",
+      "sha256": "ca15927f5a584bd6aee2975c0f91958fe5fd70c049e381458c001dd6d2243dfe"
+    }
+  ],
+  "kind": "manifest_directory",
+  "license": {
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only.",
+    "status": "UNKNOWN"
+  },
+  "manifest": {
+    "bytes": 3352,
+    "path": "SOURCE_INVENTORY.json",
+    "sha256": "91ff75f86acc1c1508bbde239230dee5786d479ae7f9e13271124422a6c3fdce"
+  },
+  "provenance": {
+    "import_tool": "tools/import_protected_artifacts.py@1.0.0",
+    "round1_authority": [
+      "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md"
+    ],
+    "subject_set": "migrations/import-manifests/import-subjects.json",
+    "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+    "verified_at_utc": "2026-08-25T08:00:41.279645Z",
+    "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "role": "legacy GUI source reference",
+  "schema": "ELBA-V3-IMPORTED-DEPENDENCY-RECORD-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\apps\\HWSControlCenter\\src\\v1.2.0",
+  "source_relative": "HWS/apps/HWSControlCenter/src/v1.2.0",
+  "subject_id": "control-center-v1.2-source",
+  "version": "1.0.0"
+}

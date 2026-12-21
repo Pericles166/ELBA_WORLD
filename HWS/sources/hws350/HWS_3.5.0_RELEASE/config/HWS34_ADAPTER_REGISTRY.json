@@ -1,0 +1,40 @@
+{
+  "model_version": "3.5.0",
+  "protected_output_prefixes": [
+    "canonical_anchor",
+    "canonical_anchor_sha256",
+    "schema_version",
+    "model_version",
+    "time",
+    "agency",
+    "runtime",
+    "provenance",
+    "epistemic"
+  ],
+  "recognized_domain_classes": [
+    "logistics",
+    "rail",
+    "ports",
+    "naval",
+    "theater",
+    "supply",
+    "operations",
+    "enterprise",
+    "spatial"
+  ],
+  "registry_sha256": "e7a91b65f2635c25736863c3448da55b00b30c984e820a7ffc9dc2c931f8911b",
+  "required_contract_fields": [
+    "adapter_id",
+    "domain",
+    "version",
+    "input_paths",
+    "output_paths",
+    "event_types",
+    "conservation_rules",
+    "input_schema_sha256",
+    "output_schema_sha256",
+    "validation_artifact_sha256",
+    "canonical_status"
+  ],
+  "schema": "HWS34-ADAPTER-REGISTRY-1"
+}

@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/identity/typed-ref.schema.json",
+  "title": "ELBA WORLD V3 Typed Ref",
+  "type": "object",
+  "required": [
+    "ref_type",
+    "object_id",
+    "revision_id",
+    "sha256",
+    "schema_sha256",
+    "artifact_path_hint",
+    "valid_time",
+    "selector"
+  ],
+  "properties": {
+    "ref_type": {
+      "type": "string",
+      "enum": [
+        "object",
+        "artifact",
+        "blob",
+        "state-path",
+        "time-span"
+      ]
+    },
+    "object_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "schema_sha256": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "artifact_path_hint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "valid_time": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "start",
+            "end"
+          ],
+          "properties": {
+            "start": {
+              "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+            },
+            "end": {
+              "oneOf": [
+                {
+                  "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "selector": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "ref_type": {
+            "const": "object"
+          }
+        },
+        "required": [
+          "ref_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "object_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "revision_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ref_type": {
+            "const": "artifact"
+          }
+        },
+        "required": [
+          "ref_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "revision_id": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "ref_type": {
+            "enum": [
+              "state-path",
+              "time-span"
+            ]
+          }
+        },
+        "required": [
+          "ref_type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "selector": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  ],
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "artifact_id": "EUROPE1890-AUTHORITY-ADMISSION-PRELAUNCH-ENGINEERING-AUDIT",
+  "artifact_version": "1.0.2",
+  "bindings": {
+    "capability_pack_candidate_v1_3_1_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "frozen_realization_source_capability_v1_3_0_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "hws_3_5_0_release_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "predecessor_launch_package_v1_0_1_sha256": "00b4fbde6a93d04f12a5da6b350541249956a45f64ba7b5b635ab43e2c904e37",
+    "sole_authorization_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+    "technical_failure_002_main_governance_review_sha256": "a8de7f1434920e8cf3fae45629ce2a2d3eba7b7d6d06c95532e423a2c02ebeab",
+    "technical_failure_002_sha256": "24ef8fd3922928fe0ff45560956021ed745ffce86f094405cbfa5e974082873d"
+  },
+  "candidate_identity": {
+    "execution_identity_artifact_sha256": "f2519785cab73892db9bdd05c7c38e46ce3e19db4a6a41dca1319f4090c9efe1",
+    "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+    "hws_execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "hws_realization_id": "a157930c46953f002846d9a583178ecd1701fc255da20502f08517d81009bce7",
+    "hws_scenario_id": "734cf1a2bd44b727df48b6d96eda90671d886b04ec87a32845c977ca60ce0abd",
+    "input_hash_tree_artifact_sha256": "6c177efacd26cc3a2566c0846788ab04c630ad76130c693a5749aa314ad079ce",
+    "launch_config_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f"
+  },
+  "frozen_realization": {
+    "authoritative_seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+    "checkpoint_changed": false,
+    "checkpoint_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+    "files": {
+      "checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+      "realization/DAY0_ACTUAL_REALIZATION_CLASSIFICATION.json": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38",
+      "realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.json": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0",
+      "realization/EUROPE1890_ACTUAL_REALIZATION_DRAW_TRACE.json": "db67105ed8aea0f7e2eb356675224c83150a745d4026f4c675ba3432ddbe6185",
+      "realization/EUROPE1890_ACTUAL_REALIZATION_SEED.json": "ce75955b65d265332ae0b52f87fd1213b04113e9bd6d48a4baebe3a585cdb662",
+      "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+      "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION_OVERLAY.json": "cb11cf30a666a116867b2a5b92db9f5b48a22a67ad8d2eaa12d6abfb67a2875d"
+    },
+    "hws_core_modified": false,
+    "seed_draw_state_changed": false,
+    "status": "BYTE_IDENTICAL_7_OF_7"
+  },
+  "generated_on": "2026-08-14",
+  "official_boundary": {
+    "actual_project_event_count": 0,
+    "actual_project_tick_count": 0,
+    "campaign_qualified_v1_3_1": false,
+    "canonical_freeze": "DISABLED",
+    "future_outcomes_inspected": false,
+    "launch_authorization": "NOT_GRANTED",
+    "official_1891_plus_results": 0,
+    "official_launcher_invoked": false,
+    "official_scheduler_invoked": false,
+    "run_001_attempt_3_started": false,
+    "state_time": "1890-12-31T23:59:59"
+  },
+  "schema": "EUROPE1890-AUTHORITY-ADMISSION-PRELAUNCH-ENGINEERING-AUDIT-1",
+  "status": "PASS_AUTHORITY_ADMISSION_HARDENING_PRELAUNCH_CANDIDATE",
+  "validation": {
+    "authority_admission_targeted_regression": "11_OF_11_PASS",
+    "exact_v1_3_0_negative_control": "PASS_REPRODUCED_TECHNICAL_FAILURE_002_CLASS",
+    "frozen_realization_invariance": "5_OF_5_PASS_AND_7_OF_7_FILES_BYTE_IDENTICAL",
+    "frozen_realization_invariance_sha256": "cabe121964cf6deffac922bf385c84231d0570ef7f8d65c45abf6f3d99ac5f9e",
+    "full_31_federate_nonproject_structural_shadow_tick": "PASS_DETERMINISTIC_REPLAY",
+    "independent_prelaunch": "12_OF_12_PASS",
+    "independent_validation_sha256": "cca20c0b19168115e3428b93ba0e3184f6f69338f61380db5df6254ece442c1a",
+    "inherited_capability_regressions": "PASS_ALL",
+    "primary_prelaunch": "21_OF_21_PASS_AND_6_OF_6_NEGATIVES_REJECTED",
+    "primary_validation_sha256": "e3ec68137d73b213c0a010993c818b81fbb7550bfa8689deb3bd28bec5aaf79d",
+    "runtime_representation": "31_OF_31_MODULE_HASHES_AND_31_OF_31_RUNTIME_HASHES_MATCH",
+    "runtime_representation_negatives": "14_OF_14_REJECTED",
+    "runtime_representation_regression_sha256": "79defb387c9b3ff176d20595010984220c6f7f74f5dd4140ae7c76363fdb0f2d",
+    "targeted_regression_sha256": "ee91a2486331bfd43ec2ac9b772b42c65e3159d7999a09402dd6421314f48200"
+  }
+}

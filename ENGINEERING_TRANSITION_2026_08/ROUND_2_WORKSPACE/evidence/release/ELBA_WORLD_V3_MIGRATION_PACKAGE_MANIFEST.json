@@ -1,0 +1,331 @@
+{
+  "authority_effect": "NONE",
+  "dry_run_result_sha256": "a8521556c7b4ce18c0b3c105fc0b085477222bc9261b8fab777a5141eeccc986",
+  "migration_source_root_sha256": "62110a6e34c4a2a35650c322d2b225b6c5d06eba9476e7d7ab124df385620dd9",
+  "official": false,
+  "package": {
+    "archive_format": "DETERMINISTIC_ZIP_DEFLATE9",
+    "archive_path": "runtime/scratch/wp19-release/d21d3bf7c693/ELBA_WORLD_V3_MIGRATION_3.0.0.zip",
+    "archive_sha256": "5d73f921878397dad01c4c5b42128b942b524cc7e4468df07d361f1338ecd64b",
+    "archive_size": 95772,
+    "member_count": 52,
+    "member_root_sha256": "62110a6e34c4a2a35650c322d2b225b6c5d06eba9476e7d7ab124df385620dd9",
+    "members": [
+      {
+        "git_blob": "fbc73de36606025f4a6ea560e29cd1a4efefb65b",
+        "path": "migrations/import-manifests/active-controller-config.json",
+        "sha256": "6799c6129c4c9999848748291c6473a214e50a0362962d32c5ece70df920b14d",
+        "size": 1656
+      },
+      {
+        "git_blob": "92399cd4ff9d11a2efb6fc6a9fc941a2d41f241d",
+        "path": "migrations/import-manifests/campaign-governance-review.json",
+        "sha256": "2eebbfa50703381f8d4436066904cc5ed317dd05d31221ce37de1c46668ba227",
+        "size": 1904
+      },
+      {
+        "git_blob": "c751f585ad9caca5aefa4f90ca12f10bc5548d25",
+        "path": "migrations/import-manifests/campaign-qualification-acceptance.json",
+        "sha256": "c2bb25463d034bb511b4ff579cbd9ab04dcb6e2045bca53d7054b5b880cfae11",
+        "size": 1843
+      },
+      {
+        "git_blob": "e2b88d4aa96473818a839e53fbf4b7f984fa8fcd",
+        "path": "migrations/import-manifests/continuation-qualification.json",
+        "sha256": "c4f9c4fb807bac7ea10fabf44988c169d3a800fd7760ce3b0391f679d2e6c55f",
+        "size": 1831
+      },
+      {
+        "git_blob": "29226650d2e9111bc159f54a94bc420837ba6d91",
+        "path": "migrations/import-manifests/control-center-v1.2-source.json",
+        "sha256": "7e5acaa8fd0052308ce6d3871994997ead3d92f5d293f35bf8fb147d734a3440",
+        "size": 4913
+      },
+      {
+        "git_blob": "e60da4a9f20781193209eeb08674e366017f5ab8",
+        "path": "migrations/import-manifests/controller-activation-authority.json",
+        "sha256": "d2d220fa4cd360b437d5821b17aa80c7aadbae03fde211584d6524770e496195",
+        "size": 1842
+      },
+      {
+        "git_blob": "9bb22ec6383a079b8d52a6d0bababf2bf02d31c2",
+        "path": "migrations/import-manifests/controller-activation-evidence.json",
+        "sha256": "1af788ed20e864f35ba6d09b1b3f42dcd52dd21109d9921b35fe93754fe8c3ca",
+        "size": 1798
+      },
+      {
+        "git_blob": "342ff6bdd2c8a26902c2bfec30a7a53be5e0416c",
+        "path": "migrations/import-manifests/controller-base-qualification.json",
+        "sha256": "246819aa22d0c02843cdbd9b5f835435adc55e979132173717bcec9155a742d5",
+        "size": 1778
+      },
+      {
+        "git_blob": "d9f2ff8cff654bb2b4b9cc59bf1a6a4c57348ebf",
+        "path": "migrations/import-manifests/controller-policy-qualification.json",
+        "sha256": "8c6b8583a9cc97f864a175c3af03c38a005368089cdf2b5ce396c602dd8d6d1c",
+        "size": 1818
+      },
+      {
+        "git_blob": "4f4a889b561d015baac928f045266b0f034866ea",
+        "path": "migrations/import-manifests/controller-qualification-latch.json",
+        "sha256": "0bed5108be5e4551a92573fe3b4eff02921d9c81b0a917c700c2202f3771d58b",
+        "size": 1792
+      },
+      {
+        "git_blob": "dbb91424ba4a7c2c9ce72b4efcd787f837ae0e37",
+        "path": "migrations/import-manifests/current-controller-source.json",
+        "sha256": "0c3138a1d89726aa55a7c800caf39eef5af85ae10e86f6476598687efdc24ff9",
+        "size": 8156
+      },
+      {
+        "git_blob": "7e3c02f9d8ea1369d4d06139c34857084aea0447",
+        "path": "migrations/import-manifests/day0-realization.json",
+        "sha256": "69c1b78455d96421279edf0377d961a5978960a7cb197205323f9ba5305fe322",
+        "size": 1766
+      },
+      {
+        "git_blob": "c4e3073634ec61217c94fa108498c50c670169a2",
+        "path": "migrations/import-manifests/day1-governance-review.json",
+        "sha256": "18b383398ee1673b6430fb2678e6caafa84c56abb8910be4cb177468136f1c73",
+        "size": 1848
+      },
+      {
+        "git_blob": "2ea572c76bc974a48e26cfe43291c53071beef48",
+        "path": "migrations/import-manifests/day1-launch-archive.json",
+        "sha256": "77c838123c7b8093d8a9ba66f565865a5895739a267c31b5b7b36e5424ebc44e",
+        "size": 1774
+      },
+      {
+        "git_blob": "fd461706a4575ccae55cd634ec8f15b7ff953cc8",
+        "path": "migrations/import-manifests/day1-launch-authority.json",
+        "sha256": "02a2a70016655697b040cf2798a822814d7464bdb57077d173b810e71b75e0da",
+        "size": 1784
+      },
+      {
+        "git_blob": "0f33c2c3598b05d2aec949a8befbf9bd54e18619",
+        "path": "migrations/import-manifests/ehrp-v1.json",
+        "sha256": "f80800e429c13356011d2000eb472aa143591fc82df35b9af8e2a529ea98c53f",
+        "size": 7360
+      },
+      {
+        "git_blob": "4d28cd1b250d641dad409a48916e766303ff80d8",
+        "path": "migrations/import-manifests/ehs-v1.json",
+        "sha256": "02d9c9d017a735dbc73dfcdc2b8de3ee5fc0580de9b5f6b68708be7404786fa4",
+        "size": 7769
+      },
+      {
+        "git_blob": "86e1a765c5ae64f954407f05f94e958d1e00fa38",
+        "path": "migrations/import-manifests/europe1890-capability.json",
+        "sha256": "50fa229e1ce98e60c14ba4e7c6a390bf8671b30f096e8e346b06adc707d649cc",
+        "size": 1907
+      },
+      {
+        "git_blob": "70c89a0083756125a8b0cef3d5f9b62353c5712f",
+        "path": "migrations/import-manifests/february-canon-checkpoint.json",
+        "sha256": "8c25e1dcc98dc5574c5a8327a362def2771c51d7d1138ffeeca98cfc37a4fd9f",
+        "size": 1773
+      },
+      {
+        "git_blob": "66832131e9135936675c8afb304625896ec46a94",
+        "path": "migrations/import-manifests/february-canon-decision.json",
+        "sha256": "812be05b6f07114b416a4b95b64bcb000ebb0a761ed6eccc4bac5fba61e85ca8",
+        "size": 1839
+      },
+      {
+        "git_blob": "a07f853aee88edce65a97c67901634fff40e2387",
+        "path": "migrations/import-manifests/february-canon-publication.json",
+        "sha256": "e542860079f0ad3e87288dfb77df537cf9a74dc180ca530ee036facba95c6f78",
+        "size": 1800
+      },
+      {
+        "git_blob": "8b25a1b9931fcfef3a2f88257db4b4438274a938",
+        "path": "migrations/import-manifests/february-canonical-timeline.json",
+        "sha256": "26d4c7ea1a48701b575646eae0f6ed0d470365dde697b9f0f1dc1409f4165941",
+        "size": 1768
+      },
+      {
+        "git_blob": "cc9c550dff2de0939b349f83dbefefc1571494e6",
+        "path": "migrations/import-manifests/hws-3.5-release.json",
+        "sha256": "d541a73627730a45866ccfef40e810e0d5835e8a3c9c96049404a4f8dbfe9311",
+        "size": 1665
+      },
+      {
+        "git_blob": "754f726ce6f3ed28fa424e9b36bbe4711c065bab",
+        "path": "migrations/import-manifests/hws-3.5-wheel.json",
+        "sha256": "1849b7cfffa1b42371a77c4f5d4f64ad6eb327c92e142995d4db1f61a96c89a1",
+        "size": 1729
+      },
+      {
+        "git_blob": "d96ae458f80b7e09542db223c2f23c4ffbf5fd48",
+        "path": "migrations/import-manifests/hws-governance-acceptance.json",
+        "sha256": "0c171efa8fe1cb62cc28de07c77eba8675f1c1ef4a70caee287d356287c05494",
+        "size": 1763
+      },
+      {
+        "git_blob": "0fc9b4e72a23a9be2541a6f06000cf6f87f7fe9a",
+        "path": "migrations/import-manifests/import-subjects.json",
+        "sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+        "size": 9585
+      },
+      {
+        "git_blob": "c17758f3c0013bd1cfa914dcece3925b9aab9ad4",
+        "path": "migrations/import-manifests/latest-actual-checkpoint.json",
+        "sha256": "bd1e5cbda203ec08bbeb9b3dcb7677457489fa91ba855af12822cbca237d9201",
+        "size": 1857
+      },
+      {
+        "git_blob": "b535ec9dddc9f3de8f36f23840bd9f3aa233f6e0",
+        "path": "migrations/import-manifests/latest-actual-state.json",
+        "sha256": "d64cc611fc9b9776767443da0748efe0c537a5d7644578f103c5deb771d27ca1",
+        "size": 1889
+      },
+      {
+        "git_blob": "68a5b19a535bfc7673df263ffb2f8703376adaae",
+        "path": "migrations/import-manifests/legacy-tranchectl.json",
+        "sha256": "0df3166c7910b3eb1a8aba396d4c3295960c8ee2561fd638dc2e143389af2b83",
+        "size": 1671
+      },
+      {
+        "git_blob": "ab7adcc1d04bcef195063989c70ced216873e9e0",
+        "path": "migrations/import-manifests/parent-tranche-authority.json",
+        "sha256": "890ee0709f5d6b2364f47d4c1aec2133af3677d658a8e765fb1a332de9824063",
+        "size": 1782
+      },
+      {
+        "git_blob": "988627f9a3a269236f2659aa29fd04ac63e0ab8b",
+        "path": "migrations/import-manifests/parent-tranche-state.json",
+        "sha256": "8f48385803373f5e2c2427ca3b80b66d5fc46a4bac2a3ea357f6610f642d553d",
+        "size": 1757
+      },
+      {
+        "git_blob": "3a2195e23835834700b355a16a2a483b73947fd6",
+        "path": "migrations/import-manifests/production-python-identity.json",
+        "sha256": "9f431f2eb9544da8c56ed8c76f829af2f89844722676c69f474105d0def8f21d",
+        "size": 1706
+      },
+      {
+        "git_blob": "2973182052537856f55c97f40dc76bfd29afef7d",
+        "path": "migrations/import-manifests/source-ecology-v1.json",
+        "sha256": "aada7b9891904b41182fbdbd9780ab528943575cbed8415e9f81d78997975644",
+        "size": 8190
+      },
+      {
+        "git_blob": "dabeb72e6161c1297b21e0372827c6d82f3a06ff",
+        "path": "migrations/import-manifests/standing-delegation.json",
+        "sha256": "8215c0e0647639ee53382878df5f5aa20ad7d659ddce21ba56a515ce9cdb6641",
+        "size": 1762
+      },
+      {
+        "git_blob": "c721b3c7ccae0090c0e89a9200f622c16b9aef79",
+        "path": "migrations/import-manifests/tranche-delegation-addendum.json",
+        "sha256": "aca2b139df8de70397b75dddbbe473aee49bf9d0cebab8efedd3543b581ea030",
+        "size": 1838
+      },
+      {
+        "git_blob": "f0e6b89667aab54a63cf8c114638097aba31e127",
+        "path": "migrations/import-manifests/tranche-workflow-decision.json",
+        "sha256": "22358b2cea88acdb8de5dc94ffa602e999859a798cd6da01827ef8f8ed10e1f6",
+        "size": 1820
+      },
+      {
+        "git_blob": "dc19e91b985f88297463e7da9194731dbcbe449d",
+        "path": "migrations/import-manifests/windows-platform-qualification.json",
+        "sha256": "2c02f35821ed19cd5b9e6448d9ad169e86f58fb516dcfa48a8ccfbb2243d1a37",
+        "size": 1804
+      },
+      {
+        "git_blob": "03a36754bdfdd25950a4c4c688b178597a8fe23a",
+        "path": "migrations/mappings/ehs-v1-object-map.json",
+        "sha256": "c4e63a335bf926b5e568490f99066fff6804820072f970947b68945265950e3a",
+        "size": 15540
+      },
+      {
+        "git_blob": "e4b01fb1b9b394dad22b60566673abe6064013cd",
+        "path": "migrations/mappings/europe1890-actor-agency-map.json",
+        "sha256": "8ad14c5d62fbac165751fe06236a165545ee51bda6c26757d3a65a807b899273",
+        "size": 104004
+      },
+      {
+        "git_blob": "421a5b33e802e52ad9129c952a551a3329f86d4d",
+        "path": "migrations/mappings/europe1890-country-entity-facets.json",
+        "sha256": "60a9576700d0684d99519b3c89d916e16d566ef22102d0494746ec125d01be04",
+        "size": 27112
+      },
+      {
+        "git_blob": "bdadfbcf33d5c458de6a8daafb60f7442e101ac3",
+        "path": "migrations/mappings/europe1890-legacy-id-map.json",
+        "sha256": "bf1d9114b954c8c29b9e5decf21e4896a21c949c5c8a5f34d67e9264b81e5a1d",
+        "size": 221473
+      },
+      {
+        "git_blob": "8cbeca20fe77ecfecc19526f0782899738897592",
+        "path": "migrations/mappings/europe1890-relation-map.json",
+        "sha256": "c55aeb8f5ec116ec48e6946f0dc74e29934ab8adabc9bad5fa12a7b3a454172b",
+        "size": 3988
+      },
+      {
+        "git_blob": "38d48634e9037eebcc021b7efc0d25037a6acc29",
+        "path": "migrations/plans/control-center-v1.2-to-v3.json",
+        "sha256": "1ab19201f713a613e3786fcd84143c25011aa55f06e6288b666c8069ff9c3b38",
+        "size": 495
+      },
+      {
+        "git_blob": "ace011f9a5c389674207e1661cc3ed575eb82114",
+        "path": "migrations/plans/ehs-v1-to-ehs-v3.json",
+        "sha256": "4a6f3e227ba0493e3df044a66fcde372b95a0c4658dba81655a5a1a0904cc1f7",
+        "size": 461
+      },
+      {
+        "git_blob": "706c2e0be36320c8d2b768e2c92b499549f074f6",
+        "path": "migrations/plans/europe1890-hws35-to-world-v3.json",
+        "sha256": "64376f84661c22b3be79000a9bfb7e2e2968c96c82f0212a1f451f233baaf382",
+        "size": 584
+      },
+      {
+        "git_blob": "53b6e0cb62ff0a1bd9b56d9551bf4acb6f2b5226",
+        "path": "tools/generate_legacy_mappings.py",
+        "sha256": "73807d1c371245d5064a1e69866b2737c8442316781fbe2983cea79b1270d263",
+        "size": 8623
+      },
+      {
+        "git_blob": "8b59c89eb3ea8eacabd4c9ed1cf115a48060494c",
+        "path": "tools/generate_legacy_preflight_evidence.py",
+        "sha256": "9284b96560a5c09906d35505768ea14f40a0a1a0f87dca17ab85827d18606a99",
+        "size": 14664
+      },
+      {
+        "git_blob": "a46fef5c593c227b7ae385c13fbac7235af1b5f5",
+        "path": "tools/migrate_ehs_v1_to_v3.py",
+        "sha256": "1e4d1b2a6c22ee934bd94390e539343195b0c52dcd4da5a96c794dc5c9e15aca",
+        "size": 4866
+      },
+      {
+        "git_blob": "efc842408c2b38a5d0117c59865ee321f73e918a",
+        "path": "tools/migrate_europe1890_hws35_to_v3.py",
+        "sha256": "ed6218178c80b10796773f070f668ff503f5fae4c83bcc854e6fca29ad932368",
+        "size": 10059
+      },
+      {
+        "git_blob": "e9ac2096b4b8f1ed0443e564c4675ea46fb61aac",
+        "path": "tools/migration_common.py",
+        "sha256": "b9ed30f9e639c7e8658b0da537ca4336fbd88051a77990dfc122610e8382b768",
+        "size": 4955
+      },
+      {
+        "git_blob": "afc26f2333b53c55ba6820ab7f193171bebda16b",
+        "path": "tools/rehearse_migration.py",
+        "sha256": "c23ac2a9c249505489d5493cf85bf5c3a52649efb282d8c72a29a0007653718a",
+        "size": 4023
+      },
+      {
+        "git_blob": "c903feb4965ad298f4d7aef2c990c06a578229f6",
+        "path": "tools/validate_migration_roundtrip.py",
+        "sha256": "92950f23c12024d22460ad7eff5abbe318e23aacfa87aab8661cd7f16920170e",
+        "size": 5841
+      }
+    ]
+  },
+  "production_write": false,
+  "schema": "ELBA-V3-WP19-MIGRATION-PACKAGE-MANIFEST-1",
+  "status": "PASS_DETERMINISTIC_NONOFFICIAL_PACKAGE"
+}

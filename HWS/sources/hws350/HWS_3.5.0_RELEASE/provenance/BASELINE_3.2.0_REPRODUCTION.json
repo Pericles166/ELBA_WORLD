@@ -1,0 +1,43 @@
+{
+  "schema": "HWS321-BASELINE-REPRODUCTION-1",
+  "recorded_at_utc": "2026-08-12T02:42:55Z",
+  "source_release": {
+    "filename": "HWS_3.2.0_RELEASE.zip",
+    "size_bytes": 414630,
+    "sha256": "2751cfaaf28416e3efc33e69f92e0a0e2d0b50294d8e1db4f1a01c60effc8b77",
+    "zip_integrity_passed": true,
+    "regular_files": 159,
+    "directories": 14,
+    "total_entries": 173,
+    "uncompressed_bytes": 795689
+  },
+  "archive_manifest_boundary": {
+    "sha256sum_entries": 109,
+    "unlisted_regular_files": 50,
+    "unlisted_breakdown": {
+      "python_bytecode_cache_files": 49,
+      "checksum_file_self_exclusion": 1,
+      "unknown_source_files": 0
+    }
+  },
+  "independent_test_run": {
+    "command": "PYTHONPATH=. python -m pytest -q --disable-warnings",
+    "result": "31 passed",
+    "seconds": 54.34,
+    "environment": {
+      "python": "3.12.13",
+      "platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+      "numpy": "2.3.5",
+      "scipy": "1.17.0",
+      "scikit_learn": "1.8.0",
+      "pytest": "9.1.1"
+    }
+  },
+  "confirmed_findings": [
+    "The 3.2.0 ROM plan explicitly contained 6 of 77 registered parameters.",
+    "The 3.2.0 ROM plan explicitly contained 1 of 10 model-form domains.",
+    "Detailed lifting replaced the full epistemic parameter and model-form maps with the partial plan maps.",
+    "Only economy output and finance stress explicitly consumed ROM counter addresses in Detailed kernels.",
+    "same_counter_shock_addressing was assigned true rather than computed from a complete access trace."
+  ]
+}

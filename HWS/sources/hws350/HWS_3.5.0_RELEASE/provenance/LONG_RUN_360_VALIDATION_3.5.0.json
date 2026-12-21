@@ -1,0 +1,36 @@
+{
+  "audit": {
+    "errors": [],
+    "metrics": {
+      "actors": 6,
+      "countries": 2,
+      "max_abs_inflation": 0.041163834179564096,
+      "max_debt_ratio": 0.5517543952342787
+    },
+    "passed": true
+  },
+  "bounds": {
+    "max_abs_inflation": 0.041163834179564096,
+    "max_abs_money_growth": 0.04552034216543321,
+    "max_debt_ratio": 0.5517543952342787,
+    "min_capital_stock": 584.6849047894689,
+    "min_personnel": 9774.756585814383,
+    "min_population": 1309834.6986743978
+  },
+  "months": 360,
+  "schema": "HWS350-LONG-RUN-EVIDENCE-1",
+  "trace_manifest": {
+    "event_count": 8670,
+    "execution_id": null,
+    "final_event_sha256": "62fa4973b3e7bea07b33d21bcdc078b031674fb4e5d97512d6ad7e36ef777015",
+    "final_state_sha256": "833390658933e266117ef4c225a1217cfb487c2e29a313fd817c93d69be67ec8",
+    "genesis_state_sha256": "0e25826903823eae55624c981a9b8c469bddb2d4d0ada0fcb755b3a2f9326954",
+    "master_seed": 31,
+    "model_version": "3.5.0",
+    "realization_id": "TEST",
+    "replay_verified": true,
+    "rng_access_trace_sha256": "426a3f4681494485fbd079a256dfe077ca77bc942760d6c61656c2f03b9bd54d",
+    "schema": "HWS32-TRACE-1"
+  },
+  "version": "3.5.0"
+}

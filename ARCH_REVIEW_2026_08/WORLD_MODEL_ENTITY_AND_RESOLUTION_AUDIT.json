@@ -1,0 +1,383 @@
+{
+  "audit_id": "ELBA_WORLD_ARCH_REVIEW_2026_08_PHASE_1B_WORLD_MODEL",
+  "phase": "PHASE_1B",
+  "audit_mode": "READ_ONLY_STATIC_FORENSICS",
+  "workspace": "D:\\ELBA_WORLD",
+  "audit_date": "2026-08-20",
+  "remediation_performed": false,
+  "methods": [
+    "filesystem_inventory",
+    "json_static_parse",
+    "zip_entry_static_parse",
+    "sha256",
+    "text_search",
+    "cross_snapshot_roster_comparison"
+  ],
+  "sources": [
+    {
+      "path": "HWS/authoritative/sealed/HWS_3.5.0_RELEASE.zip",
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+      "role": "generic_hws_core"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+      "role": "world_model_capability"
+    },
+    {
+      "path": "HWS/authoritative/sealed/ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+      "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+      "role": "day1_launch_package"
+    },
+    {
+      "path": "HWS/sources/day1_launch_v1.0.2/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+      "sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+      "role": "actual_day0_state"
+    },
+    {
+      "path": "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06/output/EUROPE1890_DAY1_POST_BATCH_STATE.json",
+      "sha256": "948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+      "role": "latest_local_actual_state_for_roster_comparison"
+    }
+  ],
+  "capability_zip_entry_bindings": [
+    {
+      "entry": "registries/entities/entity_identity_registry.json",
+      "sha256": "e9e55c32a6c1bfde692a9951b5c62f0238cd9d9aec062deaefc86c6ba6195076"
+    },
+    {
+      "entry": "registries/ontology/actors.json",
+      "sha256": "ef01b2ef0c7e43dbaf83b5c95fd752106fe0a35e39be92faf586e10581a2dd96"
+    },
+    {
+      "entry": "registries/ontology/institutions.json",
+      "sha256": "ba820edc8f43e5f568a61e54fcfbb1aace3dd1d6394562c1cbe50eaf39449ed3"
+    },
+    {
+      "entry": "mappings/ACTOR_IDENTITY_MAPPING.json",
+      "sha256": "235fd7ce852c3aac008b1e6db9fa4b8f74ecbe78c434c79e604b3464120c58df"
+    },
+    {
+      "entry": "mappings/COMPOSITE_ACTOR_HWS35_COUNTRY_POLICY.json",
+      "sha256": "04a5be294d88ec50d586b4fcd1dc44fce7dc447b38bd212812e5f15bb6265036"
+    },
+    {
+      "entry": "mappings/EUROPE1890_HWS35_COMPOSITE_RUNTIME_BINDING.json",
+      "sha256": "540abed33f7204f371967acf8f770e756111dd998b8dd2309b9db49d2acd7f49"
+    },
+    {
+      "entry": "mappings/EUROPE1890_HWS35_TECHNICAL_ACTORS_RUNTIME_v1.1.0.json",
+      "sha256": "0447535379f0cb657e6b6d2877c51802734aec2d94df47556f9fb4ecf0d96222"
+    },
+    {
+      "entry": "initialization/DAY0_HWS35_STATIC_STATE.json",
+      "sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+    },
+    {
+      "entry": "datasets/economic/actor_economic_coverage.json",
+      "sha256": "d1e4ff899430df9b81952fd600b655e7e2ec1f9db705f0771f4c3f5c75a42283"
+    },
+    {
+      "entry": "datasets/military/military_profiles.json",
+      "sha256": "32a0cdf1ad005666a5fcc5a251ac4d16967a436e99f22b731c994e5cb7dee034"
+    },
+    {
+      "entry": "registries/territory/territory_profiles.json",
+      "sha256": "57add5a4e8970965321a86808dff651092221ddf5580e59aad834563950451b8"
+    },
+    {
+      "entry": "registries/territory/territory_zones.json",
+      "sha256": "273e491f7eee28fec4afb134139e7cfc0edfe751d7593ca72c534aaf837a5817"
+    },
+    {
+      "entry": "registries/territory/territorial_relations.json",
+      "sha256": "c6d7532a9540eae36be35981aed23b6908ac7998ef9444479858d16212a256f4"
+    }
+  ],
+  "counting_model": {
+    "identity_registry_total_records": 248,
+    "identity_registry_actor_type_records": 117,
+    "ontology_actor_records": 68,
+    "tier_a_ontology_actors": 59,
+    "tier_b_ontology_actors": 7,
+    "canon_adjacent_ontology_actors": 2,
+    "actual_day0_structural_countries": 64,
+    "actual_day0_actor_states": 233,
+    "institution_records": 45,
+    "institution_covered_actor_ids": 13,
+    "actual_trade_edges": 102,
+    "actual_diplomatic_edges": 101,
+    "actual_migration_edges": 0,
+    "actual_territorial_owner_records": 0,
+    "relationship": "68 = 64 structural countries + 2 procedure-only composites + 2 registry-only adjacent actors"
+  },
+  "ontology_actors": [
+    {"index": 0, "id": "ANH", "name": "Duchy of Anhalt"},
+    {"index": 1, "id": "ARG", "name": "Argentine Republic"},
+    {"index": 2, "id": "AUT", "name": "Austrian Empire"},
+    {"index": 3, "id": "BAD", "name": "Grand Duchy of Baden"},
+    {"index": 4, "id": "BAV", "name": "Bavaria"},
+    {"index": 5, "id": "BEL", "name": "Kingdom of Belgium"},
+    {"index": 6, "id": "BIH_PROT", "name": "Bosnia protectorate structure"},
+    {"index": 7, "id": "BRA_TRANS", "name": "Brazilian republican transitional government"},
+    {"index": 8, "id": "BRE", "name": "Free Hanseatic City of Bremen"},
+    {"index": 9, "id": "BRU", "name": "Duchy of Brunswick"},
+    {"index": 10, "id": "BUL", "name": "Principality of Bulgaria"},
+    {"index": 11, "id": "CHE", "name": "Swiss Confederation"},
+    {"index": 12, "id": "CSA", "name": "Confederate States of America"},
+    {"index": 13, "id": "DNK", "name": "Kingdom of Denmark"},
+    {"index": 14, "id": "EGY", "name": "Egypt"},
+    {"index": 15, "id": "ELB", "name": "Kingdom of Elba"},
+    {"index": 16, "id": "ESP", "name": "Kingdom of Spain"},
+    {"index": 17, "id": "FRA_2E", "name": "French Second Empire"},
+    {"index": 18, "id": "FRA_CITY", "name": "Free City of Frankfurt"},
+    {"index": 19, "id": "GBR", "name": "United Kingdom of Great Britain and Ireland / British Empire"},
+    {"index": 20, "id": "GBR_CAN", "name": "British Canada / Dominion of Canada"},
+    {"index": 21, "id": "GER_CONF", "name": "Reorganized German Confederation/System"},
+    {"index": 22, "id": "GRC", "name": "Kingdom of Greece"},
+    {"index": 23, "id": "HAM", "name": "Free and Hanseatic City of Hamburg"},
+    {"index": 24, "id": "HAN", "name": "Hanover"},
+    {"index": 25, "id": "HES_DAR", "name": "Grand Duchy of Hesse and by Rhine"},
+    {"index": 26, "id": "HES_KAS", "name": "Electorate of Hesse"},
+    {"index": 27, "id": "HUN_KINGDOM", "name": "Kingdom of Hungary within the Austrian Empire"},
+    {"index": 28, "id": "ITA_CONF", "name": "Italian Confederation"},
+    {"index": 29, "id": "LIE", "name": "Principality of Liechtenstein"},
+    {"index": 30, "id": "LIP", "name": "Principality of Lippe"},
+    {"index": 31, "id": "LUB", "name": "Free and Hanseatic City of Lubeck"},
+    {"index": 32, "id": "LUX", "name": "Grand Duchy of Luxembourg"},
+    {"index": 33, "id": "MAH_SDN", "name": "Mahdist Sultanate"},
+    {"index": 34, "id": "MEC_SCH", "name": "Grand Duchy of Mecklenburg-Schwerin"},
+    {"index": 35, "id": "MEC_STR", "name": "Grand Duchy of Mecklenburg-Strelitz"},
+    {"index": 36, "id": "MEX_EMP", "name": "Second Mexican Empire"},
+    {"index": 37, "id": "MNE", "name": "Principality of Montenegro"},
+    {"index": 38, "id": "MUR_SOUTH", "name": "Murat Naples-Sicily state"},
+    {"index": 39, "id": "NAS", "name": "Duchy of Nassau"},
+    {"index": 40, "id": "NLD", "name": "Kingdom of the Netherlands"},
+    {"index": 41, "id": "NOR", "name": "Kingdom of Norway"},
+    {"index": 42, "id": "OLD", "name": "Grand Duchy of Oldenburg"},
+    {"index": 43, "id": "OTT", "name": "Ottoman Empire"},
+    {"index": 44, "id": "PAP", "name": "Papal States"},
+    {"index": 45, "id": "PRT", "name": "Kingdom of Portugal"},
+    {"index": 46, "id": "PRU", "name": "Kingdom of Prussia"},
+    {"index": 47, "id": "REU_ELD", "name": "Principality of Reuss Elder Line"},
+    {"index": 48, "id": "REU_YNG", "name": "Principality of Reuss Younger Line"},
+    {"index": 49, "id": "RHE_SYS", "name": "Rheinisch-Westfalischer Bundesstaat"},
+    {"index": 50, "id": "ROU", "name": "Kingdom of Romania"},
+    {"index": 51, "id": "RUS", "name": "Russian Empire"},
+    {"index": 52, "id": "SAV_ITA", "name": "Savoy north-central Italian state"},
+    {"index": 53, "id": "SAX", "name": "Saxony"},
+    {"index": 54, "id": "SAX_ALT", "name": "Duchy of Saxe-Altenburg"},
+    {"index": 55, "id": "SAX_COB_GOT", "name": "Duchy of Saxe-Coburg and Gotha"},
+    {"index": 56, "id": "SAX_MEI", "name": "Duchy of Saxe-Meiningen"},
+    {"index": 57, "id": "SAX_WEI", "name": "Grand Duchy of Saxe-Weimar-Eisenach"},
+    {"index": 58, "id": "SCH_LIP", "name": "Principality of Schaumburg-Lippe"},
+    {"index": 59, "id": "SCH_RUD", "name": "Principality of Schwarzburg-Rudolstadt"},
+    {"index": 60, "id": "SCH_SON", "name": "Principality of Schwarzburg-Sondershausen"},
+    {"index": 61, "id": "SHL_DUCHIES", "name": "United Duchies of Schleswig-Holstein-Lauenburg"},
+    {"index": 62, "id": "SMR", "name": "Republic of San Marino"},
+    {"index": 63, "id": "SRB", "name": "Kingdom of Serbia"},
+    {"index": 64, "id": "SWE", "name": "Kingdom of Sweden"},
+    {"index": 65, "id": "USA", "name": "United States of America"},
+    {"index": 66, "id": "WAL_PYR", "name": "Principality of Waldeck and Pyrmont"},
+    {"index": 67, "id": "WUR", "name": "Wurttemberg"}
+  ],
+  "scope_sets": {
+    "tier_a_mandatory_ids": [
+      "ANH", "AUT", "BAD", "BAV", "BEL", "BRE", "BRU", "BUL", "CHE", "DNK", "ELB", "ESP", "FRA_2E", "FRA_CITY", "GBR", "GER_CONF", "GRC", "HAM", "HAN", "HES_DAR", "HES_KAS", "HUN_KINGDOM", "ITA_CONF", "LIE", "LIP", "LUB", "LUX", "MEC_SCH", "MEC_STR", "MNE", "MUR_SOUTH", "NAS", "NLD", "NOR", "OLD", "OTT", "PAP", "PRT", "PRU", "REU_ELD", "REU_YNG", "RHE_SYS", "ROU", "RUS", "SAV_ITA", "SAX", "SAX_ALT", "SAX_COB_GOT", "SAX_MEI", "SAX_WEI", "SCH_LIP", "SCH_RUD", "SCH_SON", "SHL_DUCHIES", "SMR", "SRB", "SWE", "WAL_PYR", "WUR"
+    ],
+    "tier_b_mandatory_ids": ["BRA_TRANS", "CSA", "EGY", "GBR_CAN", "MAH_SDN", "MEX_EMP", "USA"],
+    "canon_adjacent_ids": ["ARG", "BIH_PROT"],
+    "procedure_only_composite_ids": ["GER_CONF", "ITA_CONF"],
+    "runtime_structural_country_ids": [
+      "ANH", "AUT", "BAD", "BAV", "BEL", "BRA_TRANS", "BRE", "BRU", "BUL", "CHE", "CSA", "DNK", "EGY", "ELB", "ESP", "FRA_2E", "FRA_CITY", "GBR", "GBR_CAN", "GRC", "HAM", "HAN", "HES_DAR", "HES_KAS", "HUN_KINGDOM", "LIE", "LIP", "LUB", "LUX", "MAH_SDN", "MEC_SCH", "MEC_STR", "MEX_EMP", "MNE", "MUR_SOUTH", "NAS", "NLD", "NOR", "OLD", "OTT", "PAP", "PRT", "PRU", "REU_ELD", "REU_YNG", "RHE_SYS", "ROU", "RUS", "SAV_ITA", "SAX", "SAX_ALT", "SAX_COB_GOT", "SAX_MEI", "SAX_WEI", "SCH_LIP", "SCH_RUD", "SCH_SON", "SHL_DUCHIES", "SMR", "SRB", "SWE", "USA", "WAL_PYR", "WUR"
+    ]
+  },
+  "specified_entity_queries": {
+    "china_qing": {"present": false, "ontology_matches": [], "runtime_matches": [], "text_search_matches": 0},
+    "japan": {"present": false, "ontology_matches": [], "runtime_matches": [], "text_search_matches": 0},
+    "korea_joseon": {"present": false, "ontology_matches": [], "runtime_matches": [], "text_search_matches": 0},
+    "united_states": {"present": true, "runtime_ids": ["USA", "CSA"], "note": "USA and alternate-history CSA are separate Tier B countries"}
+  },
+  "regional_entities": {
+    "latin_america_runtime": ["MEX_EMP", "BRA_TRANS"],
+    "latin_america_registry_only": ["ARG"],
+    "north_america_other_runtime": ["GBR_CAN"],
+    "africa_runtime": ["EGY", "MAH_SDN"],
+    "asia_specific_runtime": [],
+    "transcontinental_empire_aggregates": ["RUS", "OTT"],
+    "global_empire_name_aggregates_without_asian_subnodes": ["GBR", "FRA_2E"]
+  },
+  "resolution_audit": {
+    "uniform_hws_country_state_shape": true,
+    "uniform_state_shape_actor_count": 64,
+    "top_level_domains": [
+      "agriculture", "culture", "demography", "diplomacy", "economy", "education", "finance", "fiscal", "health", "industry", "infrastructure", "labor", "military", "peace", "politics", "social", "technology", "trade"
+    ],
+    "uniform_evidence_resolution": false,
+    "full_europe_scope_ontology_count": 59,
+    "full_europe_scope_structural_country_count": 57,
+    "external_boundary_same_runtime_shape_ids": ["BRA_TRANS", "CSA", "EGY", "GBR_CAN", "MAH_SDN", "MEX_EMP", "USA"],
+    "registry_only_ids": ["ARG", "BIH_PROT"],
+    "procedure_only_ids": ["GER_CONF", "ITA_CONF"],
+    "institution_covered_ids": ["AUT", "BIH_PROT", "ELB", "ESP", "GER_CONF", "HUN_KINGDOM", "ITA_CONF", "MUR_SOUTH", "PAP", "PRU", "RHE_SYS", "SAV_ITA", "SWE"],
+    "finding": "The 64 runtime countries share a computational schema but not evidence, institutional, territorial, spatial or observability depth."
+  },
+  "input_coverage": {
+    "mandatory_input_actor_count": 66,
+    "economic": {
+      "dimensions_per_actor": 13,
+      "cells": 858,
+      "qualified_unknown": 770,
+      "unknown_with_historical_constraint": 87,
+      "provisional_candidate": 1
+    },
+    "military": {
+      "dimensions_per_actor": 16,
+      "cells": 1056,
+      "qualified_unknown": 1025,
+      "historical_constraint": 24,
+      "canon_structure_constraint": 6,
+      "provisional_interval": 1
+    },
+    "spatial": {
+      "dimensions_per_actor": 12,
+      "cells": 792,
+      "qualified_unknown": 743
+    },
+    "all_trade_flow_inputs_qualified_unknown": true,
+    "tier_b_military_cells_all_qualified_unknown": 112,
+    "tier_b_spatial_cells_all_qualified_unknown": 84,
+    "interpretation": "Actual numerical state is mainly seed-bound derivation, archetype, latent/stress or bootstrap output, not uniformly direct historical observation."
+  },
+  "colonial_and_composite_representation": [
+    {
+      "id": "GER_CONF",
+      "representation": "procedure_only_composite",
+      "host": "AUT",
+      "technical_actor_count": 33,
+      "has_numerical_country_state": false
+    },
+    {
+      "id": "ITA_CONF",
+      "representation": "procedure_only_composite",
+      "host": "SAV_ITA",
+      "technical_actor_count": 5,
+      "has_numerical_country_state": false
+    },
+    {
+      "id": "HUN_KINGDOM",
+      "representation": "full_runtime_partition_non_sovereign_internationally",
+      "territorial_sovereign": "AUT",
+      "territorial_administrator": "HUN_KINGDOM"
+    },
+    {
+      "id": "BIH_PROT",
+      "representation": "registry_only_protectorate_status",
+      "territorial_sovereign": "OTT",
+      "territorial_administrator": "AUT",
+      "has_numerical_country_state": false
+    },
+    {
+      "id": "EGY",
+      "representation": "tier_b_general_country_slot_with_external_influence_semantics",
+      "has_numerical_country_state": true
+    },
+    {
+      "id": "GBR_CAN",
+      "representation": "tier_b_general_country_slot_with_non_executable_authority_relation",
+      "territory_mapping": "NOT_MAPPED",
+      "has_numerical_country_state": true
+    },
+    {
+      "ids": ["GBR", "FRA_2E", "RUS", "OTT"],
+      "representation": "empire_level_aggregate_country_slots",
+      "dependent_territory_subnodes": "mostly_absent"
+    }
+  ],
+  "causal_domains": {
+    "trade": {
+      "transport_nodes": 64,
+      "transport_edges": 105,
+      "open_transport_edges": 102,
+      "closed_transport_edges": 3,
+      "connected_components": 1,
+      "actual_trade_edges": 102,
+      "all_endpoints_in_runtime_roster": true,
+      "rest_of_world_node": false,
+      "world_price_node": false,
+      "historical_bilateral_flow_interpretation_permitted": false
+    },
+    "finance": {
+      "country_local_updates": true,
+      "bilateral_capital_flow_network": false,
+      "exchange_rate_network": false,
+      "gold_or_clearing_network": false,
+      "external_financial_center_nodes": false
+    },
+    "migration": {
+      "actual_edges": 0,
+      "bilateral_runtime_causality": false
+    },
+    "diplomacy": {
+      "actual_contact_edges": 101,
+      "all_endpoints_in_runtime_roster": true,
+      "all_runtime_countries_have_contact": true,
+      "contacts_are_largely_transport_derived": true,
+      "registry_only_relations_execute": false
+    },
+    "military": {
+      "iterates_modeled_countries_only": true,
+      "formation_records": 4,
+      "formation_owner_ids": ["ELB"],
+      "actual_contingencies": 0,
+      "omitted_external_force_can_act": false
+    },
+    "environment": {
+      "weather_shock_scope": "per_modeled_country",
+      "global_environment_node": false,
+      "global_propagation_network": false
+    }
+  },
+  "tier_b_runtime_adjacency": {
+    "BRA_TRANS": ["CSA", "FRA_2E", "GBR"],
+    "CSA": ["BRA_TRANS", "FRA_2E", "GBR", "MEX_EMP", "USA"],
+    "EGY": ["FRA_2E", "GBR", "GRC", "MAH_SDN", "OTT"],
+    "GBR_CAN": ["GBR", "USA"],
+    "MAH_SDN": ["EGY"],
+    "MEX_EMP": ["CSA", "USA"],
+    "USA": ["CSA", "FRA_2E", "GBR", "GBR_CAN", "MEX_EMP"]
+  },
+  "causal_closure": {
+    "internal_roster_reference_closure": true,
+    "global_causal_closure": false,
+    "gaps": [
+      "NO_REST_OF_WORLD_AGGREGATE",
+      "NO_EAST_ASIA_OR_SOUTH_ASIA_ACTORS",
+      "MOST_AFRICAN_AND_AMERICAN_POLITIES_ABSENT",
+      "NO_EXTERNAL_SUPPLY_DEMAND_OR_WORLD_PRICE_FEEDBACK",
+      "NO_CROSS_BORDER_CAPITAL_OR_CURRENCY_NETWORK",
+      "NO_MIGRATION_EDGES",
+      "REGISTRY_ONLY_ARG_BIH_RELATIONS_NOT_EXECUTABLE",
+      "NO_GENERAL_RUNTIME_TERRITORIAL_OWNERSHIP_CAUSALITY",
+      "OMITTED_EXTERNAL_MILITARY_AND_DIPLOMATIC_ACTORS_CANNOT_ORIGINATE_ACTIONS",
+      "NO_GLOBAL_ENVIRONMENT_PROPAGATION_NODE"
+    ],
+    "assessment": "These are model boundaries and causal-closure gaps relative to a literal WORLD/global claim. Evidence does not establish that they violate the declared Europe-1890 plus mandatory-boundary scope."
+  },
+  "search_audit": {
+    "readable_capability_text_entries": 312,
+    "searched_terms": ["Qing", "China", "Chinese", "CHN", "Japan", "Japanese", "JPN", "Korea", "Korean", "Joseon", "KOR", "中国", "日本", "朝鲜", "朝鮮", "清国", "清朝", "大清"],
+    "matches": 0
+  },
+  "primary_json_pointers": [
+    "/canonical_anchor/structural_country_ids",
+    "/canonical_anchor/procedure_only_composite_ids",
+    "/structural/countries",
+    "/actors",
+    "/structural/world/trade_edges",
+    "/structural/world/diplomatic_edges",
+    "/structural/world/migration_edges",
+    "/structural/world/territorial_owner"
+  ],
+  "final_status": "PHASE 1B COMPLETE — NO REMEDIATION PERFORMED"
+}

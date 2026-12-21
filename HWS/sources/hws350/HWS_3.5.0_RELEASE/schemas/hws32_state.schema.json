@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws32_state.schema.json",
+  "title": "HWS 3.3 State (HWS-STATE-3.2 compatible structure)",
+  "type": "object",
+  "required": ["schema_version", "model_version", "time", "canonical_anchor", "canonical_anchor_sha256", "structural", "actors", "epistemic", "runtime", "provenance"],
+  "properties": {
+    "schema_version": {"const": "HWS-STATE-3.2"},
+    "model_version": {"const": "3.3.0"},
+    "time": {"type": "string"},
+    "canonical_anchor": {"type": "object"},
+    "canonical_anchor_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "structural": {
+      "type": "object",
+      "required": ["countries", "world"],
+      "properties": {
+        "countries": {"type": "object", "minProperties": 1, "additionalProperties": {"$ref": "#/$defs/country"}},
+        "world": {"type": "object"}
+      }
+    },
+    "actors": {"type": "object", "additionalProperties": {"$ref": "#/$defs/actor"}},
+    "epistemic": {
+      "type": "object",
+      "required": ["parameter_draw", "parameter_registry_sha256", "model_forms", "model_form_registry_sha256"],
+      "properties": {
+        "parameter_draw": {"type": "object"},
+        "parameter_registry_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "model_forms": {"type": "object"},
+        "model_form_registry_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": ["month_index", "realization_id", "event_sequence"],
+      "properties": {
+        "month_index": {"type": "integer", "minimum": 0},
+        "realization_id": {"type": "string", "minLength": 1},
+        "event_sequence": {"type": "integer", "minimum": 0}
+      }
+    },
+    "provenance": {"type": "object"}
+  },
+  "$defs": {
+    "country": {
+      "type": "object",
+      "required": ["demography", "economy", "fiscal", "finance", "labor", "education", "technology", "infrastructure", "social", "politics", "diplomacy", "military", "health", "agriculture", "trade", "peace"]
+    },
+    "actor": {
+      "type": "object",
+      "required": ["actor_id", "country", "role", "authority", "risk_tolerance", "goals", "perceptions", "current_action"],
+      "properties": {
+        "authority": {"type": "number", "minimum": 0, "maximum": 1},
+        "risk_tolerance": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    }
+  }
+}

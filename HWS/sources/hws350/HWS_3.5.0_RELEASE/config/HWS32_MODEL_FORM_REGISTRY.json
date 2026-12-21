@@ -1,0 +1,107 @@
+{
+  "domains": {
+    "actors": {
+      "default": "softmax_bounded_rationality",
+      "forms": [
+        "softmax_bounded_rationality",
+        "satisficing",
+        "best_response_with_tremble"
+      ],
+      "implemented_in": "hws32.actors",
+      "selection": "epistemic draw"
+    },
+    "conflict": {
+      "default": "misperception_escalation",
+      "forms": [
+        "misperception_escalation",
+        "rational_deterrence",
+        "power_transition"
+      ],
+      "implemented_in": "hws32.federates.conflict",
+      "selection": "epistemic draw"
+    },
+    "demography": {
+      "default": "cohort_component",
+      "forms": [
+        "cohort_component",
+        "demographic_transition",
+        "shock_sensitive_cohort"
+      ],
+      "implemented_in": "hws32.federates.demography",
+      "selection": "epistemic draw"
+    },
+    "diplomacy": {
+      "default": "reciprocity_security",
+      "forms": [
+        "reciprocity_security",
+        "commercial_peace",
+        "security_dilemma"
+      ],
+      "implemented_in": "hws32.federates.diplomacy",
+      "selection": "epistemic draw"
+    },
+    "economy": {
+      "default": "hybrid_stock_flow",
+      "forms": [
+        "hybrid_stock_flow",
+        "supply_led",
+        "demand_constrained"
+      ],
+      "implemented_in": "hws32.federates.economy",
+      "selection": "epistemic draw"
+    },
+    "finance": {
+      "default": "adaptive_taylor_credit",
+      "forms": [
+        "adaptive_taylor_credit",
+        "credit_cycle_accelerator",
+        "gold_constraint"
+      ],
+      "implemented_in": "hws32.federates.finance",
+      "selection": "epistemic draw"
+    },
+    "fiscal": {
+      "default": "debt_feedback",
+      "forms": [
+        "debt_feedback",
+        "balanced_budget",
+        "debt_tolerance"
+      ],
+      "implemented_in": "hws32.federates.fiscal",
+      "selection": "epistemic draw"
+    },
+    "health": {
+      "default": "sir_capacity_feedback",
+      "forms": [
+        "sir_capacity_feedback",
+        "sir_mass_action",
+        "network_import_pressure"
+      ],
+      "implemented_in": "hws32.federates.health",
+      "selection": "epistemic draw"
+    },
+    "politics": {
+      "default": "hybrid_legitimacy_pressure",
+      "forms": [
+        "hybrid_legitimacy_pressure",
+        "structural_pressure",
+        "performance_legitimacy"
+      ],
+      "implemented_in": "hws32.federates.politics",
+      "selection": "epistemic draw"
+    },
+    "technology": {
+      "default": "hybrid_capability_knowledge",
+      "forms": [
+        "hybrid_capability_knowledge",
+        "knowledge_push",
+        "capability_diffusion"
+      ],
+      "implemented_in": "hws32.federates.technology",
+      "selection": "epistemic draw"
+    }
+  },
+  "model_version": "3.5.0",
+  "registry_sha256": "5e34fcd3389f4084b8394ca1e3e1bd7f1d34056faffcf36666df3b2431090d76",
+  "schema": "HWS32-MODEL-FORM-REGISTRY-1"
+}

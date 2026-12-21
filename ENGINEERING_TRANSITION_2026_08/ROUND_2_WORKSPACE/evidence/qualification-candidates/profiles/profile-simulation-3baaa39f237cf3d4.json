@@ -1,0 +1,146 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "simulation.runtime-kernel.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "simulation.runtime-kernel"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "simulation.scheduler-composition-implementation-conformance.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "simulation.scheduler-composition-implementation-conformance"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "simulation.control-plane-gui-live-conformance.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "simulation.control-plane-gui-live-conformance"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "simulation.runtime-kernel"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "simulation.scheduler-composition-implementation-conformance"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "simulation.control-plane-gui-live-conformance"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "exact_subject_required": true,
+        "family_id": "simulation"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "SIMULATION_PROGRESSION_MAY_BE_DENIED_ONLY_BY_SEPARATELY_AUTHORIZED_EXACT_EXECUTION_QUALIFICATION",
+      "finding_class": "EXECUTION_INVALID_TECHNICAL_INTEGRITY_OR_STATE_CORRUPTION",
+      "progression_blocking": true
+    }
+  ],
+  "intended_uses": [
+    "Exact runtime/kernel technical integrity and deterministic replay assessment",
+    "Exact scheduler/composition deterministic execution assessment",
+    "Exact Control Plane and GUI command-integrity assessment"
+  ],
+  "primary_family": [
+    "Simulation Qualification"
+  ],
+  "profile_id": "urn:elba:v3:qualification-profile:simulation",
+  "profile_revision": "541a3866818a95f49c2e63324ce486329594eb7034d7cd7c5a26566fcc2882dc",
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "simulation.runtime-kernel"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "simulation.runtime-kernel.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "simulation.scheduler-composition-implementation-conformance"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "simulation.scheduler-composition-implementation-conformance.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "simulation.control-plane-gui-live-conformance"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "simulation.control-plane-gui-live-conformance.exact-binding-drift"
+    }
+  ],
+  "status": "CANDIDATE",
+  "subject_types": [
+    "simulation.runtime-kernel",
+    "simulation.scheduler-composition-implementation-conformance",
+    "simulation.control-plane-gui-live-conformance"
+  ]
+}

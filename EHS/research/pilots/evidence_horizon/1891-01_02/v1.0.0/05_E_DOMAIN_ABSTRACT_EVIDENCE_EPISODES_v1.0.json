@@ -1,0 +1,351 @@
+{
+  "schema": "ELBA-EHRP-E-DOMAIN-EPISODES-1",
+  "pilot": "EHRP-1891-01-02",
+  "count": 8,
+  "records": [
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-001",
+      "trace_id": "EHRP-TR-001",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "production_period": "1891-01",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ELB_CHAMBER",
+      "institution_display_name": "Elban Representative Chamber",
+      "procedure_id": "ELB::procedure::parliament",
+      "authority_scope": "legislation",
+      "procedural_outcome": "REJECTED",
+      "historian_claim_ceiling": "During January 1891, a proposal within the legislation scope reached the qualified formal procedure associated with Elban Representative Chamber and was rejected.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "77e761eb903362d1e4d9997b5bfc8c6257656403e78d65409caea23e2c716576",
+        "model_action_type": "challenge",
+        "model_target": "ELB",
+        "model_intensity": 0.7
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-002",
+      "trace_id": "EHRP-TR-002",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "MILITARY",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_MIL_COMMAND"
+      ],
+      "production_period": "1891-01",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ESP_MIL_COMMAND",
+      "institution_display_name": "Independent Spanish Military Command",
+      "procedure_id": "ESP::procedure::security_council",
+      "authority_scope": "foreign_policy",
+      "procedural_outcome": "MEASURE_TOOK_EFFECT",
+      "historian_claim_ceiling": "During January 1891, a measure within the foreign-policy scope completed the qualified formal procedure associated with Independent Spanish Military Command and took effect at month-level precision.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "c9d2ef3f54f23c337141bde821a5ea75888999ee6cd2638a75dfe7ba1ce2a6dd",
+        "model_action_type": "deter",
+        "model_target": "FRA_2E",
+        "model_intensity": 0.58
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-003",
+      "trace_id": "EHRP-TR-003",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "production_period": "1891-02",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ELB_CHAMBER",
+      "institution_display_name": "Elban Representative Chamber",
+      "procedure_id": "ELB::procedure::parliament",
+      "authority_scope": "budget",
+      "procedural_outcome": "MEASURE_TOOK_EFFECT",
+      "historian_claim_ceiling": "During February 1891, a measure within the budget scope completed the qualified formal procedure associated with Elban Representative Chamber and took effect at month-level precision.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "310c32d691def5c57f34e99a34cc9753a688127274de47a44f1cc293c0bd2e2d",
+        "model_action_type": "stimulate",
+        "model_target": "ELB",
+        "model_intensity": 0.6
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-004",
+      "trace_id": "EHRP-TR-004",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "production_period": "1891-02",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ELB_CHAMBER",
+      "institution_display_name": "Elban Representative Chamber",
+      "procedure_id": "ELB::procedure::parliament",
+      "authority_scope": "legislation",
+      "procedural_outcome": "REJECTED",
+      "historian_claim_ceiling": "During February 1891, a proposal within the legislation scope reached the qualified formal procedure associated with Elban Representative Chamber and was rejected.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "aa6203a280bedde3cb72786b5b3a78849e7e864a58415a1669ef342e464c5536",
+        "model_action_type": "challenge",
+        "model_target": "ELB",
+        "model_intensity": 0.7
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-005",
+      "trace_id": "EHRP-TR-005",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ELB_CHAMBER"
+      ],
+      "production_period": "1891-02",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ELB_CHAMBER",
+      "institution_display_name": "Elban Representative Chamber",
+      "procedure_id": "ELB::procedure::parliament",
+      "authority_scope": "foreign_policy",
+      "procedural_outcome": "MEASURE_TOOK_EFFECT",
+      "historian_claim_ceiling": "During February 1891, a measure within the foreign-policy scope completed the qualified formal procedure associated with Elban Representative Chamber and took effect at month-level precision.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "cb007dcf73cfda5616878028613c0fb007ad48568a5072daab542bfaf87fffe8",
+        "model_action_type": "conciliate",
+        "model_target": "FRA_2E",
+        "model_intensity": 0.5
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-006",
+      "trace_id": "EHRP-TR-006",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_CONGRESS"
+      ],
+      "production_period": "1891-02",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ESP_CONGRESS",
+      "institution_display_name": "Spanish Congress",
+      "procedure_id": "ESP::procedure::parliament",
+      "authority_scope": "legislation",
+      "procedural_outcome": "REJECTED",
+      "historian_claim_ceiling": "During February 1891, a proposal within the legislation scope reached the qualified formal procedure associated with Spanish Congress and was rejected.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "629049bbff9d1e72f7a25136332a69038d52560735d3f964069a199b31565ee8",
+        "model_action_type": "challenge",
+        "model_target": "ESP",
+        "model_intensity": 0.7
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-007",
+      "trace_id": "EHRP-TR-007",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "PARLIAMENTARY_POLITICAL",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_CONGRESS"
+      ],
+      "production_period": "1891-02",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ESP_CONGRESS",
+      "institution_display_name": "Spanish Congress",
+      "procedure_id": "ESP::procedure::parliament",
+      "authority_scope": "legislation",
+      "procedural_outcome": "REJECTED",
+      "historian_claim_ceiling": "During February 1891, a proposal within the legislation scope reached the qualified formal procedure associated with Spanish Congress and was rejected.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "7eb6416ebc2b0dade5492cc3bb0dd728b8a30ea2b4c4ca20a0b49c428361e477",
+        "model_action_type": "challenge",
+        "model_target": "ESP",
+        "model_intensity": 0.7
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    },
+    {
+      "schema": "ELBA-EHRP-EVIDENCE-EPISODE-1",
+      "evidence_id": "EHRP-EV-008",
+      "trace_id": "EHRP-TR-008",
+      "source_origin": "INSTITUTIONALLY_ENTAILED_RECORD",
+      "source_family": "MILITARY",
+      "origin_route_ids": [
+        "ROUTE-INST-INS_ESP_MIL_COMMAND"
+      ],
+      "production_period": "1891-02",
+      "time_precision": "MONTH",
+      "access_state": "INSTITUTIONAL_CONTEMPORARY",
+      "public_horizon_admissible": false,
+      "institutional_envelope_admissible": true,
+      "institution_id": "INS_ESP_MIL_COMMAND",
+      "institution_display_name": "Independent Spanish Military Command",
+      "procedure_id": "ESP::procedure::security_council",
+      "authority_scope": "foreign_policy",
+      "procedural_outcome": "MEASURE_TOOK_EFFECT",
+      "historian_claim_ceiling": "During February 1891, a measure within the foreign-policy scope completed the qualified formal procedure associated with Independent Spanish Military Command and took effect at month-level precision.",
+      "epistemic_class": "DOCUMENTED_DIRECT",
+      "model_only_input": false,
+      "synthetic_primary_source": false,
+      "record_title": null,
+      "document_text": null,
+      "internal_occurrence_provenance": {
+        "proposal_id": "a5e751c6588462cef04e61aa56ede22bf5cc1e8af26d824d1c53f45aa990fdc8",
+        "model_action_type": "deter",
+        "model_target": "FRA_2E",
+        "model_intensity": 0.58
+      },
+      "forbidden_historian_export": [
+        "model_action_type",
+        "model_target",
+        "model_intensity",
+        "effect_patch",
+        "perceived_state",
+        "ballot_sha256",
+        "HWS event/trace identifiers as narrative evidence"
+      ],
+      "precision_ceiling": "MONTH_LEVEL_PROCEDURE_OUTCOME_AND_BROAD_AUTHORITY_SCOPE_ONLY",
+      "notes": "The internal occurrence provenance is retained only for O↔E audit. Writer/Historian claims may not export forbidden fields."
+    }
+  ]
+}

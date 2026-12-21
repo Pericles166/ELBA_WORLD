@@ -1,0 +1,11 @@
+{
+  "schema": "HWSCTL-OFFICIAL-MODE-POLICY-QUALIFICATION-LATCH-1",
+  "status": "TERMINAL_PASS",
+  "classification": "PASS_HWSCTL_V1_1_OFFICIAL_MODE_POLICY_QUALIFICATION",
+  "controller_version": "1.1.0",
+  "execution_invocations": 0,
+  "post_january_ticks_executed": 0,
+  "future_outcomes_inspected": false,
+  "automatic_retry": false,
+  "qualification_artifact_sha256": "babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75"
+}

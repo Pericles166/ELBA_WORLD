@@ -1,0 +1,63 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-PACKAGE-PACKAGING-AUDIT",
+  "artifact_version": "1.0.2",
+  "bindings": {
+    "capability_manifest_v1_3_1_sha256": "0e5770054558893585913baacc95b856d13420134197608095c1649df588ba77",
+    "capability_pack_candidate_v1_3_1_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "hws_3_5_0_release_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "predecessor_capability_pack_v1_3_0_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "predecessor_launch_package_v1_0_1_sha256": "00b4fbde6a93d04f12a5da6b350541249956a45f64ba7b5b635ab43e2c904e37",
+    "sole_authorization_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+    "technical_failure_002_main_governance_review_sha256": "a8de7f1434920e8cf3fae45629ce2a2d3eba7b7d6d06c95532e423a2c02ebeab",
+    "technical_failure_002_sha256": "24ef8fd3922928fe0ff45560956021ed745ffce86f094405cbfa5e974082873d"
+  },
+  "candidate_execution": {
+    "execution_identity_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+    "federate_count": 31,
+    "hws_execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec"
+  },
+  "checks": {
+    "actual_project_events_generated_during_work": 0,
+    "actual_project_ticks_executed_during_work": 0,
+    "archive_member_manifest_verification": "59_OF_59_PASS",
+    "archive_safe_path_scan": "PASS",
+    "campaign_qualified_v1_3_1": false,
+    "canonical_freeze": "DISABLED",
+    "capability_authority_admission_targeted_regression": "11_OF_11_PASS",
+    "checkpoint_byte_identical": true,
+    "clean_stage_metadata_reproduction": "BYTE_IDENTICAL_ALL_FILES",
+    "extracted_frozen_realization_invariance": "PASS",
+    "extracted_independent_validation": "PASS",
+    "extracted_primary_validation": "PASS",
+    "extracted_runtime_representation_regression": "PASS",
+    "frozen_realization_invariance": "5_OF_5_PASS;7_OF_7_BYTE_IDENTICAL",
+    "full_31_federate_nonproject_structural_shadow_tick": "PASS_DETERMINISTIC_REPLAY",
+    "future_outcomes_inspected": false,
+    "hws_core_modified": false,
+    "launch_authorization": "NOT_GRANTED",
+    "launch_config_rebound_for_new_execution_graph": true,
+    "official_1891_plus_results": 0,
+    "official_launcher_invoked": false,
+    "official_scheduler_invoked": false,
+    "prelaunch_checkpoint_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+    "run_001_attempt_3_started": false,
+    "seed_draw_model_actor_perception_state_changed": false,
+    "source_independent_validation": "12_OF_12_PASS",
+    "source_primary_prelaunch_validation": "21_OF_21_PASS_AND_6_OF_6_NEGATIVES_REJECTED",
+    "source_runtime_representation_regression": "31_OF_31_MODULE_AND_31_OF_31_RUNTIME_HASHES_MATCH;14_OF_14_NEGATIVES_REJECTED",
+    "two_zip_builds": "BYTE_IDENTICAL"
+  },
+  "generated_on": "2026-08-14",
+  "manifest": {
+    "filename": "EUROPE_1890_DAY1_LAUNCH_PACKAGE_MANIFEST_1.0.2.json",
+    "members": 59,
+    "sha256": "4965f61fa9263eb60ccbcf8bae4d886d86dcdd7d04700b9f49a1b93caddd05c4"
+  },
+  "package": {
+    "bytes": 40234686,
+    "filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip",
+    "sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c"
+  },
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-PACKAGING-AUDIT-1",
+  "status": "PASS_DETERMINISTIC_ZERO_TICK_AUTHORITY_ADMISSION_CANDIDATE_AUDIT"
+}

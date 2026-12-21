@@ -1,0 +1,43 @@
+{
+  "authority_effect": "NONE",
+  "limitations": [
+    {
+      "classification": "EXTERNAL_AUTHORITY_GATE",
+      "effect": "The candidate is not a signed release and is not deployment-ready.",
+      "engineering_completion_blocked": false,
+      "id": "external-release-signing-not-provisioned"
+    },
+    {
+      "classification": "EXTERNAL_AUTHORITY_GATE",
+      "effect": "Production installation, production pointer switching, and activation remain prohibited.",
+      "engineering_completion_blocked": false,
+      "id": "a0-activation-not-authorized"
+    },
+    {
+      "classification": "EXTERNAL_AUTHORITY_GATE",
+      "effect": "WP18 qualification artifacts remain non-transitive candidates only.",
+      "engineering_completion_blocked": false,
+      "id": "qualification-not-granted"
+    },
+    {
+      "classification": "EXTERNAL_OPERATIONAL_GATE",
+      "effect": "Externally authenticated command-broker operations remain unavailable; read-only and default-deny behavior remains available.",
+      "engineering_completion_blocked": false,
+      "id": "command-broker-authentication-unprovisioned"
+    },
+    {
+      "classification": "PACKAGE_PROFILE_LIMITATION",
+      "effect": "Self-contained versus app-local framework status is taken only from the exact Control Center component manifest and may not be generalized.",
+      "engineering_completion_blocked": false,
+      "id": "runtime-profile-subject-bound"
+    },
+    {
+      "classification": "EVIDENCE_SCOPE_LIMITATION",
+      "effect": "Migration, long-horizon, deterministic, and end-to-end evidence does not establish historical truth, calibrated probability, or official execution.",
+      "engineering_completion_blocked": false,
+      "id": "nonofficial-evidence-scope"
+    }
+  ],
+  "schema": "ELBA-V3-WP19-LIMITATIONS-REGISTER-1",
+  "status": "ENGINEERING_LIMITATIONS_AND_EXTERNAL_GATES_DECLARED"
+}

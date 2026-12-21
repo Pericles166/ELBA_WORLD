@@ -1,0 +1,299 @@
+{
+  "generated_at_utc": "2026-08-25T08:00:41.279645Z",
+  "schema": "ELBA-V3-PROTECTED-IMPORT-SUMMARY-1",
+  "status": "VERIFIED_AND_COPIED",
+  "subject_count": 36,
+  "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+  "subjects": [
+    {
+      "bytes": 499540,
+      "content_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+      "copy_destination": "runtime/scratch/protected-imports/hws-3.5-release/75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+      "id": "hws-3.5-release",
+      "kind": "file",
+      "record": "migrations/import-manifests/hws-3.5-release.json"
+    },
+    {
+      "bytes": 155597,
+      "content_sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+      "copy_destination": "runtime/scratch/protected-imports/hws-3.5-wheel/466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+      "id": "hws-3.5-wheel",
+      "kind": "file",
+      "record": "migrations/import-manifests/hws-3.5-wheel.json"
+    },
+    {
+      "bytes": 3712,
+      "content_sha256": "792ee6e0a2f62d664be36b469c304c3ffd1683acc9f27d3ed9b2eddca7eb091c",
+      "copy_destination": "runtime/scratch/protected-imports/hws-governance-acceptance/792ee6e0a2f62d664be36b469c304c3ffd1683acc9f27d3ed9b2eddca7eb091c",
+      "id": "hws-governance-acceptance",
+      "kind": "file",
+      "record": "migrations/import-manifests/hws-governance-acceptance.json"
+    },
+    {
+      "bytes": 6094,
+      "content_sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+      "copy_destination": "runtime/scratch/protected-imports/windows-platform-qualification/bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+      "id": "windows-platform-qualification",
+      "kind": "file",
+      "record": "migrations/import-manifests/windows-platform-qualification.json"
+    },
+    {
+      "bytes": 274424,
+      "content_sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+      "copy_destination": "runtime/scratch/protected-imports/production-python-identity/0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+      "id": "production-python-identity",
+      "kind": "file",
+      "record": "migrations/import-manifests/production-python-identity.json"
+    },
+    {
+      "bytes": 40234686,
+      "content_sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+      "copy_destination": "runtime/scratch/protected-imports/day1-launch-archive/46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+      "id": "day1-launch-archive",
+      "kind": "file",
+      "record": "migrations/import-manifests/day1-launch-archive.json"
+    },
+    {
+      "bytes": 18436228,
+      "content_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+      "copy_destination": "runtime/scratch/protected-imports/europe1890-capability/f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+      "id": "europe1890-capability",
+      "kind": "file",
+      "record": "migrations/import-manifests/europe1890-capability.json"
+    },
+    {
+      "bytes": 2431,
+      "content_sha256": "7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b",
+      "copy_destination": "runtime/scratch/protected-imports/campaign-qualification-acceptance/7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b",
+      "id": "campaign-qualification-acceptance",
+      "kind": "file",
+      "record": "migrations/import-manifests/campaign-qualification-acceptance.json"
+    },
+    {
+      "bytes": 3646,
+      "content_sha256": "23946006b075675e9f2df5832feaec5c64c8a7ce3fea0b9ebe6d056b0e3b56e0",
+      "copy_destination": "runtime/scratch/protected-imports/campaign-governance-review/23946006b075675e9f2df5832feaec5c64c8a7ce3fea0b9ebe6d056b0e3b56e0",
+      "id": "campaign-governance-review",
+      "kind": "file",
+      "record": "migrations/import-manifests/campaign-governance-review.json"
+    },
+    {
+      "bytes": 2567,
+      "content_sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a",
+      "copy_destination": "runtime/scratch/protected-imports/day1-launch-authority/203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a",
+      "id": "day1-launch-authority",
+      "kind": "file",
+      "record": "migrations/import-manifests/day1-launch-authority.json"
+    },
+    {
+      "bytes": 3836,
+      "content_sha256": "2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4",
+      "copy_destination": "runtime/scratch/protected-imports/day1-governance-review/2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4",
+      "id": "day1-governance-review",
+      "kind": "file",
+      "record": "migrations/import-manifests/day1-governance-review.json"
+    },
+    {
+      "bytes": 24574382,
+      "content_sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+      "copy_destination": "runtime/scratch/protected-imports/day0-realization/7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+      "id": "day0-realization",
+      "kind": "file",
+      "record": "migrations/import-manifests/day0-realization.json"
+    },
+    {
+      "bytes": 39388528,
+      "content_sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+      "copy_destination": "runtime/scratch/protected-imports/february-canon-checkpoint/64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+      "id": "february-canon-checkpoint",
+      "kind": "file",
+      "record": "migrations/import-manifests/february-canon-checkpoint.json"
+    },
+    {
+      "bytes": 7084,
+      "content_sha256": "17d353c44ff1591d494d9ec4cdd91d91d64dcad14669fb551418a48296bd52e1",
+      "copy_destination": "runtime/scratch/protected-imports/february-canon-decision/17d353c44ff1591d494d9ec4cdd91d91d64dcad14669fb551418a48296bd52e1",
+      "id": "february-canon-decision",
+      "kind": "file",
+      "record": "migrations/import-manifests/february-canon-decision.json"
+    },
+    {
+      "bytes": 3748,
+      "content_sha256": "d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e",
+      "copy_destination": "runtime/scratch/protected-imports/february-canonical-timeline/d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e",
+      "id": "february-canonical-timeline",
+      "kind": "file",
+      "record": "migrations/import-manifests/february-canonical-timeline.json"
+    },
+    {
+      "bytes": 82344,
+      "content_sha256": "7ac39753d860614824b667da287a6d3ab87e0f25fc92abe732380010391e74e4",
+      "copy_destination": "runtime/scratch/protected-imports/february-canon-publication/7ac39753d860614824b667da287a6d3ab87e0f25fc92abe732380010391e74e4",
+      "id": "february-canon-publication",
+      "kind": "file",
+      "record": "migrations/import-manifests/february-canon-publication.json"
+    },
+    {
+      "bytes": 57267301,
+      "content_sha256": "2af580449ccb623ef29aece11a67abedf30e76bde73fa1e7e1d6bc1e1c5d4fde",
+      "copy_destination": "runtime/scratch/protected-imports/latest-actual-checkpoint/2af580449ccb623ef29aece11a67abedf30e76bde73fa1e7e1d6bc1e1c5d4fde",
+      "id": "latest-actual-checkpoint",
+      "kind": "file",
+      "record": "migrations/import-manifests/latest-actual-checkpoint.json"
+    },
+    {
+      "bytes": 26888910,
+      "content_sha256": "948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+      "copy_destination": "runtime/scratch/protected-imports/latest-actual-state/948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+      "id": "latest-actual-state",
+      "kind": "file",
+      "record": "migrations/import-manifests/latest-actual-state.json"
+    },
+    {
+      "bytes": 2883,
+      "content_sha256": "1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+      "copy_destination": "runtime/scratch/protected-imports/controller-base-qualification/1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2",
+      "id": "controller-base-qualification",
+      "kind": "file",
+      "record": "migrations/import-manifests/controller-base-qualification.json"
+    },
+    {
+      "bytes": 4227,
+      "content_sha256": "babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75",
+      "copy_destination": "runtime/scratch/protected-imports/controller-policy-qualification/babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75",
+      "id": "controller-policy-qualification",
+      "kind": "file",
+      "record": "migrations/import-manifests/controller-policy-qualification.json"
+    },
+    {
+      "bytes": 2002,
+      "content_sha256": "ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8",
+      "copy_destination": "runtime/scratch/protected-imports/controller-activation-authority/ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8",
+      "id": "controller-activation-authority",
+      "kind": "file",
+      "record": "migrations/import-manifests/controller-activation-authority.json"
+    },
+    {
+      "bytes": 440,
+      "content_sha256": "7a13a65e19a6bbccd7ff3e4c11e66ee407104b519f424112c4f08b5d71c60bf9",
+      "copy_destination": "runtime/scratch/protected-imports/controller-qualification-latch/7a13a65e19a6bbccd7ff3e4c11e66ee407104b519f424112c4f08b5d71c60bf9",
+      "id": "controller-qualification-latch",
+      "kind": "file",
+      "record": "migrations/import-manifests/controller-qualification-latch.json"
+    },
+    {
+      "bytes": 23329,
+      "content_sha256": "69432ca2740ac31b724390938117013f5f98e90c50554d5f52ea2c3ec348f014",
+      "copy_destination": "runtime/scratch/protected-imports/controller-activation-evidence/69432ca2740ac31b724390938117013f5f98e90c50554d5f52ea2c3ec348f014",
+      "id": "controller-activation-evidence",
+      "kind": "file",
+      "record": "migrations/import-manifests/controller-activation-evidence.json"
+    },
+    {
+      "bytes": 126518,
+      "content_sha256": "232453a259da13bad7d06af9ccdd76e5b44332bdecb37cb554621620004e1ffc",
+      "copy_destination": "runtime/scratch/protected-imports/current-controller-source/232453a259da13bad7d06af9ccdd76e5b44332bdecb37cb554621620004e1ffc",
+      "id": "current-controller-source",
+      "kind": "manifest_directory",
+      "record": "migrations/import-manifests/current-controller-source.json"
+    },
+    {
+      "bytes": 5844,
+      "content_sha256": "e0c395bc146e2922b321cc0eda426293c708a699db7042c3591f8360750daf52",
+      "copy_destination": "runtime/scratch/protected-imports/active-controller-config/e0c395bc146e2922b321cc0eda426293c708a699db7042c3591f8360750daf52",
+      "id": "active-controller-config",
+      "kind": "file",
+      "record": "migrations/import-manifests/active-controller-config.json"
+    },
+    {
+      "bytes": 36038,
+      "content_sha256": "3b446f98512ae828b973193ea70ba814f49a98c0b87d7bd1cf7f7fce11aa5253",
+      "copy_destination": "runtime/scratch/protected-imports/legacy-tranchectl/3b446f98512ae828b973193ea70ba814f49a98c0b87d7bd1cf7f7fce11aa5253",
+      "id": "legacy-tranchectl",
+      "kind": "file",
+      "record": "migrations/import-manifests/legacy-tranchectl.json"
+    },
+    {
+      "bytes": 5857,
+      "content_sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+      "copy_destination": "runtime/scratch/protected-imports/standing-delegation/46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+      "id": "standing-delegation",
+      "kind": "file",
+      "record": "migrations/import-manifests/standing-delegation.json"
+    },
+    {
+      "bytes": 2524,
+      "content_sha256": "5b936557be36b6a3d7511ec7a74a80ba815fc732a7ee9a477824ea5a3a4f80ac",
+      "copy_destination": "runtime/scratch/protected-imports/tranche-workflow-decision/5b936557be36b6a3d7511ec7a74a80ba815fc732a7ee9a477824ea5a3a4f80ac",
+      "id": "tranche-workflow-decision",
+      "kind": "file",
+      "record": "migrations/import-manifests/tranche-workflow-decision.json"
+    },
+    {
+      "bytes": 3529,
+      "content_sha256": "90d98016f479ba74e28b04ba8690b52adc253c056305618388c73e3985c4c844",
+      "copy_destination": "runtime/scratch/protected-imports/tranche-delegation-addendum/90d98016f479ba74e28b04ba8690b52adc253c056305618388c73e3985c4c844",
+      "id": "tranche-delegation-addendum",
+      "kind": "file",
+      "record": "migrations/import-manifests/tranche-delegation-addendum.json"
+    },
+    {
+      "bytes": 8488,
+      "content_sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+      "copy_destination": "runtime/scratch/protected-imports/continuation-qualification/0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+      "id": "continuation-qualification",
+      "kind": "file",
+      "record": "migrations/import-manifests/continuation-qualification.json"
+    },
+    {
+      "bytes": 3763,
+      "content_sha256": "0a454f3cc5d9239737b57af63d92debaab196cd6eebe9a1925e91234bc3c890f",
+      "copy_destination": "runtime/scratch/protected-imports/parent-tranche-authority/0a454f3cc5d9239737b57af63d92debaab196cd6eebe9a1925e91234bc3c890f",
+      "id": "parent-tranche-authority",
+      "kind": "file",
+      "record": "migrations/import-manifests/parent-tranche-authority.json"
+    },
+    {
+      "bytes": 10285,
+      "content_sha256": "1542f96a8fbdbab5e2d381fcb645883bb834f0ef4a13bd76ffc83cc98db7d27e",
+      "copy_destination": "runtime/scratch/protected-imports/parent-tranche-state/1542f96a8fbdbab5e2d381fcb645883bb834f0ef4a13bd76ffc83cc98db7d27e",
+      "id": "parent-tranche-state",
+      "kind": "file",
+      "record": "migrations/import-manifests/parent-tranche-state.json"
+    },
+    {
+      "bytes": 144359,
+      "content_sha256": "134ed01e8f8f5a330a10670a2524fd8510611ad41a841348f2e780978d79c87a",
+      "copy_destination": "runtime/scratch/protected-imports/ehs-v1/134ed01e8f8f5a330a10670a2524fd8510611ad41a841348f2e780978d79c87a",
+      "id": "ehs-v1",
+      "kind": "manifest_directory",
+      "record": "migrations/import-manifests/ehs-v1.json"
+    },
+    {
+      "bytes": 633679,
+      "content_sha256": "d04d0fb8a73e39c66ebc8c37fc28e540d7e9c961defd4f39fd07ef69fea0fdf8",
+      "copy_destination": "runtime/scratch/protected-imports/source-ecology-v1/d04d0fb8a73e39c66ebc8c37fc28e540d7e9c961defd4f39fd07ef69fea0fdf8",
+      "id": "source-ecology-v1",
+      "kind": "manifest_directory",
+      "record": "migrations/import-manifests/source-ecology-v1.json"
+    },
+    {
+      "bytes": 126394,
+      "content_sha256": "c29821c564f1674f80be12d1f2a31633b8c12689bb32eb8d273cb358d501274c",
+      "copy_destination": "runtime/scratch/protected-imports/ehrp-v1/c29821c564f1674f80be12d1f2a31633b8c12689bb32eb8d273cb358d501274c",
+      "id": "ehrp-v1",
+      "kind": "manifest_directory",
+      "record": "migrations/import-manifests/ehrp-v1.json"
+    },
+    {
+      "bytes": 140037,
+      "content_sha256": "79d4b57a65628636507c630ea410047647508920dc7ac72f8ad746e0a5134825",
+      "copy_destination": "runtime/scratch/protected-imports/control-center-v1.2-source/79d4b57a65628636507c630ea410047647508920dc7ac72f8ad746e0a5134825",
+      "id": "control-center-v1.2-source",
+      "kind": "manifest_directory",
+      "record": "migrations/import-manifests/control-center-v1.2-source.json"
+    }
+  ],
+  "version": "1.0.0",
+  "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+}

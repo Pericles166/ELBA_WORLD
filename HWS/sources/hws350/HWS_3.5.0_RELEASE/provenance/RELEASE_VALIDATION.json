@@ -1,0 +1,320 @@
+{
+  "schema": "HWS341-RELEASE-VALIDATION-1",
+  "version": "3.4.1",
+  "canonical_accreditation": "HISTORICAL_AGENCY_QUALIFIED",
+  "canonical_freeze_policy": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+  "passed": true,
+  "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+  "engine_evidence_consistency": {
+    "tests": true,
+    "detailed_360": true,
+    "identified_24": true,
+    "rom_120": true
+  },
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0"
+  },
+  "tests": {
+    "schema": "HWS341-SPLIT-TEST-EVIDENCE-1",
+    "returncode": 0,
+    "collected": 92,
+    "passed": 92,
+    "seconds": null,
+    "summary": "92 passed via complete split validation: 90 non-long tests passed; 1 100-year ROM stress test passed; 1 fresh-process 360-month full federation test passed with audit and complete sequential replay.",
+    "components": [
+      {
+        "name": "non_long_suite",
+        "passed": 90,
+        "returncode": 0,
+        "seconds": 17.13
+      },
+      {
+        "name": "rom_100_year_stress",
+        "passed": 1,
+        "returncode": 0,
+        "seconds": 1.01
+      },
+      {
+        "name": "detailed_360_month_full_federation",
+        "passed": 1,
+        "returncode": 0,
+        "run_seconds": 148.87415313720703,
+        "replay_seconds": 31.07315707206726,
+        "evidence": "provenance/LONG_RUN_360_VALIDATION.json"
+      }
+    ],
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4"
+  },
+  "detailed_360_month": {
+    "schema": "HWS341-LONG-RUN-EVIDENCE-1",
+    "version": "3.4.1",
+    "test_name": "test_360_month_full_federation_is_materially_stable",
+    "passed": true,
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+    "months": 360,
+    "run_seconds": 148.87415313720703,
+    "replay_seconds": 31.07315707206726,
+    "audit": {
+      "passed": true,
+      "errors": [],
+      "metrics": {
+        "countries": 2,
+        "actors": 6,
+        "max_debt_ratio": 0.5517543952342787,
+        "max_abs_inflation": 0.041163834179564096
+      }
+    },
+    "trace_manifest": {
+      "schema": "HWS32-TRACE-1",
+      "model_version": "3.4.1",
+      "master_seed": 31,
+      "realization_id": "TEST",
+      "execution_id": null,
+      "genesis_state_sha256": "9da139fd74971c68885833c5697b2adbe265c69cf5a810204d30de85de45e474",
+      "final_state_sha256": "bb29e7cc78b10d6dd7dd37fa61414f1f7f19af3fd3842b41ee0f14f8248deb83",
+      "event_count": 8670,
+      "final_event_sha256": "aff560c140741805fbd49ed365041391a221ebc389462a36cae34285dbd7fe75",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "8caffe79e221f0d27de266c503be2a4a8e42b6d6e4226b526e60cb5d0ff9560f",
+      "replay_verification_mode": "single fresh process, contiguous 1000-event replay chunks preserving sequence and previous-event hash"
+    },
+    "bounds": {
+      "max_debt_ratio": 0.5517543952342787,
+      "max_abs_money_growth": 0.04552034216543321,
+      "max_abs_inflation": 0.041163834179564096,
+      "min_personnel": 9774.756585814383,
+      "min_population": 1309834.6986743978,
+      "min_capital_stock": 584.6849047894689
+    }
+  },
+  "identified_detailed_24_month": {
+    "months": 24,
+    "seconds": 21.647331953048706,
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+    "scenario_id": "f7eefcf1caf51f159739123b4e356af53aba5e0111870217b99dfc52e548cd35",
+    "realization_id": "85ad76b037b2101f0597917457616ddbfdcd014eb480986181384e7b4a4b2455",
+    "execution_id": "7426cd737b3afd342620298c47d4b5bd0a597d7b6bf4ff1cae484864b121f8b6",
+    "coverage": {
+      "status": "QUALIFIED",
+      "parameter_count": 77,
+      "parameter_registry_count": 77,
+      "model_form_domain_count": 10,
+      "model_form_registry_domain_count": 10,
+      "stochastic_process_count": 12,
+      "complete": true
+    },
+    "audit": {
+      "passed": true,
+      "errors": [],
+      "metrics": {
+        "countries": 4,
+        "actors": 12,
+        "max_debt_ratio": 0.645496980480499,
+        "max_abs_inflation": 0.02921337359135818
+      }
+    },
+    "trace_manifest": {
+      "schema": "HWS34-TRACE-MANIFEST-1",
+      "model_version": "3.4.1",
+      "master_seed": 3400001,
+      "realization_id": "85ad76b037b2101f0597917457616ddbfdcd014eb480986181384e7b4a4b2455",
+      "execution_id": "7426cd737b3afd342620298c47d4b5bd0a597d7b6bf4ff1cae484864b121f8b6",
+      "genesis_state_sha256": "2490ff77b9e814c82393010364984444620f62eb86b5ac7d021ef6931f2022b6",
+      "final_state_sha256": "960f47c19a52114d54fddaf9ede61b3565fddbf3406a5e5d02a20a9850ce0153",
+      "event_count": 578,
+      "final_event_sha256": "6bfb1b9e735fb54f39380ff337fb7586bdc1021d13243a04ae068a7d70f256d1",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "a60b1b2bc2fc6157a5e3e8da078b87c71d27685d7bdeede13b3b99b7e2bc69c6",
+      "trace_id": "acef0a149981c90af0120c5d3a8599cb4f912e401df9c776b47d771c6f94eb4a"
+    },
+    "rng_access_count": 8720,
+    "rng_access_trace_sha256": "a60b1b2bc2fc6157a5e3e8da078b87c71d27685d7bdeede13b3b99b7e2bc69c6",
+    "observed_processes": [
+      "actors.choice",
+      "actors.observation",
+      "agriculture.harvest",
+      "conflict.escalation",
+      "economy.output",
+      "environment.weather",
+      "finance.stress",
+      "technology.adoption",
+      "technology.knowledge"
+    ],
+    "semantic_event_count": 725,
+    "proposal_archive_count": 181,
+    "live_proposals": 10
+  },
+  "rom_benchmark": {
+    "samples": 5000,
+    "months": 120,
+    "seconds": 1.5558936595916748,
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+    "finite": true,
+    "macrostate_counts": {
+      "NORMAL": 5000
+    },
+    "selector": {
+      "selector_schema": "HWS32-CANONICAL-SELECTOR-1",
+      "sample_index": 888,
+      "actual_realization": true,
+      "macrostate": "NORMAL",
+      "macrostate_count": 5000,
+      "cluster_id": 12,
+      "cluster_count": 508,
+      "clusters_fitted": 20,
+      "representative_method": "exact_weighted_medoid",
+      "feature_names_sha256": "b582bc98921d8cefa52c2c754d8de2aa717a27c1e31011f067ae5e96178676fb",
+      "selected_feature_sha256": "98c8cf01f035703fa63b02d05af9bdc0362537400817d431032bc23f080c0d62",
+      "seed": 3400001,
+      "selector_environment": {
+        "numpy": "2.3.5",
+        "scikit_learn": "1.8.0"
+      },
+      "selector_algorithm_sha256": "6cb7c3e03b88587a07e21b2eb0b38fc9ea295fac562b5bfd4a48121f337b8c93"
+    },
+    "candidate_sha256": "7dd83a0d534006467bb17c001336f4a7da75805191974b2be68bff6496410ca8",
+    "realization_id": "fade5b06fa55b63693890ece63434bbbab8c8c6c34b554ff0cb0e120fd25579a",
+    "coverage": {
+      "status": "QUALIFIED",
+      "parameter_count": 77,
+      "parameter_registry_count": 77,
+      "model_form_domain_count": 10,
+      "model_form_registry_domain_count": 10,
+      "stochastic_process_count": 12,
+      "complete": true
+    },
+    "rom_rng_access_count": 960
+  },
+  "rom_detailed_realization_integrity": {
+    "seconds": 10.457045555114746,
+    "identity_passed": true,
+    "trajectory_comparison_passed": false,
+    "trajectory_comparison_count": 32,
+    "trajectory_failed_count": 4,
+    "trajectory_failed_by_variable": {
+      "population": 4
+    },
+    "trajectory_max_relative_error": 0.32608590350673317,
+    "same_scenario_id": true,
+    "same_realization_id": true,
+    "same_parameter_values": true,
+    "same_model_forms": true,
+    "execution_ids_distinct": true,
+    "rom_execution_id": "f02e3bac8f059133ceaa2cbb084ec90a7758501d57659ada5e37bbc9ef4477cf",
+    "detailed_execution_id": "e76209723c581f842ac0914a4fad38ebbb71958d8d50594b2e0ff8d0bbca7c8c",
+    "rng_coupling": {
+      "schema": "HWS34-RNG-COUPLING-REPORT-1",
+      "passed": true,
+      "realization_id": "fade5b06fa55b63693890ece63434bbbab8c8c6c34b554ff0cb0e120fd25579a",
+      "required_shared_processes": [
+        "economy.output",
+        "finance.stress"
+      ],
+      "observed_shared_processes": [
+        "economy.output",
+        "finance.stress"
+      ],
+      "shared_access_count": 960,
+      "missing_in_detailed": [],
+      "extra_in_detailed": [],
+      "primitive_mismatches": [],
+      "missing_required_processes": [],
+      "report_sha256": "d476a372d55c22a19101537dcb404d40d847abe03b7d450ae20df29d47a4c4d6"
+    },
+    "detailed_trace_manifest": {
+      "schema": "HWS34-TRACE-MANIFEST-1",
+      "model_version": "3.4.1",
+      "master_seed": 3400001,
+      "realization_id": "fade5b06fa55b63693890ece63434bbbab8c8c6c34b554ff0cb0e120fd25579a",
+      "execution_id": "e76209723c581f842ac0914a4fad38ebbb71958d8d50594b2e0ff8d0bbca7c8c",
+      "genesis_state_sha256": "ef6502893024b9dd6e5167c6816590eee9da6a63e58d5e71c7fbd1c14bfb2404",
+      "final_state_sha256": "b241b616872703bf2ed980dfca5828aea87b79fe3a68babae91fdc641de93e5c",
+      "event_count": 480,
+      "final_event_sha256": "22a91c8365eac1730c4203fe2baf556d9d4ef4461253d796563d7d4fc38aba90",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "069bb6a79577ba146af96b23467921a468da1eb64c0d1ced5363346ab46a5fb7",
+      "trace_id": "27d85c49da262c7cf376009d6766c1b96a2ab1f0a4eada7cd3cb0aaf32893d83"
+    }
+  },
+  "historical_agency": {
+    "profile_status": "SYNTHETIC_SMOKE_ONLY",
+    "generic_mechanism_qualification": "QUALIFIED_HARDENED",
+    "persons": 12,
+    "offices": 12,
+    "institutions": 12,
+    "factions": 8,
+    "organizations": 8,
+    "authority_edges": 44,
+    "procedures": 12,
+    "default_pipeline": [
+      "PEACE_IMPLEMENTATION",
+      "ENVIRONMENT",
+      "AGRICULTURE",
+      "HEALTH",
+      "DEMOGRAPHY",
+      "MIGRATION",
+      "EDUCATION",
+      "TECHNOLOGY",
+      "INFRASTRUCTURE",
+      "ENERGY_RESOURCES",
+      "INDUSTRY",
+      "ECONOMY",
+      "LABOR",
+      "TRADE",
+      "FINANCE",
+      "FISCAL",
+      "SOCIAL",
+      "CULTURE_INFO",
+      "PERCEPTION",
+      "ACTOR_DECISIONS",
+      "INSTITUTION_PROPOSAL",
+      "INSTITUTION_PROCEDURE",
+      "AUTHORIZED_ACTION_EXECUTION",
+      "POLITICS",
+      "POLITICAL_TRANSITION",
+      "MULTILATERAL_DIPLOMACY",
+      "MULTILATERAL_CONFLICT",
+      "INTERNATIONAL_ORDER",
+      "MILITARY",
+      "CONTINGENCY"
+    ],
+    "institutional_pipeline_present": true,
+    "legacy_direct_paths_excluded": true,
+    "identified_smoke_archive_count": 181,
+    "identified_smoke_live_proposals": 10,
+    "historical_country_content_qualified": false
+  },
+  "registry_checks": {
+    "parameter": true,
+    "model_form": true,
+    "stochastic_process": true,
+    "procedure": true,
+    "action_contract": true,
+    "treaty_clause": true,
+    "adapter": true
+  },
+  "registry_sha256": {
+    "parameter": "f9345103fd9631bea8ed9ccc3fc971d881b4385fbaff3e3d113110f05f11d76b",
+    "model_form": "4ab673f04827da6705a55b7132115001a630143ea3c15c9478455dd9098525c1",
+    "stochastic_process": "df4c22d6e8cd3ade565e1cbcda63c515bbdcc7448cdf5f6f2a368cce4dedcee7",
+    "procedure": "79dc0b0d5c134128f73e870700372da1f263c848e34d27d93495ce9b32fd09db",
+    "action_contract": "99ff307b8d502ba58519098a99b798cb3340403aa11e9b03f2a73d614c4def7b",
+    "treaty_clause": "121315cf9264188352c53906fbb15f0ab16bb3a84be6c1763e696e9dbcbada6b",
+    "adapter": "a82ef66439df648ce668d63bed692c68ec55192f5966cefde9f2d07088462ba8"
+  },
+  "qualification_scope": "HWS 3.4.1 hardened generic institution-bound historical-agency software mechanism; historical country content, production specialist adapters, Europe-1890 campaign validity, ROM trajectory accuracy, and Canonical freezing are excluded",
+  "evidence_assembly": {
+    "mode": "split_complete_validation",
+    "long_run": "fresh Python process against the final engine source; 360 months followed by complete contiguous event replay with sequence/hash boundary preservation"
+  },
+  "external_red_team": {
+    "report": "provenance/EXTERNAL_RED_TEAM_3.4.1.json",
+    "sha256": "fc6e99a3d247f726bd0a0f8ae79f5be472a8f23c9e2c8c0e8d9b9713e1325726",
+    "finding_count": 17,
+    "role": "secondary independent red-team; local release evidence remains authoritative"
+  }
+}

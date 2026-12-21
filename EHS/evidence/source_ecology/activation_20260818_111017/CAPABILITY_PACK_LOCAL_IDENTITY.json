@@ -1,0 +1,10 @@
+{
+  "status": "PASS_EXACT_LOCAL_IDENTITY",
+  "expected_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+  "checked": [
+    {
+      "path": "D:\\ELBA_WORLD\\HWS\\sources\\day1_launch_v1.0.2\\baseline\\ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d"
+    }
+  ]
+}

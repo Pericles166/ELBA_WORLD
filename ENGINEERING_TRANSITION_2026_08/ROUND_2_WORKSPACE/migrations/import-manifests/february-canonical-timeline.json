@@ -1,0 +1,41 @@
+{
+  "bytes": 3748,
+  "canonical_state_sha256": null,
+  "content_sha256": "d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e",
+  "copy": {
+    "destination": "runtime/scratch/protected-imports/february-canonical-timeline/d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e",
+    "performed": true,
+    "tracked": false
+  },
+  "files": [
+    {
+      "bytes": 3748,
+      "path": "ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json",
+      "sha256": "d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e"
+    }
+  ],
+  "kind": "file",
+  "license": {
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only.",
+    "status": "UNKNOWN"
+  },
+  "manifest": null,
+  "provenance": {
+    "import_tool": "tools/import_protected_artifacts.py@1.0.0",
+    "round1_authority": [
+      "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md"
+    ],
+    "subject_set": "migrations/import-manifests/import-subjects.json",
+    "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+    "verified_at_utc": "2026-08-25T08:00:41.279645Z",
+    "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "role": "Canon timeline projection",
+  "schema": "ELBA-V3-IMPORTED-DEPENDENCY-RECORD-1",
+  "source": "D:\\ELBA_WORLD\\History\\CanonicalTimeline\\ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json",
+  "source_relative": "History/CanonicalTimeline/ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json",
+  "subject_id": "february-canonical-timeline",
+  "version": "1.0.0"
+}

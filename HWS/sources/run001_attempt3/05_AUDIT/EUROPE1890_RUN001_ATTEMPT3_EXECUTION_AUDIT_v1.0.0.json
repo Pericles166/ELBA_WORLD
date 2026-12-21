@@ -1,0 +1,95 @@
+{
+  "schema": "EUROPE1890-ACTUAL-RUN-EXECUTION-AUDIT-1",
+  "artifact_id": "EUROPE1890-RUN001-ATTEMPT3-EXECUTION-AUDIT",
+  "artifact_version": "1.0.0",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "run_id": "EUROPE1890-ACTUAL-RUN-001",
+  "attempt": 3,
+  "status": "PASS_COMPLETE_STOP_FOR_MAIN_GOVERNANCE_REVIEW",
+  "authority_chain": {
+    "hws_core": "3.5.0 / FROZEN AUTHORITATIVE CORE / 75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "capability_pack": "1.3.1 / CAMPAIGN_QUALIFIED / f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "launch_package": "1.0.2 / CURRENT ACCEPTED EXECUTABLE / 46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "launch_authority_sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a",
+    "attempt3_authorization_sha256": "28540993203bdbfebf56fb3bbbbd5affa5f876a8e92065d6fc732de445450227"
+  },
+  "migration_integrity": {
+    "outer_zip_crc": "PASS",
+    "outer_path_safety": "PASS_18_OF_18",
+    "attempt3_handoff_checksums": "PASS_22_OF_22",
+    "launch_archive_manifest": "PASS_59_OF_59",
+    "capability_archive_manifest": "PASS_328_OF_328",
+    "hws_release_inventory": "PASS_211_OF_211",
+    "authority_chain_cross_checks": "PASS_50_OF_50"
+  },
+  "preflight": {
+    "mandatory": "PASS_21_OF_21",
+    "mandatory_negative_controls": "PASS_REJECTED_6_OF_6",
+    "independent": "PASS_12_OF_12",
+    "frozen_realization_invariance": "PASS_5_OF_5_AND_7_OF_7_BYTE_IDENTICAL",
+    "implementation_module_hashes": "PASS_31_OF_31",
+    "implementation_runtime_hashes": "PASS_31_OF_31",
+    "runtime_representation_negative_controls": "PASS_REJECTED_14_OF_14",
+    "authority_admission_targeted_regression": "PASS_11_OF_11",
+    "full_31_federate_nonproject_shadow_tick": "PASS_DETERMINISTIC_REPLAY",
+    "immediate_boundary": "PASS_17_OF_17",
+    "official_launcher_invocations_before": 0
+  },
+  "execution": {
+    "sealed_launcher_invocation_count": 1,
+    "exit_code": 0,
+    "authorized_months": 1,
+    "committed_tick_count": 1,
+    "committed_event_count": 22,
+    "contribution_count": 21,
+    "start_time": "1890-12-31T23:59:59",
+    "postbatch_time": "1891-01-31T24:00:00",
+    "second_month_executed": false,
+    "retry_performed": false,
+    "technical_failure_003": "NOT_TRIGGERED"
+  },
+  "postbatch_validation": {
+    "checks": "PASS_19_OF_19",
+    "state_schema_error_count": 0,
+    "checkpoint_read_integrity": "PASS",
+    "full_event_replay": "PASS",
+    "event_sequence_contiguous": "PASS",
+    "event_hash_chain": "PASS",
+    "state_hash_chain": "PASS",
+    "contribution_event_links": "PASS",
+    "genesis_equals_frozen_prelaunch_state": "PASS",
+    "no_second_month": "PASS"
+  },
+  "hash_trees": {
+    "input_leaf_count": 14,
+    "input_root_sha256": "b4acb219aece9d7213b3065292db52a606bdd0fbfd534bb468a5e12d9469676a",
+    "output_leaf_count": 7,
+    "output_root_sha256": "40f61c08d0f079bf3b75b26ba1f3266821cf4b00458fab587ad8a1310166ec28"
+  },
+  "result_package_validation": {
+    "status": "PASS",
+    "internal_checks": "10_OF_10",
+    "validator": "tools/validate_attempt3_result.py",
+    "clean_copy_manifest_regression": "PASS_11_OF_11"
+  },
+  "detached_authority_semantics": {
+    "raw_runtime_actual_project_tick_count": 0,
+    "raw_runtime_launch_authorization": "NOT_GRANTED",
+    "classification": "PRESERVED_FROZEN_CANDIDATE_SNAPSHOT_FIELDS",
+    "execution_authority_source": "DETACHED_HASH_BOUND_LAUNCH_AUTHORITY",
+    "committed_tick_count_basis": "VALIDATED_MONTH_INDEX_TRANSITION_0_TO_1_PLUS_REPLAYABLE_COMMITTED_EVENT_TRANSACTION",
+    "raw_output_modified_to_flip_status_fields": false
+  },
+  "governance_boundaries": {
+    "attempts_1_and_2_reinterpreted": false,
+    "seed_or_realization_changed": false,
+    "day0_state_changed": false,
+    "hws_core_changed": false,
+    "outcome_based_tuning": false,
+    "reroll": false,
+    "canon_granted": false,
+    "canonical_freeze": "DISABLED",
+    "main_governance_review_required": true
+  }
+}

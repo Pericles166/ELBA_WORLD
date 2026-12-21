@@ -1,0 +1,1050 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": {
+        "operator": "ALL",
+        "required_status": "PASS",
+        "test_ids": [
+          "test_canon_exact_binding_no_month_inference",
+          "test_ehs_cannot_gate_simulation",
+          "test_gui_lane_and_authority_safety"
+        ]
+      },
+      "authority_source_refs": [
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ],
+      "criterion_id": "historiographical-product.publication-canon-separation.mapped-conformance",
+      "criterion_ref": {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      "criterion_revision": "1.0.0",
+      "required_evidence_refs": [
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+          "ref_type": "artifact",
+          "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+          "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+          "ref_type": "artifact",
+          "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.publication-canon-separation",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/22",
+          "sha256": "383112c23e1640a8f48c4948a4c5040277c63e854f9404fa0224154f96e4d60b",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-test-execution:historiographical-product.publication-canon-separation",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/22/executable_tests",
+          "sha256": "566dd63d1d147dfdb57b021ba3dc593220c212d39e595973384d305f5cb7eebe",
+          "valid_time": null
+        }
+      ]
+    }
+  ],
+  "assessor": {
+    "conflict_disclosure_refs": [
+      {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:assessor:external:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/assessor_boundary",
+        "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+        "valid_time": null
+      }
+    ],
+    "identity_ref": {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:assessor:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/assessor_boundary",
+      "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+      "valid_time": null
+    },
+    "independence_assessment_ref": {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:assessor:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/assessor_boundary",
+      "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+      "valid_time": null
+    },
+    "independence_class": "UNASSESSED_EXTERNAL_AUTHORITY_REQUIRED"
+  },
+  "assessor_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:assessor:external:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/assessor_boundary",
+    "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+    "valid_time": null
+  },
+  "assumptions": [
+    {
+      "assumption_id": "exact-hash-bindings-remain-unchanged",
+      "status": "REQUIRES_RECHECK_AT_EXTERNAL_ASSESSMENT"
+    },
+    {
+      "assumption_id": "nonofficial-test-evidence-only",
+      "status": "BOUND"
+    },
+    {
+      "assumption_id": "round1-authority-named-scope-reconciliation",
+      "authority_inference": "NONE",
+      "blueprint_named_scope_count": 22,
+      "blueprint_named_scope_ids": [
+        "causal-model.branch-comparability",
+        "causal-model.cross-model-composition",
+        "causal-model.global-boundary-closure",
+        "causal-model.resolution-dependent-causal-validity",
+        "causal-model.uncertainty-sensitivity",
+        "ehs.agent-model-tool-assurance",
+        "ehs.evidence-integrity",
+        "ehs.structural-independent-review",
+        "historical-world.dynamic-resolution",
+        "historical-world.entity-lifecycle-lineage",
+        "historical-world.global-causal-coverage",
+        "historical-world.harm-preserving-retention",
+        "historical-world.long-horizon-evolution",
+        "historical-world.semantic-continuity",
+        "historiographical-product.citation-rendering",
+        "historiographical-product.claim-evidence-uncertainty-language",
+        "historiographical-product.independent-harm-review",
+        "historiographical-product.publication-canon-separation",
+        "historiographical-product.revision-status",
+        "simulation.control-plane-gui-live-conformance",
+        "simulation.runtime-kernel",
+        "simulation.scheduler-composition-implementation-conformance"
+      ],
+      "final_spec_named_scope_count": 22,
+      "final_spec_named_scope_ids": [
+        "causal-model.branch-comparability",
+        "causal-model.cross-model-composition",
+        "causal-model.global-boundary-closure",
+        "causal-model.resolution-dependent-causal-validity",
+        "causal-model.uncertainty-sensitivity",
+        "ehs.agent-model-tool-assurance",
+        "ehs.evidence-integrity",
+        "ehs.incident-suspend-correct-propagation",
+        "ehs.structural-independent-review",
+        "historical-world.dynamic-resolution",
+        "historical-world.entity-lifecycle-lineage",
+        "historical-world.global-causal-coverage",
+        "historical-world.harm-preserving-retention",
+        "historical-world.semantic-continuity",
+        "historiographical-product.citation-rendering",
+        "historiographical-product.claim-evidence-uncertainty-language",
+        "historiographical-product.independent-harm-review",
+        "historiographical-product.publication-canon-separation",
+        "historiographical-product.revision-status",
+        "simulation.control-plane-gui-live-conformance",
+        "simulation.runtime-kernel",
+        "simulation.scheduler-composition-implementation-conformance"
+      ],
+      "new_primary_family_created": false,
+      "reconciled_scope_count": 23,
+      "reconciliation_rule": "STRICT_UNION_NO_SCOPE_COLLAPSED_NO_NEW_PRIMARY_FAMILY",
+      "scope_source_membership": {
+        "blueprint": true,
+        "final_spec": true
+      },
+      "status": "BOUND"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.publication-canon-separation:deea278bcb3a7927b8ddefe59ee76bcef2b1158bf1e0d56bfd516547186c7c4f",
+  "claims_excluded": [
+    "No official qualification, requalification, activation, execution admission, Canon status, publication authority, calibrated historical probability, or overall ELBA PASS is implied.",
+    "The candidate does not transfer to a successor, adapter, installer, environment, scope, claim, product, or dependency revision.",
+    "No signed release, deployment readiness, production installation, pointer selection, or activation is implied; external signing identity/tool and A0 remain unresolved."
+  ],
+  "claims_permitted": [
+    "The exact candidate product publication boundary has mapped Canon, execution and publication-separation evidence."
+  ],
+  "dependency_refs": [
+    {
+      "artifact_path_hint": "src/python/elba_control/commands/canon_delivery.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_control/commands/canon_delivery.py",
+      "ref_type": "artifact",
+      "revision_id": "1c0010d463c8a1f57cbf6345d4a7b8dc7980195c2226dc34566e505a5bc1a137",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "1c0010d463c8a1f57cbf6345d4a7b8dc7980195c2226dc34566e505a5bc1a137",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_control/integrity/canon_binding.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_control/integrity/canon_binding.py",
+      "ref_type": "artifact",
+      "revision_id": "ef24ff47299bbf2e02cca8526333dd3840f0187de356808783d9e63149eaf32d",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "ef24ff47299bbf2e02cca8526333dd3840f0187de356808783d9e63149eaf32d",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/products/publication.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/publication.py",
+      "ref_type": "artifact",
+      "revision_id": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/integration/test_gui_protocol_end_to_end.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/integration/test_gui_protocol_end_to_end.py",
+      "ref_type": "artifact",
+      "revision_id": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_canon_exact_binding.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_exact_binding.py",
+      "ref_type": "artifact",
+      "revision_id": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_canon_proposals_audit.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_proposals_audit.py",
+      "ref_type": "artifact",
+      "revision_id": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+      "ref_type": "artifact",
+      "revision_id": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_successor_admission_verified_registry.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_successor_admission_verified_registry.py",
+      "ref_type": "artifact",
+      "revision_id": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+      "ref_type": "artifact",
+      "revision_id": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+      "ref_type": "artifact",
+      "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+      "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+      "ref_type": "artifact",
+      "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.publication-canon-separation",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/22",
+      "sha256": "383112c23e1640a8f48c4948a4c5040277c63e854f9404fa0224154f96e4d60b",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "object_id": "urn:elba:v3:specification:final-engineering:v1",
+      "ref_type": "artifact",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/18/qualification-architecture",
+      "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+      "ref_type": "artifact",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+      "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+      "valid_time": null
+    }
+  ],
+  "environment_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:environment:round2-candidate",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/environment",
+    "sha256": "cab3c1102e05485165caf13f724777f0a4c7ad4a13a4d0fbfdbd9fd492f1f347",
+    "valid_time": null
+  },
+  "evidence_refs": [
+    {
+      "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+      "ref_type": "artifact",
+      "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+      "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+      "ref_type": "artifact",
+      "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.publication-canon-separation",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/22",
+      "sha256": "383112c23e1640a8f48c4948a4c5040277c63e854f9404fa0224154f96e4d60b",
+      "valid_time": null
+    }
+  ],
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.publication-canon-separation"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "CANDIDATE_OR_SCOPE_CLAIM_IS_NOT_ACCEPTED; NO_OTHER_SCOPE_IS_CHANGED",
+      "finding_class": "CANDIDATE_NOT_GRANTED_OR_SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "independence_assessment_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:assessor:external:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/assessor_boundary",
+    "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+    "valid_time": null
+  },
+  "intended_use": {
+    "candidate_only": true,
+    "description": "Exact product/edition publication/Canon separation assessment",
+    "official_use_authorized": false
+  },
+  "issued_at": "2026-08-30T15:19:59Z",
+  "issuer_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:tool:architecture-conformance:v1",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/issuer",
+    "sha256": "bc609857c1611b7c3bcc87d36d0a594ec45fd04cd9bf052be5b1c0f9edd9abb5",
+    "valid_time": null
+  },
+  "known_limitations": [
+    "External assessor identity, independence, conflicts and qualification authority are unresolved in this round.",
+    "Mapped tests are synthetic, migration, nonofficial integration, deterministic or engineering-conformance evidence; they are not historical trajectory truth or calibrated probability.",
+    "The 23 candidate scopes are the strict union of the Final Specification and Round-2 Blueprint named scope sets; no scope is collapsed, no new primary family is created, and no authority is inferred."
+  ],
+  "limitations": [
+    "Q1 qualification, requalification, activation, official execution, Canon and publication are not authorized in the current round."
+  ],
+  "profile_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/profiles/profile-historiographical-product-f5c519a00da85bd2.json",
+    "object_id": "urn:elba:v3:qualification-profile:historiographical-product",
+    "ref_type": "object",
+    "revision_id": "eeaf5f367056446766cc2758150a10453ce708166efdb43060c0a6210a27fbee",
+    "schema_sha256": null,
+    "selector": null,
+    "sha256": "f5c519a00da85bd2357429bcacc23fac719f2811e41d9266ebde47afad3de9f0",
+    "valid_time": null
+  },
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.publication-canon-separation"
+      },
+      "detection_evidence_refs": [
+        {
+          "artifact_path_hint": "src/python/elba_control/commands/canon_delivery.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_control/commands/canon_delivery.py",
+          "ref_type": "artifact",
+          "revision_id": "1c0010d463c8a1f57cbf6345d4a7b8dc7980195c2226dc34566e505a5bc1a137",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "1c0010d463c8a1f57cbf6345d4a7b8dc7980195c2226dc34566e505a5bc1a137",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_control/integrity/canon_binding.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_control/integrity/canon_binding.py",
+          "ref_type": "artifact",
+          "revision_id": "ef24ff47299bbf2e02cca8526333dd3840f0187de356808783d9e63149eaf32d",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "ef24ff47299bbf2e02cca8526333dd3840f0187de356808783d9e63149eaf32d",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/publication.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/publication.py",
+          "ref_type": "artifact",
+          "revision_id": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/integration/test_gui_protocol_end_to_end.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/integration/test_gui_protocol_end_to_end.py",
+          "ref_type": "artifact",
+          "revision_id": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_canon_exact_binding.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_exact_binding.py",
+          "ref_type": "artifact",
+          "revision_id": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_canon_proposals_audit.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_proposals_audit.py",
+          "ref_type": "artifact",
+          "revision_id": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+          "ref_type": "artifact",
+          "revision_id": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_successor_admission_verified_registry.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_successor_admission_verified_registry.py",
+          "ref_type": "artifact",
+          "revision_id": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+          "ref_type": "artifact",
+          "revision_id": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+          "ref_type": "artifact",
+          "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+          "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+          "ref_type": "artifact",
+          "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.publication-canon-separation",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/22",
+          "sha256": "383112c23e1640a8f48c4948a4c5040277c63e854f9404fa0224154f96e4d60b",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ],
+      "trigger_condition": {
+        "any_exact_binding_changed": [
+          "subject",
+          "dependencies",
+          "environment",
+          "profile",
+          "scope",
+          "intended_use",
+          "criteria",
+          "evidence",
+          "test_evidence",
+          "assessor_and_authority",
+          "issuer",
+          "assumptions_and_uncertainty",
+          "claims",
+          "limitations",
+          "validity",
+          "issuance_and_status",
+          "failure_effects",
+          "suspension_conditions",
+          "revocation_conditions",
+          "supersession_conditions",
+          "requalification_triggers"
+        ]
+      },
+      "trigger_id": "historiographical-product.publication-canon-separation.exact-binding-drift"
+    }
+  ],
+  "revision_id": "deea278bcb3a7927b8ddefe59ee76bcef2b1158bf1e0d56bfd516547186c7c4f",
+  "revocation_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "condition_id": "separately-authorized-revocation-of-this-exact-subject-scope"
+      },
+      "evidence_refs": []
+    }
+  ],
+  "scope": {
+    "family_id": "historiographical-product",
+    "primary_family": "Historiographical Product Qualification",
+    "scope_id": "historiographical-product.publication-canon-separation",
+    "title": "Publication and Canon separation"
+  },
+  "status": "CANDIDATE",
+  "status_transition_refs": [
+    {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:qualification-transition:candidate-assembly",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/status_transition_boundary",
+      "sha256": "35e9e0aa380fdddb30627343fdef0d229d4a480677ec60f53254c238a782bd3c",
+      "valid_time": null
+    }
+  ],
+  "subject_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:qualification-subject:historiographical-product.publication-canon-separation",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/subjects/22",
+    "sha256": "be777fdf04be6d0641b7a8345c17f5515db6f992a8dc3b824fc5bb6f307a87c2",
+    "valid_time": null
+  },
+  "supersession_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "condition_id": "explicit-exact-qualified-successor-only",
+        "inheritance": false
+      },
+      "evidence_refs": [],
+      "successor_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:qualification-successor:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/successor_boundary",
+        "sha256": "dd7db57126f5220b25c0660c057638a2016ac973ff6c85fac170c6b609e11090",
+        "valid_time": null
+      }
+    }
+  ],
+  "suspension_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "affected_scope": "historiographical-product.publication-canon-separation",
+        "condition_id": "material-exact-binding-or-integrity-change"
+      },
+      "evidence_refs": [
+        {
+          "artifact_path_hint": "src/python/elba_control/commands/canon_delivery.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_control/commands/canon_delivery.py",
+          "ref_type": "artifact",
+          "revision_id": "1c0010d463c8a1f57cbf6345d4a7b8dc7980195c2226dc34566e505a5bc1a137",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "1c0010d463c8a1f57cbf6345d4a7b8dc7980195c2226dc34566e505a5bc1a137",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_control/integrity/canon_binding.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_control/integrity/canon_binding.py",
+          "ref_type": "artifact",
+          "revision_id": "ef24ff47299bbf2e02cca8526333dd3840f0187de356808783d9e63149eaf32d",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "ef24ff47299bbf2e02cca8526333dd3840f0187de356808783d9e63149eaf32d",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/publication.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/publication.py",
+          "ref_type": "artifact",
+          "revision_id": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/integration/test_gui_protocol_end_to_end.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/integration/test_gui_protocol_end_to_end.py",
+          "ref_type": "artifact",
+          "revision_id": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_canon_exact_binding.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_exact_binding.py",
+          "ref_type": "artifact",
+          "revision_id": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_canon_proposals_audit.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_proposals_audit.py",
+          "ref_type": "artifact",
+          "revision_id": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+          "ref_type": "artifact",
+          "revision_id": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/control/test_successor_admission_verified_registry.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_successor_admission_verified_registry.py",
+          "ref_type": "artifact",
+          "revision_id": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+          "ref_type": "artifact",
+          "revision_id": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+          "ref_type": "artifact",
+          "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+          "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+          "ref_type": "artifact",
+          "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.publication-canon-separation",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/22",
+          "sha256": "383112c23e1640a8f48c4948a4c5040277c63e854f9404fa0224154f96e4d60b",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ]
+    }
+  ],
+  "test_evidence_refs": [
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-test-execution:historiographical-product.publication-canon-separation",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/22/executable_tests",
+      "sha256": "566dd63d1d147dfdb57b021ba3dc593220c212d39e595973384d305f5cb7eebe",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/integration/test_gui_protocol_end_to_end.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/integration/test_gui_protocol_end_to_end.py",
+      "ref_type": "artifact",
+      "revision_id": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_canon_exact_binding.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_exact_binding.py",
+      "ref_type": "artifact",
+      "revision_id": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_canon_proposals_audit.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_canon_proposals_audit.py",
+      "ref_type": "artifact",
+      "revision_id": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+      "ref_type": "artifact",
+      "revision_id": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/control/test_successor_admission_verified_registry.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/control/test_successor_admission_verified_registry.py",
+      "ref_type": "artifact",
+      "revision_id": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+      "ref_type": "artifact",
+      "revision_id": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7",
+      "valid_time": null
+    }
+  ],
+  "uncertainty_quantification": {
+    "limitations": [
+      {
+        "limitation_id": "not-calibrated-historical-probability"
+      },
+      {
+        "limitation_id": "external-assessment-not-performed"
+      }
+    ],
+    "method_refs": [
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+        "valid_time": null
+      }
+    ],
+    "result_refs": [
+      {
+        "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+        "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+        "ref_type": "artifact",
+        "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+        "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+        "ref_type": "artifact",
+        "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+        "valid_time": null
+      }
+    ],
+    "source_scope_authority_refs": [
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+        "valid_time": null
+      }
+    ],
+    "status": "ENGINEERING_EVIDENCE_ONLY"
+  },
+  "valid_from": "2026-08-30T15:19:59Z",
+  "valid_until": null,
+  "validity_event_refs": [
+    {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:qualification-validity:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/validity_boundary",
+      "sha256": "f5dd6917dd961e9f26874558499663e3e9b4ce20f165c973ceac602d366b6469",
+      "valid_time": null
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.WorldExplorerView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Global world coverage resolution and residual boundaries">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="World explorer sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition Width="3*"/><ColumnDefinition Width="2*"/></Grid.ColumnDefinitions>
+      <controls:ResolutionMatrix/>
+      <StackPanel Grid.Column="1" Margin="8,0,0,0"><GroupBox Header="Global coverage and regions"><ListBox ItemsSource="{Binding Items}" AutomationProperties.Name="World coverage objects"/></GroupBox><GroupBox Header="Residual causal boundary" Margin="0,8,0,0"><TextBlock Text="Unresolved external influence remains explicit; absence is never treated as causal closure." TextWrapping="Wrap"/></GroupBox></StackPanel>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

@@ -1,0 +1,32 @@
+{
+  "schema": "ELBA-EHRP-IMPLEMENTATION-AUDIT-1",
+  "pilot": "EHRP-1891-01-02",
+  "status": "PASS",
+  "inputs": {
+    "EHS_release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+    "Source_Ecology_release_sha256": "14d880e3c54189d93a715eacbc9173e845e40abf7dbd52cffa481a96aea5b3c5",
+    "January_run_sha256": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+    "February_AI_review_sha256": "d5af2a7caad880e7575110d65dc0590ded2ee4968f3f381b28a6356251f9026b"
+  },
+  "data_boundary": {
+    "raw_HWS_used_for_O_domain_only": true,
+    "source_ecology_used_for_T_domain": true,
+    "only_admitted_E_domain_objects_support_historian_claims": true,
+    "writer_packet_generated": false
+  },
+  "non_effects": [
+    "No HWS Core change",
+    "No Capability Pack change",
+    "No Canon change",
+    "No January/February rerun",
+    "No March authority/execution",
+    "No General History rewrite"
+  ],
+  "findings": [
+    "8 closed formal procedures at qualified explicit institutions can create minimal abstract entailed-record evidence episodes.",
+    "145 other registered proposals remain outside E-domain due insufficient explicit institutional provenance in current baseline.",
+    "23 pre-registration rejections do not create entailed institutional records.",
+    "Exact quantitative O-domain values do not cross into E-domain.",
+    "Negative Canon boundary facts fail source-silence admission at current public horizon."
+  ]
+}

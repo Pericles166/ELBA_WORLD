@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws34_multilateral_treaty.schema.json",
+  "title": "HWS 3.4 clause-level multilateral treaty",
+  "type": "object",
+  "required": [
+    "schema", "treaty_id", "title", "parties", "legal_status", "signatures",
+    "ratifications", "clauses", "credibility", "breach_ledger",
+    "interpretation_disputes", "history"
+  ],
+  "properties": {
+    "schema": {"const": "HWS34-MULTILATERAL-TREATY-1"},
+    "treaty_id": {"type": "string", "minLength": 1},
+    "parties": {
+      "type": "array", "minItems": 2, "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "legal_status": {
+      "enum": ["draft", "signed", "ratified", "effective", "suspended", "terminated"]
+    },
+    "signatures": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "ratifications": {"type": "object", "additionalProperties": {"type": "boolean"}},
+    "clauses": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "clause_id", "clause_type", "visibility", "obligors", "beneficiaries",
+          "trigger", "response", "mandatory"
+        ],
+        "properties": {
+          "visibility": {
+            "type": "object",
+            "required": ["kind"],
+            "properties": {"kind": {"enum": ["public", "restricted"]}}
+          },
+          "mandatory": {"type": "boolean"}
+        }
+      }
+    },
+    "credibility": {
+      "type": "object",
+      "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}
+    },
+    "breach_ledger": {"type": "array"},
+    "interpretation_disputes": {"type": "array"},
+    "history": {"type": "array"}
+  }
+}

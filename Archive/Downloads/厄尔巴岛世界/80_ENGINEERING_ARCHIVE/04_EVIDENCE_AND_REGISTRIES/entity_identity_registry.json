@@ -1,0 +1,17 @@
+{
+  "$schema": "../schemas/entity_identity.schema.json",
+  "artifact_id": "EUROPE1890-ENTITY-IDENTITY-REGISTRY",
+  "artifact_version": "1.0.0",
+  "phase": "EP-1_PHASE_1",
+  "status": "EMPTY_BASELINE",
+  "created_on": "2026-08-13",
+  "authoritative_upstream": [
+    "PROJECT_CANON_CONTEXT.md@2026-08-13",
+    "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0",
+    "EUROPE_1890_ROADMAP_v2.0",
+    "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0",
+    "EUROPE_1890_WORK_HANDOFF_v1.0"
+  ],
+  "record_count": 0,
+  "records": []
+}

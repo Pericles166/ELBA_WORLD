@@ -1,0 +1,73 @@
+{
+  "scheduler_manifest_id": "fixture",
+  "revision_id": "fixture",
+  "components": [
+    {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    }
+  ],
+  "phases": [
+    {
+      "kind": "fixture"
+    }
+  ],
+  "dependency_graph": {
+    "kind": "fixture"
+  },
+  "feedback_groups": [],
+  "commit_order_fields": [
+    "fixture",
+    "fixture",
+    "fixture",
+    "fixture",
+    "fixture"
+  ],
+  "schema_set_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "model_set_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "configuration_set_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "random_address_policy_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "content_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "HWSCTL-STATUS-1",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "controller_version": "1.1.0",
+  "controller_qualification_status": "QUALIFIED",
+  "official_mode_qualification_status": "QUALIFIED",
+  "noncanonical_execution_enabled": true,
+  "official_execution_enabled": true,
+  "official_execution_requires_scoped_authority": true,
+  "official_execution_lock_reason": null,
+  "official_boundary": "1891-02-28T24:00:00",
+  "january_1891_canon": "CANON_FROZEN",
+  "official_second_tick_authorized": false,
+  "february_1891_authorized": false,
+  "canonical_freeze": "SCOPED_ACTIVE_THROUGH_1891-02-28T24:00:00",
+  "execution_profile_id": "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1"
+}

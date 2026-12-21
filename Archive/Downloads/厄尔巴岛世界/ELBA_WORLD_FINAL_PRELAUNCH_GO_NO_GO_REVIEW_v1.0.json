@@ -1,0 +1,102 @@
+{
+  "schema": "ELBA-WORLD-FINAL-PRELAUNCH-GO-NO-GO-REVIEW-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T11:42:00+08:00",
+  "review_class": "MAIN_GOVERNANCE_FINAL_PRELAUNCH_READINESS_REVIEW",
+  "decision": "GO_FOR_SEPARATE_PROJECT_AUTHOR_DAY1_LAUNCH_AUTHORIZATION",
+  "day1_launch_authorization": "NOT_GRANTED_BY_THIS_REVIEW",
+  "authoritative_chain": {
+    "foundational_canon_boundary": {
+      "status": "ACTIVE / FROZEN TECHNICAL BASELINE",
+      "snapshot": "1890-12-31T23:59:59"
+    },
+    "hws_core": {
+      "version": "3.5.0",
+      "status": "FROZEN AUTHORITATIVE CORE",
+      "sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+    },
+    "europe_1890_capability_pack": {
+      "version": "1.3.0",
+      "status": "CAMPAIGN_QUALIFIED",
+      "sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+      "qualification_acceptance_sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+    },
+    "pre_simulation_baseline": {
+      "version": "1.0",
+      "status": "FROZEN AUTHORITATIVE PRE-SIMULATION BASELINE",
+      "sha256": "d65c1a4ede3b1f52cd1e84616dd2d36455a3fc692c0dc49ddeca4df2abca838d",
+      "acceptance_sha256": "c12e2708996803193ecd213281adabd1dfddb807958c3846ce913ca12eff40c6"
+    },
+    "day1_launch_package": {
+      "version": "1.0.0",
+      "status": "EUROPE-1890 DAY-1 LAUNCH PACKAGE READY",
+      "sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b",
+      "manifest_sha256": "7f7913615393b44a94eeb109d6b80a27828a04a6d5402909edc07bf5b94448e1",
+      "main_governance_review_sha256": "745272f90fa0bdf33437cfcae2e97f6b96bb34da2b3577b900210fe18da5bc3d"
+    }
+  },
+  "independent_final_checks": {
+    "exact_sha256_recomputed": {
+      "launch_package": "PASS",
+      "baseline": "PASS",
+      "baseline_acceptance": "PASS",
+      "hws_3_5_0": "PASS",
+      "capability_pack_v1_3_0": "PASS",
+      "campaign_qualification_acceptance": "PASS",
+      "launch_package_main_governance_review": "PASS"
+    },
+    "launch_archive_zip_integrity": "PASS",
+    "launch_archive_manifest_members": "42/42 PASS; 0 extra",
+    "baseline_archive_zip_integrity": "PASS",
+    "baseline_archive_manifest_members": "46/46 PASS; 0 extra",
+    "baseline_embedded_launch_package_byte_identity": "PASS",
+    "primary_prelaunch_validator_rerun": "21/21 PASS; 6/6 negative controls rejected",
+    "independent_prelaunch_validator_rerun": "12/12 PASS",
+    "runtime_environment": {
+      "python": "CPython 3.13.5",
+      "numpy": "2.3.5",
+      "launch_requirement": "CPython 3.11+ with NumPy and frozen HWS 3.5.0 source",
+      "status": "SATISFIED"
+    },
+    "non_advancing_core_construction_probe": {
+      "status": "PASS",
+      "state_time": "1890-12-31T23:59:59",
+      "event_count": 0,
+      "configured_federates": 31,
+      "execution_id": "7eae94bce94d91636763640e9487691ea0c44707f1e1f0295daa323db9b492d7",
+      "historical_advance_performed": false
+    },
+    "official_realization_seed_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+    "execution_identity_canonical_sha256": "2188fdb0d87e4a55d713416586762e03009e57583f07846cf056254070a67356",
+    "planned_first_launch_batch_months": 1
+  },
+  "current_boundary": {
+    "state_time": "1890-12-31T23:59:59",
+    "actual_project_tick_count": 0,
+    "actual_project_event_count": 0,
+    "simulation_1891_plus": "NOT_STARTED",
+    "day1_launch_authorization": "NOT_GRANTED",
+    "canonical_freeze": "DISABLED",
+    "future_outcomes_inspected_in_this_review": false
+  },
+  "non_blocking_observations": [
+    {
+      "observation": "Some immutable older snapshots contain historical status labels such as HWS 3.4.1 current or Capability NOT_QUALIFIED.",
+      "interpretation": "Expected snapshot staleness, not an authority conflict. Later detached governance acceptance records promote the exact immutable artifacts without rewriting older files."
+    },
+    {
+      "observation": "The sealed Day-1 Launch Package STATUS.json predates the completed/frozen Pre-Simulation Baseline and therefore still names MAIN_GOVERNANCE_PRELAUNCH_REVIEW as its next gate.",
+      "interpretation": "Expected sealed-artifact snapshot semantics. The later Main Governance Review and Baseline Acceptance are external authority records and must not trigger a rebuild of the sealed launch package."
+    }
+  ],
+  "release_blocking_defects_found": [],
+  "governance_conclusion": {
+    "technical_readiness": "PASS",
+    "authority_chain_readiness": "PASS",
+    "archive_readiness": "PASS",
+    "runtime_preflight_readiness": "PASS",
+    "no_future_peek_discipline": "PASS",
+    "go_for_authorial_launch_authorization": true,
+    "next_and_only_required_governance_declaration": "DAY-1 LAUNCH AUTHORIZED"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "canonical_scope_effect": [
+    "Retain official February negative boundary facts but do not label all of them 38/38 robust.",
+    "Retain HUN fail-closed as deterministic authority result.",
+    "Exclude target-specific external-action narrative.",
+    "Do not narrate the small aggregate GDP decline as a robust recession."
+  ],
+  "february_local_checks": {
+    "HUN_independent_external_authority": {
+      "deterministic_authority_contract_inherited": true,
+      "external_entries": 0,
+      "finding": "FAIL_CLOSED"
+    },
+    "conflict_threshold_margin": {
+      "assessment": "OFFICIAL_STATE_BELOW_ALL_QUALIFIED_CRISIS_THRESHOLD_VALUES",
+      "lowest_qualified_crisis_threshold": 0.496,
+      "margin": 0.10680242369864668,
+      "max_official_tension": 0.3891975763013533,
+      "pair": "ESP::FRA_2E"
+    },
+    "political_threshold_margin": {
+      "assessment": "OFFICIAL_STATE_BELOW_ALL_QUALIFIED_CRISIS_THRESHOLD_VALUES",
+      "country": "MAH_SDN",
+      "lowest_qualified_crisis_threshold": 0.528,
+      "margin": 0.08105820176643108,
+      "max_official_crisis_score": 0.44694179823356894
+    },
+    "population_direction": {
+      "aggregate_direction": "UP",
+      "classification": "STRONGLY_SUPPORTED_OFFICIAL_AND_INHERITED_MECHANISM; NOT_RELABELED_AS_NEW_38_BRANCH_RESULT",
+      "official_all_64_positive": true
+    },
+    "real_gdp_direction": {
+      "classification": "NOT_ROBUST_INTERPRETIVE_CONSTRAINT_CARRIED_FORWARD",
+      "official_rate": -0.0015285312704840237
+    },
+    "target_identity": {
+      "all_130_gov_or_military_maxima_tied": true,
+      "finding": "ORDER_DEPENDENT_TARGET_SELECTION_PERSISTS",
+      "historical_target_labels_robust": false,
+      "selected_target_counts": {
+        "FRA_2E": 128,
+        "MAH_SDN": 2
+      }
+    },
+    "treaty_political_transition_contingency": {
+      "classification": "CANONICAL_OFFICIAL_REALIZATION_FACT; NO_NEW_CROSS_REALIZATION_ROBUSTNESS_CLAIM",
+      "official_semantic_absence": true
+    }
+  },
+  "inherited_january_baseline": {
+    "deterministic_target_selection_finding": {
+      "canonical_scope_effect": "Target-specific external-action narrative remains excluded even if some branch volume categories are stable.",
+      "conclusion": "FRA_2E_TARGET_LABEL_DOMINANCE",
+      "finding": "External target identity is controlled by insertion-order resolution of universally tied perceived-mobilization maxima, not by a single uncertain input or retained model form."
+    },
+    "executed_branch_count": 38,
+    "model_form_sensitive_conclusions": [
+      "AUTHORIZED_EFFECT_VOLUME",
+      "EXTERNAL_LEDGER_TARGET_CONCENTRATION",
+      "FRA_2E_TARGET_LABEL_DOMINANCE"
+    ],
+    "parameter_sensitive_conclusions": [
+      "AGGREGATE_REAL_GDP_DIRECTION",
+      "AUTHORIZED_EFFECT_VOLUME"
+    ],
+    "robust_conclusions": [
+      "ACUTE_ESCALATION",
+      "AGGREGATE_POPULATION_DIRECTION",
+      "CONTINGENCY_EVENT",
+      "HUN_INDEPENDENT_EXTERNAL_AUTHORITY",
+      "POLITICAL_TRANSITION",
+      "QUALIFIED_PLAUSIBILITY",
+      "TREATY_EVENT"
+    ],
+    "status": "PASS"
+  },
+  "method": "PERSISTENT_QUALIFIED_BASELINE_PLUS_FEBRUARY_DETERMINISTIC_MECHANISM_AND_THRESHOLD_MARGIN_AUDIT",
+  "rationale": "A new month alone is not a requalification trigger. January exhaustive 38-branch work remains the qualified mechanism baseline; February adds no new HWS/Capability/model-form mechanism. This audit therefore tests deterministic inherited risks and qualified threshold margins without creating a competing second official realization.",
+  "release_blocking_defects": [],
+  "schema": "EUROPE1890-FEB1891-LOCAL-ROBUSTNESS-AUDIT-1",
+  "status": "PASS_SCOPED_WITH_EXPLICIT_LIMITS"
+}

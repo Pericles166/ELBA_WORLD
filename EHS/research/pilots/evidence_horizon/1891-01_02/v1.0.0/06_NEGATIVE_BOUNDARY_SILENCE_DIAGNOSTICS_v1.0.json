@@ -1,0 +1,73 @@
+{
+  "schema": "ELBA-EHRP-SILENCE-DIAGNOSTICS-1",
+  "records": [
+    {
+      "schema": "EHS-SILENCE-DIAGNOSTIC-1",
+      "id": "EHRP-SIL-WAR",
+      "claim_candidate": "No war/active conflict transition",
+      "conditions": {
+        "route_could_know": true,
+        "system_covers_event_class": true,
+        "recording_expected": true,
+        "record_set_survives": false,
+        "horizon_accessible": true,
+        "search_adequate": false,
+        "salient_in_scope": true,
+        "independent_routes_checked": false
+      },
+      "outcome": "SILENCE_NOT_DIAGNOSTIC",
+      "reason": "The project has not instantiated/searched an actual 1891 public evidence corpus; Canon absence cannot substitute for source silence."
+    },
+    {
+      "schema": "EHS-SILENCE-DIAGNOSTIC-1",
+      "id": "EHRP-SIL-POLITICAL_TRANSITION",
+      "claim_candidate": "No political transition",
+      "conditions": {
+        "route_could_know": true,
+        "system_covers_event_class": true,
+        "recording_expected": true,
+        "record_set_survives": false,
+        "horizon_accessible": true,
+        "search_adequate": false,
+        "salient_in_scope": true,
+        "independent_routes_checked": false
+      },
+      "outcome": "SILENCE_NOT_DIAGNOSTIC",
+      "reason": "The project has not instantiated/searched an actual 1891 public evidence corpus; Canon absence cannot substitute for source silence."
+    },
+    {
+      "schema": "EHS-SILENCE-DIAGNOSTIC-1",
+      "id": "EHRP-SIL-TREATY",
+      "claim_candidate": "No treaty event",
+      "conditions": {
+        "route_could_know": true,
+        "system_covers_event_class": true,
+        "recording_expected": true,
+        "record_set_survives": false,
+        "horizon_accessible": true,
+        "search_adequate": false,
+        "salient_in_scope": true,
+        "independent_routes_checked": false
+      },
+      "outcome": "SILENCE_NOT_DIAGNOSTIC",
+      "reason": "The project has not instantiated/searched an actual 1891 public evidence corpus; Canon absence cannot substitute for source silence."
+    },
+    {
+      "schema": "EHS-SILENCE-DIAGNOSTIC-1",
+      "id": "EHRP-SIL-CONTINGENCY",
+      "claim_candidate": "No contingency event",
+      "conditions": {
+        "route_could_know": true,
+        "system_covers_event_class": true,
+        "recording_expected": true,
+        "record_set_survives": false,
+        "horizon_accessible": true,
+        "search_adequate": false,
+        "salient_in_scope": true,
+        "independent_routes_checked": false
+      },
+      "outcome": "SILENCE_NOT_DIAGNOSTIC",
+      "reason": "The project has not instantiated/searched an actual 1891 public evidence corpus; Canon absence cannot substitute for source silence."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "HWS341-PACKAGE-VALIDATION-1",
+  "version": "3.4.1",
+  "wheel": "dist/hws32-3.4.1-py3-none-any.whl",
+  "wheel_size_bytes": 143212,
+  "wheel_sha256": "13a11fa5a60f2cbb96c0eb73383852462cb15c485ce725b78c6f6397df5a539c",
+  "deterministic_rebuild_match": true,
+  "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+  "isolated_package_code_environment": {
+    "mode": "pip --target clean directory + Python isolated mode (-I)",
+    "target": "external temporary validation directory (not included in release)",
+    "network_index_used": false,
+    "dependencies_installed_from_wheel": false,
+    "dependency_source": "pre-existing host scientific Python environment",
+    "installed_version": "3.4.1",
+    "imported_from_clean_target": true,
+    "engine_source_sha256_matches_source": true,
+    "note": "The wheel itself is installed into an empty target and imported under Python isolated mode. Third-party dependencies are not vendored into the wheel; dependency closure is therefore environment-provided, not hermetic."
+  },
+  "selftest": {
+    "passed": true,
+    "months": 2,
+    "events": 42,
+    "event_replay_verified": true,
+    "rng_access_count": 716,
+    "scenario_id": "2cc41894d9a180f88c860ca49fe00e43034361e1f9dc80205a7013ee4f60ce01",
+    "realization_id": "3d28181da321297a92bdf72710ca1ca74dfc467f43780576b65d7035ea87a9de",
+    "execution_id": "9ab0796ab0e167928414b006e9ac5ab2ce21d4573cd6ff27a6de2048527a6302",
+    "trace_id": "53799a2fd6afac14bee382fef5756983d9e0789ef38fbc1585ddb4831f92cce0",
+    "rng_access_trace_sha256": "652771d3cda0f981f58bb4f5e59090b3e595340a67c627e32684083944576e7f"
+  }
+}

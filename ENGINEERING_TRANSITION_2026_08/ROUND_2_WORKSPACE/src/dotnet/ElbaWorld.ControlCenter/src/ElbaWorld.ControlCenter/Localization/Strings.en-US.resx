@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="ProductName" xml:space="preserve"><value>ELBA WORLD V3 Control Center</value></data>
+  <data name="AuthoritySafeSubtitle" xml:space="preserve"><value>Authority-safe local control surface; configuration is not authority</value></data>
+  <data name="SkipToContent" xml:space="preserve"><value>Skip to current page</value></data>
+  <data name="EnvironmentLabel" xml:space="preserve"><value>Environment: ROUND-2 NONOFFICIAL</value></data>
+  <data name="PrincipalUnassigned" xml:space="preserve"><value>Principal: UNASSIGNED LOCAL OPERATOR</value></data>
+  <data name="StatusProjectionLabel" xml:space="preserve"><value>STATUS PROJECTIONS (not historical clocks):</value></data>
+  <data name="NavigationLabel" xml:space="preserve"><value>NAVIGATION</value></data>
+  <data name="IssueTray" xml:space="preserve"><value>Global issue tray</value></data>
+  <data name="Unknown" xml:space="preserve"><value>Unknown</value></data>
+  <data name="Ready" xml:space="preserve"><value>Ready</value></data>
+  <data name="Empty" xml:space="preserve"><value>Empty</value></data>
+  <data name="Partial" xml:space="preserve"><value>Partial</value></data>
+  <data name="Stale" xml:space="preserve"><value>Stale</value></data>
+  <data name="Restricted" xml:space="preserve"><value>Restricted</value></data>
+  <data name="Error" xml:space="preserve"><value>Error</value></data>
+  <data name="Degraded" xml:space="preserve"><value>Degraded</value></data>
+  <data name="NotApplicable" xml:space="preserve"><value>Not applicable</value></data>
+  <data name="ExternalAuthorityRequired" xml:space="preserve"><value>External authority reconciliation required</value></data>
+  <data name="NoEffectiveAuthority" xml:space="preserve"><value>No effective local authority</value></data>
+  <data name="NotAuthorizedCurrentRound" xml:space="preserve"><value>Not authorized in the current round</value></data>
+  <data name="ActualLane" xml:space="preserve"><value>Actual execution lane</value></data>
+  <data name="CanonLane" xml:space="preserve"><value>Canon lane</value></data>
+  <data name="EhsLane" xml:space="preserve"><value>EHS/research lane</value></data>
+  <data name="RefreshSnapshot" xml:space="preserve"><value>Refresh snapshot</value></data>
+  <data name="CopyDeepLink" xml:space="preserve"><value>Copy deep link</value></data>
+  <data name="OpenEvidence" xml:space="preserve"><value>Open evidence in app</value></data>
+  <data name="CommandBoundary" xml:space="preserve"><value>Governed command boundary</value></data>
+  <data name="NoCommand" xml:space="preserve"><value>No command available</value></data>
+  <data name="SignedDryRun" xml:space="preserve"><value>Submit signed dry-run</value></data>
+</root>

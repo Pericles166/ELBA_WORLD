@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class ProvenanceIntegrityViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Provenance & Integrity", "provenance-graph-service", "VerifyDependencyClosure", ["provenance_graph.export", "audit_bundle.export"], "elba://provenance", "Immutable artifact identity, forward/reverse dependency graph, source-to-product trace, staleness, and exact Canon binding.", ["Immutable artifact identity", "Forward and reverse dependency graph", "Source-to-product trace", "Hash and manifest verification", "Staleness propagation", "Exact Canon binding", "Audit correlation and receipts"]);

@@ -1,0 +1,112 @@
+{
+  "schema": "ELBA-EHRP-QUALIFICATION-1",
+  "pilot": "EHRP-1891-01-02",
+  "version": "1.0.0",
+  "status": "QUALIFIED",
+  "classification": "PASS_EHRP_1891_01_02_EVIDENCE_HORIZON_RECONSTRUCTION_AND_CONTROLS",
+  "checks": {
+    "schema_meta:evidence_episode.schema.json": "PASS",
+    "schema_meta:evidence_horizon.schema.json": "PASS",
+    "episode_schema:EHRP-EV-001": "PASS",
+    "episode_schema:EHRP-EV-002": "PASS",
+    "episode_schema:EHRP-EV-003": "PASS",
+    "episode_schema:EHRP-EV-004": "PASS",
+    "episode_schema:EHRP-EV-005": "PASS",
+    "episode_schema:EHRP-EV-006": "PASS",
+    "episode_schema:EHRP-EV-007": "PASS",
+    "episode_schema:EHRP-EV-008": "PASS",
+    "policy:episode_positive": "PASS",
+    "policy:episode_negative_model": "PASS",
+    "policy:episode_negative_document": "PASS",
+    "policy:episode_negative_target": "PASS",
+    "policy:episode_negative_time": "PASS",
+    "policy:episode_negative_public_access": "PASS",
+    "policy:horizon_h1_positive": "PASS",
+    "policy:horizon_h1_negative": "PASS",
+    "policy:adjudication_positive": "PASS",
+    "policy:adjudication_negative_general_history": "PASS",
+    "counts:semantic_602": "PASS",
+    "counts:registered_153": "PASS",
+    "counts:explicit_8": "PASS",
+    "counts:h0_admitted_0": "PASS",
+    "counts:h1_admitted_8": "PASS",
+    "writer_packet_absent": "PASS",
+    "general_history_absent": "PASS",
+    "march_untouched": "PASS"
+  },
+  "policy_test_details": {
+    "episode_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "episode_negative_model": {
+      "passed": false,
+      "errors": [
+        "model_only_prohibited"
+      ]
+    },
+    "episode_negative_document": {
+      "passed": false,
+      "errors": [
+        "synthetic_document_prohibited"
+      ]
+    },
+    "episode_negative_target": {
+      "passed": false,
+      "errors": [
+        "claim_ceiling_leaks_model_field:fra_2e"
+      ]
+    },
+    "episode_negative_time": {
+      "passed": false,
+      "errors": [
+        "time_precision_must_be_month"
+      ]
+    },
+    "episode_negative_public_access": {
+      "passed": false,
+      "errors": [
+        "public_horizon_access_mismatch"
+      ]
+    },
+    "horizon_h1_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "horizon_h1_negative": {
+      "passed": false,
+      "errors": [
+        "h1_omniscience_risk"
+      ]
+    },
+    "adjudication_positive": {
+      "passed": true,
+      "errors": []
+    },
+    "adjudication_negative_general_history": {
+      "passed": false,
+      "errors": [
+        "general_history_must_not_trigger"
+      ]
+    }
+  },
+  "scope": {
+    "O_domain_inventory": "QUALIFIED",
+    "T_domain_trace_register": "QUALIFIED",
+    "E_domain_abstract_evidence_episodes": "QUALIFIED",
+    "horizon_reconstruction": "QUALIFIED",
+    "historiographical_product": "NOT_GENERATED"
+  },
+  "simulation_effect": {
+    "ticks_executed": 0,
+    "canon_modified": false,
+    "march_authorized": false,
+    "march_executed": false
+  },
+  "limitations": [
+    "H0 has no instantiated public event-level evidence corpus.",
+    "H1 is a distributed institutional envelope, not a single historian position.",
+    "H2 cannot be instantiated before future Canon establishes preservation/opening/discovery.",
+    "Abstract entailed-record episodes prove only minimal procedural propositions."
+  ]
+}

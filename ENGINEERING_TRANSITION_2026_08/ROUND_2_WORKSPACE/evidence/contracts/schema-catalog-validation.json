@@ -1,0 +1,485 @@
+{
+  "catalog_sha256": "ec0cd88caf6c2dd86ddedb0a1c5d02a3305f2277586f27b837f7f0a4b427b4ef",
+  "dotnet_model_sha256": "0e5184832ba3793783fe22222f73a3db3621884b51470a73af525caead03738c",
+  "draft": "2020-12",
+  "error_code_catalog_entry_count": 113,
+  "error_code_catalog_sha256": "be1847e1f51d9e817eee35bbbb08922b9c7045c61a99fa51eb0beca4e767f011",
+  "invalid_fixture_count": 117,
+  "invalid_fixture_errors": {
+    "authority__authority-envelope.json": [
+      "$: missing required property authority_id"
+    ],
+    "authority__authority-resolution-result.json": [
+      "$: missing required property resolution_id"
+    ],
+    "authority__authorization-decision.json": [
+      "$: missing required property decision_id"
+    ],
+    "authority__capability-grant.json": [
+      "$: missing required property grant_id"
+    ],
+    "authority__permission-decision.json": [
+      "$: missing required property decision_id"
+    ],
+    "authority__signature-envelope.json": [
+      "$: missing required property profile"
+    ],
+    "authority__signed-envelope.json": [
+      "$: missing required property envelope_ref"
+    ],
+    "authority__supersession-edge.json": [
+      "$: missing required property edge_id"
+    ],
+    "authority__trust-binding.json": [
+      "$: missing required property binding_id"
+    ],
+    "authority__trust-policy.json": [
+      "$: missing required property trust_policy_id"
+    ],
+    "authority__trust-root-update-envelope.json": [
+      "$: missing required property update_id"
+    ],
+    "authority__write-boundary.json": [
+      "$: missing required property boundary_id"
+    ],
+    "canon__canon-admission-record.json": [
+      "$: missing required property admission_id"
+    ],
+    "canon__canon-decision.json": [
+      "$: missing required property canon_decision_id"
+    ],
+    "ehs__activity-plan.json": [
+      "$: missing required property activity_plan_id"
+    ],
+    "ehs__adjudication.json": [
+      "$: missing required property adjudication_id"
+    ],
+    "ehs__agent-identity.json": [
+      "$: missing required property agent_id"
+    ],
+    "ehs__agent-run.json": [
+      "$: missing required property agent_run_id"
+    ],
+    "ehs__ai-provider-identity.json": [
+      "$: missing required property provider_id"
+    ],
+    "ehs__causal-explanation.json": [
+      "$: missing required property explanation_id"
+    ],
+    "ehs__citation.json": [
+      "$: missing required property citation_id"
+    ],
+    "ehs__claim-dependency.json": [
+      "$: missing required property claim_dependency_id"
+    ],
+    "ehs__claim-evidence-link.json": [
+      "$: missing required property claim_evidence_link_id"
+    ],
+    "ehs__claim-policy.json": [
+      "$: missing required property claim_policy_id"
+    ],
+    "ehs__claim.json": [
+      "$: missing required property claim_id"
+    ],
+    "ehs__counterfactual-comparison.json": [
+      "$: missing required property comparison_id"
+    ],
+    "ehs__evidence-admission.json": [
+      "$: missing required property evidence_admission_id"
+    ],
+    "ehs__evidence-item.json": [
+      "$: missing required property evidence_item_id"
+    ],
+    "ehs__harm-representation.json": [
+      "$: missing required property harm_representation_id"
+    ],
+    "ehs__harm-review.json": [
+      "$: missing required property harm_review_id"
+    ],
+    "ehs__hypothesis.json": [
+      "$: missing required property hypothesis_id"
+    ],
+    "ehs__independence-assessment.json": [
+      "$: missing required property independence_assessment_id"
+    ],
+    "ehs__product.json": [
+      "$: missing required property product_id"
+    ],
+    "ehs__research-charter.json": [
+      "$: missing required property charter_id"
+    ],
+    "ehs__research-question.json": [
+      "$: missing required property question_id"
+    ],
+    "ehs__review-assignment.json": [
+      "$: missing required property assignment_id"
+    ],
+    "ehs__review-record.json": [
+      "$: missing required property review_record_id"
+    ],
+    "ehs__review-report.json": [
+      "$: missing required property review_report_id"
+    ],
+    "ehs__review-submission.json": [
+      "$: missing required property submission_id"
+    ],
+    "ehs__revision-impact.json": [
+      "$: missing required property revision_impact_id"
+    ],
+    "ehs__revision.json": [
+      "$: missing required property revision_id"
+    ],
+    "ehs__source-family.json": [
+      "$: missing required property source_family_id"
+    ],
+    "ehs__source-instance.json": [
+      "$: missing required property source_instance_id"
+    ],
+    "ehs__synthesis.json": [
+      "$: missing required property synthesis_id"
+    ],
+    "ehs__tool-invocation.json": [
+      "$: missing required property tool_invocation_id"
+    ],
+    "identity__branch-identity.json": [
+      "$: missing required property branch_id"
+    ],
+    "identity__component-identity.json": [
+      "$: missing required property component_id"
+    ],
+    "identity__principal-identity.json": [
+      "$: missing required property principal_id"
+    ],
+    "identity__typed-ref.json": [
+      "$: missing required property ref_type"
+    ],
+    "integrated_baseline_manifest.json": [
+      "$: missing required property baseline_id"
+    ],
+    "object-envelope.json": [
+      "$: missing required property schema_uri"
+    ],
+    "operation__audit-receipt.json": [
+      "$: missing required property receipt_id"
+    ],
+    "operation__command-envelope.json": [
+      "$: missing required property command_id"
+    ],
+    "operation__command-result.json": [
+      "$: missing required property command_id"
+    ],
+    "operation__write-plan.json": [
+      "$: missing required property write_plan_id"
+    ],
+    "proposal__branch-intervention-proposal.json": [
+      "$: missing required property parent_branch_ref"
+    ],
+    "proposal__entity-change-proposal.json": [
+      "$: missing required property entity_ref"
+    ],
+    "proposal__proposal-envelope.json": [
+      "$: expected exactly one oneOf match, got 0"
+    ],
+    "proposal__resolution-change-proposal.json": [
+      "$: missing required property target_ref"
+    ],
+    "protocol__client-hello.json": [
+      "$: missing required property protocol_version"
+    ],
+    "protocol__error-descriptor.json": [
+      "$: expected exactly one oneOf match, got 0"
+    ],
+    "protocol__event-notification.json": [
+      "$: missing required property notification_id"
+    ],
+    "protocol__request.json": [
+      "$: missing required property request_id"
+    ],
+    "protocol__response.json": [
+      "$: missing required property request_id"
+    ],
+    "protocol__server-hello.json": [
+      "$: missing required property protocol_version"
+    ],
+    "qualification__qualification-candidate.json": [
+      "$: missing required property candidate_id"
+    ],
+    "qualification__qualification-envelope.json": [
+      "$: missing required property qualification_id"
+    ],
+    "qualification__qualification-profile.json": [
+      "$: missing required property profile_id"
+    ],
+    "status__historical-instant.json": [
+      "$: missing required property calendar_id"
+    ],
+    "status__lane-frontier.json": [
+      "$: missing required property frontier_id"
+    ],
+    "status__multi-clock-set.json": [
+      "$: missing required property occurrence_time"
+    ],
+    "status__project-status-snapshot.json": [
+      "$: missing required property snapshot_id"
+    ],
+    "status__stale-declaration.json": [
+      "$: missing required property declaration_id"
+    ],
+    "status__staleness-assessment.json": [
+      "$: missing required property assessment_id"
+    ],
+    "world__access-event.json": [
+      "$: missing required property access_event_id"
+    ],
+    "world__agency-episode.json": [
+      "$: missing required property agency_episode_id"
+    ],
+    "world__belief-state.json": [
+      "$: missing required property belief_state_id"
+    ],
+    "world__branch-manifest.json": [
+      "$: missing required property branch_id"
+    ],
+    "world__branch-summary.json": [
+      "$: missing required property branch_id"
+    ],
+    "world__causal-edge.json": [
+      "$: missing required property causal_edge_id"
+    ],
+    "world__causal-effect.json": [
+      "$: missing required property causal_effect_id"
+    ],
+    "world__causal-event.json": [
+      "$: missing required property event_id"
+    ],
+    "world__causal-process.json": [
+      "$: missing required property process_id"
+    ],
+    "world__checkpoint-manifest.json": [
+      "$: missing required property checkpoint_id"
+    ],
+    "world__coverage-manifest.json": [
+      "$: missing required property coverage_manifest_id"
+    ],
+    "world__decision-policy.json": [
+      "$: missing required property decision_policy_id"
+    ],
+    "world__decision-trace.json": [
+      "$: missing required property decision_id"
+    ],
+    "world__entity-assertion.json": [
+      "$: missing required property assertion_id"
+    ],
+    "world__entity-detail.json": [
+      "$: missing required property entity_id"
+    ],
+    "world__entity-summary.json": [
+      "$: missing required property entity_id"
+    ],
+    "world__entity.json": [
+      "$: missing required property entity_id"
+    ],
+    "world__federate-contract.json": [
+      "$: missing required property component_id"
+    ],
+    "world__frontier-contract.json": [
+      "$: missing required property frontier_id"
+    ],
+    "world__generated-source.json": [
+      "$: missing required property source_id"
+    ],
+    "world__harm-process.json": [
+      "$: missing required property harm_process_id"
+    ],
+    "world__lifecycle-event.json": [
+      "$: missing required property lifecycle_event_id"
+    ],
+    "world__lifecycle-lineage.json": [
+      "$: missing required property lineage_id"
+    ],
+    "world__lineage-allocation.json": [
+      "$: missing required property allocation_id"
+    ],
+    "world__memory-state.json": [
+      "$: missing required property memory_state_id"
+    ],
+    "world__observation.json": [
+      "$: missing required property observation_id"
+    ],
+    "world__path-dependence-carrier.json": [
+      "$: missing required property path_dependence_carrier_id"
+    ],
+    "world__political-facets.json": [
+      "$: missing required property political_facets_id"
+    ],
+    "world__region-resolution.json": [
+      "$: missing required property region_resolution_id"
+    ],
+    "world__relation.json": [
+      "$: missing required property relation_id"
+    ],
+    "world__relationship-view.json": [
+      "$: missing required property relationship_view_id"
+    ],
+    "world__resolution-profile.json": [
+      "$: missing required property resolution_profile_id"
+    ],
+    "world__resolution-transition.json": [
+      "$: missing required property transition_id"
+    ],
+    "world__scheduler-manifest.json": [
+      "$: missing required property scheduler_manifest_id"
+    ],
+    "world__semantic-assertion.json": [
+      "$: missing required property assertion_id"
+    ],
+    "world__semantic-mapping.json": [
+      "$: missing required property mapping_id"
+    ],
+    "world__semantic-vocabulary.json": [
+      "$: missing required property vocabulary_id"
+    ],
+    "world__state-fact.json": [
+      "$: missing required property fact_id"
+    ],
+    "world__timeline-event.json": [
+      "$: missing required property timeline_event_id"
+    ],
+    "world__uncertainty.json": [
+      "$: missing required property uncertainty_id"
+    ],
+    "world__world-state.json": [
+      "$: missing required property world_id"
+    ],
+    "world__world-summary.json": [
+      "$: missing required property world_id"
+    ],
+    "world__world-trace.json": [
+      "$: missing required property trace_id"
+    ]
+  },
+  "python_model_sha256": "d669fe695ffa206b5a4cf4833ab968fb8e3b698d17bf5ec4e39b6da8294c59e2",
+  "schema": "ELBA-V3-SCHEMA-CATALOG-VALIDATION-1",
+  "schema_count": 117,
+  "status": "PASS",
+  "valid_fixture_canonical_hashes": {
+    "authority__authority-envelope.json": "07d22fa9aa2cc7053c30bb90bf0860e092663ce3765ceeaa02e2291b7eb37d5d",
+    "authority__authority-resolution-result.json": "9744585d27b9b6fc320e64639b0c13f052a7e509f06243c6c3f2a770392e5608",
+    "authority__authorization-decision.json": "aa085368277b925361131aca9811a5a1a26f1b672409147c2b656d6049273b64",
+    "authority__capability-grant.json": "8931e2ebee698e2dc4ce899e6e7fbacff6c8c5d159f2679c817a15fc01e335b5",
+    "authority__permission-decision.json": "a7853a1bd09f71a817c89febe6f424d311055b65785c70ce93a9bf0ce93b935a",
+    "authority__signature-envelope.json": "d35b7a840fdf41ecd77d9fc37409a429c209cce2e9af89d59ae91b736e6176d2",
+    "authority__signed-envelope.json": "c2d80c39c299e32e7469f2675c28be9919e880d45df7c92f997cd32421577ef0",
+    "authority__supersession-edge.json": "7bd359bf2688d0f1b20751cb349dde6841b8347d3647e44f7b20e194d6db6d2e",
+    "authority__trust-binding.json": "0e4ceb26bccdbc8b06965be44a93f291927721ad7f53b6d2e0243a5c7b53d508",
+    "authority__trust-policy.json": "7281978278fd2b999a59336f61ac91016e92c0b83d72753bdaccb74885e487f8",
+    "authority__trust-root-update-envelope.json": "5776a07a8683794676e11af6d3799699d210834281b639147ac68ead10672eaf",
+    "authority__write-boundary.json": "7ef42bd5faa69cef4847c6ec4e4f78853b2b9a6aca6b6793a4260e4f9066d219",
+    "canon__canon-admission-record.json": "2da56a0fc489a641b4afb71a6c81f4d61b91143df8f2699105f7180dd4214246",
+    "canon__canon-decision.json": "05176cf013cc68fc106dab97c2e9eec0000b6b4f34a6a436a1843f4620725ee5",
+    "ehs__activity-plan.json": "829209c0d24269989f743e2401faf33bd512dfffe73823ac75dd4b80e10276d3",
+    "ehs__adjudication.json": "75301cff3f14923aaa1d5cf60df2c2cf9e9046c01e03ccf46b9a419ff3459d73",
+    "ehs__agent-identity.json": "0707aa9c71aab8bcb7dcdbcc8c1b03d1cfb3c0a0e873eba548102d0271388199",
+    "ehs__agent-run.json": "ed11b92f824a1cdb903e328fa8871d4092bc391364879a2b47fe4922cfd2f711",
+    "ehs__ai-provider-identity.json": "b07bb703c46fc1fc8b1c937367910a824812d54294a02f1fa96a5eef73ab336e",
+    "ehs__causal-explanation.json": "8d6dffa2dc6ddd8e344f3d3dd15fcaee168924b8cf0cf316703237722d1c5bb6",
+    "ehs__citation.json": "57d88b97640c413b99713a08e342cb1643231e0b42bb38f100a1b0abed0c032b",
+    "ehs__claim-dependency.json": "4f097e1e23fde1110b03932c6f9f40da204a0218e8b683f61fa764c57298c8bb",
+    "ehs__claim-evidence-link.json": "62359638fed502143b26ef7b611050d554fa6ee3218b3ce0e7c7a841eb005743",
+    "ehs__claim-policy.json": "a28373c25e76471d7a9811f7a9aea17446e4f44268acea06a42c41de2c3e1ac4",
+    "ehs__claim.json": "49f76fb44d361ab036e717bd7ad92c2ca649820bc6c425b6ea44c4753d954e0c",
+    "ehs__counterfactual-comparison.json": "00b4a25f0ebfb38b128c993a3531d51c05d48d13df39cb29261453c0f8b3446f",
+    "ehs__evidence-admission.json": "dc6a45bb86100c1acc51d5cb5896703faf6252e54c3c31d216f3582219cbd5f2",
+    "ehs__evidence-item.json": "e5e771868484b56ba05f90df2468791903caca99daaf8dc02c1f34db94cf0c99",
+    "ehs__harm-representation.json": "124e29fa8b08b3c73afb02e6a6d699256d941d7ec45c9101fe76aba20e3f9f34",
+    "ehs__harm-review.json": "d84b9fe27b8fb1f1608946e1eb04bb54f0cbd1a7d3e2952db375e2caea5046e2",
+    "ehs__hypothesis.json": "689640d1b81bbd1210bfc5d52ac3710b30ce786af482af7dce01b03f3c17db74",
+    "ehs__independence-assessment.json": "e43c3f48d8ca18f645f103777d5aa7e92c0941a9b08572c7f85433b85e09bd24",
+    "ehs__product.json": "5c110d090f82e8c399a44c74aef6a50efc7255c96429838a5f1b8be3193b2eb6",
+    "ehs__research-charter.json": "638d2eb547eced67d7d7db0f5dc2595ea09a799024d3097aa46063f739d19fee",
+    "ehs__research-question.json": "507ce5b5a325c4c38245b4a8b8c2e26416e6ea651c5e8faf5820918fed9364b2",
+    "ehs__review-assignment.json": "a1bf88a08a9a5707344a72d16b08638f40765fc70ced38f0054fbc6a42c52fa2",
+    "ehs__review-record.json": "cad976afe40b96db9c4c47a12c8edc5ec7ce3119c3693d33b460777a2b7194b1",
+    "ehs__review-report.json": "3fc64194142ecbf5396c6087d404e8c7998ad6b0c48b274b6f21a2cbe60d7c6d",
+    "ehs__review-submission.json": "c80d503489842d4b69fb28bbd56cc186f58d4c51915b96b87f4e9d9ed7b37363",
+    "ehs__revision-impact.json": "ce4186c0cf04de3e53946a29810956e7586b38fa70d05d567d89ff759325b8f9",
+    "ehs__revision.json": "72ff6c3b1725c05988a66ed0aaeab564f5d4afb93f677f9df79cd4ff86c41cf9",
+    "ehs__source-family.json": "81d32b33cab681985d5234a6323eede4feea28f4caafdea7da8fc10cc30cc3c4",
+    "ehs__source-instance.json": "261b33a105dc6ca95cb5e60f7df7cad6bc7486d6b7ee08ed2bda714ac42ea4e4",
+    "ehs__synthesis.json": "cd6e719a4a4c350d0c340122140d536bfc09c88703d6a52f24d60ea7f372ad83",
+    "ehs__tool-invocation.json": "14f68f31e515d2ea72a272c8b3ffa3e8d28316bc8ab6fe9f820d3a70d7ba1629",
+    "identity__branch-identity.json": "9c897f9a6d8d0a2765a10de0d360d77c6897094da75a23878c211cf95a84323e",
+    "identity__component-identity.json": "d7d0257fc5399c22e4865d6ba71b9ded807c5d5a37136cac999deb8227110d4e",
+    "identity__principal-identity.json": "9abacf87c76cecb609650da6ca1f69b88e94e6e707e19e1ccad836331814060f",
+    "identity__typed-ref.json": "9c1b36a6915b8101ad8f105a284bdb977fe283494a6f495863365fc7f26079fa",
+    "integrated_baseline_manifest.json": "96953555d1a0a33ed2d91902f1a52acf10450f45f37cbb74bcf62110e4e0687f",
+    "object-envelope.json": "b3f8f0c33ff4dff80b3d1a0875b0c12a14852ca43aa35f87c2bc1e17af2493d5",
+    "operation__audit-receipt.json": "6d5333223025078fcffaaf0761c2a0ec12736a7efbc6ad2847019adb0d177b79",
+    "operation__command-envelope.json": "6a454aeef6bbba2daa1e5ea4d5884b5ae433f19c1d07f7ee1ec9067ffa7df64b",
+    "operation__command-result.json": "2aa8fd1ddbc99f4414a72c1766e5898c93c36da097f7dd03beccadca9f2fa7c5",
+    "operation__write-plan.json": "e185eb89c6e3f9d0cfbcadeaccdf933681c87166e0ae3f462e498e38cf7786aa",
+    "proposal__branch-intervention-proposal.json": "0bf51ebcdf657992d8943b79055a6b9904b203c1a9ee0535468d81c8b0067c66",
+    "proposal__entity-change-proposal.json": "acecac595a612e9e58937f2bb5b59d8bf3c9cda81144182fd321583b85fe7f56",
+    "proposal__proposal-envelope.json": "26d813717950c7bf61e810355ce5fdaaf930a3e9592d156f76c3fa9c80fd2fda",
+    "proposal__resolution-change-proposal.json": "5e4fba73fa2217cdec9d2a0ec3df7ce13ca2abf1f68cd6ae792b3d101f4d0bc3",
+    "protocol__client-hello.json": "ad2978cbf6130d076dfdad61e5c55abe4ca3935b5e93e5114188799cbe2f6d2d",
+    "protocol__error-descriptor.json": "909a476f96f602e0f82e60528bed9ea6d4d5e137efeddfcd5cbab3b6fdbd828a",
+    "protocol__event-notification.json": "03401b99c8d39f1b4d344f18b488c6baeb5c5fedfb1ce670558e03bd28496b9b",
+    "protocol__request.json": "ed09994d0593b9c6af0f06342116999ad141cfc5fe998f6e08a018dda7f0e60e",
+    "protocol__response.json": "f6ad10a5efcc6bcb8d6c3e00916044d14f4eafd86b0fa7bc7a8ce05b7389ae5c",
+    "protocol__server-hello.json": "3de1b21503ccb981b85233fd435b2ff57a0120da3cbab94bdf85164ba6b67e57",
+    "qualification__qualification-candidate.json": "809920d568991b235f707625c658388c018031434371abb60cfdfe22be45cce5",
+    "qualification__qualification-envelope.json": "dd669445f2009dca6d9937887ff88b8e232e2f6029ee833d5c479fa56c94e452",
+    "qualification__qualification-profile.json": "aa70d4d1da772bad0a8ac02b131624ae0787935766e366327d490d50a7993f13",
+    "status__historical-instant.json": "c433f2ba9787d79b6fd0e0938227dca6768c43c8007e4f471698ca45bf352f5a",
+    "status__lane-frontier.json": "5aa2181cec2239b433a98e2e4a299bdc913ee977d2b9ad82e60463a54385117d",
+    "status__multi-clock-set.json": "006d6b8f0f0cef1dba43118f0e2756719c601ed2f829e29fe5a2d9cc5bd44678",
+    "status__project-status-snapshot.json": "72de6000502f5eedef9f2e5f4a18c2c82f48cdbee77cf630fe212645b7975ffd",
+    "status__stale-declaration.json": "43f61126ee14ff0d426e7241028b1e6173bde9a8914e4062308e8ab6f43df89f",
+    "status__staleness-assessment.json": "140f51e05a6bcee9317701d026d62d7df677b2505e5c49e8a03af3c8fd42fa65",
+    "world__access-event.json": "c1ccb8b1028bd9aa39613ed872e560db33875e4d99a2fa7236ebe1511e6534b8",
+    "world__agency-episode.json": "b10bce0d4c0bd9604a655b373d9ce1c13f274639f875a46c1306db9407c5412c",
+    "world__belief-state.json": "0b166fd541135180707239a7f539a8f0e4172e41ef54daf2579bd26335b696ab",
+    "world__branch-manifest.json": "56049c51d10fcfed6f656c6314905bf65724c917cd123dedc4655c29e9978b0c",
+    "world__branch-summary.json": "abbbba4e6a7701fc0583e52aa204067f3e32e2804a14f0b39a32457b74f20bcc",
+    "world__causal-edge.json": "b00d03ec27a10b6022b82c9d9a3a10e802685095af12d7b0ba2f32c530f1986b",
+    "world__causal-effect.json": "ac2dd2301613a8ceb5de46da60f76244f8300abb78224fe4cbfb7a28d5692cd7",
+    "world__causal-event.json": "9fc09894cdfb630e9d2df204d12d47fbb9c671b41e37fe56a02108d368fab4e4",
+    "world__causal-process.json": "84830f0575c767f3f1a77dcf86997f1fb7bca0ada679f524345d5c415e0b12ce",
+    "world__checkpoint-manifest.json": "fe05fc88edfaa89d37692886a599349488160da0903b49cc424e5d1a2b9db344",
+    "world__coverage-manifest.json": "2796259bb0d7b4e8856562d02206e5688b6ea7eb6afcf4ea4de942ee867e253b",
+    "world__decision-policy.json": "c6a80597b7125e7f3e92ce829d57fc847a4ecf9e64857d0bef9d2fddc936b432",
+    "world__decision-trace.json": "f969d0cfd5a00461660ab40612b7011e8f86b02df2b4ddfa6931f4cf633fa573",
+    "world__entity-assertion.json": "90903095f8a884a80b644f2df89666829e64e6144b6d359821272449706348ca",
+    "world__entity-detail.json": "13a74d6541f6df6cfc14236eee958811ce66b7ff3ed0196b9b614335eafe14ae",
+    "world__entity-summary.json": "559fd6cade8c222e488b2a836de6568a91e9bf30f3aa820628f36a5c2c89eb8e",
+    "world__entity.json": "76832eaf3b51ccc6702ac3e1aa3b0f9f912fa8853cba1660e4cd47f1462582a6",
+    "world__federate-contract.json": "f34178e8cf4ad3004f4b94c03a92103ce7a22ebd651629418e05a44112f10d97",
+    "world__frontier-contract.json": "27dcaf70c6874a06b5e1427d4556b3c10f39dc78d2f8db188ad08c0496e70ca1",
+    "world__generated-source.json": "38f3264d84cfcbbe1d64cee4dccee09a320d827b8f3fab115e7106581bfc6926",
+    "world__harm-process.json": "5a8b89ac71c3930a03e9040fe608d5d9cffca95253ac94aec3580b3348a59c92",
+    "world__lifecycle-event.json": "0b64e515ef0b69ede75269287e62ae8295711ae36bd79fac7d4fb77644a0fe8e",
+    "world__lifecycle-lineage.json": "35c6bc2fa9c32cb0b049cf38089f7aaf8cdc2a76be3a5a4723c0fbd38b0447dc",
+    "world__lineage-allocation.json": "c12131add2780d49498d702989519c9f9517cd99e8c99bd83862a52ba343ff10",
+    "world__memory-state.json": "ce93128580a3d556c77f6f876fff778fad6025478a0ccc084b8453ef4a6bdde6",
+    "world__observation.json": "328c4fafe727398237a6b7c9c7ddbe7e3967a7a8872ed1c287740ea23f4dccab",
+    "world__path-dependence-carrier.json": "c04b3af7fc86d893f161132ee4a10b45d509121ed344c78d228dee3c62122d73",
+    "world__political-facets.json": "4b2600b4cf2d088bef923475712b29de5415c1f9345adad9dfbb8ddc94f14a5f",
+    "world__region-resolution.json": "241b5c9c56a490b1cc295a4a351be77f85dd928da3d7aaf8e6ac45913006e5cc",
+    "world__relation.json": "719d817cda2f4b4fe9fb4f516301b11b5e8ddd10e0d75a04d9b3a4ef4e14b934",
+    "world__relationship-view.json": "a3a3d5c257fe2b088a1d252b47854cebc3a8df17ec4470fbbc9af359f87b2416",
+    "world__resolution-profile.json": "479bca40b5fca82981a23652319f2a4e608336ef8d714e2d943e620d936bc58c",
+    "world__resolution-transition.json": "b1518581036c5ad06e07aef8f9f0e54a5cb615728265a1e24a678d26ae4d2b99",
+    "world__scheduler-manifest.json": "7b2385e114305d5fe3b662cd3c9910ed3a020d4adafb14f682c983caad8066d4",
+    "world__semantic-assertion.json": "86367f062a4b180342f05002b16c87c01009c8c24bd971c64598465a97db308c",
+    "world__semantic-mapping.json": "3ab642bd3e55fd2d38fa98a37009b244154cf13bee32d9f94f1582a35954ff70",
+    "world__semantic-vocabulary.json": "a1b455c61925a4f82381570b53bb5512cb67dc6c54e07ee144d0075b28df686b",
+    "world__state-fact.json": "03a364e4460b28310a674d9973624736d9d21b76522ae382c6a4743c3dcd2525",
+    "world__timeline-event.json": "e597821ef85b4b7d63309b55e75a37d8c45fffb48495926cabea17ac359d93cf",
+    "world__uncertainty.json": "6b3aba37c700b579c312dfa22e2c01c483c3ac764bd6e0989dc780f44f316b4a",
+    "world__world-state.json": "6c3471c69d99d83438e414f852197ab832f9135305c20e6a4640d22f5cc149fc",
+    "world__world-summary.json": "d8ba3330143bb36f051990e5ca14d8d9ad03738f558fe8bcc31c710ff05e0433",
+    "world__world-trace.json": "f2c6f5d5c736b19a776f725499739631ac2c272f127f533f2d47af26828c8ec4"
+  },
+  "valid_fixture_count": 117
+}

@@ -1,0 +1,194 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP12-A01",
+      "statement": "All six approved uncertainty classes retain representation, dependencies, propagation and claim effects.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+        "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+        "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+        "tests/python/unit/world/test_uncertainty_and_path_dependence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP12-A02",
+      "statement": "Path-dependence carriers apply explicit persistence, decay, reinforcement and disruption rules across resolution changes.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+        "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+        "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+        "tests/python/unit/world/test_uncertainty_and_path_dependence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP12-A03",
+      "statement": "Actual, ensemble, counterfactual, benchmark, sensitivity and intervention identities remain distinct and immutable.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+        "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+        "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+        "tests/python/unit/world/test_uncertainty_and_path_dependence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP12-A04",
+      "statement": "An Actual rerun cannot replace an existing realization and every non-Actual branch binds a parent.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+        "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+        "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+        "tests/python/unit/world/test_uncertainty_and_path_dependence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP12-A05",
+      "statement": "Semantic RNG addresses are stable under unrelated roster growth.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+        "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+        "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+        "tests/python/unit/world/test_uncertainty_and_path_dependence.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-001",
+    "DEC-ARCH-002",
+    "DEC-ARCH-011",
+    "DEC-ARCH-015",
+    "DEC-ARCH-016"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 13106,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/uncertainty.py",
+        "sha256": "32b515bbf35328f976d9fc36d94e72cab5ff78115e46ab165000ae54682191db"
+      },
+      {
+        "bytes": 10832,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/branches.py",
+        "sha256": "54315d20f5601920ba2426077eb6291e88120da5ce90e501d3090cc7f45411a5"
+      }
+    ],
+    "source_set_sha256": "9940db3f9ac1671722193234607c192628b044421521bcef268dfdec64fa65c3",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 2578,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+        "sha256": "16e9727960027db5511b564941a2de3a4d8473c40afe75d55f0c7d26653d41df"
+      },
+      {
+        "bytes": 1133,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+        "sha256": "c2504fb8491390a0c36a25d73abf1051646d840b602d31d129e8304ab173b0e6"
+      },
+      {
+        "bytes": 1530,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+        "sha256": "7f13389800ce4b9f0d47ad23af9151c71a29fc3c7b47a8397d62a67ec333d925"
+      },
+      {
+        "bytes": 7317,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_uncertainty_and_path_dependence.py",
+        "sha256": "6ed9dcba0efb8710aa712a357764db16b31a149b2e1c03343e28a3923cd6031c"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp12-uncertainty-branches-complete",
+    "exact_predecessor_tag": "round2/wp11-causal-runtime-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp12:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+    "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+    "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+    "tests/python/unit/world/test_uncertainty_and_path_dependence.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/uncertainty.py",
+    "src/python/elba_world_runtime/branches.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Uncertainty and branch identities",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP12"
+}

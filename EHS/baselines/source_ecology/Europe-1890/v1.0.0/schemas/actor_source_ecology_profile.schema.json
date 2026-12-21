@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Europe1890 Actor Source Ecology Profile",
+  "type": "object",
+  "required": [
+    "actor_id",
+    "ecology_profile_class",
+    "model_only_ecology_priors",
+    "source_family_expectations",
+    "anti_inference_rules"
+  ],
+  "properties": {
+    "actor_id": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "actor_kind": {
+      "type": "string"
+    },
+    "runtime_scope": {
+      "enum": [
+        "STRUCTURAL_COUNTRY",
+        "PROCEDURE_COMPOSITE",
+        "AUXILIARY_OR_ADJACENT"
+      ]
+    },
+    "canon_status": {
+      "type": "string"
+    },
+    "ecology_profile_class": {
+      "type": "string"
+    },
+    "qualified_explicit_institution_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "institutional_specificity": {
+      "type": "string"
+    },
+    "model_only_ecology_priors": {
+      "type": "object",
+      "required": [
+        "epistemic_use",
+        "ordinal_heuristics"
+      ],
+      "properties": {
+        "epistemic_use": {
+          "const": "ANTI_ERROR_AND_ECOLOGY_HEURISTIC_ONLY_NOT_HISTORIAN_EVIDENCE"
+        },
+        "ordinal_heuristics": {
+          "type": "object"
+        },
+        "exact_hws_inputs": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "foundational_historical_evidence_grounding": {
+      "type": "object"
+    },
+    "source_family_expectations": {
+      "type": "array",
+      "minItems": 13,
+      "maxItems": 13,
+      "items": {
+        "type": "object",
+        "required": [
+          "source_family",
+          "trace_infrastructure_expectation",
+          "evidence_status",
+          "specific_document_or_archive_inferred"
+        ],
+        "properties": {
+          "source_family": {
+            "enum": [
+              "OFFICIAL_ADMINISTRATIVE",
+              "DIPLOMATIC",
+              "MILITARY",
+              "FISCAL_STATISTICAL",
+              "LEGAL_JUDICIAL",
+              "PARLIAMENTARY_POLITICAL",
+              "PRESS_PUBLIC",
+              "PRIVATE_CORRESPONDENCE_DIARY",
+              "ASSOCIATIONAL_COMMERCIAL",
+              "RELIGIOUS_LOCAL",
+              "MATERIAL_SPATIAL",
+              "TESTIMONY_MEMORY",
+              "LATER_COMPILATION"
+            ]
+          },
+          "trace_infrastructure_expectation": {
+            "enum": [
+              "LIMITED",
+              "MODERATE",
+              "STRONG"
+            ]
+          },
+          "basis": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "evidence_status": {
+            "const": "NOT_EVIDENCE_BY_ITSELF"
+          },
+          "specific_document_or_archive_inferred": {
+            "const": false
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "anti_inference_rules": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

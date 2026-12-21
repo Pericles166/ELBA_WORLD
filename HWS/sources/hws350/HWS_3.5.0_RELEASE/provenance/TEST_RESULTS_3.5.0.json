@@ -1,0 +1,10 @@
+{
+  "command": "python -m pytest -q -p no:cacheprovider --disable-warnings",
+  "complete": true,
+  "deselected": 0,
+  "failed": 0,
+  "passed": 127,
+  "returncode": 0,
+  "schema": "HWS350-TEST-EVIDENCE-1",
+  "selection": "COMPLETE_TEST_SUITE"
+}

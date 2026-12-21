@@ -1,0 +1,29 @@
+# Python
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.coverage
+**/htmlcov/
+**/.venv/
+**/*.egg-info/
+/build/
+
+# .NET / IDE
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+**/*.suo
+
+# Round-2 generated outputs
+artifacts/tmp/
+artifacts/build/
+artifacts/test-runs/
+runtime/scratch/
+runtime/logs/
+
+# Operating-system files
+Thumbs.db
+.DS_Store

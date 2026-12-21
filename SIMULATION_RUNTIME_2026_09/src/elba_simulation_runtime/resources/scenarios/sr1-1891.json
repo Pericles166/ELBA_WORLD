@@ -1,0 +1,19 @@
+{
+  "schema_version": "ELBA-SR1-SCENARIO/1",
+  "name": "sr1-1891",
+  "title": "Europe 1891 Integrated Historical Runtime Prototype",
+  "description": "A provenance-bound, nonofficial 1891 development scenario initialized from the frozen 1890-12-31 boundary projection.",
+  "classification": "DIAGNOSTIC",
+  "official": false,
+  "start_date": "1891-01-01",
+  "end_date": "1891-12-31",
+  "resolution": "monthly",
+  "seed": 1891,
+  "initial_state": "europe-1890-12-31",
+  "warnings": [
+    "NONOFFICIAL DEVELOPMENT SCENARIO: outputs grant no Actual, Canon, or Publication authority.",
+    "Actor calibration and causal evolution are deterministic model projections, not historical findings.",
+    "Observation packages remain diagnostic metadata and are not admitted to EHS."
+  ],
+  "digest": "cb32ddc262b2b80098abb54192eb10559b61be9b782d8aa1ace3b2fa7c297c8b"
+}

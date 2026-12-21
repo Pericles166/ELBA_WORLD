@@ -1,0 +1,56 @@
+{
+  "authority_effect": "NONE",
+  "normalized_result": {
+    "ehs_output_sha256": "58b2012de670b8d98ef63384ddb6896c5b7f8ef76d7391955dd61c32d554762f",
+    "protected_after": {
+      "added": [],
+      "baseline_sha256": "14e3814a841ffbda84d398052eab8cb6ce171eb865b82fa2d54ab7433796b2ce",
+      "changed": [],
+      "file_count": 9746,
+      "removed": [],
+      "status": "PASS"
+    },
+    "protected_before": {
+      "added": [],
+      "baseline_sha256": "14e3814a841ffbda84d398052eab8cb6ce171eb865b82fa2d54ab7433796b2ce",
+      "changed": [],
+      "file_count": 9746,
+      "removed": [],
+      "status": "PASS"
+    },
+    "reproducibility": {
+      "ehs_bitwise_equal": true,
+      "world_bitwise_equal": true
+    },
+    "validation": {
+      "ehs": {
+        "actual_object_count": 105,
+        "errors": [],
+        "expected_object_count": 105,
+        "status": "PASS"
+      },
+      "ehs_output_sha256": "58b2012de670b8d98ef63384ddb6896c5b7f8ef76d7391955dd61c32d554762f",
+      "schema": "ELBA-V3-MIGRATION-ROUNDTRIP-VALIDATION-1",
+      "status": "PASS",
+      "world": {
+        "actor_count": 233,
+        "country_count": 64,
+        "errors": [],
+        "source_canonical_sha256": "57630f0e8781274d8b34e1d5c0796ebcd8236dc727ee7e60aee28f552ed4b32b",
+        "source_sha256": "948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+        "status": "PASS"
+      },
+      "world_output_sha256": "da56fba426b2786c55c1df7172810e5abc5a0f9069b4f0b09a520b7caf1a717d"
+    },
+    "world_output_sha256": "da56fba426b2786c55c1df7172810e5abc5a0f9069b4f0b09a520b7caf1a717d"
+  },
+  "normalized_result_sha256": "a8521556c7b4ce18c0b3c105fc0b085477222bc9261b8fab777a5141eeccc986",
+  "official": false,
+  "schema": "ELBA-V3-WP19-MIGRATION-DRY-RUN-RECEIPT-1",
+  "source_receipt": {
+    "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/migration-rehearsal-receipt.json",
+    "sha256": "408f4350d4bb2796a66ddad5571ad511e73eace5efb39da4bf9cd45469bf2521",
+    "size": 1682
+  },
+  "status": "PASS_NONOFFICIAL_DRY_RUN"
+}

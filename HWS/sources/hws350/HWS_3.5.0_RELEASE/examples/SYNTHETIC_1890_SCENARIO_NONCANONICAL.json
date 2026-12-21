@@ -1,0 +1,91 @@
+{
+  "scenario_id": "HWS32-SYNTHETIC-1890-QUALIFICATION",
+  "canonical": false,
+  "status": "NONCANONICAL_SOFTWARE_QUALIFICATION_FIXTURE",
+  "anchor_bindings": [
+    {"anchor_path": "major_states.Meridian.population", "structural_path": "countries.Meridian.demography.population", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Meridian.regime_type", "structural_path": "countries.Meridian.politics.regime_type", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Borealis.population", "structural_path": "countries.Borealis.demography.population", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Borealis.regime_type", "structural_path": "countries.Borealis.politics.regime_type", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Cyrenia.population", "structural_path": "countries.Cyrenia.demography.population", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Cyrenia.regime_type", "structural_path": "countries.Cyrenia.politics.regime_type", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Doria.population", "structural_path": "countries.Doria.demography.population", "evidence_grade": "A"},
+    {"anchor_path": "major_states.Doria.regime_type", "structural_path": "countries.Doria.politics.regime_type", "evidence_grade": "A"}
+  ],
+  "countries": {
+    "Meridian": {
+      "demography": {"population": 18000000, "age_cohorts": {"0-14": 5400000, "15-64": 11340000, "65+": 1260000}, "birth_rate": 0.028, "death_rate": 0.018},
+      "economy": {"real_gdp": 128, "capital_stock": 320, "tfp": 1.08, "unemployment": 0.07, "sector_shares": {"agriculture": 0.24, "industry": 0.40, "services": 0.36}},
+      "fiscal": {"revenue_ratio": 0.20, "spending_ratio": 0.205, "debt_ratio": 0.52},
+      "education": {"literacy": 0.82, "schooling_index": 0.58, "human_capital": 0.68},
+      "infrastructure": {"transport": 0.70, "electricity": 0.26, "telecom": 0.32, "water_sanitation": 0.56, "effective_index": 0.44, "damage": 0.02},
+      "politics": {"legitimacy": 0.70, "state_capacity": 0.72, "mass_grievance": 0.22},
+      "military": {"personnel": 132000, "mobilization": 0.18, "readiness": 0.70}
+    },
+    "Borealis": {
+      "demography": {"population": 24000000, "age_cohorts": {"0-14": 7680000, "15-64": 14880000, "65+": 1440000}, "birth_rate": 0.031, "death_rate": 0.021},
+      "economy": {"real_gdp": 112, "capital_stock": 270, "tfp": 0.94, "unemployment": 0.10, "sector_shares": {"agriculture": 0.38, "industry": 0.34, "services": 0.28}},
+      "fiscal": {"revenue_ratio": 0.17, "spending_ratio": 0.185, "debt_ratio": 0.41},
+      "education": {"literacy": 0.67, "schooling_index": 0.46, "human_capital": 0.55},
+      "infrastructure": {"transport": 0.58, "electricity": 0.18, "telecom": 0.23, "water_sanitation": 0.42, "effective_index": 0.33, "damage": 0.03},
+      "politics": {"legitimacy": 0.62, "state_capacity": 0.66, "mass_grievance": 0.31, "elite_competition": 0.34},
+      "military": {"personnel": 198000, "mobilization": 0.23, "readiness": 0.66}
+    },
+    "Cyrenia": {
+      "demography": {"population": 11500000, "age_cohorts": {"0-14": 3220000, "15-64": 7475000, "65+": 805000}, "birth_rate": 0.024, "death_rate": 0.015},
+      "economy": {"real_gdp": 104, "capital_stock": 275, "tfp": 1.12, "unemployment": 0.065, "sector_shares": {"agriculture": 0.18, "industry": 0.37, "services": 0.45}},
+      "fiscal": {"revenue_ratio": 0.22, "spending_ratio": 0.215, "debt_ratio": 0.64},
+      "education": {"literacy": 0.88, "schooling_index": 0.64, "human_capital": 0.74},
+      "infrastructure": {"transport": 0.74, "electricity": 0.31, "telecom": 0.38, "water_sanitation": 0.62, "effective_index": 0.49, "damage": 0.01},
+      "politics": {"legitimacy": 0.73, "state_capacity": 0.75, "mass_grievance": 0.19},
+      "military": {"personnel": 69000, "mobilization": 0.12, "readiness": 0.72}
+    },
+    "Doria": {
+      "demography": {"population": 7200000, "age_cohorts": {"0-14": 2160000, "15-64": 4536000, "65+": 504000}, "birth_rate": 0.027, "death_rate": 0.017},
+      "economy": {"real_gdp": 72, "capital_stock": 175, "tfp": 1.00, "unemployment": 0.085, "sector_shares": {"agriculture": 0.29, "industry": 0.32, "services": 0.39}},
+      "fiscal": {"revenue_ratio": 0.19, "spending_ratio": 0.195, "debt_ratio": 0.36},
+      "education": {"literacy": 0.78, "schooling_index": 0.54, "human_capital": 0.64},
+      "infrastructure": {"transport": 0.62, "electricity": 0.22, "telecom": 0.29, "water_sanitation": 0.50, "effective_index": 0.39, "damage": 0.02},
+      "politics": {"legitimacy": 0.68, "state_capacity": 0.70, "mass_grievance": 0.24},
+      "military": {"personnel": 52000, "mobilization": 0.15, "readiness": 0.68}
+    }
+  },
+  "world": {
+    "diplomatic_edges": [
+      {"a": "Meridian", "b": "Borealis", "trust": 0.39, "threat": 0.45, "territorial_dispute": 0.35},
+      {"a": "Meridian", "b": "Cyrenia", "trust": 0.64, "threat": 0.18, "territorial_dispute": 0.00},
+      {"a": "Meridian", "b": "Doria", "trust": 0.58, "threat": 0.22, "territorial_dispute": 0.08},
+      {"a": "Borealis", "b": "Cyrenia", "trust": 0.42, "threat": 0.37, "territorial_dispute": 0.12},
+      {"a": "Borealis", "b": "Doria", "trust": 0.48, "threat": 0.30, "territorial_dispute": 0.18},
+      {"a": "Cyrenia", "b": "Doria", "trust": 0.61, "threat": 0.17, "territorial_dispute": 0.00}
+    ],
+    "trade_edges": [
+      {"a": "Meridian", "b": "Borealis", "distance": 900, "relation": 0.55, "openness": 0.70, "scale": 0.025},
+      {"a": "Meridian", "b": "Cyrenia", "distance": 620, "relation": 0.82, "openness": 0.88, "scale": 0.030},
+      {"a": "Meridian", "b": "Doria", "distance": 430, "relation": 0.74, "openness": 0.84, "scale": 0.028},
+      {"a": "Borealis", "b": "Cyrenia", "distance": 1100, "relation": 0.58, "openness": 0.66, "scale": 0.020},
+      {"a": "Borealis", "b": "Doria", "distance": 740, "relation": 0.62, "openness": 0.72, "scale": 0.022},
+      {"a": "Cyrenia", "b": "Doria", "distance": 510, "relation": 0.80, "openness": 0.86, "scale": 0.026}
+    ],
+    "migration_edges": [
+      {"from": "Borealis", "to": "Meridian", "distance": 900, "openness": 0.60},
+      {"from": "Borealis", "to": "Cyrenia", "distance": 1100, "openness": 0.48},
+      {"from": "Doria", "to": "Cyrenia", "distance": 510, "openness": 0.55}
+    ],
+    "territorial_owner": {"Meridian_Core": "Meridian", "Northern_Basin": "Borealis", "Cyrenian_Coast": "Cyrenia", "Dorian_Valley": "Doria"},
+    "conflicts": {},
+    "treaties": {},
+    "technology_catalog": {
+      "electrification": {"initial": 0.06, "innovation": 0.012, "imitation": 0.14, "prerequisites": {}, "capability_output": "electrical_engineering"},
+      "wireless_telegraphy": {"initial": 0.00, "innovation": 0.006, "imitation": 0.10, "prerequisites": {"electrical_engineering": 0.18}, "capability_output": "radio_engineering"},
+      "motor_transport": {"initial": 0.01, "innovation": 0.008, "imitation": 0.11, "prerequisites": {"mechanical_engineering": 0.20}, "capability_output": "automotive_engineering"}
+    },
+    "idea_catalog": {
+      "social_insurance": {"initial": 0.05, "threshold": 0.15, "external_influence": 0.006, "peer_strength": 0.10},
+      "electoral_reform": {"initial": 0.08, "threshold": 0.18, "external_influence": 0.005, "peer_strength": 0.09}
+    },
+    "contingencies": []
+  },
+  "model_forms": {"economy": "hybrid_stock_flow", "politics": "hybrid_legitimacy_pressure", "technology": "hybrid_capability_knowledge"},
+  "parameter_draw": {}
+}

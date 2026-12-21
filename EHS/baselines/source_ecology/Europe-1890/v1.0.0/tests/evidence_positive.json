@@ -1,0 +1,18 @@
+{
+  "schema": "EHS-EVIDENCE-OBJECT-1",
+  "evidence_id": "EV-1",
+  "source_family": "LEGAL_JUDICIAL",
+  "source_origin": "EXISTING_QUALIFIED_SOURCE",
+  "production_date": "1888-01-01",
+  "access_state": "PUBLIC_CONTEMPORARY",
+  "opening_date": null,
+  "origin_route_ids": [
+    "ROUTE_LEGAL_COURT"
+  ],
+  "derived_from_source_ids": [],
+  "epistemic_class": "DOCUMENTED_DIRECT",
+  "model_only_input": false,
+  "synthetic_primary_source": false,
+  "record_precision": "EXACT_DOCUMENT",
+  "referent_precision": "LEGAL_ACT_EXACT"
+}

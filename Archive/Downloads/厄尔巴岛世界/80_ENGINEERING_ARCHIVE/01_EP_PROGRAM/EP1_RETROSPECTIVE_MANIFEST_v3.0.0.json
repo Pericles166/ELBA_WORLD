@@ -1,0 +1,294 @@
+{
+  "artifact_id": "EUROPE1890-EP1-DETERMINISTIC-MANIFEST",
+  "artifact_version": "3.0.0",
+  "release_id": "EP-1_RETROSPECTIVE_HARDENING_v3.0.0",
+  "phase": "EP-1",
+  "status": "RELEASE_COMPLETE",
+  "generated_on": "2026-08-13",
+  "archive_inventory_contract": "The formal ZIP contains exactly files[]; this Manifest and SHA256SUMS.txt are detached gate controls.",
+  "deterministic_build": {
+    "clean_staging_required": true,
+    "relative_paths_codepoint_sorted": true,
+    "archive_extra_metadata_stripped": true,
+    "archive_mtime_normalization_required": true,
+    "extraction_clean_copy_validation_required": true
+  },
+  "counts": {
+    "sources": 44,
+    "claims": 129,
+    "provenance": 168,
+    "entities": 60,
+    "uncertainties": 129,
+    "inheritance_reviews": 50,
+    "conflict_groups": 7,
+    "unresolved_conflicts": 2,
+    "open_evidence": 14,
+    "hard_canon_conflicts": 0
+  },
+  "evidence_strength_distribution": {
+    "E0_UNSUPPORTED": 0,
+    "E1_WEAK": 0,
+    "E2_PLAUSIBLE": 0,
+    "E3_SUPPORTED": 0,
+    "E4_STRONG": 49,
+    "E5_DIRECT": 80
+  },
+  "reality_inheritance_decisions": {
+    "KEEP": 11,
+    "MODIFY": 32,
+    "REJECT": 6,
+    "UNKNOWN": 1,
+    "PENDING": 0
+  },
+  "file_count": 46,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1325,
+      "sha256": "50435a7d712db1e02538910fbbd3cdf5d5d02ad49934691a42f1c783200bfc1b"
+    },
+    {
+      "path": "EP1_STATUS.json",
+      "bytes": 1108,
+      "sha256": "09756a8d6277b0e01e7e7e478ff92d541d0dedd8023a0618fc6f21760ceb6845"
+    },
+    {
+      "path": "EP1_STATUS.md",
+      "bytes": 475,
+      "sha256": "a1a53f73821a042c8c1b2871c8fe0bb274547db43c7c1142791bd0021d5026f3"
+    },
+    {
+      "path": "EP1_VALIDATION.json",
+      "bytes": 958926,
+      "sha256": "958139e4d309676828fe1f3ffd71df7b3e3c12487a047a3b2a4704f1dd8e66fd"
+    },
+    {
+      "path": "EP1_VALIDATION.md",
+      "bytes": 375,
+      "sha256": "dc9c0e040c74982de407ca35485941c9cc31fb4cba5c802e61de9363c7cdc890"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1165,
+      "sha256": "fd6a22d42d4ceabd78653f46b36b0cc50fb57fd7fc21e061b6e19f1627f3eb92"
+    },
+    {
+      "path": "VERSION",
+      "bytes": 6,
+      "sha256": "2985be8b28d3ade858e8d8fb4bc22f565b1bf6020dff982dce141f7721b9999c"
+    },
+    {
+      "path": "audit/EP1_BUILD_AUDIT.json",
+      "bytes": 2046,
+      "sha256": "7348e34bade7861c372cefa394355852cd7e95ba2f76e9b64ed3a89f896423e7"
+    },
+    {
+      "path": "audit/EP1_BUILD_INPUT_SUMMARY.json",
+      "bytes": 1309,
+      "sha256": "97e196e89a150c17a46581a9d3b198e8d87298e1313af3176ad043a281ab2f25"
+    },
+    {
+      "path": "audit/EP1_PILOT_CHECKPOINT_v1.1.0.json",
+      "bytes": 1644,
+      "sha256": "4157a8e4e37bbe165c7d5fe97d782f80105f9ddeadc3f73be578513d775b43a8"
+    },
+    {
+      "path": "audit/EP1_RETROSPECTIVE_AUDIT_v2.0.0.json",
+      "bytes": 2739,
+      "sha256": "0953f24f94c338045187d688761730ebc570188d5bcf74a9b72c4824761ecbb0"
+    },
+    {
+      "path": "audit/EP1_RETROSPECTIVE_AUDIT_v2.0.0.md",
+      "bytes": 673,
+      "sha256": "7c940e42026f83e8877d078780fd789f7a1a104ca317734d53ac4e236b771cfe"
+    },
+    {
+      "path": "audit/EP1_RETROSPECTIVE_SECOND_PASS.json",
+      "bytes": 412479,
+      "sha256": "f5017c91271b089da69eea8fa912704f79f8895d7d7391691a1114669cfa5900"
+    },
+    {
+      "path": "evidence/evidence_extracts.json",
+      "bytes": 182769,
+      "sha256": "fea22453a3127830de3addf8aaa6d2945ccc36bf7df13c1b53501969ae454ccc"
+    },
+    {
+      "path": "evidence/source_capture_records.json",
+      "bytes": 37297,
+      "sha256": "889d15181ff6d832bfe02252c31931438b29075574612b289453da50adc321ca"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 2511,
+      "sha256": "da29f5745fa1302f6cf07d612e02f53ea6275470e4aad7648b6cac5de54569e3"
+    },
+    {
+      "path": "package.json",
+      "bytes": 649,
+      "sha256": "b2e07f0050191019aa9422e216548959eba6fec2455c6b64c6bb8570c8fab3b2"
+    },
+    {
+      "path": "plans/VS-1_ELBA_1890_ACQUISITION_CLOSEOUT_v2.0.md",
+      "bytes": 1376,
+      "sha256": "0e38b1ab65e2fba4d2ec1d50bee803d411c3fdf32fc455959a4ad33e0013009b"
+    },
+    {
+      "path": "plans/VS-1_ELBA_1890_EVIDENCE_ACQUISITION_PLAN_v1.0.md",
+      "bytes": 8016,
+      "sha256": "42db5aa27e74030a77e88b100c79b15b0bab4132691f1ccf3f546c3882e25039"
+    },
+    {
+      "path": "plans/VS-2_CENTRAL_EUROPE_ACQUISITION_CLOSEOUT_v2.0.md",
+      "bytes": 1496,
+      "sha256": "0cf70145b762788e90b10aaad6d8be1c383c93669141b33ec2f4895f0d0d1a59"
+    },
+    {
+      "path": "plans/VS-2_CENTRAL_EUROPE_SOVEREIGNTY_COMPLEX_EVIDENCE_ACQUISITION_PLAN_v1.0.md",
+      "bytes": 9897,
+      "sha256": "654548d1c89d76437506225d1cee050234bc2948cc4a1267341e902aff5932a3"
+    },
+    {
+      "path": "registries/claim_ledger.json",
+      "bytes": 256604,
+      "sha256": "a62ee25618f5eb98a358a5c25ce28d6465992a4a5c8098678521249a580e2bfe"
+    },
+    {
+      "path": "registries/entity_identity_registry.json",
+      "bytes": 39959,
+      "sha256": "619e2da0c14eb3869296f7c5519548260b2b01c9d03f6323be251bcbca94efe9"
+    },
+    {
+      "path": "registries/provenance_registry.json",
+      "bytes": 304297,
+      "sha256": "1f8f7637d69f7c2f36fafbcdad31ef24e1d1f57bdeada0a887cc78e24af49770"
+    },
+    {
+      "path": "registries/reality_inheritance_review_ledger.json",
+      "bytes": 229602,
+      "sha256": "34f47a5852304edc829b1d3e25f2de95dfa6b18a7250b59e3e353ed49647546c"
+    },
+    {
+      "path": "registries/source_registry.json",
+      "bytes": 83860,
+      "sha256": "e6a7ff9ae2b3ee25da0daec3a318e4abaf05b7224929157913d8b5aee2871f13"
+    },
+    {
+      "path": "registries/uncertainty_registry.json",
+      "bytes": 112916,
+      "sha256": "46b3a016070b9cdb8c069147cdb4bbc515bf9a14ff945b451a35452ac7fa149f"
+    },
+    {
+      "path": "reports/CANON_CONFLICT_REPORT.json",
+      "bytes": 516,
+      "sha256": "d26d37a5b511debb139377d0b35a6f90f18dd8be9ac045175e2e4b5f40a34ff3"
+    },
+    {
+      "path": "reports/CANON_CONFLICT_REPORT.md",
+      "bytes": 432,
+      "sha256": "04e8cca5084b8314861a6a1af1c1dd834cef70958bac333eeeefd0f57da4112a"
+    },
+    {
+      "path": "reports/EP1_QUALIFICATION_MATRIX.json",
+      "bytes": 2152,
+      "sha256": "6b84a332ace02ed9b5856907b66f2625d1bdf3eab4cf94a1ecc3621ac179635f"
+    },
+    {
+      "path": "reports/EP1_QUALIFICATION_REPORT.md",
+      "bytes": 891,
+      "sha256": "1b68c44bcb60f751f0ef6ef1df0eeea16ffb828121ee7991a46177ae6b744a25"
+    },
+    {
+      "path": "reports/EP2_READINESS_ASSESSMENT.json",
+      "bytes": 1006,
+      "sha256": "1bfbf2285ae27979657bad226f1baa637492f8d7c8a2999b748f81acd61185a2"
+    },
+    {
+      "path": "reports/EP2_READINESS_ASSESSMENT.md",
+      "bytes": 582,
+      "sha256": "4a2115f2446aed0e4e89747c41a4830f8583c409415fb7aed7c8ffb4400801d5"
+    },
+    {
+      "path": "reports/EUROPE_WIDE_ACTOR_EVIDENCE_COVERAGE.json",
+      "bytes": 19906,
+      "sha256": "07363203832d1978a141087dbc67ec04530bf874243d9054127c6d583a974dd7"
+    },
+    {
+      "path": "reports/EVIDENCE_KIND_AND_STRENGTH_DISTRIBUTION.json",
+      "bytes": 1028,
+      "sha256": "dfd46049adc8fdddacd0e0fd14b7ba5212038f7e8cb447ce581b0f492547632b"
+    },
+    {
+      "path": "reports/OPEN_EVIDENCE.json",
+      "bytes": 16387,
+      "sha256": "d77777dae1d329f0eca57de824e8feee8d47a5e96a8dacbdf248e97605813dae"
+    },
+    {
+      "path": "schemas/claim.schema.json",
+      "bytes": 17899,
+      "sha256": "3462d9fd59ee56473b9784156d4b9eb79ce7254f7ef636f175dc60272011681a"
+    },
+    {
+      "path": "schemas/entity_identity.schema.json",
+      "bytes": 6796,
+      "sha256": "a3bc242e03ee4da3ae4879e4623f1f8190a362bf1cb45431c80d065619a47d83"
+    },
+    {
+      "path": "schemas/provenance.schema.json",
+      "bytes": 12019,
+      "sha256": "b299f68e343f55333f65108237832ef992edc7ab4a197dc7185d76799f3b8012"
+    },
+    {
+      "path": "schemas/reality_inheritance_review.schema.json",
+      "bytes": 9264,
+      "sha256": "bd7df9373968f7685ff80c5493bf838e0bbd01bd7eb1bcc5ba3276d45843bdd3"
+    },
+    {
+      "path": "schemas/source.schema.json",
+      "bytes": 10946,
+      "sha256": "679c88d6e610fc56b7cc0dc6e40a9320475de59dd84a5d4ee35aadfe2f244f99"
+    },
+    {
+      "path": "schemas/uncertainty.schema.json",
+      "bytes": 17611,
+      "sha256": "d850462ab2a898f7e88e8b85da2098584162cedd7ebfbac485d58363be93b22d"
+    },
+    {
+      "path": "tests/validate_ep1.mjs",
+      "bytes": 39263,
+      "sha256": "da507d81cc638c6a8db14b0a1a94933e66f8ee547f4d943242b8ac8e1e3f72b5"
+    },
+    {
+      "path": "tests/validate_retrospective.mjs",
+      "bytes": 15691,
+      "sha256": "8d0fb1c5990826b18e2df95a869657d3b013471d9817dbb9876d2aca4f835164"
+    },
+    {
+      "path": "tools/build_evidence.mjs",
+      "bytes": 58550,
+      "sha256": "dd45595f46533913bc3e9634e2183e9b69f9c8709497000160904cafe5f9b465"
+    },
+    {
+      "path": "tools/verify_manifest_archive.mjs",
+      "bytes": 2347,
+      "sha256": "53ed9deaa5442ce63458621597d0342850983849ccb6f5d7e60f35f2d69589ec"
+    }
+  ],
+  "archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_EP1_RETROSPECTIVE_HARDENING_v3.0.0.zip",
+    "bytes": 220686,
+    "sha256": "18d0d34b876ae7e5cefde27f02d15a5b83486c8282e7b48a349c70d19048948e",
+    "regular_file_count": 46,
+    "path_set_match": true,
+    "member_bytes_and_sha256_match": true,
+    "independent_rebuild_byte_identical": true
+  },
+  "clean_copy_validation": {
+    "dependency_restore": "NPM_CI_PINNED_LOCKFILE",
+    "status": "PASS",
+    "primary_check_total": 6517,
+    "primary_pass_count": 6517,
+    "independent_second_pass_check_total": 2468,
+    "independent_second_pass_pass_count": 2468,
+    "sha256_inventory_members_verified": 46
+  }
+}

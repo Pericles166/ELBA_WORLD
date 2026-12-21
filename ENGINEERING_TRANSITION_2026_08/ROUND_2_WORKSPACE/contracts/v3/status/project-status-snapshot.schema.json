@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/status/project-status-snapshot.schema.json",
+  "title": "ELBA WORLD V3 Project Status Snapshot",
+  "type": "object",
+  "required": [
+    "snapshot_id",
+    "revision_id",
+    "actual_execution_frontier",
+    "local_canon_frontier",
+    "governance_frontier",
+    "ehs_research_frontier",
+    "tranche_review_frontier",
+    "qualification_frontiers",
+    "publication_frontier",
+    "control_display_frontier",
+    "transaction_time",
+    "source_refs"
+  ],
+  "properties": {
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "actual_execution_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "local_canon_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "governance_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "ehs_research_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "tranche_review_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "qualification_frontiers": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+      }
+    },
+    "publication_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "control_display_frontier": {
+      "$ref": "https://schemas.elba.world/v3/status/lane-frontier.schema.json"
+    },
+    "transaction_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "source_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms</value></resheader>
+  <data name="ProductName" xml:space="preserve"><value>ELBA WORLD V3 控制中心</value></data>
+  <data name="AuthoritySafeSubtitle" xml:space="preserve"><value>权限安全的本地控制界面；配置不等于授权</value></data>
+  <data name="SkipToContent" xml:space="preserve"><value>跳到当前页面</value></data>
+  <data name="EnvironmentLabel" xml:space="preserve"><value>环境：第二轮非正式环境</value></data>
+  <data name="PrincipalUnassigned" xml:space="preserve"><value>主体：未分配的本地操作员</value></data>
+  <data name="StatusProjectionLabel" xml:space="preserve"><value>状态投影（不是历史时钟）：</value></data>
+  <data name="NavigationLabel" xml:space="preserve"><value>导航</value></data>
+  <data name="IssueTray" xml:space="preserve"><value>全局问题栏</value></data>
+  <data name="Unknown" xml:space="preserve"><value>未知</value></data>
+  <data name="Ready" xml:space="preserve"><value>就绪</value></data>
+  <data name="Empty" xml:space="preserve"><value>空</value></data>
+  <data name="Partial" xml:space="preserve"><value>部分可用</value></data>
+  <data name="Stale" xml:space="preserve"><value>过期</value></data>
+  <data name="Restricted" xml:space="preserve"><value>受限</value></data>
+  <data name="Error" xml:space="preserve"><value>错误</value></data>
+  <data name="Degraded" xml:space="preserve"><value>降级</value></data>
+  <data name="NotApplicable" xml:space="preserve"><value>不适用</value></data>
+  <data name="ExternalAuthorityRequired" xml:space="preserve"><value>需要外部授权核对</value></data>
+  <data name="NoEffectiveAuthority" xml:space="preserve"><value>本地无有效授权</value></data>
+  <data name="NotAuthorizedCurrentRound" xml:space="preserve"><value>本轮未授权</value></data>
+  <data name="ActualLane" xml:space="preserve"><value>实际执行通道</value></data>
+  <data name="CanonLane" xml:space="preserve"><value>Canon 通道</value></data>
+  <data name="EhsLane" xml:space="preserve"><value>EHS／研究通道</value></data>
+  <data name="RefreshSnapshot" xml:space="preserve"><value>刷新快照</value></data>
+  <data name="CopyDeepLink" xml:space="preserve"><value>复制深层链接</value></data>
+  <data name="OpenEvidence" xml:space="preserve"><value>在应用内打开证据</value></data>
+  <data name="CommandBoundary" xml:space="preserve"><value>受治理的命令边界</value></data>
+  <data name="NoCommand" xml:space="preserve"><value>没有可用命令</value></data>
+  <data name="SignedDryRun" xml:space="preserve"><value>提交已签名的演练请求</value></data>
+</root>

@@ -1,0 +1,1200 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": {
+        "operator": "ALL",
+        "required_status": "PASS",
+        "test_ids": [
+          "test_structural_reviewer_independence",
+          "test_harm_responsibility_uncertainty",
+          "test_harm_aggregation_preserves_affected_population"
+        ]
+      },
+      "authority_source_refs": [
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ],
+      "criterion_id": "historiographical-product.independent-harm-review.mapped-conformance",
+      "criterion_ref": {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      "criterion_revision": "1.0.0",
+      "required_evidence_refs": [
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "ref_type": "artifact",
+          "revision_id": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+          "ref_type": "artifact",
+          "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+          "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+          "ref_type": "artifact",
+          "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.independent-harm-review",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/20",
+          "sha256": "527bbd603846ec3bfb949f9c73e50c7fdbd785acc3a35902ff4bbe1d496fccec",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-test-execution:historiographical-product.independent-harm-review",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/20/executable_tests",
+          "sha256": "6baa6fa178c28b218ca4e3ac59f891b2d3e49e0a2fcd513467de4bf716a117a3",
+          "valid_time": null
+        }
+      ]
+    }
+  ],
+  "assessor": {
+    "conflict_disclosure_refs": [
+      {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:assessor:external:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/assessor_boundary",
+        "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+        "valid_time": null
+      }
+    ],
+    "identity_ref": {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:assessor:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/assessor_boundary",
+      "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+      "valid_time": null
+    },
+    "independence_assessment_ref": {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:assessor:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/assessor_boundary",
+      "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+      "valid_time": null
+    },
+    "independence_class": "UNASSESSED_EXTERNAL_AUTHORITY_REQUIRED"
+  },
+  "assessor_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:assessor:external:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/assessor_boundary",
+    "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+    "valid_time": null
+  },
+  "assumptions": [
+    {
+      "assumption_id": "exact-hash-bindings-remain-unchanged",
+      "status": "REQUIRES_RECHECK_AT_EXTERNAL_ASSESSMENT"
+    },
+    {
+      "assumption_id": "nonofficial-test-evidence-only",
+      "status": "BOUND"
+    },
+    {
+      "assumption_id": "round1-authority-named-scope-reconciliation",
+      "authority_inference": "NONE",
+      "blueprint_named_scope_count": 22,
+      "blueprint_named_scope_ids": [
+        "causal-model.branch-comparability",
+        "causal-model.cross-model-composition",
+        "causal-model.global-boundary-closure",
+        "causal-model.resolution-dependent-causal-validity",
+        "causal-model.uncertainty-sensitivity",
+        "ehs.agent-model-tool-assurance",
+        "ehs.evidence-integrity",
+        "ehs.structural-independent-review",
+        "historical-world.dynamic-resolution",
+        "historical-world.entity-lifecycle-lineage",
+        "historical-world.global-causal-coverage",
+        "historical-world.harm-preserving-retention",
+        "historical-world.long-horizon-evolution",
+        "historical-world.semantic-continuity",
+        "historiographical-product.citation-rendering",
+        "historiographical-product.claim-evidence-uncertainty-language",
+        "historiographical-product.independent-harm-review",
+        "historiographical-product.publication-canon-separation",
+        "historiographical-product.revision-status",
+        "simulation.control-plane-gui-live-conformance",
+        "simulation.runtime-kernel",
+        "simulation.scheduler-composition-implementation-conformance"
+      ],
+      "final_spec_named_scope_count": 22,
+      "final_spec_named_scope_ids": [
+        "causal-model.branch-comparability",
+        "causal-model.cross-model-composition",
+        "causal-model.global-boundary-closure",
+        "causal-model.resolution-dependent-causal-validity",
+        "causal-model.uncertainty-sensitivity",
+        "ehs.agent-model-tool-assurance",
+        "ehs.evidence-integrity",
+        "ehs.incident-suspend-correct-propagation",
+        "ehs.structural-independent-review",
+        "historical-world.dynamic-resolution",
+        "historical-world.entity-lifecycle-lineage",
+        "historical-world.global-causal-coverage",
+        "historical-world.harm-preserving-retention",
+        "historical-world.semantic-continuity",
+        "historiographical-product.citation-rendering",
+        "historiographical-product.claim-evidence-uncertainty-language",
+        "historiographical-product.independent-harm-review",
+        "historiographical-product.publication-canon-separation",
+        "historiographical-product.revision-status",
+        "simulation.control-plane-gui-live-conformance",
+        "simulation.runtime-kernel",
+        "simulation.scheduler-composition-implementation-conformance"
+      ],
+      "new_primary_family_created": false,
+      "reconciled_scope_count": 23,
+      "reconciliation_rule": "STRICT_UNION_NO_SCOPE_COLLAPSED_NO_NEW_PRIMARY_FAMILY",
+      "scope_source_membership": {
+        "blueprint": true,
+        "final_spec": true
+      },
+      "status": "BOUND"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "candidate_id": "urn:elba:v3:qualification-candidate:historiographical-product.independent-harm-review:55c97e672bdbe777e1af49bd518f38f3bbe4da4a011ccfc0593f0b65fcbde34e",
+  "claims_excluded": [
+    "No official qualification, requalification, activation, execution admission, Canon status, publication authority, calibrated historical probability, or overall ELBA PASS is implied.",
+    "The candidate does not transfer to a successor, adapter, installer, environment, scope, claim, product, or dependency revision.",
+    "No signed release, deployment readiness, production installation, pointer selection, or activation is implied; external signing identity/tool and A0 remain unresolved."
+  ],
+  "claims_permitted": [
+    "The exact candidate product review subject has mapped independence, affected-population and harm-review evidence."
+  ],
+  "dependency_refs": [
+    {
+      "artifact_path_hint": "src/python/elba_ehs/policy/harm.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/policy/harm.py",
+      "ref_type": "artifact",
+      "revision_id": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/products/__init__.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/__init__.py",
+      "ref_type": "artifact",
+      "revision_id": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/products/product.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/product.py",
+      "ref_type": "artifact",
+      "revision_id": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/products/publication.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/publication.py",
+      "ref_type": "artifact",
+      "revision_id": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/products/rendering.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/rendering.py",
+      "ref_type": "artifact",
+      "revision_id": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/review/__init__.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/__init__.py",
+      "ref_type": "artifact",
+      "revision_id": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/review/assignment.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/assignment.py",
+      "ref_type": "artifact",
+      "revision_id": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/review/disposition.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/disposition.py",
+      "ref_type": "artifact",
+      "revision_id": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/review/independence.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/independence.py",
+      "ref_type": "artifact",
+      "revision_id": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_ehs/review/red_team.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/red_team.py",
+      "ref_type": "artifact",
+      "revision_id": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/ehs/test_harm_review_gate.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_harm_review_gate.py",
+      "ref_type": "artifact",
+      "revision_id": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/ehs/test_structural_reviewer_independence.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_structural_reviewer_independence.py",
+      "ref_type": "artifact",
+      "revision_id": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+      "ref_type": "artifact",
+      "revision_id": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-reviewer-independence-matrix.json",
+      "ref_type": "artifact",
+      "revision_id": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+      "ref_type": "artifact",
+      "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+      "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+      "ref_type": "artifact",
+      "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.independent-harm-review",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/20",
+      "sha256": "527bbd603846ec3bfb949f9c73e50c7fdbd785acc3a35902ff4bbe1d496fccec",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "object_id": "urn:elba:v3:specification:final-engineering:v1",
+      "ref_type": "artifact",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/18/qualification-architecture",
+      "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+      "ref_type": "artifact",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+      "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+      "valid_time": null
+    }
+  ],
+  "environment_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:environment:round2-candidate",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/environment",
+    "sha256": "cab3c1102e05485165caf13f724777f0a4c7ad4a13a4d0fbfdbd9fd492f1f347",
+    "valid_time": null
+  },
+  "evidence_refs": [
+    {
+      "artifact_path_hint": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-reviewer-independence-matrix.json",
+      "ref_type": "artifact",
+      "revision_id": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+      "ref_type": "artifact",
+      "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+      "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+      "ref_type": "artifact",
+      "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.independent-harm-review",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/20",
+      "sha256": "527bbd603846ec3bfb949f9c73e50c7fdbd785acc3a35902ff4bbe1d496fccec",
+      "valid_time": null
+    }
+  ],
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.independent-harm-review"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "CANDIDATE_OR_SCOPE_CLAIM_IS_NOT_ACCEPTED; NO_OTHER_SCOPE_IS_CHANGED",
+      "finding_class": "CANDIDATE_NOT_GRANTED_OR_SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "independence_assessment_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:assessor:external:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/assessor_boundary",
+    "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+    "valid_time": null
+  },
+  "intended_use": {
+    "candidate_only": true,
+    "description": "Exact product/edition independent and harm review assessment",
+    "official_use_authorized": false
+  },
+  "issued_at": "2026-08-30T15:19:59Z",
+  "issuer_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:tool:architecture-conformance:v1",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/issuer",
+    "sha256": "bc609857c1611b7c3bcc87d36d0a594ec45fd04cd9bf052be5b1c0f9edd9abb5",
+    "valid_time": null
+  },
+  "known_limitations": [
+    "External assessor identity, independence, conflicts and qualification authority are unresolved in this round.",
+    "Mapped tests are synthetic, migration, nonofficial integration, deterministic or engineering-conformance evidence; they are not historical trajectory truth or calibrated probability.",
+    "The 23 candidate scopes are the strict union of the Final Specification and Round-2 Blueprint named scope sets; no scope is collapsed, no new primary family is created, and no authority is inferred."
+  ],
+  "limitations": [
+    "Q1 qualification, requalification, activation, official execution, Canon and publication are not authorized in the current round."
+  ],
+  "profile_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/profiles/profile-historiographical-product-f5c519a00da85bd2.json",
+    "object_id": "urn:elba:v3:qualification-profile:historiographical-product",
+    "ref_type": "object",
+    "revision_id": "eeaf5f367056446766cc2758150a10453ce708166efdb43060c0a6210a27fbee",
+    "schema_sha256": null,
+    "selector": null,
+    "sha256": "f5c519a00da85bd2357429bcacc23fac719f2811e41d9266ebde47afad3de9f0",
+    "valid_time": null
+  },
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.independent-harm-review"
+      },
+      "detection_evidence_refs": [
+        {
+          "artifact_path_hint": "src/python/elba_ehs/policy/harm.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/policy/harm.py",
+          "ref_type": "artifact",
+          "revision_id": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/__init__.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/__init__.py",
+          "ref_type": "artifact",
+          "revision_id": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/product.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/product.py",
+          "ref_type": "artifact",
+          "revision_id": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/publication.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/publication.py",
+          "ref_type": "artifact",
+          "revision_id": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/rendering.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/rendering.py",
+          "ref_type": "artifact",
+          "revision_id": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/__init__.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/__init__.py",
+          "ref_type": "artifact",
+          "revision_id": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/assignment.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/assignment.py",
+          "ref_type": "artifact",
+          "revision_id": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/disposition.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/disposition.py",
+          "ref_type": "artifact",
+          "revision_id": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/independence.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/independence.py",
+          "ref_type": "artifact",
+          "revision_id": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/red_team.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/red_team.py",
+          "ref_type": "artifact",
+          "revision_id": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/ehs/test_harm_review_gate.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_harm_review_gate.py",
+          "ref_type": "artifact",
+          "revision_id": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/ehs/test_structural_reviewer_independence.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_structural_reviewer_independence.py",
+          "ref_type": "artifact",
+          "revision_id": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+          "ref_type": "artifact",
+          "revision_id": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "ref_type": "artifact",
+          "revision_id": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+          "ref_type": "artifact",
+          "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+          "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+          "ref_type": "artifact",
+          "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.independent-harm-review",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/20",
+          "sha256": "527bbd603846ec3bfb949f9c73e50c7fdbd785acc3a35902ff4bbe1d496fccec",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ],
+      "trigger_condition": {
+        "any_exact_binding_changed": [
+          "subject",
+          "dependencies",
+          "environment",
+          "profile",
+          "scope",
+          "intended_use",
+          "criteria",
+          "evidence",
+          "test_evidence",
+          "assessor_and_authority",
+          "issuer",
+          "assumptions_and_uncertainty",
+          "claims",
+          "limitations",
+          "validity",
+          "issuance_and_status",
+          "failure_effects",
+          "suspension_conditions",
+          "revocation_conditions",
+          "supersession_conditions",
+          "requalification_triggers"
+        ]
+      },
+      "trigger_id": "historiographical-product.independent-harm-review.exact-binding-drift"
+    }
+  ],
+  "revision_id": "55c97e672bdbe777e1af49bd518f38f3bbe4da4a011ccfc0593f0b65fcbde34e",
+  "revocation_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "condition_id": "separately-authorized-revocation-of-this-exact-subject-scope"
+      },
+      "evidence_refs": []
+    }
+  ],
+  "scope": {
+    "family_id": "historiographical-product",
+    "primary_family": "Historiographical Product Qualification",
+    "scope_id": "historiographical-product.independent-harm-review",
+    "title": "Independent and harm review"
+  },
+  "status": "CANDIDATE",
+  "status_transition_refs": [
+    {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:qualification-transition:candidate-assembly",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/status_transition_boundary",
+      "sha256": "35e9e0aa380fdddb30627343fdef0d229d4a480677ec60f53254c238a782bd3c",
+      "valid_time": null
+    }
+  ],
+  "subject_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:qualification-subject:historiographical-product.independent-harm-review",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/subjects/20",
+    "sha256": "ac37163733c7f635c437637276c8351d0af2ac3ab4e0ac419bdf3b5a096ce440",
+    "valid_time": null
+  },
+  "supersession_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "condition_id": "explicit-exact-qualified-successor-only",
+        "inheritance": false
+      },
+      "evidence_refs": [],
+      "successor_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:qualification-successor:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/successor_boundary",
+        "sha256": "dd7db57126f5220b25c0660c057638a2016ac973ff6c85fac170c6b609e11090",
+        "valid_time": null
+      }
+    }
+  ],
+  "suspension_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "affected_scope": "historiographical-product.independent-harm-review",
+        "condition_id": "material-exact-binding-or-integrity-change"
+      },
+      "evidence_refs": [
+        {
+          "artifact_path_hint": "src/python/elba_ehs/policy/harm.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/policy/harm.py",
+          "ref_type": "artifact",
+          "revision_id": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/__init__.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/__init__.py",
+          "ref_type": "artifact",
+          "revision_id": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/product.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/product.py",
+          "ref_type": "artifact",
+          "revision_id": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/publication.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/publication.py",
+          "ref_type": "artifact",
+          "revision_id": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/products/rendering.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/products/rendering.py",
+          "ref_type": "artifact",
+          "revision_id": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/__init__.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/__init__.py",
+          "ref_type": "artifact",
+          "revision_id": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/assignment.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/assignment.py",
+          "ref_type": "artifact",
+          "revision_id": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/disposition.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/disposition.py",
+          "ref_type": "artifact",
+          "revision_id": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/independence.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/independence.py",
+          "ref_type": "artifact",
+          "revision_id": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_ehs/review/red_team.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_ehs/review/red_team.py",
+          "ref_type": "artifact",
+          "revision_id": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/ehs/test_harm_review_gate.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_harm_review_gate.py",
+          "ref_type": "artifact",
+          "revision_id": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/ehs/test_structural_reviewer_independence.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_structural_reviewer_independence.py",
+          "ref_type": "artifact",
+          "revision_id": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+          "ref_type": "artifact",
+          "revision_id": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-reviewer-independence-matrix.json",
+          "ref_type": "artifact",
+          "revision_id": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+          "ref_type": "artifact",
+          "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+          "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+          "ref_type": "artifact",
+          "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:historiographical-product.independent-harm-review",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/20",
+          "sha256": "527bbd603846ec3bfb949f9c73e50c7fdbd785acc3a35902ff4bbe1d496fccec",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ]
+    }
+  ],
+  "test_evidence_refs": [
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-test-execution:historiographical-product.independent-harm-review",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/20/executable_tests",
+      "sha256": "6baa6fa178c28b218ca4e3ac59f891b2d3e49e0a2fcd513467de4bf716a117a3",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/ehs/test_harm_review_gate.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_harm_review_gate.py",
+      "ref_type": "artifact",
+      "revision_id": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/ehs/test_structural_reviewer_independence.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/ehs/test_structural_reviewer_independence.py",
+      "ref_type": "artifact",
+      "revision_id": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+      "ref_type": "artifact",
+      "revision_id": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214",
+      "valid_time": null
+    }
+  ],
+  "uncertainty_quantification": {
+    "limitations": [
+      {
+        "limitation_id": "not-calibrated-historical-probability"
+      },
+      {
+        "limitation_id": "external-assessment-not-performed"
+      }
+    ],
+    "method_refs": [
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+        "valid_time": null
+      }
+    ],
+    "result_refs": [
+      {
+        "artifact_path_hint": "evidence/conformance/ehs-reviewer-independence-matrix.json",
+        "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-reviewer-independence-matrix.json",
+        "ref_type": "artifact",
+        "revision_id": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "a3350a1aece7018996f73527396a8a0d232d0022950f07160399ef3e6a9c5a49",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "evidence/conformance/ehs-workflow.json",
+        "object_id": "urn:elba:v3:artifact:evidence/conformance/ehs-workflow.json",
+        "ref_type": "artifact",
+        "revision_id": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "f9cd9a6de88518ade5ebc433c768f2d3e607b83ba5f50f3d99afc653c5c2a995",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "evidence/tests/nonofficial-e2e-summary.json",
+        "object_id": "urn:elba:v3:artifact:evidence/tests/nonofficial-e2e-summary.json",
+        "ref_type": "artifact",
+        "revision_id": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "a858afd50393310ed601b8b4cd6bb285d6fce4388bdbffb3cfb3546ed0b12c0f",
+        "valid_time": null
+      }
+    ],
+    "source_scope_authority_refs": [
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+        "valid_time": null
+      }
+    ],
+    "status": "ENGINEERING_EVIDENCE_ONLY"
+  },
+  "valid_from": "2026-08-30T15:19:59Z",
+  "valid_until": null,
+  "validity_event_refs": [
+    {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:qualification-validity:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/validity_boundary",
+      "sha256": "f5dd6917dd961e9f26874558499663e3e9b4ce20f165c973ceac602d366b6469",
+      "valid_time": null
+    }
+  ]
+}

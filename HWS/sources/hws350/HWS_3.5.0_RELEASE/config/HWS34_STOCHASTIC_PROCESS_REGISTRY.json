@@ -1,0 +1,153 @@
+{
+  "address_schema": "HWS-RNG-ADDRESS-1",
+  "model_version": "3.5.0",
+  "processes": {
+    "actors.choice": {
+      "coupling_class": "detailed_only",
+      "description": "Bounded-rational action selection primitive",
+      "detailed_federates": [
+        "ACTOR_DECISIONS"
+      ],
+      "primitive": "categorical_uniform",
+      "process_id": "actors.choice",
+      "required_when": "actors and decision federate exist",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "actors.observation": {
+      "coupling_class": "detailed_only",
+      "description": "Actor-local domestic and foreign observation error",
+      "detailed_federates": [
+        "PERCEPTION"
+      ],
+      "primitive": "normal",
+      "process_id": "actors.observation",
+      "required_when": "actors and perception federate exist",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "agriculture.harvest": {
+      "coupling_class": "detailed_only",
+      "description": "Country harvest disturbance",
+      "detailed_federates": [
+        "AGRICULTURE"
+      ],
+      "primitive": "normal",
+      "process_id": "agriculture.harvest",
+      "required_when": "agriculture federate executes",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "conflict.escalation": {
+      "coupling_class": "detailed_only",
+      "description": "Bilateral escalation disturbance",
+      "detailed_federates": [
+        "CONFLICT",
+        "MULTILATERAL_CONFLICT"
+      ],
+      "primitive": "normal",
+      "process_id": "conflict.escalation",
+      "required_when": "a conflict edge exists",
+      "rom_implemented": false,
+      "version": "2"
+    },
+    "contingency.hazard": {
+      "coupling_class": "detailed_only",
+      "description": "Configured exogenous-contingency hazard primitive",
+      "detailed_federates": [
+        "CONTINGENCY"
+      ],
+      "primitive": "uniform",
+      "process_id": "contingency.hazard",
+      "required_when": "a configured contingency is evaluated",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "economy.output": {
+      "coupling_class": "shared_exact",
+      "description": "Monthly country output innovation primitive",
+      "detailed_federates": [
+        "ECONOMY"
+      ],
+      "primitive": "normal",
+      "process_id": "economy.output",
+      "required_when": "economy federate executes",
+      "rom_implemented": true,
+      "version": "1"
+    },
+    "enterprise.innovation": {
+      "coupling_class": "detailed_only",
+      "description": "Firm-cohort innovation primitive",
+      "detailed_federates": [
+        "ENTERPRISE_MESO"
+      ],
+      "primitive": "normal",
+      "process_id": "enterprise.innovation",
+      "required_when": "enterprise cohorts exist",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "environment.weather": {
+      "coupling_class": "detailed_only",
+      "description": "Country weather anomaly innovation",
+      "detailed_federates": [
+        "ENVIRONMENT"
+      ],
+      "primitive": "normal",
+      "process_id": "environment.weather",
+      "required_when": "environment federate executes",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "finance.stress": {
+      "coupling_class": "shared_exact",
+      "description": "Monthly country financial-stress primitive",
+      "detailed_federates": [
+        "FINANCE"
+      ],
+      "primitive": "normal",
+      "process_id": "finance.stress",
+      "required_when": "finance federate executes",
+      "rom_implemented": true,
+      "version": "1"
+    },
+    "politics.transition_outcome": {
+      "coupling_class": "detailed_only",
+      "description": "Country political-transition outcome selection primitive",
+      "detailed_federates": [
+        "POLITICAL_TRANSITION"
+      ],
+      "primitive": "categorical_uniform",
+      "process_id": "politics.transition_outcome",
+      "required_when": "a political crisis resolves",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "technology.adoption": {
+      "coupling_class": "detailed_only",
+      "description": "Country-technology adoption disturbance",
+      "detailed_federates": [
+        "TECHNOLOGY"
+      ],
+      "primitive": "normal",
+      "process_id": "technology.adoption",
+      "required_when": "a technology catalog entry exists",
+      "rom_implemented": false,
+      "version": "1"
+    },
+    "technology.knowledge": {
+      "coupling_class": "detailed_only",
+      "description": "Country knowledge-stock innovation",
+      "detailed_federates": [
+        "TECHNOLOGY"
+      ],
+      "primitive": "normal",
+      "process_id": "technology.knowledge",
+      "required_when": "technology federate executes",
+      "rom_implemented": false,
+      "version": "1"
+    }
+  },
+  "registry_sha256": "bab28d3942a8930189ceb796d44e4603f500aed4012582646566026cd6e254e4",
+  "schema": "HWS34-STOCHASTIC-PROCESS-REGISTRY-1"
+}

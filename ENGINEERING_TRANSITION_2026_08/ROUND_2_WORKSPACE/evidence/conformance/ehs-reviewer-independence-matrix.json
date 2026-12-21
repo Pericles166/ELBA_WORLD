@@ -1,0 +1,658 @@
+{
+  "architecture_decisions": [
+    "DEC-ARCH-001",
+    "DEC-ARCH-011",
+    "DEC-ARCH-012",
+    "DEC-ARCH-013",
+    "DEC-ARCH-014",
+    "DEC-ARCH-015",
+    "DEC-ARCH-016",
+    "DEC-ARCH-017"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 17101,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_ehs_conformance_evidence.py",
+      "sha256": "36a9d281c6137db810111ec37a65977ea28f3ae6ad8d2fd75a83716bd8943947"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 568,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/__init__.py",
+        "sha256": "14bdcb4bf8aaf313382fd2a04050586b56e07afdb4e42993b04fb950a41667a1"
+      },
+      {
+        "bytes": 472,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/api/__init__.py",
+        "sha256": "f3bd1c7146e501e1648d46177d3bf72ba3447e461a87be47393809d338a9fd91"
+      },
+      {
+        "bytes": 18045,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/api/commands.py",
+        "sha256": "1e0b38bc9036f4ec89481e2086c52eeaaa6108def5a032fd6c3dd011dda55be3"
+      },
+      {
+        "bytes": 3285,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/api/observation_reader.py",
+        "sha256": "dbeb781da93c67c65623ae019135474e9f773c64bf5ab74c7c4bc85d86cee41c"
+      },
+      {
+        "bytes": 2368,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/api/queries.py",
+        "sha256": "91878aff0e0db834a7269d31c7edd5bf8fda0e721f783d9626a0a93d327f794d"
+      },
+      {
+        "bytes": 33364,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/api/workflow.py",
+        "sha256": "3cc599f54c0d95f048a9f9b7e11b1e0c3257eb87dc40c232a7357b5c9e71ff41"
+      },
+      {
+        "bytes": 641,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/catalog/__init__.py",
+        "sha256": "9827c554839d317683366bddbb017157b0ae85f722f0663f438c11122fb4e27d"
+      },
+      {
+        "bytes": 1947,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/catalog/citations.py",
+        "sha256": "4399dfa6d941b88a9ee7bd5577962408977333f4b3dde11aee296ab7eebe18db"
+      },
+      {
+        "bytes": 2463,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/catalog/evidence.py",
+        "sha256": "bbabf05972cd0ce9800cfc0f9fbf60619006867c4f573eed8fcb346c781030f3"
+      },
+      {
+        "bytes": 3317,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/catalog/observations.py",
+        "sha256": "381bf370106e8ea3b36cf9de42d47f8e858af60eb23b6caab0847deaff3d14aa"
+      },
+      {
+        "bytes": 3096,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/catalog/sources.py",
+        "sha256": "83aa9fe2e0e34a35bb42e7eaf399dc6e630a99708583b1fcc7b03f4c62b1cec1"
+      },
+      {
+        "bytes": 38798,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/catalog/store.py",
+        "sha256": "3620d0a31bb7e08e472622dd08a10c340b2d0589a5cb432c2cde1b7876239bcf"
+      },
+      {
+        "bytes": 469,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/claims/__init__.py",
+        "sha256": "c2a2b1d4807590ab471f8ee98342f591806e86479571d631e94b03bff07ba8dc"
+      },
+      {
+        "bytes": 2476,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/claims/claims.py",
+        "sha256": "e4baa05a100fac1867e8d3aafbf3d7295cf603ea110fa9657584a77941996f9c"
+      },
+      {
+        "bytes": 1317,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/claims/counterfactuals.py",
+        "sha256": "8529dcd5869483e6a872aaae509b24e7d291065fb3debf00a5d9d736a9bbb677"
+      },
+      {
+        "bytes": 1342,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/claims/explanations.py",
+        "sha256": "00f47fe24a90b7f5a37b577567c074955b082eb23d9ae8b371102cccac58b255"
+      },
+      {
+        "bytes": 1713,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/claims/links.py",
+        "sha256": "026922030e11972f58a7708450630602e7fb7ce3072c493781b495fcd621a49c"
+      },
+      {
+        "bytes": 570,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/cli.py",
+        "sha256": "3030b4f6b76afb354faf8906b7f3fe42eae1ff3658e047bad930ef8e23eb7a52"
+      },
+      {
+        "bytes": 10834,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/core.py",
+        "sha256": "3b4e98743ce45f80d35a177ec4a860275de56083a4a92842ae43f68d4f3c5ac8"
+      },
+      {
+        "bytes": 413,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/identity/__init__.py",
+        "sha256": "67b4c5b3cc1ea7592d330f85a73e0d1549c994688e71a34d2132a0e6cfbb4cfb"
+      },
+      {
+        "bytes": 2585,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/identity/agents.py",
+        "sha256": "20519f92c0f53a637c38f2e9f55acce8b21689e78af4aa0700d72bdaf89ec574"
+      },
+      {
+        "bytes": 726,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/identity/principals.py",
+        "sha256": "70b10cefbb9a0a87f72cfc0b046eb66c9e4208605733348a06713f8afc6661f1"
+      },
+      {
+        "bytes": 1450,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/identity/providers.py",
+        "sha256": "2058ce4472eab8b606efe8f71e41e8c7d8ecbe49a47e20207ba452a4f82b7bd7"
+      },
+      {
+        "bytes": 1899,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/identity/tools.py",
+        "sha256": "e078141144cb30d42a037213cfc9084c67b487ddd3aa95c9ccd93ded40008d68"
+      },
+      {
+        "bytes": 1174,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/__init__.py",
+        "sha256": "3d9edd7c5dd6e752583f528a48c4550b5effbe3d1cf4fcd4a2b680734c92add9"
+      },
+      {
+        "bytes": 6442,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/activity_plan.py",
+        "sha256": "bf96a7645854e90c682ad138483b2867261f0299e57d663f8b0ddefc1f9b1540"
+      },
+      {
+        "bytes": 20026,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/agent_executor.py",
+        "sha256": "94e094825df2b48b5683d44bf61dd9a7c11a6fe432c61885df8380a84ae9cbea"
+      },
+      {
+        "bytes": 1773,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/orchestrator.py",
+        "sha256": "8f6edc9ea2ef5fb47a06866788579293d51e09f88b1dffb6317ec243d552a23b"
+      },
+      {
+        "bytes": 6189,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/persistence.py",
+        "sha256": "1c6ccdb0b5b7c5fa9d796e8e435fb9cf6d4c924e0f51028a99f1463e74105f02"
+      },
+      {
+        "bytes": 5919,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/provider_registry.py",
+        "sha256": "98dd52cc1a29055d100be32a2260e19b8c46a63c77afbc8a45a743138c9fc575"
+      },
+      {
+        "bytes": 180,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/providers/__init__.py",
+        "sha256": "e1ed4541dba2ac730fad6893435cc6e0d54a7226e3b22ee38519ed28dc7947ed"
+      },
+      {
+        "bytes": 1190,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/providers/deterministic_test.py",
+        "sha256": "7894e712549a40a9ee7ec325b9f1dc732a91ee43f1c0eadfceb02ecda2c08d8e"
+      },
+      {
+        "bytes": 3662,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/providers/openai_responses.py",
+        "sha256": "ce3c79b8d1e40cff21d0a198df0edfe9179486a436c5c786ac9751b058225d39"
+      },
+      {
+        "bytes": 8201,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/queue.py",
+        "sha256": "6703dfc1734c01b23c717e9001253e5712502bb45a54cce21f9534025ecd7aa5"
+      },
+      {
+        "bytes": 1477,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/roles.py",
+        "sha256": "71dd94537b2043326946f070f238b2206ca2bf779e1f32d58daf30aa284d033e"
+      },
+      {
+        "bytes": 3042,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/orchestration/tool_policy.py",
+        "sha256": "0958b21a152db203a88972c8efe096f51f1b71d8b234f5be4b11a60dd5290f86"
+      },
+      {
+        "bytes": 345,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/permissions/__init__.py",
+        "sha256": "21b3078bacb361dcd9e74aecbde59b1629d07a8c7d432325af38d09739d285e9"
+      },
+      {
+        "bytes": 1821,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/permissions/authorization.py",
+        "sha256": "6eea97fbeafaf3679bdcb2fa7969fd7d6148defd0d24b516f30ae5d41b0f1ab5"
+      },
+      {
+        "bytes": 1760,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/permissions/capabilities.py",
+        "sha256": "29192c22830287f9fef739b7c566957d26f2ce1d6879f880a05c998c67ed7d09"
+      },
+      {
+        "bytes": 2921,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/permissions/policy.py",
+        "sha256": "4c8a545877bc34cf8bf3f3b3eaa181dd77708df36e9270b69e5776eb9ef7540e"
+      },
+      {
+        "bytes": 893,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/policy/__init__.py",
+        "sha256": "b40153472a83e7a1065eb2b5513df470b6bac03f5ee8b13b0f91c87c0989324e"
+      },
+      {
+        "bytes": 17109,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/policy/claim_policy.py",
+        "sha256": "ffff31a5ead0dd5dac607f3d2a4937a00871c1b57909a3c775975474c7a4b8ff"
+      },
+      {
+        "bytes": 7080,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/policy/harm.py",
+        "sha256": "1f2e4e390777649fa55db4d186956bd77d416e8a0b709937041da6617d64f802"
+      },
+      {
+        "bytes": 612,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/policy/retention.py",
+        "sha256": "16a50d89190df9bc512b86e88929e19ebb2c993d58d51b5f9a85760b0487c9a2"
+      },
+      {
+        "bytes": 359,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/products/__init__.py",
+        "sha256": "42e11db56f4c6ee46801183d0a4c70df45c698568cb9c44db5aa34806636724a"
+      },
+      {
+        "bytes": 2264,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/products/product.py",
+        "sha256": "1adeb658c068f70a3e7cc2a4390094f50ced8c82e21a1b20400380b9d2b34143"
+      },
+      {
+        "bytes": 2560,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/products/publication.py",
+        "sha256": "fb98542c8894e9e5fae62d71cafe1559ade977c93aac872faf86163cce20d292"
+      },
+      {
+        "bytes": 596,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/products/rendering.py",
+        "sha256": "28786597d4f9326f0db3b49f11b1e933cc9468ca1dab1bf0725bb67af143bade"
+      },
+      {
+        "bytes": 409,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/research/__init__.py",
+        "sha256": "b713f7462edb23c48a0c0191b69baa5b0b47cffebbca5960dc4fed8b285e9697"
+      },
+      {
+        "bytes": 2305,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/research/charters.py",
+        "sha256": "3065b6327786812de45e1c0ce14c19f28bc5933a519336357336c660d8b323a3"
+      },
+      {
+        "bytes": 1562,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/research/graph.py",
+        "sha256": "a78fe4739234f1e0511468306b16cd02b664dbad2e80f3dcad97fa014675ad68"
+      },
+      {
+        "bytes": 1389,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/research/hypotheses.py",
+        "sha256": "c7fa7c2d07c219f2ccef65f6041e8b45d89af6cbce1edb86af72be917a828190"
+      },
+      {
+        "bytes": 2527,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/research/questions.py",
+        "sha256": "7441c54d66e28e83acf70c6e46baacfd1e9110ecf226763e3aeb8765d07f42e9"
+      },
+      {
+        "bytes": 841,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/review/__init__.py",
+        "sha256": "5f9df6c84727ebc9fba8e8ddf95f76b768edd897edef08e94a7e21b49abd59b2"
+      },
+      {
+        "bytes": 7393,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/review/assignment.py",
+        "sha256": "e5ad3ee0cde1fc9188f778e6c7b16b0f7fad6f15835ae6043617eec52bc92f1f"
+      },
+      {
+        "bytes": 11776,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/review/disposition.py",
+        "sha256": "5c9110330bd7e2116b695b1effa01d3b4f8bd4f1fd86e33cab82b70d3bbb901a"
+      },
+      {
+        "bytes": 8051,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/review/independence.py",
+        "sha256": "90b9d041e3379cb9309cc81bb684c4700c4e5249920c805449d359ab550f8fd5"
+      },
+      {
+        "bytes": 1196,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/review/red_team.py",
+        "sha256": "51d7f5b92de39e0a9bae45febec5ea31427e8d14580711d5c939f1ae5915f819"
+      },
+      {
+        "bytes": 785,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/synthesis/__init__.py",
+        "sha256": "86afb2d04103742f68bccff5037e280411c2b814e507a7a75f13e548af7c5a2c"
+      },
+      {
+        "bytes": 18092,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/synthesis/dependency_invalidation.py",
+        "sha256": "4a87c788c9e52cca3b971f01c8d21f8e9692151e99d757f6301ab3043304d583"
+      },
+      {
+        "bytes": 3065,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/synthesis/revision.py",
+        "sha256": "6edf3292119539d57d265389a73f911a087efecc7ff7e6623ea0344b88b83bc2"
+      },
+      {
+        "bytes": 1706,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/synthesis/synthesis.py",
+        "sha256": "a99de8125f0d3f49a2b1f1b17a82cde78671704c5e0ad4e576919ab144e6ba7d"
+      },
+      {
+        "bytes": 665,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/validation/__init__.py",
+        "sha256": "3e835eb7ecb9e76b61aa16a9297ed857765740c827e4501190954d68b8b62d49"
+      },
+      {
+        "bytes": 1780,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/validation/invariants.py",
+        "sha256": "d1c8e12436e41c9956fcea732c9fed51af4192791117ff4e703c1bbf796ee2e6"
+      },
+      {
+        "bytes": 51570,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_ehs/validation/schemas.py",
+        "sha256": "d12aa7e2b1ebc93f295d05714f40e559c666b30512aeffd5fbe5eca04872aebe"
+      }
+    ],
+    "source_set_sha256": "28ece291320799d02dab626b1ea3028cdff18dd58d6bdfdfbc43eb6351df4af7",
+    "test_sources": [
+      {
+        "bytes": 49018,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/integration/ehs/test_governed_historiography_path.py",
+        "sha256": "49c6db34f0eef9f8fe05c7e24e00653b0a43d43064f783071b7520abb33290da"
+      },
+      {
+        "bytes": 52,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/__init__.py",
+        "sha256": "a6cd2221d5b0691172a1d1e6cac2eb49f31ce74414c989e55f0922bdeef7a1a1"
+      },
+      {
+        "bytes": 5539,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/fixtures.py",
+        "sha256": "d5872164f3e2d012081aa458bafa29b1be8df5ccf2a19dad4e6048f7cac582a1"
+      },
+      {
+        "bytes": 17012,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_agent_model_tool_provenance.py",
+        "sha256": "0ab165ec5b768244d4463fc251115acc29b3e111782a8b4b4ca65aed785fe2e3"
+      },
+      {
+        "bytes": 12206,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_canonical_contract_boundary.py",
+        "sha256": "962bbe4155da56a6cd90f4429e6f042fca2878bbcf194a7679a518e609522c54"
+      },
+      {
+        "bytes": 2887,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_canonical_observation_reader.py",
+        "sha256": "758d9604e7c149ee628281438749f7aff050fb119eb8b4d32e837677f5f1dd7a"
+      },
+      {
+        "bytes": 2675,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_claim_content_binding.py",
+        "sha256": "2d58e1e5a40def8e4cb80ac09db67c2f9ec5b30da121ac76c43e587d435a70d8"
+      },
+      {
+        "bytes": 3704,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_claim_policy_language.py",
+        "sha256": "e18b463d01e272d15afe28db52d2711c6f5490adff074692ef277ce1ae8a3704"
+      },
+      {
+        "bytes": 8000,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_command_canonical_boundary.py",
+        "sha256": "5f9c7219798aee3422c3fb8281afc5eebeccb731f259dd2307466b839aa18956"
+      },
+      {
+        "bytes": 16641,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_complete_workflow.py",
+        "sha256": "da3dc591a146fc8e176c91526b358b2a159e63157f83fff655b18ff6cca561bf"
+      },
+      {
+        "bytes": 5601,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_dependency_staleness_propagation.py",
+        "sha256": "ac615365764e342ce29853c24dcc662a0f7923c75ad23b36c01bef8af1556d40"
+      },
+      {
+        "bytes": 1095,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+        "sha256": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7"
+      },
+      {
+        "bytes": 2632,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_ehs_permissions_default_deny.py",
+        "sha256": "827b9baeca54e094360a3458f0c9b76c4e16fb9cae29effa573c6fe334964692"
+      },
+      {
+        "bytes": 764,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_ehs_static_dependency_has_no_hws_adapter.py",
+        "sha256": "8c9e6db9c5218f738a146aa256ed63e8da19b3444293f6b0f5c9810be2263af3"
+      },
+      {
+        "bytes": 1764,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_evidence_admission.py",
+        "sha256": "05b6a35619adeae31c704b76a1bb7f94b13c56dfc4ec2b9e734a18a89423e448"
+      },
+      {
+        "bytes": 3719,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_explanation_counterfactual.py",
+        "sha256": "2fa4b94be22f580b3c718e7d89a277fc28b8be60a3cfc2cd9fdfc02440498b0a"
+      },
+      {
+        "bytes": 5175,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_harm_review_gate.py",
+        "sha256": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d"
+      },
+      {
+        "bytes": 1985,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_immutable_submission.py",
+        "sha256": "e61f67bbe95187c77f9916154714105208f7bd7742b7510d0ac8cc7e7c1ea77f"
+      },
+      {
+        "bytes": 1334,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_query_staleness.py",
+        "sha256": "90905bbc5b2952be0ac7a1b6f64f237bd05e0cda0e09cf3d312a98148ebb7e50"
+      },
+      {
+        "bytes": 1243,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_research_question_lifecycle.py",
+        "sha256": "a8c8d35ea29ed366b3b5eff6fc7fce3d8fdea283bf769a7ac2dfa585b4b2b031"
+      },
+      {
+        "bytes": 4918,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_revision_supersession.py",
+        "sha256": "35f7e95d26ce72dc2117291df2a53d0034f0904f75570f4cae1372d5e5589893"
+      },
+      {
+        "bytes": 983,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_shared_contract_canonicalization.py",
+        "sha256": "75181476a26a2100565e3bd6c9e8a71ac5838bb606e59c8f22b080097958f322"
+      },
+      {
+        "bytes": 3261,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_source_observation_boundary.py",
+        "sha256": "5f60beb99cfb1018148235bafc89d98f3a41f6f25010a1f31844c322651c80ee"
+      },
+      {
+        "bytes": 3290,
+        "kind": "TEST_ARTIFACT",
+        "path": "tests/python/unit/ehs/test_structural_reviewer_independence.py",
+        "sha256": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac"
+      }
+    ],
+    "verification_result": {
+      "command": "python -m pytest tests/python/unit/ehs tests/python/integration/ehs -q -p no:cacheprovider --basetemp <SYSTEM_TEMP>",
+      "errors": 0,
+      "failed": 0,
+      "passed": 69,
+      "profile": "NONOFFICIAL_WP14_UNIT_AND_INTEGRATION",
+      "status": "PASS",
+      "volatile_test_output_embedded": false
+    }
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL_IMPLEMENTATION_EVIDENCE",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "official_run_performed": false,
+    "requalification_performed": false,
+    "simulation_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp14-ehs-complete",
+    "exact_predecessor_commit": "e82355c5f719f83084c0e02a2108c9f473372692",
+    "exact_predecessor_tag": "round2/wp13-observation-boundary-complete",
+    "predecessor_verified_as_ancestor": true
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp14:reviewer-independence:v1",
+  "gate_rule": "Only PASS satisfies a material official/public review gate; FAIL and UNRESOLVED fail closed.",
+  "matrix": [
+    {
+      "case": "DISTINCT_FROZEN_PACKET_NO_DECLARED_CONFLICT",
+      "expected": "PASS"
+    },
+    {
+      "case": "SAME_REVIEWER_AGENT_INSTANCE",
+      "expected": "FAIL"
+    },
+    {
+      "case": "SAME_REVIEWER_PRINCIPAL",
+      "expected": "FAIL"
+    },
+    {
+      "case": "SHARED_MUTABLE_SESSION",
+      "expected": "FAIL"
+    },
+    {
+      "case": "SHARED_MUTABLE_MEMORY_OR_SCRATCH",
+      "expected": "FAIL"
+    },
+    {
+      "case": "PACKET_HASH_OR_SUBMISSION_BINDING_MISMATCH",
+      "expected": "FAIL"
+    },
+    {
+      "case": "UNKNOWN_CONFLICT_DECLARATION",
+      "expected": "UNRESOLVED"
+    },
+    {
+      "case": "DIRECT_ORGANIZATIONAL_OR_PERSONNEL_CONFLICT",
+      "expected": "FAIL"
+    },
+    {
+      "case": "PROHIBITED_MODEL_OR_PROVIDER_OVERLAP",
+      "expected": "FAIL"
+    },
+    {
+      "case": "MISSING_INDEPENDENT_PERMISSION_OR_EXECUTION_PROVENANCE",
+      "expected": "UNRESOLVED"
+    }
+  ],
+  "schema": "ELBA-V3-EHS-REVIEWER-INDEPENDENCE-MATRIX-1",
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "structural_not_persona_only": true,
+  "title": "Structural reviewer-independence decision matrix",
+  "version": "1.0.0",
+  "work_package": "WP14"
+}

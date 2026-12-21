@@ -1,0 +1,31 @@
+{
+  "$schema": "../schemas/provenance.schema.json",
+  "artifact_id": "EUROPE1890-PROVENANCE-REGISTRY",
+  "artifact_version": "1.0.0",
+  "phase": "EP-1_PHASE_1",
+  "status": "EMPTY_BASELINE",
+  "created_on": "2026-08-13",
+  "authoritative_upstream": [
+    "PROJECT_CANON_CONTEXT.md@2026-08-13",
+    "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0",
+    "EUROPE_1890_ROADMAP_v2.0",
+    "EUROPE_1890_EP0_ARCHITECTURE_QUALIFICATION_v1.0",
+    "EUROPE_1890_WORK_HANDOFF_v1.0"
+  ],
+  "locator_policy": {
+    "precise_locator_precedence": true,
+    "precise_locator_types": [
+      "PAGE",
+      "FOLIO",
+      "LINE",
+      "ARTICLE",
+      "TABLE",
+      "MAP",
+      "RECORD_ID"
+    ],
+    "whole_item_allowed_only_when_no_finer_stable_locator_exists": true,
+    "whole_item_justification_required": true
+  },
+  "record_count": 0,
+  "records": []
+}

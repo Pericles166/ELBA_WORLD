@@ -1,0 +1,81 @@
+{
+  "schema": "EUROPE1890-CAMPAIGN-QUALIFICATION-ACCEPTANCE-1",
+  "project": "厄尔巴岛世界",
+  "generated_on": "2026-08-14T01:51:00+08:00",
+  "governance_decision": "ACCEPT",
+  "decision_authority": "PROJECT_AUTHOR",
+  "author_declaration": "正式授予 Europe-1890 Capability Pack v1.3.0 = CAMPAIGN_QUALIFIED",
+  "accepted_artifact": {
+    "product": "Europe-1890 Capability Pack",
+    "version": "1.3.0",
+    "status_after_acceptance": "CAMPAIGN_QUALIFIED",
+    "archive": {
+      "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0.zip",
+      "size_bytes": 18405321,
+      "sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+      "rebuild_prohibited_for_status_promotion": true
+    },
+    "detached_manifest": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.0.json",
+      "sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee"
+    },
+    "packaging_audit": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.0.json",
+      "sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5"
+    },
+    "continuation_checkpoint": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_CONTINUATION_CHECKPOINT_1.3.0.json",
+      "sha256": "79141b02f48469cb084f21f86e74dc0d56434d501d86af4cd8dc8404ea6b993a"
+    },
+    "main_governance_review": {
+      "filename": "EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0_GOVERNANCE_REVIEW.json",
+      "sha256": "79517af5be99881a25afc16a209c29feb4f5d7a1f6fba1ea7f48edbedd03ce5e",
+      "recommendation": "GRANT_CAMPAIGN_QUALIFIED"
+    }
+  },
+  "authority_semantics": {
+    "granted_to": "THE IDENTIFIED CAPABILITY PACK ARTIFACT",
+    "not_granted_to": [
+      "assistant",
+      "Work",
+      "any account",
+      "any model instance"
+    ],
+    "meaning": "The author has granted campaign qualification status to the exact sealed Europe-1890 Capability Pack v1.3.0 archive identified by SHA-256."
+  },
+  "core_binding": {
+    "HWS_3.5.0_status": "FROZEN AUTHORITATIVE CORE",
+    "HWS_3.5.0_archive_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+  },
+  "scope_of_acceptance": {
+    "granted": [
+      "Use of the exact v1.3.0 Capability Pack as the qualified Europe-1890 campaign dependency",
+      "Proceeding to Day-0 Actual Realization Preparation",
+      "Proceeding to pre-launch engineering and validation"
+    ],
+    "not_granted": [
+      "Actual 1891+ project simulation",
+      "Day-1 launch",
+      "Canonical actual realization execution",
+      "Canonical Freeze",
+      "Automatic Canon status for any future simulation output",
+      "Modification of Foundational Canon",
+      "Modification of frozen Day-0 hard state",
+      "Modification of HWS 3.5.0 Core"
+    ]
+  },
+  "current_project_boundary": {
+    "Capability_Pack": "CAMPAIGN_QUALIFIED",
+    "Day0_Actual_Realization_Preparation": "AUTHORIZED_TO_BEGIN",
+    "Day1_Launch": "NOT_AUTHORIZED",
+    "Simulation_1891_plus": "NOT_STARTED",
+    "Canonical_Freeze": "DISABLED"
+  },
+  "promotion_rule": {
+    "archive_bytes_are_authoritative": true,
+    "new_zip_required": false,
+    "status_promotion_by_rebuild": false,
+    "governance_record_binds_existing_sha256": true
+  },
+  "next_governance_gate": "EUROPE-1890 DAY-1 LAUNCH PACKAGE READY / PRE-LAUNCH GOVERNANCE REVIEW"
+}

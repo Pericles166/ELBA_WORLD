@@ -1,0 +1,11 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Views.SourcesObservationsView" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls" AutomationProperties.Name="Sources access observations custody and evidence admission">
+  <Grid Margin="12"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <controls:DomainPageHeader/>
+    <ItemsControl Grid.Row="1" ItemsSource="{Binding DomainSections}" AutomationProperties.Name="Source and observation sections"/>
+    <Grid Grid.Row="2"><Grid.ColumnDefinitions><ColumnDefinition Width="2*"/><ColumnDefinition/></Grid.ColumnDefinitions>
+      <GroupBox Header="Sources, access events, and observations"><DataGrid ItemsSource="{Binding Items}" AutoGenerateColumns="True" IsReadOnly="True" AutomationProperties.Name="Observation custody equivalent table"/></GroupBox>
+      <StackPanel Grid.Column="1" Margin="8,0,0,0"><GroupBox Header="Evidence admission boundary"><TextBlock Text="Observation is not evidence until a separately governed admission record binds source, selector, custody, limitations, and uncertainty." TextWrapping="Wrap"/></GroupBox><controls:ArtifactRefLink Margin="0,8,0,0"/><controls:IntegrityBadge Margin="0,8,0,0"/></StackPanel>
+    </Grid>
+    <controls:CommandBoundaryPanel Grid.Row="3"/>
+  </Grid>
+</UserControl>

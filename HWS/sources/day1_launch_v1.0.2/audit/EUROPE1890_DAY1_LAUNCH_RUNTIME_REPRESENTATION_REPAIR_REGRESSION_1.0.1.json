@@ -1,0 +1,495 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-RUNTIME-REPRESENTATION-REPAIR-REGRESSION",
+  "artifact_version": "1.0.1",
+  "bridge": {
+    "canonical_json_byte_equivalent": true,
+    "canonical_json_sha256": "16535484e795547080bc169d1ce0e3bf0b70ab8bd310e7cc78329fa27cc66831",
+    "descriptor_count": 31,
+    "execution_id": "7eae94bce94d91636763640e9487691ea0c44707f1e1f0295daa323db9b492d7",
+    "execution_id_unchanged": true,
+    "normalized_path_count": 62,
+    "normalized_paths": [
+      "federates[0].contract.reads",
+      "federates[0].contract.writes",
+      "federates[1].contract.reads",
+      "federates[1].contract.writes",
+      "federates[2].contract.reads",
+      "federates[2].contract.writes",
+      "federates[3].contract.reads",
+      "federates[3].contract.writes",
+      "federates[4].contract.reads",
+      "federates[4].contract.writes",
+      "federates[5].contract.reads",
+      "federates[5].contract.writes",
+      "federates[6].contract.reads",
+      "federates[6].contract.writes",
+      "federates[7].contract.reads",
+      "federates[7].contract.writes",
+      "federates[8].contract.reads",
+      "federates[8].contract.writes",
+      "federates[9].contract.reads",
+      "federates[9].contract.writes",
+      "federates[10].contract.reads",
+      "federates[10].contract.writes",
+      "federates[11].contract.reads",
+      "federates[11].contract.writes",
+      "federates[12].contract.reads",
+      "federates[12].contract.writes",
+      "federates[13].contract.reads",
+      "federates[13].contract.writes",
+      "federates[14].contract.reads",
+      "federates[14].contract.writes",
+      "federates[15].contract.reads",
+      "federates[15].contract.writes",
+      "federates[16].contract.reads",
+      "federates[16].contract.writes",
+      "federates[17].contract.reads",
+      "federates[17].contract.writes",
+      "federates[18].contract.reads",
+      "federates[18].contract.writes",
+      "federates[19].contract.reads",
+      "federates[19].contract.writes",
+      "federates[20].contract.reads",
+      "federates[20].contract.writes",
+      "federates[21].contract.reads",
+      "federates[21].contract.writes",
+      "federates[22].contract.reads",
+      "federates[22].contract.writes",
+      "federates[23].contract.reads",
+      "federates[23].contract.writes",
+      "federates[24].contract.reads",
+      "federates[24].contract.writes",
+      "federates[25].contract.reads",
+      "federates[25].contract.writes",
+      "federates[26].contract.reads",
+      "federates[26].contract.writes",
+      "federates[27].contract.reads",
+      "federates[27].contract.writes",
+      "federates[28].contract.reads",
+      "federates[28].contract.writes",
+      "federates[29].contract.reads",
+      "federates[29].contract.writes",
+      "federates[30].contract.reads",
+      "federates[30].contract.writes"
+    ],
+    "raw_representation_mismatch_detected": true
+  },
+  "environment": {
+    "machine": "x86_64",
+    "numpy_version": "2.3.5",
+    "operating_platform": "Linux-6.18.35-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python_implementation": "CPython",
+    "python_version": "3.12.13",
+    "python_version_full": "3.12.13 (main, Aug  7 2026, 02:25:39) [Clang 22.1.3 ]"
+  },
+  "frozen_input_hashes_after": {
+    "checkpoint": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+    "day0_state": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+    "launch_config": "e4e5ff329789c18abc6f026b704d7363c8e2d8141e882f642ac4e83a42788b9e"
+  },
+  "frozen_input_hashes_before": {
+    "checkpoint": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+    "day0_state": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+    "launch_config": "e4e5ff329789c18abc6f026b704d7363c8e2d8141e882f642ac4e83a42788b9e"
+  },
+  "generated_on": "2026-08-14",
+  "hws_execution_id": "7eae94bce94d91636763640e9487691ea0c44707f1e1f0295daa323db9b492d7",
+  "launch_config_sha256": "e4e5ff329789c18abc6f026b704d7363c8e2d8141e882f642ac4e83a42788b9e",
+  "negative_control_count": 14,
+  "negative_control_rejected_count": 14,
+  "negative_controls": [
+    {
+      "control_id": "R-N01",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].name",
+      "status": "PASS_REJECTED",
+      "title": "federate name changed"
+    },
+    {
+      "control_id": "R-N02",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].class",
+      "status": "PASS_REJECTED",
+      "title": "federate order changed"
+    },
+    {
+      "control_id": "R-N03",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].cadence_months",
+      "status": "PASS_REJECTED",
+      "title": "cadence changed"
+    },
+    {
+      "control_id": "R-N04",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].module",
+      "status": "PASS_REJECTED",
+      "title": "module changed"
+    },
+    {
+      "control_id": "R-N05",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].class",
+      "status": "PASS_REJECTED",
+      "title": "class changed"
+    },
+    {
+      "control_id": "R-N06",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].implementation_module_sha256",
+      "status": "PASS_REJECTED",
+      "title": "implementation module hash changed"
+    },
+    {
+      "control_id": "R-N07",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].implementation_runtime_sha256",
+      "status": "PASS_REJECTED",
+      "title": "implementation runtime hash changed"
+    },
+    {
+      "control_id": "R-N08",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].contract.reads",
+      "status": "PASS_REJECTED",
+      "title": "reads member changed"
+    },
+    {
+      "control_id": "R-N09",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].contract.writes",
+      "status": "PASS_REJECTED",
+      "title": "writes member changed"
+    },
+    {
+      "control_id": "R-N10",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].contract.reads",
+      "status": "PASS_REJECTED",
+      "title": "reads member added"
+    },
+    {
+      "control_id": "R-N11",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].contract.writes",
+      "status": "PASS_REJECTED",
+      "title": "writes member removed"
+    },
+    {
+      "control_id": "R-N12",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].contract.stochastic_entities",
+      "status": "PASS_REJECTED",
+      "title": "stochastic_entities changed"
+    },
+    {
+      "control_id": "R-N13",
+      "evidence": "RuntimeRepresentationError: runtime descriptor mismatch at federates[0].contract.canonical_status",
+      "status": "PASS_REJECTED",
+      "title": "canonical_status changed"
+    },
+    {
+      "control_id": "R-N14",
+      "evidence": "RuntimeRepresentationError: unapproved contract container representation at federates[0].contract.reads",
+      "status": "PASS_REJECTED",
+      "title": "unapproved runtime list container"
+    }
+  ],
+  "official_boundary": {
+    "actual_project_event_count": 0,
+    "actual_project_tick_count": 0,
+    "canonical_freeze": "DISABLED",
+    "checkpoint_event_count": 0,
+    "historical_events_generated": 0,
+    "scheduler_constructed": false,
+    "scheduler_invoked": false,
+    "simulation_1891_plus": "NOT_STARTED",
+    "state_time": "1890-12-31T23:59:59"
+  },
+  "positive_checks": {
+    "all_descriptors_pass": true,
+    "canonical_json_byte_and_semantic_equivalence": true,
+    "descriptor_count": 31,
+    "execution_id_unchanged": true,
+    "raw_list_tuple_mismatch_detected_and_classified": true,
+    "stored_descriptors_not_replaced_wholesale": true
+  },
+  "predecessor_launch_package_sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b",
+  "repair_authorization_sha256": "54ec43f45b548d2d006faca4b5ecd2d12391434b83a68aad32f13d66edac7917",
+  "repair_scope": "JSON_LIST_TO_RUNTIME_TUPLE_ONLY_FOR_CONTRACT_READS_AND_WRITES",
+  "runtime_implementation_hash_match_count": 31,
+  "runtime_implementation_hashes": [
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "e1c0f888c7603335a70811d6d4a66e060ab93900739fb795a989178906e75d6f",
+      "module_sha256_runtime": "e1c0f888c7603335a70811d6d4a66e060ab93900739fb795a989178906e75d6f",
+      "name": "PEACE_IMPLEMENTATION",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "1d56004eb178c2498bb45343dd84e8c8a08a8e69b01d779130ae3a5904b7bbc5",
+      "runtime_sha256_runtime": "1d56004eb178c2498bb45343dd84e8c8a08a8e69b01d779130ae3a5904b7bbc5"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "16b08afa9647d082d3c3639139ee7977fce7cd64219a1d41c1c47076a319f33e",
+      "module_sha256_runtime": "16b08afa9647d082d3c3639139ee7977fce7cd64219a1d41c1c47076a319f33e",
+      "name": "ENVIRONMENT",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "318f49a9ac2ee6a07c00e95db08a433f3c8668ed6a07a0a2ae259dbe61966524",
+      "runtime_sha256_runtime": "318f49a9ac2ee6a07c00e95db08a433f3c8668ed6a07a0a2ae259dbe61966524"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4bde95fc9db226269e695f31d7edffb00432c8bc4ba8015ff6b91c7909bc7342",
+      "module_sha256_runtime": "4bde95fc9db226269e695f31d7edffb00432c8bc4ba8015ff6b91c7909bc7342",
+      "name": "AGRICULTURE",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "bf2dbb392b0261310595c19d3114b993e52f1579defdf544d325072ed6ee0029",
+      "runtime_sha256_runtime": "bf2dbb392b0261310595c19d3114b993e52f1579defdf544d325072ed6ee0029"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "f82543e8a857cd8d0cc22928f24248fd5393509cfefc89ea3cfac837076e3fb1",
+      "module_sha256_runtime": "f82543e8a857cd8d0cc22928f24248fd5393509cfefc89ea3cfac837076e3fb1",
+      "name": "HEALTH",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "62b31c22a6dfdcefc36435156e7d568624761a6bb83186c92b5224acd847aa4a",
+      "runtime_sha256_runtime": "62b31c22a6dfdcefc36435156e7d568624761a6bb83186c92b5224acd847aa4a"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "1a2115cd7cba589c715f1ab91bfa85a0527572519db97d11f4bb4160972bebba",
+      "module_sha256_runtime": "1a2115cd7cba589c715f1ab91bfa85a0527572519db97d11f4bb4160972bebba",
+      "name": "DEMOGRAPHY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "2835d85ae7c2554c8ca20cf846370aa9ca0fa9fd301f1b27d300a2e3c7d9ac0f",
+      "runtime_sha256_runtime": "2835d85ae7c2554c8ca20cf846370aa9ca0fa9fd301f1b27d300a2e3c7d9ac0f"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "f18b2b58e5c3982d9b6415988b112e57f9ddce6c4d63c8b9b425acfd05344019",
+      "module_sha256_runtime": "f18b2b58e5c3982d9b6415988b112e57f9ddce6c4d63c8b9b425acfd05344019",
+      "name": "MIGRATION",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "4a9723413b355fdb8b4a236d15b97d62bc99c2a6c86ba42909de0098a923e097",
+      "runtime_sha256_runtime": "4a9723413b355fdb8b4a236d15b97d62bc99c2a6c86ba42909de0098a923e097"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "51e934a745262369f6ecc9a9c9c58d6ad0e285a07a5c37340bb3f7569e50dfbd",
+      "module_sha256_runtime": "51e934a745262369f6ecc9a9c9c58d6ad0e285a07a5c37340bb3f7569e50dfbd",
+      "name": "EDUCATION",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "ace721db48e81c2bd7dea993a8d6e4a84c059b485c53734dc44e3ee400daa55b",
+      "runtime_sha256_runtime": "ace721db48e81c2bd7dea993a8d6e4a84c059b485c53734dc44e3ee400daa55b"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "f9a61c5a2da15c80faa657c3dd21420f9bbf3b1622189569385ec209f818b04b",
+      "module_sha256_runtime": "f9a61c5a2da15c80faa657c3dd21420f9bbf3b1622189569385ec209f818b04b",
+      "name": "TECHNOLOGY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "06e5ea19b3c20bca73114a786a8202f9a0c36ff752a044714fd78e96c5b7ffda",
+      "runtime_sha256_runtime": "06e5ea19b3c20bca73114a786a8202f9a0c36ff752a044714fd78e96c5b7ffda"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "56599f29d89cdfac398e25cf182671adf5e4a5439e705a99804c3e9e6c16e375",
+      "module_sha256_runtime": "56599f29d89cdfac398e25cf182671adf5e4a5439e705a99804c3e9e6c16e375",
+      "name": "INFRASTRUCTURE",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "05ce570dccafc769abbdee243ca399f1d791db607f6c3e272a9b58dbbb9d2b55",
+      "runtime_sha256_runtime": "05ce570dccafc769abbdee243ca399f1d791db607f6c3e272a9b58dbbb9d2b55"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "000c8a8d6656b6eb2dcd05ddda5412d70f277f4df34a5a15dd976973ea9262c6",
+      "module_sha256_runtime": "000c8a8d6656b6eb2dcd05ddda5412d70f277f4df34a5a15dd976973ea9262c6",
+      "name": "ENERGY_RESOURCES",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "3879e077a39b08b7651fbdce7635e2c676699bef5156180ff9d46aadf893cb87",
+      "runtime_sha256_runtime": "3879e077a39b08b7651fbdce7635e2c676699bef5156180ff9d46aadf893cb87"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "0fbe0fa66514f22120a51494d97280376f5c8eec399491671c3e0ac10b4d29d4",
+      "module_sha256_runtime": "0fbe0fa66514f22120a51494d97280376f5c8eec399491671c3e0ac10b4d29d4",
+      "name": "INDUSTRY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "1486589da5b7037ce144f021a1fb3648035d63d12c48eaff6473b478a0c66826",
+      "runtime_sha256_runtime": "1486589da5b7037ce144f021a1fb3648035d63d12c48eaff6473b478a0c66826"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "089b1ed399d3e0d0cb73490bb1f5950fb5cb35b5914079ec17390727ffcd8118",
+      "module_sha256_runtime": "089b1ed399d3e0d0cb73490bb1f5950fb5cb35b5914079ec17390727ffcd8118",
+      "name": "ECONOMY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "372e74f4317204b40f4fcaec11701f51a382a3994732a3fd01c169e24e81abfb",
+      "runtime_sha256_runtime": "372e74f4317204b40f4fcaec11701f51a382a3994732a3fd01c169e24e81abfb"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "2f17aa3b2d5081f6d9450c2bb878d0188b423076089694a16993b40b93807fa2",
+      "module_sha256_runtime": "2f17aa3b2d5081f6d9450c2bb878d0188b423076089694a16993b40b93807fa2",
+      "name": "LABOR",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "af0debdccc7844f84298b259a331237fb2086eddf6f47ff306661f8197df0c2e",
+      "runtime_sha256_runtime": "af0debdccc7844f84298b259a331237fb2086eddf6f47ff306661f8197df0c2e"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "2db1fd33ad63c33e04b75099cc4852df79a5a17c1b6f65df433ae21b954021fe",
+      "module_sha256_runtime": "2db1fd33ad63c33e04b75099cc4852df79a5a17c1b6f65df433ae21b954021fe",
+      "name": "TRADE",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "ce1379b38629f0f11b72755cda95df835f5dd5dcfaffdd4e642591a8211c0183",
+      "runtime_sha256_runtime": "ce1379b38629f0f11b72755cda95df835f5dd5dcfaffdd4e642591a8211c0183"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+      "module_sha256_runtime": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+      "name": "FINANCE",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "8dee14d704c2d59d3f5fd49580b5096238348bc02a7c2176108dfe532dc52cec",
+      "runtime_sha256_runtime": "8dee14d704c2d59d3f5fd49580b5096238348bc02a7c2176108dfe532dc52cec"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "1caf9cbfca533811dd43ea5d3838076e52bbf025f9cb9cf82799ac8e7db10afc",
+      "module_sha256_runtime": "1caf9cbfca533811dd43ea5d3838076e52bbf025f9cb9cf82799ac8e7db10afc",
+      "name": "FISCAL",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "2a25ce6647431ff4be750ff8c7543e8f3890d0cb5b33ae00aedd7dfd373bdda7",
+      "runtime_sha256_runtime": "2a25ce6647431ff4be750ff8c7543e8f3890d0cb5b33ae00aedd7dfd373bdda7"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "1a3fef9601f7717e6596fe3f5771415fb74b75839840035963e5a460124f071d",
+      "module_sha256_runtime": "1a3fef9601f7717e6596fe3f5771415fb74b75839840035963e5a460124f071d",
+      "name": "SOCIAL",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "af736e89ea68f6a4f26628a5417a8d3e6a8cdb774e519f0417482a8c225a27f3",
+      "runtime_sha256_runtime": "af736e89ea68f6a4f26628a5417a8d3e6a8cdb774e519f0417482a8c225a27f3"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "a768e71f819936f37e2dfc6cfc9dff7cd03bfa6f96fcee6bcf5c52c67793504f",
+      "module_sha256_runtime": "a768e71f819936f37e2dfc6cfc9dff7cd03bfa6f96fcee6bcf5c52c67793504f",
+      "name": "CULTURE_INFO",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "9a21d4829a3d463c86b9fbe31a498a201d4cadf21e01d113bd0c09e8571b61ff",
+      "runtime_sha256_runtime": "9a21d4829a3d463c86b9fbe31a498a201d4cadf21e01d113bd0c09e8571b61ff"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+      "module_sha256_runtime": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+      "name": "PERCEPTION",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "8798e415b5ae1be967bc1b75f2ae07ad5543d34f672a06d091488876e404ab0d",
+      "runtime_sha256_runtime": "8798e415b5ae1be967bc1b75f2ae07ad5543d34f672a06d091488876e404ab0d"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "6402d5da844cca571deab6c4af0b7c74117638537b5bda0446bedf69beb16bae",
+      "module_sha256_runtime": "6402d5da844cca571deab6c4af0b7c74117638537b5bda0446bedf69beb16bae",
+      "name": "ACTOR_DECISIONS",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "26a85bb0dc2da33ecc53a007f6d8a18b0158d46333e8c755d53f0c98314c85f6",
+      "runtime_sha256_runtime": "26a85bb0dc2da33ecc53a007f6d8a18b0158d46333e8c755d53f0c98314c85f6"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+      "module_sha256_runtime": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+      "name": "INSTITUTION_PROPOSAL",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "528f264c4c222008cfc8ee56f1895a05ad70e0561a905594bee0738e19aec355",
+      "runtime_sha256_runtime": "528f264c4c222008cfc8ee56f1895a05ad70e0561a905594bee0738e19aec355"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+      "module_sha256_runtime": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+      "name": "INSTITUTION_PROCEDURE",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "f794c660772bf51a57a0c6e3d4e4da5ddd101f4f74697658b31e0b63bba1afb4",
+      "runtime_sha256_runtime": "f794c660772bf51a57a0c6e3d4e4da5ddd101f4f74697658b31e0b63bba1afb4"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+      "module_sha256_runtime": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+      "name": "AUTHORIZED_ACTION_EXECUTION",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "e9f4d1932c51f930607af41fc65e0b95184b3cc7667c4be8ea81157d410d3e69",
+      "runtime_sha256_runtime": "e9f4d1932c51f930607af41fc65e0b95184b3cc7667c4be8ea81157d410d3e69"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+      "module_sha256_runtime": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f",
+      "name": "EUROPE1890_AUTHORITY_GUARD",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "553cc820f93877cf81574b0cfa3c4ca59297fde46faaac2da5a32569e3b6dfca",
+      "runtime_sha256_runtime": "553cc820f93877cf81574b0cfa3c4ca59297fde46faaac2da5a32569e3b6dfca"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "738e035195eca3186da944d39f1263ee2c8885e6ae8a7033de1f67aefa844481",
+      "module_sha256_runtime": "738e035195eca3186da944d39f1263ee2c8885e6ae8a7033de1f67aefa844481",
+      "name": "POLITICS",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "759cdb02545019b40af97a42d912f638d3ecbf0b9bc987de5d93be2e7937921a",
+      "runtime_sha256_runtime": "759cdb02545019b40af97a42d912f638d3ecbf0b9bc987de5d93be2e7937921a"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "362661ef6e9737353d489fb867594aa2ec80610a853e834e4428cd75c998ea92",
+      "module_sha256_runtime": "362661ef6e9737353d489fb867594aa2ec80610a853e834e4428cd75c998ea92",
+      "name": "POLITICAL_TRANSITION",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "39e9974dca2911743e0724956c2bde3062d04ee56c527583ad7fe28c552d83d9",
+      "runtime_sha256_runtime": "39e9974dca2911743e0724956c2bde3062d04ee56c527583ad7fe28c552d83d9"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "1f036ca01c099797426caaf263a1cc89d68ec0bce926baf4f042432503a24f90",
+      "module_sha256_runtime": "1f036ca01c099797426caaf263a1cc89d68ec0bce926baf4f042432503a24f90",
+      "name": "MULTILATERAL_DIPLOMACY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "884daf2f6fdd0b00b7a5bd572dc22bfeff5dc482bfa39261d65497c57343fa56",
+      "runtime_sha256_runtime": "884daf2f6fdd0b00b7a5bd572dc22bfeff5dc482bfa39261d65497c57343fa56"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "1f036ca01c099797426caaf263a1cc89d68ec0bce926baf4f042432503a24f90",
+      "module_sha256_runtime": "1f036ca01c099797426caaf263a1cc89d68ec0bce926baf4f042432503a24f90",
+      "name": "MULTILATERAL_CONFLICT",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "76ef04a9e3f3d9e0f11ed56542782cd351ab0885f72f7f5ce4677741202a8adf",
+      "runtime_sha256_runtime": "76ef04a9e3f3d9e0f11ed56542782cd351ab0885f72f7f5ce4677741202a8adf"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "a4d13c9c58b73f683b10b57a661e0a8ce71cc255bb3bae1f4b1470bc1796176b",
+      "module_sha256_runtime": "a4d13c9c58b73f683b10b57a661e0a8ce71cc255bb3bae1f4b1470bc1796176b",
+      "name": "INTERNATIONAL_ORDER",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "102e2d6f6d7aecac3936d675d3fa0a86978002ac9b931de6fdda99d8a706ec07",
+      "runtime_sha256_runtime": "102e2d6f6d7aecac3936d675d3fa0a86978002ac9b931de6fdda99d8a706ec07"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "c9fe612a238eacdd30445129d5e0c68d2ebe01142e561ea2fdb4a777bdd32276",
+      "module_sha256_runtime": "c9fe612a238eacdd30445129d5e0c68d2ebe01142e561ea2fdb4a777bdd32276",
+      "name": "MILITARY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "a3d6662f49a179c82f63ad532a4977fac524922120e1cbf158548c47c964b6aa",
+      "runtime_sha256_runtime": "a3d6662f49a179c82f63ad532a4977fac524922120e1cbf158548c47c964b6aa"
+    },
+    {
+      "module_hash_match": true,
+      "module_sha256_expected": "b19e80f0be7577105aff44a9d610a54861459f9dc2e1810f434ca2feeea6edcb",
+      "module_sha256_runtime": "b19e80f0be7577105aff44a9d610a54861459f9dc2e1810f434ca2feeea6edcb",
+      "name": "CONTINGENCY",
+      "runtime_hash_match": true,
+      "runtime_sha256_expected": "2f742b09594b443180278603908a9edfc0bf3e1b767c8e2f77a0e64637c7db68",
+      "runtime_sha256_runtime": "2f742b09594b443180278603908a9edfc0bf3e1b767c8e2f77a0e64637c7db68"
+    }
+  ],
+  "runtime_module_hash_match_count": 31,
+  "schema": "EUROPE1890-DAY1-LAUNCH-RUNTIME-REPRESENTATION-REPAIR-REGRESSION-1",
+  "status": "PASS_TARGETED_RUNTIME_REPRESENTATION_REPAIR_REGRESSION",
+  "technical_failure_evidence_sha256": "5b88b9888b9558789333dede6dcfd6f22307c10f237fbe90c04374ae38cda6a1"
+}

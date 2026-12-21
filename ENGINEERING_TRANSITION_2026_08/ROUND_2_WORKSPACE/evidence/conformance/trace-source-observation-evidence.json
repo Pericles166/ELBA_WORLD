@@ -1,0 +1,217 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP13-A01",
+      "statement": "Only committed world traces can materialize historically situated sources.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_source_observation_evidence_chain.py",
+        "tests/python/unit/world/test_source_suppression_and_access.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/long_horizon/test_century_process_and_archive_continuity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP13-A02",
+      "statement": "Suppression, destruction, custody, observer access, redaction and information cutoffs remain explicit.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_source_observation_evidence_chain.py",
+        "tests/python/unit/world/test_source_suppression_and_access.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/long_horizon/test_century_process_and_archive_continuity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP13-A03",
+      "statement": "Runtime diagnostics cannot masquerade as ordinary historical sources or evidence.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_source_observation_evidence_chain.py",
+        "tests/python/unit/world/test_source_suppression_and_access.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/long_horizon/test_century_process_and_archive_continuity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP13-A04",
+      "statement": "EHS receives a capability-minimal observation reader with no world-truth repository.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_source_observation_evidence_chain.py",
+        "tests/python/unit/world/test_source_suppression_and_access.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/long_horizon/test_century_process_and_archive_continuity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP13-A05",
+      "statement": "The eight approved clocks remain separately typed without a current_month aggregate.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_source_observation_evidence_chain.py",
+        "tests/python/unit/world/test_source_suppression_and_access.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/long_horizon/test_century_process_and_archive_continuity.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-001",
+    "DEC-ARCH-002",
+    "DEC-ARCH-006",
+    "DEC-ARCH-011",
+    "DEC-ARCH-012",
+    "DEC-ARCH-015",
+    "DEC-ARCH-016"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 4652,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/traces.py",
+        "sha256": "dba50ca67f274030f86b73ea3861a0c4ec74c4c45c8c719b60a0da10ab30d246"
+      },
+      {
+        "bytes": 12933,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/sources.py",
+        "sha256": "18ab200020864f36eae1791c0ba08f82cfa9c44411c46aa485bfb98cebba35e1"
+      },
+      {
+        "bytes": 16890,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/observation.py",
+        "sha256": "a61ba9c530ca96ee64b77dc6f546277cfadc699c26834acb26cff5d6350205ae"
+      },
+      {
+        "bytes": 501,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/federates/__init__.py",
+        "sha256": "101d0c73684be5a9028c31047af830913e26c121af25b04bcfb0bfd4f54dfac6"
+      },
+      {
+        "bytes": 454,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/federates/observation_generation.py",
+        "sha256": "650ebfca79662dc73587f2de23acf06a088bdf31774fbc3c66b1fe975a938b4c"
+      }
+    ],
+    "source_set_sha256": "05395d1af4c72d88d8adea9803e9115769fdde1fa474efa25c3aab887b90b96f",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 9186,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_source_observation_evidence_chain.py",
+        "sha256": "7ed41bfb23cc558b41da6a33b7d9fcd0adae5344c961526e2ba676b687fd14fc"
+      },
+      {
+        "bytes": 3191,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_source_suppression_and_access.py",
+        "sha256": "76cecb418bd6a64eaa7c05c5e8278b3723574d35765e5e639a6eaaa301a75538"
+      },
+      {
+        "bytes": 747,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "sha256": "e93d1f746d94ae5bfb88f9450b4d2c2604c092bacba28f579726e45104ac8ea5"
+      },
+      {
+        "bytes": 4222,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/long_horizon/test_century_process_and_archive_continuity.py",
+        "sha256": "46c236e993b63ddbbe74d25d420fb788c94adad8032640f24a42139136a75e77"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp13-observation-boundary-complete",
+    "exact_predecessor_tag": "round2/wp12-uncertainty-branches-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp13:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_source_observation_evidence_chain.py",
+    "tests/python/unit/world/test_source_suppression_and_access.py",
+    "tests/python/unit/world/test_multiclock_nonconflation.py",
+    "tests/python/long_horizon/test_century_process_and_archive_continuity.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/traces.py",
+    "src/python/elba_world_runtime/sources.py",
+    "src/python/elba_world_runtime/observation.py",
+    "src/python/elba_world_runtime/federates/__init__.py",
+    "src/python/elba_world_runtime/federates/observation_generation.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Trace, source, observation and evidence boundary",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP13"
+}

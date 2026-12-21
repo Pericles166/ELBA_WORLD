@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0.0",
+  "name": "sr0-1891",
+  "title": "SR-0 Synthetic 1891 Diagnostic",
+  "description": "A compact deterministic smoke scenario for exercising the operational runtime shell.",
+  "classification": "DIAGNOSTIC",
+  "official": false,
+  "start_date": "1891-01-01",
+  "end_date": "1891-12-31",
+  "resolution": "monthly",
+  "seed": 1891,
+  "world": {
+    "economic_activity": 100.0,
+    "external_pressure": 0.0,
+    "institutional_capacity": 0.55,
+    "last_event_count": 0.0,
+    "resource_pressure": 0.25,
+    "social_tension": 0.2,
+    "stability": 0.72,
+    "tension": 0.2,
+    "trade_connectivity": 0.4
+  },
+  "actors": {
+    "actor:polity-a": {
+      "influence": 0.62,
+      "readiness": 0.32,
+      "resources": 58.0,
+      "risk_tolerance": 0.34,
+      "sensitivity": 0.9
+    },
+    "actor:polity-b": {
+      "influence": 0.48,
+      "readiness": 0.27,
+      "resources": 44.0,
+      "risk_tolerance": 0.57,
+      "sensitivity": 0.8
+    }
+  },
+  "warnings": [
+    "SYNTHETIC NONOFFICIAL DIAGNOSTIC INPUT: values are not calibrated historical facts or historical truth."
+  ]
+}

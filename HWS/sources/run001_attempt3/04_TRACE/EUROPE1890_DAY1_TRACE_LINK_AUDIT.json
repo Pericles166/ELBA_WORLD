@@ -1,0 +1,325 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-TRACE-LINK-AUDIT",
+  "artifact_version": "1.0.0",
+  "attempt": 3,
+  "checks": {
+    "checkpoint_events_equal_raw_events": true,
+    "checkpoint_final_event_matches": true,
+    "checkpoint_state_equals_raw_state": true,
+    "contributions_link_to_transition_events": true,
+    "event_hash_chain_complete": true,
+    "event_sequence_contiguous": true
+  },
+  "contribution_count": 21,
+  "contributions": [
+    {
+      "federate": "PEACE_IMPLEMENTATION",
+      "month_index": 1,
+      "transition_event_sha256": "534a884dc049d9c081e5ea9b247ec42ce2fe10b80da42d90c88ea0df4003798e"
+    },
+    {
+      "federate": "ENVIRONMENT",
+      "month_index": 1,
+      "transition_event_sha256": "2d7652bd273a6e933b41aeddac9f886dbd6ff790b64b8be15749d17e3f025e8f"
+    },
+    {
+      "federate": "AGRICULTURE",
+      "month_index": 1,
+      "transition_event_sha256": "b0bf82d95c474e11fc8de857f0027f8cfafca4e30b77c1071fb62acceb49ba2b"
+    },
+    {
+      "federate": "HEALTH",
+      "month_index": 1,
+      "transition_event_sha256": "88c8305568a6ef8a05c99745485593c7452a8eaeae642d6bca2ef3f7da96698e"
+    },
+    {
+      "federate": "DEMOGRAPHY",
+      "month_index": 1,
+      "transition_event_sha256": "bcce3fe571623e630f32a9c72497ed28f47a3eb8508c190200dda51ccb0d9c39"
+    },
+    {
+      "federate": "ECONOMY",
+      "month_index": 1,
+      "transition_event_sha256": "f15006fbd25f37ef501d54ad40124ee8b934d1fef149365a348cfb886da3e4a8"
+    },
+    {
+      "federate": "LABOR",
+      "month_index": 1,
+      "transition_event_sha256": "d19fd5aa304564baefea095190f5a4f43cc3def4735c9a19ac250f5fb11f8c9d"
+    },
+    {
+      "federate": "FINANCE",
+      "month_index": 1,
+      "transition_event_sha256": "aac6e73887c3db6351ff721c2c6878b5f9d661f08147cdc670cb8b77a8e10b9a"
+    },
+    {
+      "federate": "FISCAL",
+      "month_index": 1,
+      "transition_event_sha256": "9809bfaa55df0b2d8dfc27e65231b4cfbcb4b8ad0c4ef63528d0fc3ab54a50de"
+    },
+    {
+      "federate": "PERCEPTION",
+      "month_index": 1,
+      "transition_event_sha256": "e89538b332ab7a99e1dce4fb06f92ad807aa73bb95e6c3a4dc1f3bf93dc9a8bb"
+    },
+    {
+      "federate": "ACTOR_DECISIONS",
+      "month_index": 1,
+      "transition_event_sha256": "cda8ce25d4b02d640385a36cf1afcd4950a105b3f6c9dd9479a70f8510b3c57a"
+    },
+    {
+      "federate": "INSTITUTION_PROPOSAL",
+      "month_index": 1,
+      "transition_event_sha256": "c856b61481de955d3a4e4597566f8d1f2e3547539adba85aa09a7b2b620d5f9c"
+    },
+    {
+      "federate": "INSTITUTION_PROCEDURE",
+      "month_index": 1,
+      "transition_event_sha256": "20746a00111f5646e8da734b0e2998ca0f8788663c99a63ab1a6a2a9ab5ed37e"
+    },
+    {
+      "federate": "AUTHORIZED_ACTION_EXECUTION",
+      "month_index": 1,
+      "transition_event_sha256": "d8f938fe73f024f67aa09155d565b11b1c5bba82a44aba732a59a415a070beb4"
+    },
+    {
+      "federate": "EUROPE1890_AUTHORITY_GUARD",
+      "month_index": 1,
+      "transition_event_sha256": "170923ffd413fed12fb6ef99ede54ce620e93283930379eda623b342ae0546be"
+    },
+    {
+      "federate": "POLITICS",
+      "month_index": 1,
+      "transition_event_sha256": "056143a031e096e97fad1e2f87fe1f9bb574ad22f2f30f86571bf4cbde361800"
+    },
+    {
+      "federate": "POLITICAL_TRANSITION",
+      "month_index": 1,
+      "transition_event_sha256": "fa51e311c0bc93b7802eda94974e957c8db6312fd9aefc09f75e24e7343c2153"
+    },
+    {
+      "federate": "MULTILATERAL_DIPLOMACY",
+      "month_index": 1,
+      "transition_event_sha256": "deba7ed8d01185d0d17833a755ae12f0f23a1c720bc69c8ab3aa603eca3b35c2"
+    },
+    {
+      "federate": "MULTILATERAL_CONFLICT",
+      "month_index": 1,
+      "transition_event_sha256": "53ca349eacfb596d10888c444c289b1a710a48c44552867b86ad70a5aaed6421"
+    },
+    {
+      "federate": "MILITARY",
+      "month_index": 1,
+      "transition_event_sha256": "97d90ac5775bfc4fcbbc939bef6d05782e1a8aa382b2bc1fa093af0f076d284c"
+    },
+    {
+      "federate": "CONTINGENCY",
+      "month_index": 1,
+      "transition_event_sha256": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a"
+    }
+  ],
+  "event_count": 22,
+  "events": [
+    {
+      "after_state_sha256": "10f3849bfca21933a0765678550ecb0698ebc45672f187fb66186a727b1793d3",
+      "before_state_sha256": "af5a229edc74e82ce2391e43e10b5b080a4cf2bae082164cc3e7e0a9ffdbeff7",
+      "event_id": "HWS32-0000000001",
+      "event_sha256": "15de35d7c8ff696808a34d9434c1c0afda1df7b19c3c84b1dbd74fa4a053e766",
+      "previous_event_sha256": "GENESIS",
+      "producer": "CORE",
+      "sequence": 1
+    },
+    {
+      "after_state_sha256": "a8ba334ab30ceaba9042091adcf9545a65d9e787dc8c8e7267bd467d7675ae55",
+      "before_state_sha256": "10f3849bfca21933a0765678550ecb0698ebc45672f187fb66186a727b1793d3",
+      "event_id": "HWS32-0000000002",
+      "event_sha256": "534a884dc049d9c081e5ea9b247ec42ce2fe10b80da42d90c88ea0df4003798e",
+      "previous_event_sha256": "15de35d7c8ff696808a34d9434c1c0afda1df7b19c3c84b1dbd74fa4a053e766",
+      "producer": "PEACE_IMPLEMENTATION",
+      "sequence": 2
+    },
+    {
+      "after_state_sha256": "6e1a922106cdc69844a00cc840ebd862852450cb009a1348dfa458830e5551b2",
+      "before_state_sha256": "a8ba334ab30ceaba9042091adcf9545a65d9e787dc8c8e7267bd467d7675ae55",
+      "event_id": "HWS32-0000000003",
+      "event_sha256": "2d7652bd273a6e933b41aeddac9f886dbd6ff790b64b8be15749d17e3f025e8f",
+      "previous_event_sha256": "534a884dc049d9c081e5ea9b247ec42ce2fe10b80da42d90c88ea0df4003798e",
+      "producer": "ENVIRONMENT",
+      "sequence": 3
+    },
+    {
+      "after_state_sha256": "f178fd22c4a72546202b8b0e5b421da46680e537d23cd090dfa84f55f80a7241",
+      "before_state_sha256": "6e1a922106cdc69844a00cc840ebd862852450cb009a1348dfa458830e5551b2",
+      "event_id": "HWS32-0000000004",
+      "event_sha256": "b0bf82d95c474e11fc8de857f0027f8cfafca4e30b77c1071fb62acceb49ba2b",
+      "previous_event_sha256": "2d7652bd273a6e933b41aeddac9f886dbd6ff790b64b8be15749d17e3f025e8f",
+      "producer": "AGRICULTURE",
+      "sequence": 4
+    },
+    {
+      "after_state_sha256": "236c470fafcec1538539a55ea8f7698f4faadd234f4a01775843f64e2c1f2c84",
+      "before_state_sha256": "f178fd22c4a72546202b8b0e5b421da46680e537d23cd090dfa84f55f80a7241",
+      "event_id": "HWS32-0000000005",
+      "event_sha256": "88c8305568a6ef8a05c99745485593c7452a8eaeae642d6bca2ef3f7da96698e",
+      "previous_event_sha256": "b0bf82d95c474e11fc8de857f0027f8cfafca4e30b77c1071fb62acceb49ba2b",
+      "producer": "HEALTH",
+      "sequence": 5
+    },
+    {
+      "after_state_sha256": "d611bf248ffd29f1d28ffafbcc0caca53af5cbc88843fb1cb02d2f95a4052756",
+      "before_state_sha256": "236c470fafcec1538539a55ea8f7698f4faadd234f4a01775843f64e2c1f2c84",
+      "event_id": "HWS32-0000000006",
+      "event_sha256": "bcce3fe571623e630f32a9c72497ed28f47a3eb8508c190200dda51ccb0d9c39",
+      "previous_event_sha256": "88c8305568a6ef8a05c99745485593c7452a8eaeae642d6bca2ef3f7da96698e",
+      "producer": "DEMOGRAPHY",
+      "sequence": 6
+    },
+    {
+      "after_state_sha256": "5eeb9b4819cad65c255b8cbc6e85c4cea046e59b7aad6c21eed21612ce77f97c",
+      "before_state_sha256": "d611bf248ffd29f1d28ffafbcc0caca53af5cbc88843fb1cb02d2f95a4052756",
+      "event_id": "HWS32-0000000007",
+      "event_sha256": "f15006fbd25f37ef501d54ad40124ee8b934d1fef149365a348cfb886da3e4a8",
+      "previous_event_sha256": "bcce3fe571623e630f32a9c72497ed28f47a3eb8508c190200dda51ccb0d9c39",
+      "producer": "ECONOMY",
+      "sequence": 7
+    },
+    {
+      "after_state_sha256": "19a8fd79e9ad1b3d9e2f2fe833b360949426b144db4f5e54db227ecaf71eadd9",
+      "before_state_sha256": "5eeb9b4819cad65c255b8cbc6e85c4cea046e59b7aad6c21eed21612ce77f97c",
+      "event_id": "HWS32-0000000008",
+      "event_sha256": "d19fd5aa304564baefea095190f5a4f43cc3def4735c9a19ac250f5fb11f8c9d",
+      "previous_event_sha256": "f15006fbd25f37ef501d54ad40124ee8b934d1fef149365a348cfb886da3e4a8",
+      "producer": "LABOR",
+      "sequence": 8
+    },
+    {
+      "after_state_sha256": "df152519be4863a9cdb8859b4e6fafadcdab718021efb4ccb5a5cd218ce6299e",
+      "before_state_sha256": "19a8fd79e9ad1b3d9e2f2fe833b360949426b144db4f5e54db227ecaf71eadd9",
+      "event_id": "HWS32-0000000009",
+      "event_sha256": "aac6e73887c3db6351ff721c2c6878b5f9d661f08147cdc670cb8b77a8e10b9a",
+      "previous_event_sha256": "d19fd5aa304564baefea095190f5a4f43cc3def4735c9a19ac250f5fb11f8c9d",
+      "producer": "FINANCE",
+      "sequence": 9
+    },
+    {
+      "after_state_sha256": "8089492a17889be359150f967cc3a6ebfd2b7339212ef6f5df91049975397c31",
+      "before_state_sha256": "df152519be4863a9cdb8859b4e6fafadcdab718021efb4ccb5a5cd218ce6299e",
+      "event_id": "HWS32-0000000010",
+      "event_sha256": "9809bfaa55df0b2d8dfc27e65231b4cfbcb4b8ad0c4ef63528d0fc3ab54a50de",
+      "previous_event_sha256": "aac6e73887c3db6351ff721c2c6878b5f9d661f08147cdc670cb8b77a8e10b9a",
+      "producer": "FISCAL",
+      "sequence": 10
+    },
+    {
+      "after_state_sha256": "ac5831d5e1591fac9875972469f57dfc6496d02bd640627066f5b1c919a4729f",
+      "before_state_sha256": "8089492a17889be359150f967cc3a6ebfd2b7339212ef6f5df91049975397c31",
+      "event_id": "HWS32-0000000011",
+      "event_sha256": "e89538b332ab7a99e1dce4fb06f92ad807aa73bb95e6c3a4dc1f3bf93dc9a8bb",
+      "previous_event_sha256": "9809bfaa55df0b2d8dfc27e65231b4cfbcb4b8ad0c4ef63528d0fc3ab54a50de",
+      "producer": "PERCEPTION",
+      "sequence": 11
+    },
+    {
+      "after_state_sha256": "10801521e195d40469be7d6e938f7935cabc658c27482276e2c6d4ed367a0622",
+      "before_state_sha256": "ac5831d5e1591fac9875972469f57dfc6496d02bd640627066f5b1c919a4729f",
+      "event_id": "HWS32-0000000012",
+      "event_sha256": "cda8ce25d4b02d640385a36cf1afcd4950a105b3f6c9dd9479a70f8510b3c57a",
+      "previous_event_sha256": "e89538b332ab7a99e1dce4fb06f92ad807aa73bb95e6c3a4dc1f3bf93dc9a8bb",
+      "producer": "ACTOR_DECISIONS",
+      "sequence": 12
+    },
+    {
+      "after_state_sha256": "970c185ffd95a484fb25707b110e550a5ad63057aeb94896ddcb696f8af77eab",
+      "before_state_sha256": "10801521e195d40469be7d6e938f7935cabc658c27482276e2c6d4ed367a0622",
+      "event_id": "HWS32-0000000013",
+      "event_sha256": "c856b61481de955d3a4e4597566f8d1f2e3547539adba85aa09a7b2b620d5f9c",
+      "previous_event_sha256": "cda8ce25d4b02d640385a36cf1afcd4950a105b3f6c9dd9479a70f8510b3c57a",
+      "producer": "INSTITUTION_PROPOSAL",
+      "sequence": 13
+    },
+    {
+      "after_state_sha256": "b08d3ce0767dcedb2b9fbbe9e549979bd0496156fc3bf700204997c5ef654fa4",
+      "before_state_sha256": "970c185ffd95a484fb25707b110e550a5ad63057aeb94896ddcb696f8af77eab",
+      "event_id": "HWS32-0000000014",
+      "event_sha256": "20746a00111f5646e8da734b0e2998ca0f8788663c99a63ab1a6a2a9ab5ed37e",
+      "previous_event_sha256": "c856b61481de955d3a4e4597566f8d1f2e3547539adba85aa09a7b2b620d5f9c",
+      "producer": "INSTITUTION_PROCEDURE",
+      "sequence": 14
+    },
+    {
+      "after_state_sha256": "f186ad66da11d4ef7511ea2f4c48424b2d64576e5c1c3201e55973fdfd1d26f9",
+      "before_state_sha256": "b08d3ce0767dcedb2b9fbbe9e549979bd0496156fc3bf700204997c5ef654fa4",
+      "event_id": "HWS32-0000000015",
+      "event_sha256": "d8f938fe73f024f67aa09155d565b11b1c5bba82a44aba732a59a415a070beb4",
+      "previous_event_sha256": "20746a00111f5646e8da734b0e2998ca0f8788663c99a63ab1a6a2a9ab5ed37e",
+      "producer": "AUTHORIZED_ACTION_EXECUTION",
+      "sequence": 15
+    },
+    {
+      "after_state_sha256": "70b6a9ef543d5196b0e92a1719909fd209011ae3d5ed50e590856fd1d46d71f8",
+      "before_state_sha256": "f186ad66da11d4ef7511ea2f4c48424b2d64576e5c1c3201e55973fdfd1d26f9",
+      "event_id": "HWS32-0000000016",
+      "event_sha256": "170923ffd413fed12fb6ef99ede54ce620e93283930379eda623b342ae0546be",
+      "previous_event_sha256": "d8f938fe73f024f67aa09155d565b11b1c5bba82a44aba732a59a415a070beb4",
+      "producer": "EUROPE1890_AUTHORITY_GUARD",
+      "sequence": 16
+    },
+    {
+      "after_state_sha256": "133be17b8f875f072403908376d06b829987cc97fb52b87cf679e41c6ad0e07c",
+      "before_state_sha256": "70b6a9ef543d5196b0e92a1719909fd209011ae3d5ed50e590856fd1d46d71f8",
+      "event_id": "HWS32-0000000017",
+      "event_sha256": "056143a031e096e97fad1e2f87fe1f9bb574ad22f2f30f86571bf4cbde361800",
+      "previous_event_sha256": "170923ffd413fed12fb6ef99ede54ce620e93283930379eda623b342ae0546be",
+      "producer": "POLITICS",
+      "sequence": 17
+    },
+    {
+      "after_state_sha256": "6f651bdab99d5998a0c07f66c261ff2c08bb150b8f64ebde17af5a348c00667c",
+      "before_state_sha256": "133be17b8f875f072403908376d06b829987cc97fb52b87cf679e41c6ad0e07c",
+      "event_id": "HWS32-0000000018",
+      "event_sha256": "fa51e311c0bc93b7802eda94974e957c8db6312fd9aefc09f75e24e7343c2153",
+      "previous_event_sha256": "056143a031e096e97fad1e2f87fe1f9bb574ad22f2f30f86571bf4cbde361800",
+      "producer": "POLITICAL_TRANSITION",
+      "sequence": 18
+    },
+    {
+      "after_state_sha256": "8e70c88bbad8b7b9d3437fc3c47b74692d4664453bf5d723629081fb8d687a6a",
+      "before_state_sha256": "6f651bdab99d5998a0c07f66c261ff2c08bb150b8f64ebde17af5a348c00667c",
+      "event_id": "HWS32-0000000019",
+      "event_sha256": "deba7ed8d01185d0d17833a755ae12f0f23a1c720bc69c8ab3aa603eca3b35c2",
+      "previous_event_sha256": "fa51e311c0bc93b7802eda94974e957c8db6312fd9aefc09f75e24e7343c2153",
+      "producer": "MULTILATERAL_DIPLOMACY",
+      "sequence": 19
+    },
+    {
+      "after_state_sha256": "fdb207fe6478460dbb4d75f531b220c7c063effbaa2921c003967a158d762966",
+      "before_state_sha256": "8e70c88bbad8b7b9d3437fc3c47b74692d4664453bf5d723629081fb8d687a6a",
+      "event_id": "HWS32-0000000020",
+      "event_sha256": "53ca349eacfb596d10888c444c289b1a710a48c44552867b86ad70a5aaed6421",
+      "previous_event_sha256": "deba7ed8d01185d0d17833a755ae12f0f23a1c720bc69c8ab3aa603eca3b35c2",
+      "producer": "MULTILATERAL_CONFLICT",
+      "sequence": 20
+    },
+    {
+      "after_state_sha256": "28e76ddbfb97ca15003a8171d78b8bd4d0468cbbab7bf5aefff194f429be7a89",
+      "before_state_sha256": "fdb207fe6478460dbb4d75f531b220c7c063effbaa2921c003967a158d762966",
+      "event_id": "HWS32-0000000021",
+      "event_sha256": "97d90ac5775bfc4fcbbc939bef6d05782e1a8aa382b2bc1fa093af0f076d284c",
+      "previous_event_sha256": "53ca349eacfb596d10888c444c289b1a710a48c44552867b86ad70a5aaed6421",
+      "producer": "MILITARY",
+      "sequence": 21
+    },
+    {
+      "after_state_sha256": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0",
+      "before_state_sha256": "28e76ddbfb97ca15003a8171d78b8bd4d0468cbbab7bf5aefff194f429be7a89",
+      "event_id": "HWS32-0000000022",
+      "event_sha256": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a",
+      "previous_event_sha256": "97d90ac5775bfc4fcbbc939bef6d05782e1a8aa382b2bc1fa093af0f076d284c",
+      "producer": "CONTINGENCY",
+      "sequence": 22
+    }
+  ],
+  "run_id": "EUROPE1890-ACTUAL-RUN-001",
+  "schema": "EUROPE1890-DAY1-TRACE-LINK-AUDIT-1",
+  "status": "PASS"
+}

@@ -1,0 +1,227 @@
+{
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-PACKAGE-DETACHED-MANIFEST",
+  "artifact_version": "1.0.0",
+  "file_count": 42,
+  "files": [
+    {
+      "bytes": 39,
+      "path": ".gitignore",
+      "sha256": "c1703ff2d2a7998177c4e5b6676fb841b911ffb63c1a8a9f2f4a79f7106eeecc"
+    },
+    {
+      "bytes": 1472,
+      "path": "CONTINUATION_CHECKPOINT.json",
+      "sha256": "273486d6d426099bbcfcfb1e9d12260ac101557299667340eab05ba037df5598"
+    },
+    {
+      "bytes": 553,
+      "path": "README.md",
+      "sha256": "372a4f45249ceb949ed63a0a1e7712570a729a571cf647c72e91fce512f681c8"
+    },
+    {
+      "bytes": 688,
+      "path": "STATUS.json",
+      "sha256": "e51f94da852339a59014d5472ab151f04f81b488e6195dbf9273229e732bb8b0"
+    },
+    {
+      "bytes": 6,
+      "path": "VERSION",
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "bytes": 2250,
+      "path": "audit/EUROPE1890_DAY0_INPUT_PREFLIGHT.json",
+      "sha256": "bbf60228c4b079c40b61b2b3fd235d03a789eb9c432450b52f1ce6640311e88f"
+    },
+    {
+      "bytes": 10575,
+      "path": "audit/EUROPE1890_EXISTING_SEED_DRAW_AUDIT.json",
+      "sha256": "f559d7128c9eab14d06b49c723ed53eb30384f9254b55756dd1a94f20990600e"
+    },
+    {
+      "bytes": 938,
+      "path": "audit/EUROPE1890_NO_FUTURE_PEEK_ATTESTATION.json",
+      "sha256": "8d2447728e080dea0ac437ab52406c8b0638948dc9e9a903a419c75efd95df44"
+    },
+    {
+      "bytes": 1532,
+      "path": "audit/EUROPE1890_PRELAUNCH_ENGINEERING_AUDIT.json",
+      "sha256": "172b5e01732aba6afb6d19b2f76035297bcae41bd4f17f155c9058e800ba4356"
+    },
+    {
+      "bytes": 2883,
+      "path": "audit/EUROPE1890_PRELAUNCH_INDEPENDENT_VALIDATION.json",
+      "sha256": "ed971bacb90f5c7ab51998ca42edd3338c3d6e3381bf70fd7febd352b19aa0da"
+    },
+    {
+      "bytes": 7892,
+      "path": "audit/EUROPE1890_PRELAUNCH_VALIDATION.json",
+      "sha256": "4adf45485ba6f95957859afbca955b0cdd0641ed00f8f4c2d3f25b0dab3c0791"
+    },
+    {
+      "bytes": 18405321,
+      "path": "baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0.zip",
+      "sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d"
+    },
+    {
+      "bytes": 3146,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_CONTINUATION_CHECKPOINT_1.3.0.json",
+      "sha256": "79141b02f48469cb084f21f86e74dc0d56434d501d86af4cd8dc8404ea6b993a"
+    },
+    {
+      "bytes": 59138,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_MANIFEST_1.3.0.json",
+      "sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee"
+    },
+    {
+      "bytes": 19882,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_PACKAGING_AUDIT_1.3.0.json",
+      "sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5"
+    },
+    {
+      "bytes": 576,
+      "path": "baseline/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_SHA256SUMS_1.3.0.txt",
+      "sha256": "4c8df1bcc5cf368d99ce410613d167f12bb5b35e8d1eb843fa238efc333d5c16"
+    },
+    {
+      "bytes": 33932262,
+      "path": "checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+      "sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0"
+    },
+    {
+      "bytes": 736,
+      "path": "docs/authority/DAY0_ACTUAL_REALIZATION_HANDOFF_README.md",
+      "sha256": "80663e2bcb398464bc65f09b15735c165bfcb763c72b4ce6a03c1780f9f79fe8"
+    },
+    {
+      "bytes": 3420,
+      "path": "docs/authority/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json",
+      "sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+    },
+    {
+      "bytes": 13524,
+      "path": "docs/authority/EUROPE_1890_DAY0_ACTUAL_REALIZATION_PREPARATION_AUTHORIZATION.md",
+      "sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82"
+    },
+    {
+      "bytes": 3754,
+      "path": "docs/authority/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0_GOVERNANCE_REVIEW.json",
+      "sha256": "79517af5be99881a25afc16a209c29feb4f5d7a1f6fba1ea7f48edbedd03ce5e"
+    },
+    {
+      "bytes": 40719,
+      "path": "launch/EUROPE1890_DAY1_LAUNCH_CONFIG.json",
+      "sha256": "e4e5ff329789c18abc6f026b704d7363c8e2d8141e882f642ac4e83a42788b9e"
+    },
+    {
+      "bytes": 7963751,
+      "path": "realization/DAY0_ACTUAL_REALIZATION_CLASSIFICATION.json",
+      "sha256": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38"
+    },
+    {
+      "bytes": 6519,
+      "path": "realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.json",
+      "sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0"
+    },
+    {
+      "bytes": 112,
+      "path": "realization/DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT.sha256",
+      "sha256": "5f52c475acce7718734a207513e07134957a6f555ee141082b3c2b7a72968fa9"
+    },
+    {
+      "bytes": 673096,
+      "path": "realization/EUROPE1890_ACTUAL_REALIZATION_DRAW_TRACE.json",
+      "sha256": "db67105ed8aea0f7e2eb356675224c83150a745d4026f4c675ba3432ddbe6185"
+    },
+    {
+      "bytes": 1066,
+      "path": "realization/EUROPE1890_ACTUAL_REALIZATION_SEED.json",
+      "sha256": "ce75955b65d265332ae0b52f87fd1213b04113e9bd6d48a4baebe3a585cdb662"
+    },
+    {
+      "bytes": 24574382,
+      "path": "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+      "sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd"
+    },
+    {
+      "bytes": 37745,
+      "path": "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION_OVERLAY.json",
+      "sha256": "cb11cf30a666a116867b2a5b92db9f5b48a22a67ad8d2eaa12d6abfb67a2875d"
+    },
+    {
+      "bytes": 2467,
+      "path": "realization/EUROPE1890_EXECUTION_IDENTITY.json",
+      "sha256": "45c973dc467405b6a95ff78dc40c879f7afa616d747f1fd038f2565826c64f59"
+    },
+    {
+      "bytes": 3720,
+      "path": "realization/EUROPE1890_REALIZATION_INPUT_HASH_TREE.json",
+      "sha256": "c0e7aa10f80ec9a7cef6b276f425d942078b764bfc4d9516ebffdfba9a78c14a"
+    },
+    {
+      "bytes": 796,
+      "path": "release_config.json",
+      "sha256": "b1d28b2ac2af225383e816abf135941a8b584f76991ab9a6d2083681bf173aea"
+    },
+    {
+      "bytes": 1007,
+      "path": "reports/EUROPE1890_DAY1_LAUNCH_READINESS_REPORT.md",
+      "sha256": "aae87e540decc528e1f9b0126aa37d0fa49b032a3d754837546d8b7f16f21fb0"
+    },
+    {
+      "bytes": 10297,
+      "path": "reports/EUROPE1890_PRE_SIMULATION_ARTIFACT_REGISTRY.json",
+      "sha256": "3409d5e15a4346c3db127eda7eb6b25255c8cc985cd748e6ad69418160d08753"
+    },
+    {
+      "bytes": 29089,
+      "path": "tests/validate_prelaunch.py",
+      "sha256": "66b719833ca289cca4c0e8339d6a03568a8c3124981ca50d7a0be0069eb5d959"
+    },
+    {
+      "bytes": 13358,
+      "path": "tests/validate_prelaunch_independent.py",
+      "sha256": "4a553fef1eb43a25e4fccf413715624664112844768abbf2ae62e19cda8854e8"
+    },
+    {
+      "bytes": 14653,
+      "path": "tools/build_release.py",
+      "sha256": "0c1332af642ff4abd37733ac0d0d1f367ecb5ae02c4914834f289a5c0218a9fc"
+    },
+    {
+      "bytes": 25823,
+      "path": "tools/prelaunch/build_policy_precommit.py",
+      "sha256": "39e0807d7aea37ea5fb044cc9eee82f99d7cce18bf9c92542ae2c70c3729bbf7"
+    },
+    {
+      "bytes": 9924,
+      "path": "tools/prelaunch/build_prelaunch_metadata.py",
+      "sha256": "fee0d4d56a4c0231fe311a2a250f78f6944856c4cf0995d8ce1101ffdfce54f4"
+    },
+    {
+      "bytes": 13472,
+      "path": "tools/prelaunch/common.py",
+      "sha256": "1471aedd872b077005181524d31291e6f3b3603cbd02c99f680b812e38ef1b21"
+    },
+    {
+      "bytes": 4544,
+      "path": "tools/prelaunch/launch_actual_realization.py",
+      "sha256": "2fe3f8e1bf553e79d18b31a4deba5df6c294f8bf72c3a96f2e0df3f4fc4b2cc8"
+    },
+    {
+      "bytes": 28684,
+      "path": "tools/prelaunch/materialize_actual_realization.py",
+      "sha256": "a22c40965636daa4a860ca4e93bbe8237fc5c84748ca103e1659a879bc8bb0fe"
+    }
+  ],
+  "generated_on": "2026-08-14",
+  "package_bytes": 21957367,
+  "package_filename": "ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.0.zip",
+  "package_root_policy": "ARCHIVE_PATHS_RELATIVE_TO_PACKAGE_ROOT_NO_WRAPPER",
+  "package_sha256": "344ef5235b3479c7a695cf6de988725434b91bf4778455f6703b469788912f0b",
+  "schema": "EUROPE1890-DAY1-LAUNCH-PACKAGE-DETACHED-MANIFEST-1",
+  "staging_policy": "CLEAN_COPY_GIT_CACHE_PYC_RELEASE_EXCLUDED_REGULAR_FILES_ONLY",
+  "status": "EUROPE-1890 DAY-1 LAUNCH PACKAGE READY",
+  "total_uncompressed_bytes": 85925811,
+  "zip_policy": "UNICODE_SORT_MTIME_1980_01_01_MODE_0644_DEFLATE_LEVEL_9"
+}

@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/protocol/event-notification.schema.json",
+  "title": "ELBA WORLD V3 Event Notification",
+  "type": "object",
+  "required": [
+    "notification_id",
+    "event_type",
+    "contract_version",
+    "sequence",
+    "occurred_at",
+    "subject_ref",
+    "payload"
+  ],
+  "properties": {
+    "notification_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "FORM",
+        "ACTIVATE",
+        "TRANSFORM",
+        "SPLIT",
+        "MERGE",
+        "ANNEX",
+        "DISSOLVE",
+        "SECEDE",
+        "SUCCEED",
+        "TRANSFER_TERRITORY",
+        "GAIN_AGENCY",
+        "LOSE_AGENCY",
+        "CHANGE_REPRESENTATION"
+      ]
+    },
+    "contract_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "occurred_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "subject_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "bytes": 6094,
+  "canonical_state_sha256": null,
+  "content_sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+  "copy": {
+    "destination": "runtime/scratch/protected-imports/windows-platform-qualification/bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32",
+    "performed": true,
+    "tracked": false
+  },
+  "files": [
+    {
+      "bytes": 6094,
+      "path": "EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json",
+      "sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32"
+    }
+  ],
+  "kind": "file",
+  "license": {
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only.",
+    "status": "UNKNOWN"
+  },
+  "manifest": null,
+  "provenance": {
+    "import_tool": "tools/import_protected_artifacts.py@1.0.0",
+    "round1_authority": [
+      "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md"
+    ],
+    "subject_set": "migrations/import-manifests/import-subjects.json",
+    "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+    "verified_at_utc": "2026-08-25T08:00:41.279645Z",
+    "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "role": "legacy qualification evidence",
+  "schema": "ELBA-V3-IMPORTED-DEPENDENCY-RECORD-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\governance\\EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json",
+  "source_relative": "HWS/governance/EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json",
+  "subject_id": "windows-platform-qualification",
+  "version": "1.0.0"
+}

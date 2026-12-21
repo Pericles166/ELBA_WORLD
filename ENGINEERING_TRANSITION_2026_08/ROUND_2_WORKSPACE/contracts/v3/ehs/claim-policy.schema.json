@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/ehs/claim-policy.schema.json",
+  "title": "ELBA WORLD V3 Claim Policy",
+  "type": "object",
+  "required": [
+    "claim_policy_id",
+    "revision_id",
+    "target_level",
+    "rules",
+    "evidence_ceiling_rules",
+    "uncertainty_language_rules",
+    "downgrade_rules",
+    "abstention_rules",
+    "override_policy_ref",
+    "status",
+    "authority_ref"
+  ],
+  "properties": {
+    "claim_policy_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "target_level": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "evidence_ceiling_rules": {
+      "type": "object"
+    },
+    "uncertainty_language_rules": {
+      "type": "object"
+    },
+    "downgrade_rules": {
+      "type": "object"
+    },
+    "abstention_rules": {
+      "type": "object"
+    },
+    "override_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "CANDIDATE",
+        "ACTIVE",
+        "SUSPENDED",
+        "SUPERSEDED"
+      ]
+    },
+    "authority_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

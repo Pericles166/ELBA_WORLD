@@ -1,0 +1,48 @@
+{
+  "schema": "HWS341-FINAL-ACCEPTANCE-1",
+  "version": "3.4.1",
+  "archive": "HWS_3.4.1_RELEASE.zip",
+  "archive_size_bytes": 423679,
+  "archive_sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42",
+  "deterministic_archive_rebuild_match": true,
+  "archive_inventory": {
+    "regular_files": 175,
+    "manifested_files_excluding_checksum_self": 174,
+    "sha256_inventory_verified_after_clean_unpack": true
+  },
+  "clean_unpack": {
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+    "engine_source_matches_embedded_release_validation": true,
+    "non_long_tests_passed": 90,
+    "rom_100_year_stress_passed": true,
+    "independent_audit_passed": true,
+    "independent_audit_checks": 35,
+    "independent_audit_failures": 0
+  },
+  "long_run": {
+    "months": 360,
+    "events": 8670,
+    "audit_passed": true,
+    "complete_replay_verified": true,
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+    "same_engine_source_as_clean_unpack": true
+  },
+  "tests_total": {
+    "collected": 92,
+    "passed": 92,
+    "failed": 0
+  },
+  "rom_trajectory_accuracy": {
+    "status": "NOT_QUALIFIED",
+    "failed_comparisons": 4,
+    "total_comparisons": 32,
+    "maximum_relative_error": 0.32608590350673317
+  },
+  "canonical_freeze_policy": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+  "europe_1890_capability_pack": "OPEN_BLOCKER",
+  "replit_secondary_node": {
+    "role": "external red-team / parallel implementation comparison",
+    "reported_parallel_tests": 104,
+    "used_as_authoritative_release_evidence": false
+  }
+}

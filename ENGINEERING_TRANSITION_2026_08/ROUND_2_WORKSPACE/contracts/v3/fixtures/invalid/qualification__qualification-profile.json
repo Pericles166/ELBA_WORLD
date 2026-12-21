@@ -1,0 +1,26 @@
+{
+  "profile_revision": "fixture",
+  "primary_family": [
+    "fixture"
+  ],
+  "subject_types": [
+    "fixture"
+  ],
+  "intended_uses": [
+    "fixture"
+  ],
+  "acceptance_criteria": [],
+  "failure_effects": [],
+  "requalification_triggers": [],
+  "status": "CANDIDATE",
+  "authority_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  }
+}

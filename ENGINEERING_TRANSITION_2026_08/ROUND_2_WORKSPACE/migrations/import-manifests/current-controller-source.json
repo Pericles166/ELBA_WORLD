@@ -1,0 +1,240 @@
+{
+  "bytes": 126518,
+  "canonical_state_sha256": null,
+  "content_sha256": "232453a259da13bad7d06af9ccdd76e5b44332bdecb37cb554621620004e1ffc",
+  "copy": {
+    "destination": "runtime/scratch/protected-imports/current-controller-source/232453a259da13bad7d06af9ccdd76e5b44332bdecb37cb554621620004e1ffc",
+    "performed": true,
+    "tracked": false
+  },
+  "files": [
+    {
+      "bytes": 55,
+      "path": ".gitignore",
+      "sha256": "40caf1bb2cb166b7c487f7ab70149247a8d52fcb7952edc0dcdb41c830843790"
+    },
+    {
+      "bytes": 590,
+      "path": "ARCHITECTURE.md",
+      "sha256": "0eff189d135e414e18db7d6ffa2793ffe6b80bb692b531dba5faa27eaa4fa377"
+    },
+    {
+      "bytes": 1029,
+      "path": "examples/noncanonical_run_example.json",
+      "sha256": "dd942a68a0a1b3d4f1cd4b429ccc35ebc2e9b02b8ed24ed3cf28728d10df5bb1"
+    },
+    {
+      "bytes": 322,
+      "path": "examples/replay_current.json",
+      "sha256": "f4b31a9c7af0800f778c8b6e1a790d70d52463a7772ab187c305e02bc2c3c053"
+    },
+    {
+      "bytes": 496,
+      "path": "pyproject.toml",
+      "sha256": "65526538e6a6ae47827415c7e0eed960fcca6001d029213d2246c27c9fc9596f"
+    },
+    {
+      "bytes": 485,
+      "path": "README.md",
+      "sha256": "a169ee32665e47b3c785bfb2fa97b6f8acc484b467f5c05aaa414f37232ed801"
+    },
+    {
+      "bytes": 526,
+      "path": "scripts/README.md",
+      "sha256": "4640ea9ee974f7fab83432b7c58eabcf92428afa35f1f50b513a489fcc91d0fd"
+    },
+    {
+      "bytes": 22,
+      "path": "src/hwsctl/__init__.py",
+      "sha256": "2c6550c83b1689f7400a8eeacedc1bf115961ddb3513bb90f99a83f12023cb0e"
+    },
+    {
+      "bytes": 48,
+      "path": "src/hwsctl/__main__.py",
+      "sha256": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+    },
+    {
+      "bytes": 3050,
+      "path": "src/hwsctl/bootstrap.py",
+      "sha256": "9f820788b1b5f0e0705695530403d2177674457f9c81df3c9db250c6ff29a728"
+    },
+    {
+      "bytes": 0,
+      "path": "src/hwsctl/child/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3099,
+      "path": "src/hwsctl/child/one_month_runner.py",
+      "sha256": "779954fc997b1b3fe21056522964a0e8b0d9097c0110a723657873e979e41d1c"
+    },
+    {
+      "bytes": 3537,
+      "path": "src/hwsctl/cli.py",
+      "sha256": "facf81bd41b7c0c7ab8c7882613778e283bed86f23503e08dc730af82e065f87"
+    },
+    {
+      "bytes": 1297,
+      "path": "src/hwsctl/compare.py",
+      "sha256": "80135c4283caf29039948cea77891d99589259b43427e5ae570885896007b38b"
+    },
+    {
+      "bytes": 2012,
+      "path": "src/hwsctl/config.py",
+      "sha256": "71ab2c455e59c3b810a3141cdb4b61ab12996c9840860eda98647ea9bc2dcf7b"
+    },
+    {
+      "bytes": 0,
+      "path": "src/hwsctl/defaults/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 8488,
+      "path": "src/hwsctl/defaults/continuation_qualification_v1.0.json",
+      "sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f"
+    },
+    {
+      "bytes": 1221,
+      "path": "src/hwsctl/defaults/controller_qualification_authority_v1.0.0.json",
+      "sha256": "c628e4a55c78ace3912170b63f2738cb748373c1e31e3845a9f58ba6842108fe"
+    },
+    {
+      "bytes": 5069,
+      "path": "src/hwsctl/defaults/europe1890.json",
+      "sha256": "08b06b361bb2082bf269c9c204e1fd64c498412761e10df9f0bc9b566e3477d1"
+    },
+    {
+      "bytes": 6903,
+      "path": "src/hwsctl/defaults/january_canon_decision_v1.0.json",
+      "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859"
+    },
+    {
+      "bytes": 5857,
+      "path": "src/hwsctl/defaults/standing_delegation_v1.0.json",
+      "sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6"
+    },
+    {
+      "bytes": 6094,
+      "path": "src/hwsctl/defaults/windows_platform_qualification_v1.0.0.json",
+      "sha256": "bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32"
+    },
+    {
+      "bytes": 3982,
+      "path": "src/hwsctl/doctor.py",
+      "sha256": "876205bd3787454c8560047e007d063d929fe7eac1da71e862e8cfd1a7be2a97"
+    },
+    {
+      "bytes": 424,
+      "path": "src/hwsctl/errors.py",
+      "sha256": "01cf9c6d9c2696751a189b1a47c40bd7382bfd38bd84bc37a48348c5932b3c9e"
+    },
+    {
+      "bytes": 2555,
+      "path": "src/hwsctl/evidence.py",
+      "sha256": "64c77baf482747a6651f27e7b41471b333bd9b23c8527968bdd7ed4c9abbc6ec"
+    },
+    {
+      "bytes": 12812,
+      "path": "src/hwsctl/execution.py",
+      "sha256": "ef16444b6d2d3dffd1b42d6ad55789cb645fbdb4e5ced47e2d269833394ff324"
+    },
+    {
+      "bytes": 5326,
+      "path": "src/hwsctl/jobs.py",
+      "sha256": "d95b4595fdcdec9d1b00e7e5a685800d4d562f67c277a3e72665cec6d5ce3f49"
+    },
+    {
+      "bytes": 22268,
+      "path": "src/hwsctl/official_policy.py",
+      "sha256": "b936785ec5c4b9fd0fa11a89a30ce452318b6cd15d830b3ce34bfe5b532824c3"
+    },
+    {
+      "bytes": 8469,
+      "path": "src/hwsctl/qualification.py",
+      "sha256": "78649cc29cea266119b7d2f154e8c167267518209fb33ecac3510ddb116c1766"
+    },
+    {
+      "bytes": 1277,
+      "path": "src/hwsctl/replay.py",
+      "sha256": "2cdf188cda32b833e60fbae86dc5e110cf485c80fac27caa7717d9d14be58e6f"
+    },
+    {
+      "bytes": 1907,
+      "path": "src/hwsctl/runtime.py",
+      "sha256": "6d5594f150970257ff8e5db77ec7b5bf582dcd23aff402dddedd9f24494cb9e5"
+    },
+    {
+      "bytes": 0,
+      "path": "src/hwsctl/schemas/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 1622,
+      "path": "src/hwsctl/schemas/job.schema.json",
+      "sha256": "012a33bb0345a361eed07538796d670a72451b2b586c7e7226e6eb15e6a45682"
+    },
+    {
+      "bytes": 1871,
+      "path": "src/hwsctl/schemas/official_month_authority.schema.json",
+      "sha256": "b4e8cd790a8ff3ac34e3db9cd7d2cfd61e6854c981446bbb55595dcf72065eda"
+    },
+    {
+      "bytes": 183,
+      "path": "src/hwsctl/schemas/result.schema.json",
+      "sha256": "1a10eab8409cf153aff4dadfd74ea8adde28854535787241a203069bff9edc41"
+    },
+    {
+      "bytes": 1419,
+      "path": "src/hwsctl/status.py",
+      "sha256": "cb4c4eb0fdbe01b8d983a306c1fcd72de3a37c78aabe85246af0e706168767a5"
+    },
+    {
+      "bytes": 1985,
+      "path": "src/hwsctl/util.py",
+      "sha256": "c393bad41a6493a67c6e2badab6b97be0059c65f490cdee3cd74c323f80e674e"
+    },
+    {
+      "bytes": 798,
+      "path": "tests/test_bootstrap.py",
+      "sha256": "a50208c3fc5741d5588fec48655da3c3119daf41480e3ce7c830cfa4d7046af7"
+    },
+    {
+      "bytes": 687,
+      "path": "tests/test_evidence.py",
+      "sha256": "d3f509ad8eb5088353ae890e054f63e6d039a36a306abd4373e892e8045d5804"
+    },
+    {
+      "bytes": 2123,
+      "path": "tests/test_jobs.py",
+      "sha256": "2f5f2de3b97ce8b07d9fdfb32597538d2e044e0c66b8f52d3e6739da41cffb07"
+    }
+  ],
+  "kind": "manifest_directory",
+  "license": {
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only.",
+    "status": "UNKNOWN"
+  },
+  "manifest": {
+    "bytes": 6610,
+    "path": "PROJECT_INVENTORY.json",
+    "sha256": "a2a1a08440607eaa119efbbf79e84687c22dbd63a6de4b0d9c7c0695a93e8f7d"
+  },
+  "provenance": {
+    "import_tool": "tools/import_protected_artifacts.py@1.0.0",
+    "round1_authority": [
+      "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md"
+    ],
+    "subject_set": "migrations/import-manifests/import-subjects.json",
+    "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+    "verified_at_utc": "2026-08-25T08:00:41.279645Z",
+    "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "role": "live unqualified-successor source evidence",
+  "schema": "ELBA-V3-IMPORTED-DEPENDENCY-RECORD-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\controller\\hwsctl",
+  "source_relative": "HWS/controller/hwsctl",
+  "subject_id": "current-controller-source",
+  "version": "1.0.0"
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/ehs/adjudication.schema.json",
+  "title": "ELBA WORLD V3 Adjudication",
+  "type": "object",
+  "required": [
+    "adjudication_id",
+    "revision_id",
+    "submission_ref",
+    "review_report_refs",
+    "decision",
+    "deciding_identity_ref",
+    "rationale",
+    "effective_time",
+    "authority_ref",
+    "status"
+  ],
+  "properties": {
+    "adjudication_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "submission_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "review_report_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "decision": {
+      "type": [
+        "string"
+      ],
+      "minLength": 1
+    },
+    "deciding_identity_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "effective_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "authority_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "RECORDED",
+        "SUPERSEDED"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

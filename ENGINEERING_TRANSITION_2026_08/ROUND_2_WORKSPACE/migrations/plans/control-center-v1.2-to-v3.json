@@ -1,0 +1,11 @@
+{
+  "schema": "ELBA-V3-MIGRATION-PLAN-1",
+  "plan_id": "control-center-v1.2-to-v3",
+  "version": "1.0.0",
+  "source_subjects": ["control-center-v1.2-source"],
+  "migration_mode": "SIDE_BY_SIDE_REPLACEMENT_WITH_READ_ONLY_LEGACY_REFERENCE",
+  "settings_migration_scope": ["display", "locale", "accessibility", "recent_deep_links"],
+  "forbidden_settings": ["authority", "qualification", "canon", "execution_admission", "trust_roots"],
+  "production_activation_gate": "A0_ACTIVATION_AUTHORIZED"
+}
+

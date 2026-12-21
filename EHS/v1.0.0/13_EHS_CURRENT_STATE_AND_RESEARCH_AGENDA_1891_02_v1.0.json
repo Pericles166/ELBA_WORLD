@@ -1,0 +1,55 @@
+{
+  "schema": "ELBA-EHS-CURRENT-STATE-RESEARCH-AGENDA-1",
+  "status": "CURRENT_EHS_STATE",
+  "ehs_version": "1.0.0",
+  "canonical_frontier": "1891-02-28T24:00:00",
+  "simulation_pause": "PROJECT_AUTHOR_PAUSE_ACTIVE",
+  "mature_general_history_status": "NONE_NO_MATURE_SYNTHESIS",
+  "source_ecology_baseline_status": "INITIAL_MODEL_REQUIRED",
+  "current_product_permissions": {
+    "author_canon_brief": true,
+    "canonical_timeline": true,
+    "chronicle_reconstruction": true,
+    "analytical_history": "QUESTION_AND_EVIDENCE_DEPENDENT",
+    "general_history": "NOT_YET_MATURE"
+  },
+  "research_agenda": [
+    {
+      "id": "RQ-EHS-001",
+      "question": "1867年以后形成的中欧政治秩序依靠哪些制度、权力与外交机制继续再生产？",
+      "status": "WATCHING",
+      "origin": "Foundational Canon structural question",
+      "retrospective_horizon": "1891-02",
+      "maturity": "INSUFFICIENT_FOR_SYNTHESIS"
+    },
+    {
+      "id": "RQ-EHS-002",
+      "question": "奥地利帝国与匈牙利自治安排在长期运行中主要表现为稳定机制、张力累积机制，还是二者并存？",
+      "status": "WATCHING",
+      "origin": "Foundational Canon / authority structure",
+      "retrospective_horizon": "1891-02",
+      "maturity": "INSUFFICIENT_FOR_SYNTHESIS"
+    },
+    {
+      "id": "RQ-EHS-003",
+      "question": "法兰西第二帝国的大陆权力通过哪些制度、外交与物质条件被维持或削弱？",
+      "status": "WATCHING",
+      "origin": "Foundational Canon structural question",
+      "retrospective_horizon": "1891-02",
+      "maturity": "INSUFFICIENT_FOR_SYNTHESIS"
+    },
+    {
+      "id": "RQ-EHS-004",
+      "question": "厄尔巴武装中立的持续性依赖哪些国内制度与国际条件，它在何种压力下才会成为真正的历史问题？",
+      "status": "WATCHING",
+      "origin": "Foundational Canon / Elba state structure",
+      "retrospective_horizon": "1891-02",
+      "maturity": "INSUFFICIENT_FOR_SYNTHESIS"
+    }
+  ],
+  "notes": [
+    "Questions are research agenda candidates, not claims about outcomes.",
+    "No question is forced to use monthly periodization.",
+    "January/February Canon may later prove irrelevant to some or all of these questions."
+  ]
+}

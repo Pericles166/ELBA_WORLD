@@ -1,0 +1,29 @@
+{
+  "artifact_id": "EUROPE1890-EP1-CANON-CONFLICT-REPORT",
+  "artifact_version": "2.0.0",
+  "phase": "EP-1",
+  "generated_on": "2026-08-13",
+  "status": "PASS",
+  "canon_escalation_required": false,
+  "hard_canon_conflict_count": 0,
+  "foundational_canon_modified": false,
+  "day0_hard_state_modified": false,
+  "hws_3_4_1_core_modified": false,
+  "adversarial_templates": [
+    {
+      "entity_id": "REAL_GERMAN_EMPIRE_1871_TEMPLATE",
+      "identity_state": "RETIRED",
+      "canon_status": "INVALID_TEMPLATE",
+      "substantive_claims": 3,
+      "inheritance_decision": "REJECT"
+    },
+    {
+      "entity_id": "REAL_AUSTRIA_HUNGARY_1867_TEMPLATE",
+      "identity_state": "RETIRED",
+      "canon_status": "INVALID_TEMPLATE",
+      "substantive_claims": 2,
+      "inheritance_decision": "REJECT"
+    }
+  ],
+  "notes": "Reliable evidence describes the prohibited real templates but does not conflict with Canon because the evidence is explicitly namespaced, retired, and rejected for inheritance."
+}

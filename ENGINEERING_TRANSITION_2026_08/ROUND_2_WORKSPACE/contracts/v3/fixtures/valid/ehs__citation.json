@@ -1,0 +1,32 @@
+{
+  "citation_id": "fixture",
+  "revision_id": "fixture",
+  "product_span": "fixture",
+  "evidence_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "source_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "source_content_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "locator": "fixture",
+  "mode": "fixture",
+  "transformation_trail": "fixture",
+  "rendering_style": "fixture",
+  "status": "DRAFT",
+  "provenance_refs": []
+}

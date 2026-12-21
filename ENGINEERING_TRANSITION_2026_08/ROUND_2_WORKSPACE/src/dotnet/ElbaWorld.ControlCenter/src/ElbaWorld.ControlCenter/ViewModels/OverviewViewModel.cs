@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class OverviewViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "System Overview", "project-status-aggregator", "GetSnapshot", ["status_evidence.export"], "elba://overview", "Independent clocks, architecture status, qualifications, product state, and displayed control-plane identity.", ["Independent lane clocks", "Architecture baseline refs", "Qualification by exact subject/profile", "Publication and product state", "Control Center and control-plane identity", "Active branch and realization", "Authority reconciliation boundary", "Stale declarations and supersession", "Tranche state", "Integrity incidents"]);

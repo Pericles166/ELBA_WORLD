@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/branch-manifest.schema.json",
+  "title": "ELBA WORLD V3 Branch Manifest",
+  "type": "object",
+  "required": [
+    "branch_id",
+    "lane",
+    "parent_branch_id",
+    "parent_checkpoint_ref",
+    "fork_time",
+    "intervention_ref",
+    "realization_id",
+    "random_root",
+    "random_address_policy_ref",
+    "world_version",
+    "model_version",
+    "schema_version",
+    "purpose",
+    "permitted_claims",
+    "prohibited_claims",
+    "authority_ref"
+  ],
+  "properties": {
+    "branch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lane": {
+      "type": "string",
+      "enum": [
+        "ACTUAL",
+        "ENSEMBLE",
+        "COUNTERFACTUAL",
+        "BENCHMARK",
+        "SENSITIVITY",
+        "INTERVENTION"
+      ]
+    },
+    "parent_branch_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parent_checkpoint_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "fork_time": {
+      "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+    },
+    "intervention_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "realization_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "random_root": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "random_address_policy_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "world_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "purpose": {
+      "type": "string",
+      "minLength": 1
+    },
+    "permitted_claims": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "prohibited_claims": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "authority_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

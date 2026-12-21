@@ -1,0 +1,72 @@
+{
+  "baseline_passed": true,
+  "baseline_tests": [
+    "tests/test_procedure_semantics_350.py::test_conflicting_duplicate_office_ballots_fail_closed",
+    "tests/test_procedure_semantics_350.py::test_equal_timestamp_expiry_precedes_ratification",
+    "tests/test_procedure_semantics_350.py::test_exact_two_thirds_boundary_uses_rational_comparison",
+    "tests/test_procedure_semantics_350.py::test_multiple_affected_members_one_negative_rejects",
+    "tests/test_procedure_semantics_350.py::test_temporary_authorization_is_created_once_and_effect_applied_once",
+    "tests/test_procedure_semantics_350.py::test_two_of_four_with_seventy_percent_weight_rejects",
+    "tests/test_procedure_semantics_350.py::test_two_temporary_authorizations_expire_their_own_targets"
+  ],
+  "generated_on": "2026-08-13",
+  "killed_count": 7,
+  "mutation_count": 7,
+  "passed": true,
+  "results": [
+    {
+      "mutation_id": "MUT-ALL-TO-ANY",
+      "property": "No cross-axis compensation; every threshold clause must pass.",
+      "relative_path": "hws32/agency.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_two_of_four_with_seventy_percent_weight_rejects"
+    },
+    {
+      "mutation_id": "MUT-BOUNDARY-GE-TO-GT",
+      "property": "An exact threshold boundary authorizes.",
+      "relative_path": "hws32/agency.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_exact_two_thirds_boundary_uses_rational_comparison"
+    },
+    {
+      "mutation_id": "MUT-MEMBER-CONFLICT-IGNORED",
+      "property": "Conflicting office ballots for one member fail closed.",
+      "relative_path": "hws32/agency.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_conflicting_duplicate_office_ballots_fail_closed"
+    },
+    {
+      "mutation_id": "MUT-CONSENT-ALL-TO-ANY",
+      "property": "Every dynamically affected member must consent.",
+      "relative_path": "hws32/agency.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_multiple_affected_members_one_negative_rejects"
+    },
+    {
+      "mutation_id": "MUT-DEADLINE-CLOSED-TO-OPEN-END",
+      "property": "A deadline equal to the crossed boundary fires before that boundary's procedures.",
+      "relative_path": "hws32/temporal.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_equal_timestamp_expiry_precedes_ratification"
+    },
+    {
+      "mutation_id": "MUT-DEADLINE-WRONG-TARGET",
+      "property": "Each expiry targets its causally bound temporary authorization.",
+      "relative_path": "hws32/agency.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_two_temporary_authorizations_expire_their_own_targets"
+    },
+    {
+      "mutation_id": "MUT-ALLOW-REEXECUTION",
+      "property": "An already applied temporary action cannot be executed twice.",
+      "relative_path": "hws32/agency.py",
+      "result": "KILLED",
+      "test_node": "tests/test_procedure_semantics_350.py::test_temporary_authorization_is_created_once_and_effect_applied_once"
+    }
+  ],
+  "schema": "HWS350-TARGETED-MUTATION-REVIEW-1",
+  "scope": "TARGETED_SEMANTIC_GUARDS_NOT_GENERAL_MUTATION_SCORE",
+  "source_sha256": "c3cd6469bb6df9923f977fa6e1e543c1a5003b14a8739c3807078b9ae881027f",
+  "survived_count": 0,
+  "survivors": []
+}

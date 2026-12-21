@@ -1,0 +1,870 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": {
+        "operator": "ALL",
+        "required_status": "PASS",
+        "test_ids": [
+          "test_global_boundary_no_silent_zero",
+          "test_global_domain_coverage_manifest",
+          "test_conservation_and_residual_accounts"
+        ]
+      },
+      "authority_source_refs": [
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ],
+      "criterion_id": "causal-model.global-boundary-closure.mapped-conformance",
+      "criterion_ref": {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      "criterion_revision": "1.0.0",
+      "required_evidence_refs": [
+        {
+          "artifact_path_hint": "evidence/conformance/global-causal-presence.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/global-causal-presence.json",
+          "ref_type": "artifact",
+          "revision_id": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:causal-model.global-boundary-closure",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/10",
+          "sha256": "e4a5de33afd88c77ab4fc02d43e75fa5bd6e140e1adcb2b37404b6750420feda",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-test-execution:causal-model.global-boundary-closure",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/10/executable_tests",
+          "sha256": "148861b2a5372f10446db8f47c05df87cc061ab43e721483010eec168699f121",
+          "valid_time": null
+        }
+      ]
+    }
+  ],
+  "assessor": {
+    "conflict_disclosure_refs": [
+      {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:assessor:external:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/assessor_boundary",
+        "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+        "valid_time": null
+      }
+    ],
+    "identity_ref": {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:assessor:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/assessor_boundary",
+      "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+      "valid_time": null
+    },
+    "independence_assessment_ref": {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:assessor:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/assessor_boundary",
+      "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+      "valid_time": null
+    },
+    "independence_class": "UNASSESSED_EXTERNAL_AUTHORITY_REQUIRED"
+  },
+  "assessor_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:assessor:external:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/assessor_boundary",
+    "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+    "valid_time": null
+  },
+  "assumptions": [
+    {
+      "assumption_id": "exact-hash-bindings-remain-unchanged",
+      "status": "REQUIRES_RECHECK_AT_EXTERNAL_ASSESSMENT"
+    },
+    {
+      "assumption_id": "nonofficial-test-evidence-only",
+      "status": "BOUND"
+    },
+    {
+      "assumption_id": "round1-authority-named-scope-reconciliation",
+      "authority_inference": "NONE",
+      "blueprint_named_scope_count": 22,
+      "blueprint_named_scope_ids": [
+        "causal-model.branch-comparability",
+        "causal-model.cross-model-composition",
+        "causal-model.global-boundary-closure",
+        "causal-model.resolution-dependent-causal-validity",
+        "causal-model.uncertainty-sensitivity",
+        "ehs.agent-model-tool-assurance",
+        "ehs.evidence-integrity",
+        "ehs.structural-independent-review",
+        "historical-world.dynamic-resolution",
+        "historical-world.entity-lifecycle-lineage",
+        "historical-world.global-causal-coverage",
+        "historical-world.harm-preserving-retention",
+        "historical-world.long-horizon-evolution",
+        "historical-world.semantic-continuity",
+        "historiographical-product.citation-rendering",
+        "historiographical-product.claim-evidence-uncertainty-language",
+        "historiographical-product.independent-harm-review",
+        "historiographical-product.publication-canon-separation",
+        "historiographical-product.revision-status",
+        "simulation.control-plane-gui-live-conformance",
+        "simulation.runtime-kernel",
+        "simulation.scheduler-composition-implementation-conformance"
+      ],
+      "final_spec_named_scope_count": 22,
+      "final_spec_named_scope_ids": [
+        "causal-model.branch-comparability",
+        "causal-model.cross-model-composition",
+        "causal-model.global-boundary-closure",
+        "causal-model.resolution-dependent-causal-validity",
+        "causal-model.uncertainty-sensitivity",
+        "ehs.agent-model-tool-assurance",
+        "ehs.evidence-integrity",
+        "ehs.incident-suspend-correct-propagation",
+        "ehs.structural-independent-review",
+        "historical-world.dynamic-resolution",
+        "historical-world.entity-lifecycle-lineage",
+        "historical-world.global-causal-coverage",
+        "historical-world.harm-preserving-retention",
+        "historical-world.semantic-continuity",
+        "historiographical-product.citation-rendering",
+        "historiographical-product.claim-evidence-uncertainty-language",
+        "historiographical-product.independent-harm-review",
+        "historiographical-product.publication-canon-separation",
+        "historiographical-product.revision-status",
+        "simulation.control-plane-gui-live-conformance",
+        "simulation.runtime-kernel",
+        "simulation.scheduler-composition-implementation-conformance"
+      ],
+      "new_primary_family_created": false,
+      "reconciled_scope_count": 23,
+      "reconciliation_rule": "STRICT_UNION_NO_SCOPE_COLLAPSED_NO_NEW_PRIMARY_FAMILY",
+      "scope_source_membership": {
+        "blueprint": true,
+        "final_spec": true
+      },
+      "status": "BOUND"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "candidate_id": "urn:elba:v3:qualification-candidate:causal-model.global-boundary-closure:ab3cb8afadb289fc1769ade65970cfd17ddbfff2fcec9e22fdfce437526dfa96",
+  "claims_excluded": [
+    "No official qualification, requalification, activation, execution admission, Canon status, publication authority, calibrated historical probability, or overall ELBA PASS is implied.",
+    "The candidate does not transfer to a successor, adapter, installer, environment, scope, claim, product, or dependency revision.",
+    "No signed release, deployment readiness, production installation, pointer selection, or activation is implied; external signing identity/tool and A0 remain unresolved."
+  ],
+  "claims_permitted": [
+    "The exact candidate boundary/closure subject has mapped residual, reciprocity and no-silent-zero evidence."
+  ],
+  "dependency_refs": [
+    {
+      "artifact_path_hint": "src/python/elba_world_runtime/conservation.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/conservation.py",
+      "ref_type": "artifact",
+      "revision_id": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_world_runtime/coverage.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/coverage.py",
+      "ref_type": "artifact",
+      "revision_id": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "src/python/elba_world_runtime/federates/global_flows.py",
+      "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/federates/global_flows.py",
+      "ref_type": "artifact",
+      "revision_id": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_conservation_and_residual_accounts.py",
+      "ref_type": "artifact",
+      "revision_id": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+      "ref_type": "artifact",
+      "revision_id": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_domain_coverage_manifest.py",
+      "ref_type": "artifact",
+      "revision_id": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/global-causal-presence.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/global-causal-presence.json",
+      "ref_type": "artifact",
+      "revision_id": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:causal-model.global-boundary-closure",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/10",
+      "sha256": "e4a5de33afd88c77ab4fc02d43e75fa5bd6e140e1adcb2b37404b6750420feda",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "object_id": "urn:elba:v3:specification:final-engineering:v1",
+      "ref_type": "artifact",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/18/qualification-architecture",
+      "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+      "ref_type": "artifact",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+      "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+      "valid_time": null
+    }
+  ],
+  "environment_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:environment:round2-candidate",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/environment",
+    "sha256": "cab3c1102e05485165caf13f724777f0a4c7ad4a13a4d0fbfdbd9fd492f1f347",
+    "valid_time": null
+  },
+  "evidence_refs": [
+    {
+      "artifact_path_hint": "evidence/conformance/global-causal-presence.json",
+      "object_id": "urn:elba:v3:artifact:evidence/conformance/global-causal-presence.json",
+      "ref_type": "artifact",
+      "revision_id": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:causal-model.global-boundary-closure",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/10",
+      "sha256": "e4a5de33afd88c77ab4fc02d43e75fa5bd6e140e1adcb2b37404b6750420feda",
+      "valid_time": null
+    }
+  ],
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.global-boundary-closure"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "CANDIDATE_OR_SCOPE_CLAIM_IS_NOT_ACCEPTED; NO_OTHER_SCOPE_IS_CHANGED",
+      "finding_class": "CANDIDATE_NOT_GRANTED_OR_SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "independence_assessment_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:assessor:external:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/assessor_boundary",
+    "sha256": "fb0fbf9b3b1592365f24df85161e9810aba48420e68f3f8759f5bc459b253580",
+    "valid_time": null
+  },
+  "intended_use": {
+    "candidate_only": true,
+    "description": "Exact boundary/closure claim assessment",
+    "official_use_authorized": false
+  },
+  "issued_at": "2026-08-30T15:19:59Z",
+  "issuer_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:tool:architecture-conformance:v1",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/issuer",
+    "sha256": "bc609857c1611b7c3bcc87d36d0a594ec45fd04cd9bf052be5b1c0f9edd9abb5",
+    "valid_time": null
+  },
+  "known_limitations": [
+    "External assessor identity, independence, conflicts and qualification authority are unresolved in this round.",
+    "Mapped tests are synthetic, migration, nonofficial integration, deterministic or engineering-conformance evidence; they are not historical trajectory truth or calibrated probability.",
+    "The 23 candidate scopes are the strict union of the Final Specification and Round-2 Blueprint named scope sets; no scope is collapsed, no new primary family is created, and no authority is inferred."
+  ],
+  "limitations": [
+    "Q1 qualification, requalification, activation, official execution, Canon and publication are not authorized in the current round."
+  ],
+  "profile_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/profiles/profile-causal-model-be4751d1ef19a324.json",
+    "object_id": "urn:elba:v3:qualification-profile:causal-model",
+    "ref_type": "object",
+    "revision_id": "32dbf6a66fee160c349358fb2a155d7637c9743172e2d11509a2b9ca9fe90b4c",
+    "schema_sha256": null,
+    "selector": null,
+    "sha256": "be4751d1ef19a324b4356e09d7750d2d3e68103ab2b924fd2ce6c672f8fbeb2c",
+    "valid_time": null
+  },
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "causal-model.global-boundary-closure"
+      },
+      "detection_evidence_refs": [
+        {
+          "artifact_path_hint": "src/python/elba_world_runtime/conservation.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/conservation.py",
+          "ref_type": "artifact",
+          "revision_id": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_world_runtime/coverage.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/coverage.py",
+          "ref_type": "artifact",
+          "revision_id": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_world_runtime/federates/global_flows.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/federates/global_flows.py",
+          "ref_type": "artifact",
+          "revision_id": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_conservation_and_residual_accounts.py",
+          "ref_type": "artifact",
+          "revision_id": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+          "ref_type": "artifact",
+          "revision_id": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_domain_coverage_manifest.py",
+          "ref_type": "artifact",
+          "revision_id": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/global-causal-presence.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/global-causal-presence.json",
+          "ref_type": "artifact",
+          "revision_id": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:causal-model.global-boundary-closure",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/10",
+          "sha256": "e4a5de33afd88c77ab4fc02d43e75fa5bd6e140e1adcb2b37404b6750420feda",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ],
+      "trigger_condition": {
+        "any_exact_binding_changed": [
+          "subject",
+          "dependencies",
+          "environment",
+          "profile",
+          "scope",
+          "intended_use",
+          "criteria",
+          "evidence",
+          "test_evidence",
+          "assessor_and_authority",
+          "issuer",
+          "assumptions_and_uncertainty",
+          "claims",
+          "limitations",
+          "validity",
+          "issuance_and_status",
+          "failure_effects",
+          "suspension_conditions",
+          "revocation_conditions",
+          "supersession_conditions",
+          "requalification_triggers"
+        ]
+      },
+      "trigger_id": "causal-model.global-boundary-closure.exact-binding-drift"
+    }
+  ],
+  "revision_id": "ab3cb8afadb289fc1769ade65970cfd17ddbfff2fcec9e22fdfce437526dfa96",
+  "revocation_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "condition_id": "separately-authorized-revocation-of-this-exact-subject-scope"
+      },
+      "evidence_refs": []
+    }
+  ],
+  "scope": {
+    "family_id": "causal-model",
+    "primary_family": "Causal Model Qualification",
+    "scope_id": "causal-model.global-boundary-closure",
+    "title": "Global boundary and closure claims"
+  },
+  "status": "CANDIDATE",
+  "status_transition_refs": [
+    {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:qualification-transition:candidate-assembly",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/status_transition_boundary",
+      "sha256": "35e9e0aa380fdddb30627343fdef0d229d4a480677ec60f53254c238a782bd3c",
+      "valid_time": null
+    }
+  ],
+  "subject_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:qualification-subject:causal-model.global-boundary-closure",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/subjects/10",
+    "sha256": "cc6961ec7a7eebe03e68e8ffb4f1f7095d882672ad326ee80e92f3ff19f068f7",
+    "valid_time": null
+  },
+  "supersession_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "condition_id": "explicit-exact-qualified-successor-only",
+        "inheritance": false
+      },
+      "evidence_refs": [],
+      "successor_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:qualification-successor:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/successor_boundary",
+        "sha256": "dd7db57126f5220b25c0660c057638a2016ac973ff6c85fac170c6b609e11090",
+        "valid_time": null
+      }
+    }
+  ],
+  "suspension_conditions": [
+    {
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "condition": {
+        "affected_scope": "causal-model.global-boundary-closure",
+        "condition_id": "material-exact-binding-or-integrity-change"
+      },
+      "evidence_refs": [
+        {
+          "artifact_path_hint": "src/python/elba_world_runtime/conservation.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/conservation.py",
+          "ref_type": "artifact",
+          "revision_id": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_world_runtime/coverage.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/coverage.py",
+          "ref_type": "artifact",
+          "revision_id": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "8036113cf5da81c48350b4963882741f490c5aacb8172b74768dd4159e11c110",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "src/python/elba_world_runtime/federates/global_flows.py",
+          "object_id": "urn:elba:v3:artifact:src/python/elba_world_runtime/federates/global_flows.py",
+          "ref_type": "artifact",
+          "revision_id": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "36005f676b21c540f670ac6f4a3824cf37e2919bb2ad33eae32e2df9ecd5fd8a",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_conservation_and_residual_accounts.py",
+          "ref_type": "artifact",
+          "revision_id": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+          "ref_type": "artifact",
+          "revision_id": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+          "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_domain_coverage_manifest.py",
+          "ref_type": "artifact",
+          "revision_id": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/global-causal-presence.json",
+          "object_id": "urn:elba:v3:artifact:evidence/conformance/global-causal-presence.json",
+          "ref_type": "artifact",
+          "revision_id": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "schema_sha256": null,
+          "selector": null,
+          "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+          "object_id": "urn:elba:v3:evidence:wp18:scope-conformance:causal-model.global-boundary-closure",
+          "ref_type": "object",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/scope_conformance/10",
+          "sha256": "e4a5de33afd88c77ab4fc02d43e75fa5bd6e140e1adcb2b37404b6750420feda",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+          "object_id": "urn:elba:v3:specification:final-engineering:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/18/qualification-architecture",
+          "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+          "valid_time": null
+        },
+        {
+          "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+          "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+          "ref_type": "artifact",
+          "revision_id": "1.0.0",
+          "schema_sha256": null,
+          "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+          "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+          "valid_time": null
+        }
+      ]
+    }
+  ],
+  "test_evidence_refs": [
+    {
+      "artifact_path_hint": "evidence/conformance/architecture-conformance-index.json",
+      "object_id": "urn:elba:v3:evidence:wp18:scope-test-execution:causal-model.global-boundary-closure",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/scope_conformance/10/executable_tests",
+      "sha256": "148861b2a5372f10446db8f47c05df87cc061ab43e721483010eec168699f121",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_conservation_and_residual_accounts.py",
+      "ref_type": "artifact",
+      "revision_id": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+      "ref_type": "artifact",
+      "revision_id": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37",
+      "valid_time": null
+    },
+    {
+      "artifact_path_hint": "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+      "object_id": "urn:elba:v3:artifact:tests/python/unit/world/test_global_domain_coverage_manifest.py",
+      "ref_type": "artifact",
+      "revision_id": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359",
+      "valid_time": null
+    }
+  ],
+  "uncertainty_quantification": {
+    "limitations": [
+      {
+        "limitation_id": "not-calibrated-historical-probability"
+      },
+      {
+        "limitation_id": "external-assessment-not-performed"
+      }
+    ],
+    "method_refs": [
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+        "valid_time": null
+      }
+    ],
+    "result_refs": [
+      {
+        "artifact_path_hint": "evidence/conformance/global-causal-presence.json",
+        "object_id": "urn:elba:v3:artifact:evidence/conformance/global-causal-presence.json",
+        "ref_type": "artifact",
+        "revision_id": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "0e198fb35b2d79385e704ed9a97a29e8ea84f5f63bd68191baeebd35c368c2b8",
+        "valid_time": null
+      }
+    ],
+    "source_scope_authority_refs": [
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "object_id": "urn:elba:v3:specification:final-engineering:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/18/qualification-architecture",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f",
+        "valid_time": null
+      },
+      {
+        "artifact_path_hint": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "object_id": "urn:elba:v3:specification:round2-implementation-blueprint:v1",
+        "ref_type": "artifact",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/WP18/architecture-conformance-long-horizon-qualification-candidates",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3",
+        "valid_time": null
+      }
+    ],
+    "status": "ENGINEERING_EVIDENCE_ONLY"
+  },
+  "valid_from": "2026-08-30T15:19:59Z",
+  "valid_until": null,
+  "validity_event_refs": [
+    {
+      "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+      "object_id": "urn:elba:v3:qualification-validity:external:unresolved",
+      "ref_type": "object",
+      "revision_id": "1.0.0",
+      "schema_sha256": null,
+      "selector": "/validity_boundary",
+      "sha256": "f5dd6917dd961e9f26874558499663e3e9b4ce20f165c973ceac602d366b6469",
+      "valid_time": null
+    }
+  ]
+}

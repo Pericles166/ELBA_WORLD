@@ -1,0 +1,193 @@
+{
+  "acceptance_criteria": [
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historiographical-product.claim-evidence-uncertainty-language.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historiographical-product.claim-evidence-uncertainty-language"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historiographical-product.citation-rendering.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historiographical-product.citation-rendering"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historiographical-product.independent-harm-review.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historiographical-product.independent-harm-review"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historiographical-product.revision-status.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historiographical-product.revision-status"
+    },
+    {
+      "acceptance_rule": "ALL_MAPPED_TESTS_AND_EVIDENCE_PASS_FOR_EXACT_SCOPE",
+      "criterion_id": "historiographical-product.publication-canon-separation.mapped-conformance",
+      "criterion_revision": "1.0.0",
+      "scope_id": "historiographical-product.publication-canon-separation"
+    }
+  ],
+  "authority_ref": {
+    "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+    "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+    "ref_type": "object",
+    "revision_id": "1.0.0",
+    "schema_sha256": null,
+    "selector": "/authority_boundary",
+    "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+    "valid_time": null
+  },
+  "failure_effects": [
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.claim-evidence-uncertainty-language"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.citation-rendering"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.independent-harm-review"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.revision-status"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.publication-canon-separation"
+      },
+      "authority_ref": {
+        "artifact_path_hint": "evidence/qualification-candidates/qualification-subject-manifest.json",
+        "object_id": "urn:elba:v3:authority:external-qualification:unresolved",
+        "ref_type": "object",
+        "revision_id": "1.0.0",
+        "schema_sha256": null,
+        "selector": "/authority_boundary",
+        "sha256": "3fb86a046dfb68de053669a1829c115de2a22b7f7a3f001c75af6bcdb20b3f9f",
+        "valid_time": null
+      },
+      "effect": "LIMIT_EXACT_NAMED_SCOPE_AND_CLAIMS",
+      "finding_class": "SCOPE_CONFORMANCE_FAILURE",
+      "progression_blocking": false
+    }
+  ],
+  "intended_uses": [
+    "Exact product/edition claim-language admissibility assessment",
+    "Exact product/edition citation rendering assessment",
+    "Exact product/edition independent and harm review assessment",
+    "Exact product/edition revision and dependency status assessment",
+    "Exact product/edition publication/Canon separation assessment"
+  ],
+  "primary_family": [
+    "Historiographical Product Qualification"
+  ],
+  "profile_id": "urn:elba:v3:qualification-profile:historiographical-product",
+  "profile_revision": "eeaf5f367056446766cc2758150a10453ce708166efdb43060c0a6210a27fbee",
+  "requalification_triggers": [
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.claim-evidence-uncertainty-language"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historiographical-product.claim-evidence-uncertainty-language.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.citation-rendering"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historiographical-product.citation-rendering.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.independent-harm-review"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historiographical-product.independent-harm-review.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.revision-status"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historiographical-product.revision-status.exact-binding-drift"
+    },
+    {
+      "affected_scope": {
+        "scope_id": "historiographical-product.publication-canon-separation"
+      },
+      "trigger_condition": "SUBJECT_DEPENDENCY_ENVIRONMENT_SCOPE_CRITERIA_OR_EVIDENCE_HASH_CHANGED",
+      "trigger_id": "historiographical-product.publication-canon-separation.exact-binding-drift"
+    }
+  ],
+  "status": "CANDIDATE",
+  "subject_types": [
+    "historiographical-product.claim-evidence-uncertainty-language",
+    "historiographical-product.citation-rendering",
+    "historiographical-product.independent-harm-review",
+    "historiographical-product.revision-status",
+    "historiographical-product.publication-canon-separation"
+  ]
+}

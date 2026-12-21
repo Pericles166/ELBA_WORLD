@@ -1,0 +1,38 @@
+{
+  "schema": "ELBA-SEB-IMPLEMENTATION-AUDIT-1",
+  "artifact_id": "EUROPE1890_SOURCE_ECOLOGY_IMPLEMENTATION_AUDIT",
+  "version": "1.0.0",
+  "classification": "PASS_READY_FOR_LOCAL_ACTIVATION",
+  "architecture": {
+    "domains": [
+      "O_DOMAIN_CANON_TRUTH",
+      "T_DOMAIN_TRACE_ECOLOGY",
+      "E_DOMAIN_HISTORIAN_EVIDENCE"
+    ],
+    "source_family_count": 13,
+    "actor_profile_count": 68,
+    "structural_country_count": 64,
+    "institution_trace_profile_count": 45,
+    "pre1891_calibration_source_count": 67
+  },
+  "hard_controls": {
+    "synthetic_self_corroboration": "PROHIBITED",
+    "model_only_positive_evidence": "PROHIBITED",
+    "origin_route_corroboration": "REQUIRED",
+    "future_source_outside_horizon": "REJECT",
+    "silence_without_survival_access_search": "REJECT",
+    "named_archive_inference_from_model_capacity": "PROHIBITED"
+  },
+  "world_noninterference": {
+    "hws_core": "3.5.0_UNCHANGED",
+    "capability_pack": "1.3.1_UNCHANGED",
+    "official_realization": "UNCHANGED",
+    "canon": "UNCHANGED",
+    "simulation_ticks": 0,
+    "march_authorized": false
+  },
+  "master_dossier": {
+    "pages": 6,
+    "visual_qa": "PASS_6_OF_6"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "rom_benchmark": {
+    "samples": 5000,
+    "months": 120,
+    "seconds": 1.5558936595916748,
+    "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+    "finite": true,
+    "macrostate_counts": {
+      "NORMAL": 5000
+    },
+    "selector": {
+      "selector_schema": "HWS32-CANONICAL-SELECTOR-1",
+      "sample_index": 888,
+      "actual_realization": true,
+      "macrostate": "NORMAL",
+      "macrostate_count": 5000,
+      "cluster_id": 12,
+      "cluster_count": 508,
+      "clusters_fitted": 20,
+      "representative_method": "exact_weighted_medoid",
+      "feature_names_sha256": "b582bc98921d8cefa52c2c754d8de2aa717a27c1e31011f067ae5e96178676fb",
+      "selected_feature_sha256": "98c8cf01f035703fa63b02d05af9bdc0362537400817d431032bc23f080c0d62",
+      "seed": 3400001,
+      "selector_environment": {
+        "numpy": "2.3.5",
+        "scikit_learn": "1.8.0"
+      },
+      "selector_algorithm_sha256": "6cb7c3e03b88587a07e21b2eb0b38fc9ea295fac562b5bfd4a48121f337b8c93"
+    },
+    "candidate_sha256": "7dd83a0d534006467bb17c001336f4a7da75805191974b2be68bff6496410ca8",
+    "realization_id": "fade5b06fa55b63693890ece63434bbbab8c8c6c34b554ff0cb0e120fd25579a",
+    "coverage": {
+      "status": "QUALIFIED",
+      "parameter_count": 77,
+      "parameter_registry_count": 77,
+      "model_form_domain_count": 10,
+      "model_form_registry_domain_count": 10,
+      "stochastic_process_count": 12,
+      "complete": true
+    },
+    "rom_rng_access_count": 960
+  },
+  "rom_detailed_realization_integrity": {
+    "seconds": 10.457045555114746,
+    "identity_passed": true,
+    "trajectory_comparison_passed": false,
+    "trajectory_comparison_count": 32,
+    "trajectory_failed_count": 4,
+    "trajectory_failed_by_variable": {
+      "population": 4
+    },
+    "trajectory_max_relative_error": 0.32608590350673317,
+    "same_scenario_id": true,
+    "same_realization_id": true,
+    "same_parameter_values": true,
+    "same_model_forms": true,
+    "execution_ids_distinct": true,
+    "rom_execution_id": "f02e3bac8f059133ceaa2cbb084ec90a7758501d57659ada5e37bbc9ef4477cf",
+    "detailed_execution_id": "e76209723c581f842ac0914a4fad38ebbb71958d8d50594b2e0ff8d0bbca7c8c",
+    "rng_coupling": {
+      "schema": "HWS34-RNG-COUPLING-REPORT-1",
+      "passed": true,
+      "realization_id": "fade5b06fa55b63693890ece63434bbbab8c8c6c34b554ff0cb0e120fd25579a",
+      "required_shared_processes": [
+        "economy.output",
+        "finance.stress"
+      ],
+      "observed_shared_processes": [
+        "economy.output",
+        "finance.stress"
+      ],
+      "shared_access_count": 960,
+      "missing_in_detailed": [],
+      "extra_in_detailed": [],
+      "primitive_mismatches": [],
+      "missing_required_processes": [],
+      "report_sha256": "d476a372d55c22a19101537dcb404d40d847abe03b7d450ae20df29d47a4c4d6"
+    },
+    "detailed_trace_manifest": {
+      "schema": "HWS34-TRACE-MANIFEST-1",
+      "model_version": "3.4.1",
+      "master_seed": 3400001,
+      "realization_id": "fade5b06fa55b63693890ece63434bbbab8c8c6c34b554ff0cb0e120fd25579a",
+      "execution_id": "e76209723c581f842ac0914a4fad38ebbb71958d8d50594b2e0ff8d0bbca7c8c",
+      "genesis_state_sha256": "ef6502893024b9dd6e5167c6816590eee9da6a63e58d5e71c7fbd1c14bfb2404",
+      "final_state_sha256": "b241b616872703bf2ed980dfca5828aea87b79fe3a68babae91fdc641de93e5c",
+      "event_count": 480,
+      "final_event_sha256": "22a91c8365eac1730c4203fe2baf556d9d4ef4461253d796563d7d4fc38aba90",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "069bb6a79577ba146af96b23467921a468da1eb64c0d1ced5363346ab46a5fb7",
+      "trace_id": "27d85c49da262c7cf376009d6766c1b96a2ab1f0a4eada7cd3cb0aaf32893d83"
+    }
+  }
+}

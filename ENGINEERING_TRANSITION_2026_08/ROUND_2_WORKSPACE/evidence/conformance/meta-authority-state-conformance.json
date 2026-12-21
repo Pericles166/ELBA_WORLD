@@ -1,0 +1,316 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP02-A01",
+      "statement": "Actual, Canon, EHS, tranche, qualification, publication and display frontiers remain independently represented without a merged current_month field.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+        "tests/python/unit/world/test_authority_supersession_resolution.py",
+        "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+        "tests/python/unit/world/test_stale_declaration_resolution.py",
+        "tests/python/unit/world/test_storage_append_only.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/unit/world/test_qualification_nontransitivity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP02-A02",
+      "statement": "Authority resolves by exact subject, action, scope, transaction frontier, valid time and explicit acyclic supersession; unresolved external authority fails closed.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+        "tests/python/unit/world/test_authority_supersession_resolution.py",
+        "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+        "tests/python/unit/world/test_stale_declaration_resolution.py",
+        "tests/python/unit/world/test_storage_append_only.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/unit/world/test_qualification_nontransitivity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP02-A03",
+      "statement": "ED25519/JCS-SHA256/v1 verification enforces signing-time revocation and delegation boundaries using governed signature vectors.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+        "tests/python/unit/world/test_authority_supersession_resolution.py",
+        "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+        "tests/python/unit/world/test_stale_declaration_resolution.py",
+        "tests/python/unit/world/test_storage_append_only.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/unit/world/test_qualification_nontransitivity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP02-A04",
+      "statement": "CAS and ledgers publish atomically without overwrite; SQLite projections are disposable and rebuildable from source-bound records.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+        "tests/python/unit/world/test_authority_supersession_resolution.py",
+        "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+        "tests/python/unit/world/test_stale_declaration_resolution.py",
+        "tests/python/unit/world/test_storage_append_only.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/unit/world/test_qualification_nontransitivity.py"
+      ]
+    },
+    {
+      "assertion_id": "WP02-A05",
+      "statement": "Qualification is exact-subject and exact-dependency bound and never transfers to a successor.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+        "tests/python/unit/world/test_authority_supersession_resolution.py",
+        "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+        "tests/python/unit/world/test_stale_declaration_resolution.py",
+        "tests/python/unit/world/test_storage_append_only.py",
+        "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "tests/python/unit/world/test_qualification_nontransitivity.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "META-ARCH-001",
+    "DEC-ARCH-001",
+    "DEC-ARCH-002",
+    "DEC-ARCH-011",
+    "DEC-ARCH-012",
+    "DEC-ARCH-015",
+    "DEC-ARCH-017"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 4333,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/canonical_json.py",
+        "sha256": "02ec2980ea1e01b782af4625291af9d0d7fb25025e07f734b5c124ce1600e12f"
+      },
+      {
+        "bytes": 6093,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/identity.py",
+        "sha256": "e4e74c116c768e098a1b14fc39aa552c1f92be750778f0b1448dad2cfbf216c6"
+      },
+      {
+        "bytes": 1431,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/baseline.py",
+        "sha256": "144c64efd8db77519704421f2a9c39898dde974eb9d85174d279c460848ade67"
+      },
+      {
+        "bytes": 13522,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/authority.py",
+        "sha256": "5e8100aa58e99c389f4d98f5676153103d572956926ba2c27addec05d9c9e863"
+      },
+      {
+        "bytes": 5132,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/provenance.py",
+        "sha256": "005c8175c43fd45db669e06c532ba05d22d5598277f5d5164680551c9974eccd"
+      },
+      {
+        "bytes": 1366,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/clocks.py",
+        "sha256": "ab0362b1fbb29a6ba4c1f8e6c85e6936e3566c4d57d75c294a40281ae5f413ff"
+      },
+      {
+        "bytes": 2983,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/qualification.py",
+        "sha256": "f6617ffeb5e9f7c8fc2e698326ac1a661365d587cfcb1522e32855e09b49fbde"
+      },
+      {
+        "bytes": 6839,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/contracts.py",
+        "sha256": "865e7f55a6925c35a94579f99d770f9c712cf29128d73494290737975fe8b788"
+      },
+      {
+        "bytes": 1388,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/filesystem.py",
+        "sha256": "7f34f58d659037bbd16dee3eb2e2c3385e072acd352854c9b6e804b11a1a4e66"
+      },
+      {
+        "bytes": 288,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/storage/__init__.py",
+        "sha256": "55376e4748a80cca125243fc6d968b9410ffcba64e7d81be8c953aa11185e16a"
+      },
+      {
+        "bytes": 4012,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/storage/object_store.py",
+        "sha256": "1c07eaf6e10f8b4f71779e9363195a4b921549a6bc03fbfa751c6419147230c3"
+      },
+      {
+        "bytes": 6118,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/storage/append_log.py",
+        "sha256": "230d5aa3efa409d470b6c5b96d788c86334f90e1e8f55095dcea87fe75340014"
+      },
+      {
+        "bytes": 2394,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/storage/sqlite_projection.py",
+        "sha256": "0eb80295ec998a4283c00be2df0489ab83d82730d0d6416ff2deb92a317f70c8"
+      }
+    ],
+    "source_set_sha256": "0d591b5756b78adf8c2a3285f9f5a9f3c838c4b40d82a81b70a8fa906e1fdb9e",
+    "supporting_sources": [
+      {
+        "bytes": 4070,
+        "kind": "SUPPORTING_SOURCE",
+        "path": "contracts/v3/authority/signature-test-vectors.json",
+        "sha256": "dc5fc8656934283fdbc019f57b6fb255c8f765e2719c299ccb3d5994fc96ee0c"
+      }
+    ],
+    "test_sources": [
+      {
+        "bytes": 1596,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+        "sha256": "945088e45d0df28129178d26587aed90f7277e4980b70e0dc7f38ebe8027a00d"
+      },
+      {
+        "bytes": 2521,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_authority_supersession_resolution.py",
+        "sha256": "c2acbe6b723d81c347f4242c6162a4153617ebe22130408ee7b77194afbbf1f5"
+      },
+      {
+        "bytes": 3520,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+        "sha256": "936ad9b5b8f1cf75074dded9b480b2adc192729392ee9ef31f1d95f7f4da3536"
+      },
+      {
+        "bytes": 1486,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_stale_declaration_resolution.py",
+        "sha256": "6748e7dfb5f303d5388c288ebe579f479ce017532001a50e6917f39486c24701"
+      },
+      {
+        "bytes": 4197,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_storage_append_only.py",
+        "sha256": "9f2fbee37b35906d2ff48a6af3226efce1c8148f285a3d985d7cdb878f09fa00"
+      },
+      {
+        "bytes": 747,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_multiclock_nonconflation.py",
+        "sha256": "e93d1f746d94ae5bfb88f9450b4d2c2604c092bacba28f579726e45104ac8ea5"
+      },
+      {
+        "bytes": 1170,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_qualification_nontransitivity.py",
+        "sha256": "33518eb139380934e0cd5f09b7502c5d2ba8827f6263bddf39cdb0a42391c7cb"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp02-platform-foundation-complete",
+    "exact_predecessor_tag": "round2/wp01-contracts-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp02:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+    "tests/python/unit/world/test_authority_supersession_resolution.py",
+    "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+    "tests/python/unit/world/test_stale_declaration_resolution.py",
+    "tests/python/unit/world/test_storage_append_only.py",
+    "tests/python/unit/world/test_multiclock_nonconflation.py",
+    "tests/python/unit/world/test_qualification_nontransitivity.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/canonical_json.py",
+    "src/python/elba_world_runtime/identity.py",
+    "src/python/elba_world_runtime/baseline.py",
+    "src/python/elba_world_runtime/authority.py",
+    "src/python/elba_world_runtime/provenance.py",
+    "src/python/elba_world_runtime/clocks.py",
+    "src/python/elba_world_runtime/qualification.py",
+    "src/python/elba_world_runtime/contracts.py",
+    "src/python/elba_world_runtime/filesystem.py",
+    "src/python/elba_world_runtime/storage/__init__.py",
+    "src/python/elba_world_runtime/storage/object_store.py",
+    "src/python/elba_world_runtime/storage/append_log.py",
+    "src/python/elba_world_runtime/storage/sqlite_projection.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Identity, authority, provenance and append-only persistence",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP02"
+}

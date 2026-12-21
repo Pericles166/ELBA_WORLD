@@ -1,0 +1,27 @@
+{
+  "claim_ceiling": "LEGACY_METHODOLOGY_OR_RESEARCH_EVIDENCE_ONLY",
+  "content_identity": "9d623f296a40b010c8961278ad1d3f3bb53d58f40c3c8281930a7a37ea773e6e",
+  "object_count": 105,
+  "official": false,
+  "publication_status_inherited": false,
+  "review_independence_inherited": false,
+  "schema": "ELBA-V3-EHS-V1-IMPORT-PREFLIGHT-1",
+  "source_bindings": [
+    {
+      "content_sha256": "134ed01e8f8f5a330a10670a2524fd8510611ad41a841348f2e780978d79c87a",
+      "manifest_sha256": "528397829ff7ed645d902945edbd36ec056d5a75e7eca7ed9d753b60e9a760d7",
+      "subject_id": "ehs-v1"
+    },
+    {
+      "content_sha256": "d04d0fb8a73e39c66ebc8c37fc28e540d7e9c961defd4f39fd07ef69fea0fdf8",
+      "manifest_sha256": "e5dce3e7306908e24efe71aace2711389a42c5f0fe41ce837184ed2ae6b90499",
+      "subject_id": "source-ecology-v1"
+    },
+    {
+      "content_sha256": "c29821c564f1674f80be12d1f2a31633b8c12689bb32eb8d273cb358d501274c",
+      "manifest_sha256": "06aa7c68a7248fd65a7788024ea9300a1cfb040abaac3665cc29020e8d550750",
+      "subject_id": "ehrp-v1"
+    }
+  ],
+  "status": "PASS_SOURCE_BOUND_LIMITED_SCOPE"
+}

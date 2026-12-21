@@ -1,0 +1,1 @@
+{'status': 'PASS_ALL_21_MANDATORY_CHECKS_AND_6_NEGATIVE_CONTROLS', 'mandatory': '21/21', 'negative_controls': '6/6', 'actual_project_ticks': 0}

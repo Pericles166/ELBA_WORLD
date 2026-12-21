@@ -1,0 +1,82 @@
+{
+  "schema": "ELBA-WORLD-LIVE-STATE-1891-02-CANON-1",
+  "artifact_id": "ELBA_WORLD_LIVE_STATE_1891_02_CANON",
+  "artifact_version": "1.0",
+  "status": "CURRENT_LIVE_STATE_AUTHORITY",
+  "generated_at": "2026-08-17T23:35:00+08:00",
+  "project": "厄尔巴岛世界 / ELBA_WORLD_EUROPE_1890",
+  "canonical_state": {
+    "canonical_boundary": "1891-02-28T24:00:00",
+    "january_1891": "CANON_FROZEN",
+    "february_1891": "CANON_FROZEN",
+    "canonical_freeze": "SCOPED_ACTIVE_THROUGH_1891-02-28T24:00:00",
+    "february_freeze_decision": {
+      "artifact": "08_ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json",
+      "sha256": "17d353c44ff1591d494d9ec4cdd91d91d64dcad14669fb551418a48296bd52e1",
+      "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE",
+      "issuer": "MAIN_GOVERNANCE_UNDER_ACTIVE_STANDING_DELEGATION"
+    }
+  },
+  "official_actual_history": {
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "official_ticks_cumulative": 2,
+    "event_count_cumulative": 44,
+    "contribution_count_cumulative": 42,
+    "final_state_semantic_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c",
+    "continuation_checkpoint_file_sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+    "continuation_checkpoint_payload_sha256": "267e9de649c68c4fc797943ef55b1f7be9bf563ccbe0d1c72029a6a0baa9f143",
+    "state_only_resume": "PROHIBITED"
+  },
+  "historical_products": {
+    "canonical_timeline": {
+      "artifact": "ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json",
+      "sha256": "d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e",
+      "status": "CANON_FROZEN"
+    },
+    "general_history": {
+      "artifact": "ELBA_WORLD_GENERAL_HISTORY_1891_02_v1.0.docx",
+      "sha256": "f53ad2c33cc231fbd30b1e21bcd59b6396350bcee515507b429adb073cff3a2c",
+      "title": "1891年2月：连续性中的分化",
+      "status": "CURRENT_FORMAL_GENERAL_HISTORY"
+    },
+    "prose_audit": {
+      "artifact": "ELBA_WORLD_GENERAL_HISTORY_1891_02_PROSE_AUDIT_v1.0.json",
+      "sha256": "755b89b91fc6bf934f141eb032b3ae1b105e328411cb7116187dd82e593c98c0",
+      "status": "PASS"
+    }
+  },
+  "narrative_constraints": [
+    "FRA_2E target-specific external-action concentration remains excluded as a historical target claim.",
+    "Rejected choices, warnings and pre-registration stops are not completed historical acts.",
+    "101 latent conflict records are not historical conflicts.",
+    "February aggregate GDP decline is not a robust Europe-wide recession claim.",
+    "Military personnel stock changes are not recruitment or mobilization without semantic evidence.",
+    "ELB military pressure_government warning is not a historical confrontation.",
+    "GER_CONF procedure-reachability warnings remain non-admitted process trace."
+  ],
+  "qualified_infrastructure": {
+    "production_root": "D:\\ELBA_WORLD",
+    "legacy_validated_origin": "D:\\HWS",
+    "windows_execution_platform": "QUALIFIED_PERSISTENT",
+    "controller": "hwsctl v1.1.0",
+    "official_execution_capability": "ENABLED_SINGLE_USE_SCOPED_AUTHORITY_REQUIRED",
+    "gui": {
+      "product": "HWS Control Center",
+      "version": "1.0.3",
+      "status": "INSTALLED_FUNCTIONAL_SMOKE_TESTED"
+    },
+    "monthly_requalification_required": false
+  },
+  "next_month": {
+    "march_1891_executed": false,
+    "march_1891_authorized": false,
+    "automatic_future_execution": false,
+    "routine_next_step": "Publish/sync February Canon to the clean production root, then Main Governance may prepare a separate single-use March authority."
+  },
+  "standing_delegation": {
+    "artifact": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+    "sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+    "status": "ACTIVE_CURRENT_AUTHORITY"
+  }
+}

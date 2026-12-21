@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHRP Horizon",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "role",
+    "status"
+  ],
+  "properties": {
+    "id": {
+      "pattern": "^EHRP-H[0-2]$"
+    },
+    "name": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "historiographical_present": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "retrospective_horizon": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_date_ceiling": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "access_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "excluded": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "purpose": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

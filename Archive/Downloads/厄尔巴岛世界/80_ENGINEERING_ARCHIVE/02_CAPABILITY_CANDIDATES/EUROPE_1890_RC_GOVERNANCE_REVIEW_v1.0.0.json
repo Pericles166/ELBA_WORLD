@@ -1,0 +1,76 @@
+{
+  "artifact_id": "EUROPE1890-RC-GOVERNANCE-REVIEW",
+  "artifact_version": "1.0.0",
+  "generated_on": "2026-08-13T18:40:00+08:00",
+  "review_scope": "Independent main-governance review of Europe-1890 Capability Pack Release Candidate v1.0.0",
+  "reviewed_archive": {
+    "filename": "ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_RELEASE_CANDIDATE_v1.0.0.zip",
+    "bytes": 16221933,
+    "sha256": "aca534511f8bfd3af5cc0923cc8e30db3f5f9ea5f209ce820f9d6b8ca8a8422a",
+    "regular_files": 213
+  },
+  "reviewed_manifest": {
+    "filename": "EUROPE_1890_CAPABILITY_PACK_RC_MANIFEST_1.0.0.json",
+    "sha256": "55fc75d571a5a96be50667db0c673056b0b862f703888abd419eb23362993666"
+  },
+  "independent_checks": {
+    "archive_sha256_recomputed": "PASS",
+    "manifest_path_set": "PASS_213_OF_213",
+    "manifest_member_bytes_sha256": "PASS_213_OF_213",
+    "detached_report_byte_identity_to_archive": "PASS",
+    "json_schema_pairs_independently_validated": "PASS_46_OF_46",
+    "claim_source_provenance_uncertainty_referential_integrity": "PASS",
+    "ep10_release_attack_rerun": "PASS_27_OF_27",
+    "ep10_second_pass_rerun": "PASS_31_OF_31",
+    "ep10_release_gate_rerun": "PASS_8_OF_8"
+  },
+  "decision": "RETURN_FOR_CONSOLIDATED_QUALIFICATION_CLOSURE",
+  "engineering_integrity": "PASS_WITH_GOVERNANCE_FRESHNESS_DEFECT",
+  "final_release": "NOT_ACCEPTED",
+  "campaign_qualified": false,
+  "day1_authorized": false,
+  "canonical_freeze": "DISABLED",
+  "blocking_findings": [
+    {
+      "finding_id": "GOV-FRESHNESS-01",
+      "severity": "BLOCKING_FOR_FINAL_RELEASE",
+      "title": "Living authority documents are stale and contradict the same RC",
+      "details": [
+        "docs/authority/PROJECT_CANON_CONTEXT.md still declares HWS 3.4.1 the sole authoritative Core and says the next formal work package is EP-1.",
+        "docs/authority/PROJECT_STATE_2026-08-13.md still declares HWS 3.4.1 current, EUROPE_1890_CAPABILITY_PACK NOT_BUILT / OPEN_BLOCKER, and EP-0 as current work.",
+        "The same RC binds HWS 3.5.0 as FROZEN AUTHORITATIVE CORE and reports EP-10 Release Candidate status.",
+        "Because PROJECT_CANON_CONTEXT and latest PROJECT_STATE are high-priority governance objects, byte-identical preservation alone is not a sufficient freshness check."
+      ],
+      "required_fix": "Create an explicit current governance supersession/update and latest Project State; update AUTHORITY_INDEX/preference rules so historical snapshots remain preserved but cannot govern current status."
+    },
+    {
+      "finding_id": "GOV-FRESHNESS-02",
+      "severity": "BLOCKING_FOR_FINAL_RELEASE_NONBLOCKING_FOR_HISTORICAL_CLAIM_CONTENT",
+      "title": "Current evidence registries retain stale HWS 3.4.1 mapping-authority labels",
+      "details": [
+        "registries/claims/claim_ledger.json contains 624 occurrences of EP-7_HWS_3.4.1_INTEGRATION (policy header plus claim mapping metadata).",
+        "uncertainty/uncertainty_registry.json contains 624 corresponding occurrences.",
+        "The mappings are non-binding, so this does not invalidate historical claim content, but it creates incorrect current lineage after HWS 3.5.0 governance acceptance."
+      ],
+      "required_fix": "Rebind current mapping metadata to HWS 3.5.0 or explicitly mark the old labels as LEGACY_NON_BINDING and add a machine-readable current qualification authority. Do not alter historical evidence claims merely to satisfy HWS."
+    }
+  ],
+  "campaign_blockers_not_release_packaging_defects": [
+    {
+      "finding_id": "CAMPAIGN-INIT-01",
+      "severity": "PROGRAM_BLOCKER",
+      "details": "Day-0 numeric qualified interfaces = 0; 402/462 cross-domain interfaces are explicitly blocked. This is honest fail-closed behavior, but Campaign Qualification cannot be granted."
+    },
+    {
+      "finding_id": "CAMPAIGN-DIPLOMACY-01",
+      "severity": "PROGRAM_BLOCKER",
+      "details": "Current HWS diplomacy binding has executable_object_count = 0 because required treaty/crisis fields remain unresolved."
+    },
+    {
+      "finding_id": "CAMPAIGN-SPATIAL-01",
+      "severity": "PROGRAM_BLOCKER",
+      "details": "Current transport network contains no qualified route edges for campaign initialization; route/mobilization inference remains fail-closed."
+    }
+  ],
+  "anti_loop_instruction": "Do not perform a patch-only cycle and stop. Repair governance freshness first as an internal checkpoint, then continue directly into campaign-qualification closure under one authorization. Stop only for a bundled irreducible authorial decision docket, a genuine HWS Core change requirement, a technical interruption checkpoint, or a final Campaign Qualification Candidate."
+}

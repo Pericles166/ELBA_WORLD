@@ -1,0 +1,568 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/sr7/entity-reconciliation.schema.json",
+  "title": "ELBA WORLD SR-7 Entity Reconciliation Registry",
+  "description": "An explicit, nonauthoritative registry of cross-layer entity relations and dispositions. It forbids implicit merge and drop semantics.",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "registry_id",
+    "classification",
+    "official",
+    "authority",
+    "source_assets",
+    "namespaces",
+    "nodes",
+    "links",
+    "dispositions",
+    "coverage",
+    "unresolved",
+    "invariants",
+    "warnings",
+    "digest"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ELBA-SR7-ENTITY-RECONCILIATION-1"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "registry_id": {
+      "const": "urn:elba:sr7:entity-reconciliation:europe-1890-candidate"
+    },
+    "classification": {
+      "const": "NONOFFICIAL_CONVERSION_ARTIFACT"
+    },
+    "official": {
+      "const": false
+    },
+    "authority": {
+      "$ref": "#/$defs/authority"
+    },
+    "source_assets": {
+      "type": "array",
+      "minItems": 34,
+      "maxItems": 34,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/sourceAsset"
+      }
+    },
+    "namespaces": {
+      "$ref": "#/$defs/namespaces"
+    },
+    "nodes": {
+      "type": "array",
+      "minItems": 873,
+      "maxItems": 873,
+      "items": {
+        "$ref": "#/$defs/node"
+      }
+    },
+    "links": {
+      "type": "array",
+      "minItems": 854,
+      "maxItems": 854,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/link"
+      }
+    },
+    "dispositions": {
+      "type": "array",
+      "minItems": 873,
+      "maxItems": 873,
+      "items": {
+        "$ref": "#/$defs/disposition"
+      }
+    },
+    "coverage": {
+      "$ref": "#/$defs/coverage"
+    },
+    "unresolved": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "invariants": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "prefixItems": [
+        { "const": "SOURCE_NAMESPACES_REMAIN_DISTINCT" },
+        { "const": "NO_SILENT_ENTITY_MERGE" },
+        { "const": "NO_SILENT_ENTITY_DROP" },
+        { "const": "NO_UNKNOWN_TO_ZERO" },
+        { "const": "GER_CONF_AND_ITA_CONF_HAVE_NO_STRUCTURAL_COUNTRY_STATE" },
+        { "const": "HUN_KINGDOM_REMAINS_A_DISJOINT_OPERATIONAL_PARTITION" },
+        { "const": "DISPLAY_NAMES_NEVER_ESTABLISH_IDENTITY" }
+      ],
+      "items": false,
+      "uniqueItems": true
+    },
+    "warnings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "digest": {
+      "$ref": "#/$defs/sha256"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "authority": {
+      "type": "object",
+      "required": [
+        "actual",
+        "canon",
+        "publication",
+        "grants"
+      ],
+      "properties": {
+        "actual": { "const": false },
+        "canon": { "const": false },
+        "publication": { "const": false },
+        "grants": {
+          "type": "array",
+          "maxItems": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "namespaces": {
+      "type": "array",
+      "minItems": 7,
+      "maxItems": 7,
+      "prefixItems": [
+        { "const": "CANON_ACTOR" },
+        { "const": "IDENTITY" },
+        { "const": "ONTOLOGY_ACTOR" },
+        { "const": "ONTOLOGY_INSTITUTION" },
+        { "const": "RUNTIME_ACTOR" },
+        { "const": "RUNTIME_COUNTRY" },
+        { "const": "RUNTIME_INSTITUTION" }
+      ],
+      "items": false
+    },
+    "unknownStatus": {
+      "enum": [
+        "KNOWN_MODEL_VALUE",
+        "DERIVED_MODEL_VALUE",
+        "EXPLICIT_ZERO_MODEL_VALUE",
+        "EXPLICIT_FALSE_MODEL_VALUE",
+        "EXPLICIT_EMPTY",
+        "EXPLICIT_NULL",
+        "DECLARED_UNKNOWN",
+        "OPEN_EVIDENCE",
+        "PENDING_VALIDATION",
+        "NOT_APPLICABLE_BY_POLICY",
+        "RETAINED_BY_HASH_NOT_EXECUTED",
+        "INITIALIZATION_SENTINEL_NOT_OBSERVATION"
+      ]
+    },
+    "sourcePointer": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "json_pointer"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "json_pointer": {
+          "type": "string",
+          "pattern": "^(?:|/(?:[^~]|~[01])*(?:/(?:[^~]|~[01])*)*)$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "node_id",
+        "namespace",
+        "layer",
+        "source_identifier",
+        "source_pointer",
+        "role_classification",
+        "authority_classification",
+        "unknown_status"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "namespace": {
+          "enum": [
+            "CANON_ACTOR",
+            "ONTOLOGY_ACTOR",
+            "RUNTIME_COUNTRY",
+            "RUNTIME_ACTOR",
+            "IDENTITY",
+            "ONTOLOGY_INSTITUTION",
+            "RUNTIME_INSTITUTION"
+          ]
+        },
+        "layer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_identifier": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_pointer": {
+          "$ref": "#/$defs/sourcePointer"
+        },
+        "role_classification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_classification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "unknown_status": {
+          "$ref": "#/$defs/unknownStatus"
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "namespace": { "const": "CANON_ACTOR" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "BOUNDARY" },
+              "source_pointer": { "properties": { "source_id": { "const": "canon-boundary" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "namespace": { "const": "ONTOLOGY_ACTOR" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "ONTOLOGY_REGISTRY" },
+              "source_pointer": { "properties": { "source_id": { "const": "ontology-actors" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "namespace": { "const": "RUNTIME_COUNTRY" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "DAY0_STATE" },
+              "source_pointer": { "properties": { "source_id": { "const": "day0-realization" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "namespace": { "const": "RUNTIME_ACTOR" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "DAY0_STATE" },
+              "source_pointer": { "properties": { "source_id": { "const": "day0-realization" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "namespace": { "const": "IDENTITY" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "IDENTITY_REGISTRY" },
+              "source_pointer": { "properties": { "source_id": { "const": "identity-registry" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "namespace": { "const": "ONTOLOGY_INSTITUTION" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "ONTOLOGY_REGISTRY" },
+              "source_pointer": { "properties": { "source_id": { "const": "ontology-institutions" } } }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "namespace": { "const": "RUNTIME_INSTITUTION" } }, "required": ["namespace"] },
+          "then": {
+            "properties": {
+              "layer": { "const": "DAY0_AGENCY" },
+              "source_pointer": { "properties": { "source_id": { "const": "day0-realization" } } }
+            }
+          }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "link": {
+      "type": "object",
+      "required": [
+        "link_id",
+        "from_node",
+        "to_node",
+        "relation",
+        "mapping_basis",
+        "cardinality",
+        "source_pointers",
+        "transform_id",
+        "classification",
+        "unknown_status"
+      ],
+      "properties": {
+        "link_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "from_node": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_node": {
+          "type": "string",
+          "minLength": 1
+        },
+        "relation": {
+          "enum": [
+            "ADMINISTRATIVE_HOST_ONLY",
+            "BYTE_EXACT_INSTITUTION_ID_CORRESPONDENCE",
+            "BYTE_EXACT_RUNTIME_ONTOLOGY_INSTITUTION_CORRESPONDENCE",
+            "COMPOSITE_PROCEDURE_AGENT_FOR",
+            "EXPLICIT_BOUNDARY_TO_ONTOLOGY_ID_CORRESPONDENCE",
+            "EXPLICIT_IDENTITY_MAPPING",
+            "MATERIALIZES_AS_STRUCTURAL_COUNTRY",
+            "NOT_SAME_AS",
+            "PROHIBITED_TEMPLATE_FOR",
+            "RUNTIME_ACTOR_USES_INSTITUTION",
+            "RUNTIME_AGENT_OF_COUNTRY",
+            "SUPERSEDES_REFERENCE"
+          ]
+        },
+        "mapping_basis": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cardinality": {
+          "enum": ["ONE_TO_ONE", "MANY_TO_ONE"]
+        },
+        "classification": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_pointers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/sourcePointer"
+          }
+        },
+        "transform_id": {
+          "enum": [
+            "SR7_COMPOSITE_ADMINISTRATIVE_HOST_LINK_V1",
+            "SR7_INSTITUTION_EXACT_ID_REFERENCE_V1",
+            "SR7_RUNTIME_ONTOLOGY_INSTITUTION_REFERENCE_V1",
+            "SR7_COMPOSITE_PROCEDURE_AGENT_LINK_V1",
+            "SR7_CANON_ONTOLOGY_EXACT_ID_LINK_V1",
+            "SR7_EXPLICIT_ACTOR_IDENTITY_LINK_V1",
+            "SR7_STRUCTURAL_COUNTRY_ADMISSION_V1",
+            "SR7_NEGATIVE_IDENTITY_CONSTRAINT_V1",
+            "SR7_PROHIBITED_TEMPLATE_CONSTRAINT_V1",
+            "SR7_RUNTIME_ACTOR_INSTITUTION_REFERENCE_V1",
+            "SR7_RUNTIME_ACTOR_COUNTRY_REFERENCE_V1",
+            "SR7_IDENTITY_SUPERSESSION_REFERENCE_V1"
+          ]
+        },
+        "unknown_status": {
+          "const": "KNOWN_MODEL_VALUE"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "relation": {
+                "enum": [
+                  "COMPOSITE_PROCEDURE_AGENT_FOR",
+                  "PROHIBITED_TEMPLATE_FOR",
+                  "RUNTIME_ACTOR_USES_INSTITUTION"
+                ]
+              }
+            }
+          },
+          "then": { "properties": { "cardinality": { "const": "MANY_TO_ONE" } } },
+          "else": { "properties": { "cardinality": { "const": "ONE_TO_ONE" } } }
+        }
+      ],
+      "additionalProperties": false
+    },
+    "disposition": {
+      "type": "object",
+      "required": [
+        "node_id",
+        "disposition",
+        "reason"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "disposition": {
+          "enum": [
+            "MATERIALIZED",
+            "MATERIALIZED_RUNTIME_EXECUTABLE",
+            "PRESERVED_NONEXECUTABLE",
+            "PRESERVED_EVIDENCE_ONLY",
+            "EXCLUDED_BY_EXPLICIT_POLICY",
+            "SUPERSEDED_REFERENCE_ONLY"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "coverage": {
+      "type": "object",
+      "required": [
+        "node_count",
+        "disposition_count",
+        "canon_to_ontology",
+        "canon_to_structural_country",
+        "ontology_to_identity",
+        "ontology_to_structural_country",
+        "runtime_actor_reference_closure",
+        "runtime_actor_to_institution",
+        "composite_procedure_actor_to_ontology",
+        "composite_administrative_host",
+        "ontology_prohibited_template_constraints",
+        "ontology_institution_to_identity_exact",
+        "runtime_institution_to_ontology_exact",
+        "unresolved_blocking_count"
+      ],
+      "properties": {
+        "node_count": {
+          "const": 873
+        },
+        "disposition_count": {
+          "const": 873
+        },
+        "canon_to_ontology": {
+          "const": 22
+        },
+        "canon_to_structural_country": {
+          "const": 19
+        },
+        "ontology_to_identity": {
+          "const": 68
+        },
+        "ontology_to_structural_country": {
+          "const": 64
+        },
+        "runtime_actor_reference_closure": {
+          "const": 233
+        },
+        "runtime_actor_to_institution": {
+          "const": 233
+        },
+        "composite_procedure_actor_to_ontology": {
+          "const": 38
+        },
+        "composite_administrative_host": {
+          "const": 2
+        },
+        "ontology_prohibited_template_constraints": {
+          "const": 34
+        },
+        "ontology_institution_to_identity_exact": {
+          "const": 22
+        },
+        "runtime_institution_to_ontology_exact": {
+          "const": 9
+        },
+        "unresolved_blocking_count": {
+          "const": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceAsset": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "source_kind",
+        "logical_path",
+        "artifact_sha256",
+        "member_path",
+        "member_sha256",
+        "schema_id",
+        "authority_classification"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "logical_path": {
+          "type": "string",
+          "pattern": "^(?!/)(?!.*:)(?!.*\\\\)(?!.*(?:^|/)\\.{1,2}(?:/|$))[^/]+(?:/[^/]+)*$"
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "member_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "member_sha256": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authority_classification": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "x-elba-canonicalization": {
+    "profile": "SORTED_UTF8_JSON_NO_WHITESPACE",
+    "content-digest": "SHA-256",
+    "self-hash-field": "digest"
+  },
+  "x-elba-authority": {
+    "official": false,
+    "actual": false,
+    "canon": false,
+    "publication": false
+  }
+}

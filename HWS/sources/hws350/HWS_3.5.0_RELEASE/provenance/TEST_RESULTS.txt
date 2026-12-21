@@ -1,0 +1,20 @@
+HWS 3.4.1 FINAL TEST EVIDENCE
+Date: 2026-08-12
+
+Total collected tests represented by the release validation: 92
+Total passed: 92
+Total failed: 0
+
+Execution split (required by the interactive runner's per-call wall-clock limits):
+- 90 non-long tests: PASSED
+- 100-year ROM stress test: PASSED
+- 360-month full federation stability test: PASSED in a fresh Python process
+  - months: 360
+  - events: 8670
+  - state audit: PASSED
+  - complete event replay: VERIFIED
+  - final state hash and final event hash matched the live run
+
+The split execution does not omit any collected test. The 360-month evidence is stored in
+provenance/LONG_RUN_360_VALIDATION.json and binds the final engine source SHA-256.
+The complete structured release evidence is stored in provenance/RELEASE_VALIDATION.json.

@@ -1,0 +1,93 @@
+{
+  "proposal_id": "fixture",
+  "revision": 1,
+  "previous_revision_ref": null,
+  "proposal_kind": "ENTITY_CHANGE",
+  "status": "DRAFT",
+  "creator_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "created_at": "2026-08-25T00:00:00Z",
+  "base_snapshot_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "target_subject_refs": [
+    {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:target",
+      "revision_id": "urn:elba:fixture:target:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    }
+  ],
+  "proposed_valid_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "input_refs": [],
+  "rationale": "fixture",
+  "uncertainty_refs": [],
+  "payload": {
+    "target_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "current_resolution_profile_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    },
+    "requested_vector_changes": {},
+    "trigger_evidence_refs": [],
+    "causal_sufficiency_assessment": {},
+    "evidence_ceiling_assessment": {},
+    "archive_backing_refs": [],
+    "conservation_assessment": {},
+    "information_loss_assessment": {}
+  },
+  "payload_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "proposal_permission_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "provenance_refs": []
+}

@@ -1,0 +1,1994 @@
+{
+  "schema": "ELBA-SR1-INITIAL-STATE-1",
+  "schema_version": "1.0.0",
+  "initial_state_id": "urn:elba:sr1:initial-state:europe-1890-12-31",
+  "title": "Europe 1890-12-31 Provenance-Bound Nonofficial Initial State",
+  "valid_date": "1890-12-31",
+  "source_time": "1890-12-31T23:59:59",
+  "next_runtime_date": "1891-01-01",
+  "official": false,
+  "lane": "DERIVED_NONOFFICIAL",
+  "classification": "NONOFFICIAL_DEVELOPMENT",
+  "authority_grants": [],
+  "actual_authority": false,
+  "canon_authority": false,
+  "publication_authority": false,
+  "source_refs": [
+    {
+      "source_id": "canon-boundary",
+      "source_kind": "ARCHIVE_MEMBER",
+      "artifact_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+      "artifact_path_hint": "HWS/sources/day1_launch_v1.0.2/baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip",
+      "revision_id": "1.3.1",
+      "schema_id": "FOUNDATIONAL_CANON_1890_BOUNDARY_STATE",
+      "classification": "FIXED_FOUNDATIONAL_CANON",
+      "valid_time": "1890-12-31T23:59:59",
+      "member_path": "docs/authority/FOUNDATIONAL_CANON_1890_BOUNDARY_STATE_v1.0.json",
+      "member_sha256": "f1f8c840843ca1e25ae7531ae6e59b4b0f188d749d258ebe74e8f2ba961144e1"
+    },
+    {
+      "source_id": "day0-realization",
+      "source_kind": "JSON_ARTIFACT",
+      "artifact_sha256": "7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd",
+      "artifact_path_hint": "HWS/sources/day1_launch_v1.0.2/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+      "revision_id": "HWS-STATE-3.5",
+      "schema_id": "HWS-STATE-3.5",
+      "classification": "LEGACY_ACTUAL_MODEL_STATE_NOT_CANON",
+      "valid_time": "1890-12-31T23:59:59",
+      "member_path": null,
+      "member_sha256": null
+    },
+    {
+      "source_id": "v3-legacy-id-map",
+      "source_kind": "JSON_ARTIFACT",
+      "artifact_sha256": "bf1d9114b954c8c29b9e5decf21e4896a21c949c5c8a5f34d67e9264b81e5a1d",
+      "artifact_path_hint": "ENGINEERING_TRANSITION_2026_08/ROUND_2_WORKSPACE/migrations/mappings/europe1890-legacy-id-map.json",
+      "revision_id": "ebc08c17dcf4f94f445909148367f34edd586de2",
+      "schema_id": "ELBA-V3-EUROPE1890-LEGACY-ID-MAP-1",
+      "classification": "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION",
+      "valid_time": null,
+      "member_path": null,
+      "member_sha256": null
+    }
+  ],
+  "canon_boundary": {
+    "snapshot_id": "ELBA_WORLD_DAY0_1890_12_31_V1",
+    "source_id": "canon-boundary",
+    "selector": "/snapshot/id"
+  },
+  "world_projections": {
+    "economic_activity": {
+      "value": 105.20976599999999,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 71.606008,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/economy/real_gdp"
+        },
+        {
+          "value": 231.323795,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/economy/real_gdp"
+        },
+        {
+          "value": 36.312412,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/economy/real_gdp"
+        },
+        {
+          "value": 51.402681,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/economy/real_gdp"
+        },
+        {
+          "value": 135.403934,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/economy/real_gdp"
+        }
+      ]
+    },
+    "external_pressure": {
+      "value": 0.27697659999999996,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.254285,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/diplomacy/threat_mean"
+        },
+        {
+          "value": 0.207554,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/diplomacy/threat_mean"
+        },
+        {
+          "value": 0.278136,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/diplomacy/threat_mean"
+        },
+        {
+          "value": 0.392955,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/diplomacy/threat_mean"
+        },
+        {
+          "value": 0.251953,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/diplomacy/threat_mean"
+        }
+      ]
+    },
+    "institutional_capacity": {
+      "value": 0.47434919999999997,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.482195,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/politics/state_capacity"
+        },
+        {
+          "value": 0.732161,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/politics/state_capacity"
+        },
+        {
+          "value": 0.326182,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/politics/state_capacity"
+        },
+        {
+          "value": 0.476759,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/politics/state_capacity"
+        },
+        {
+          "value": 0.354449,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/politics/state_capacity"
+        }
+      ]
+    },
+    "last_event_count": {
+      "value": 0,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "IDENTITY_V1",
+      "inputs": [
+        {
+          "value": 0,
+          "source_id": "day0-realization",
+          "selector": "/runtime/event_sequence"
+        }
+      ]
+    },
+    "resource_pressure": {
+      "value": 0.1841666,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.176237,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/finance/stress"
+        },
+        {
+          "value": 0.212847,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/finance/stress"
+        },
+        {
+          "value": 0.210794,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/finance/stress"
+        },
+        {
+          "value": 0.159248,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/finance/stress"
+        },
+        {
+          "value": 0.161707,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/finance/stress"
+        }
+      ]
+    },
+    "social_tension": {
+      "value": 0.3627054,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.321465,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/politics/mass_grievance"
+        },
+        {
+          "value": 0.349281,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/politics/mass_grievance"
+        },
+        {
+          "value": 0.395696,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/politics/mass_grievance"
+        },
+        {
+          "value": 0.363881,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/politics/mass_grievance"
+        },
+        {
+          "value": 0.383204,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/politics/mass_grievance"
+        }
+      ]
+    },
+    "stability": {
+      "value": 0.564987,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.663179,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/politics/legitimacy"
+        },
+        {
+          "value": 0.596949,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/politics/legitimacy"
+        },
+        {
+          "value": 0.486438,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/politics/legitimacy"
+        },
+        {
+          "value": 0.562187,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/politics/legitimacy"
+        },
+        {
+          "value": 0.516182,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/politics/legitimacy"
+        }
+      ]
+    },
+    "tension": {
+      "value": 0.25095619999999996,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.263344,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/politics/crisis_score"
+        },
+        {
+          "value": 0.241105,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/politics/crisis_score"
+        },
+        {
+          "value": 0.160664,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/politics/crisis_score"
+        },
+        {
+          "value": 0.267441,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/politics/crisis_score"
+        },
+        {
+          "value": 0.322227,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/politics/crisis_score"
+        }
+      ]
+    },
+    "trade_connectivity": {
+      "value": 0.29079740000000004,
+      "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+      "projection_classification": "DERIVED_NONOFFICIAL",
+      "transform_id": "ARITHMETIC_MEAN_V1",
+      "inputs": [
+        {
+          "value": 0.232887,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/AUT/trade/openness"
+        },
+        {
+          "value": 0.653186,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/GBR/trade/openness"
+        },
+        {
+          "value": 0.135541,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/OTT/trade/openness"
+        },
+        {
+          "value": 0.304033,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/PRU/trade/openness"
+        },
+        {
+          "value": 0.12834,
+          "source_id": "day0-realization",
+          "selector": "/structural/countries/RUS/trade/openness"
+        }
+      ]
+    }
+  },
+  "actors": {
+    "AUT::government": {
+      "metadata": {
+        "country_id": "AUT",
+        "role": "government",
+        "legacy_actor_id": "AUT::government",
+        "v3_actor_id": "urn:elba:v3:actor:europe1890:aut-government",
+        "v3_entity_id": "urn:elba:v3:entity:europe1890:aut",
+        "qualification_class": "EXPLICIT_HWS_CORE_TECHNICAL_PRIOR",
+        "historical_person_claimed": false,
+        "identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government"
+          },
+          {
+            "source_id": "v3-legacy-id-map",
+            "selector": "/actor_ids/3"
+          }
+        ]
+      },
+      "runtime_values": {
+        "influence": {
+          "value": 0.7419087404551485,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.7419087404551485,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/authority"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.456076,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.456076,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/military/readiness"
+            }
+          ]
+        },
+        "resources": {
+          "value": 71.606008,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 71.606008,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/economy/real_gdp"
+            }
+          ]
+        },
+        "risk_tolerance": {
+          "value": 0.45897695205675676,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.45897695205675676,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/risk_tolerance"
+            }
+          ]
+        },
+        "sensitivity": {
+          "value": 0.23607661661493973,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "ONE_MINUS_V1",
+          "inputs": [
+            {
+              "value": 0.7639233833850603,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/information_quality"
+            }
+          ]
+        }
+      },
+      "goals": {
+        "fiscal_stability": {
+          "value": 0.148515,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.148515,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/goals/fiscal_stability"
+            }
+          ]
+        },
+        "growth": {
+          "value": 0.237624,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.237624,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/goals/growth"
+            }
+          ]
+        },
+        "legitimacy": {
+          "value": 0.29703,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.29703,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/goals/legitimacy"
+            }
+          ]
+        },
+        "peace": {
+          "value": 0.09901,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.09901,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/goals/peace"
+            }
+          ]
+        },
+        "security": {
+          "value": 0.217822,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.217822,
+              "source_id": "day0-realization",
+              "selector": "/actors/AUT::government/goals/security"
+            }
+          ]
+        }
+      },
+      "constraints": {
+        "finance_stress": {
+          "value": 0.176237,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.176237,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/finance/stress"
+            }
+          ]
+        },
+        "state_capacity": {
+          "value": 0.482195,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.482195,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/politics/state_capacity"
+            }
+          ]
+        }
+      },
+      "military_posture": {
+        "mobilization": {
+          "value": 0.117811,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.117811,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/military/mobilization"
+            }
+          ]
+        },
+        "personnel": {
+          "value": 213643,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 213643,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/military/personnel"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.456076,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.456076,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/military/readiness"
+            }
+          ]
+        },
+        "threat": {
+          "value": 0.297652,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.297652,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/military/threat"
+            }
+          ]
+        },
+        "war_exhaustion": {
+          "value": 0.060792,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.060792,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/military/war_exhaustion"
+            }
+          ]
+        }
+      },
+      "diplomacy": {
+        "threat_mean": {
+          "value": 0.254285,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.254285,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/diplomacy/threat_mean"
+            }
+          ]
+        },
+        "trust_mean": {
+          "value": 0.574007,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.574007,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/AUT/diplomacy/trust_mean"
+            }
+          ]
+        }
+      },
+      "political_tendency": {
+        "value": "LEGITIMACY_ORIENTED",
+        "classification": "DERIVED_MODEL_FEATURE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "ARGMAX_GOAL_LEXICAL_TIEBREAK_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government/goals/fiscal_stability"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government/goals/growth"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government/goals/legitimacy"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government/goals/peace"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government/goals/security"
+          }
+        ]
+      },
+      "diplomatic_memory": {
+        "entries": [],
+        "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "IDENTITY_EMPTY_MAPPING_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/AUT::government/memory"
+          }
+        ]
+      }
+    },
+    "GBR::government": {
+      "metadata": {
+        "country_id": "GBR",
+        "role": "government",
+        "legacy_actor_id": "GBR::government",
+        "v3_actor_id": "urn:elba:v3:actor:europe1890:gbr-government",
+        "v3_entity_id": "urn:elba:v3:entity:europe1890:gbr",
+        "qualification_class": "EXPLICIT_HWS_CORE_TECHNICAL_PRIOR",
+        "historical_person_claimed": false,
+        "identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government"
+          },
+          {
+            "source_id": "v3-legacy-id-map",
+            "selector": "/actor_ids/54"
+          }
+        ]
+      },
+      "runtime_values": {
+        "influence": {
+          "value": 0.8358524672397297,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.8358524672397297,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/authority"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.66696,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.66696,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/military/readiness"
+            }
+          ]
+        },
+        "resources": {
+          "value": 231.323795,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 231.323795,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/economy/real_gdp"
+            }
+          ]
+        },
+        "risk_tolerance": {
+          "value": 0.48517787676403595,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.48517787676403595,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/risk_tolerance"
+            }
+          ]
+        },
+        "sensitivity": {
+          "value": 0.23771798966671398,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "ONE_MINUS_V1",
+          "inputs": [
+            {
+              "value": 0.762282010333286,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/information_quality"
+            }
+          ]
+        }
+      },
+      "goals": {
+        "fiscal_stability": {
+          "value": 0.148515,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.148515,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/goals/fiscal_stability"
+            }
+          ]
+        },
+        "growth": {
+          "value": 0.237624,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.237624,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/goals/growth"
+            }
+          ]
+        },
+        "legitimacy": {
+          "value": 0.277228,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.277228,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/goals/legitimacy"
+            }
+          ]
+        },
+        "peace": {
+          "value": 0.09901,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.09901,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/goals/peace"
+            }
+          ]
+        },
+        "security": {
+          "value": 0.237624,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.237624,
+              "source_id": "day0-realization",
+              "selector": "/actors/GBR::government/goals/security"
+            }
+          ]
+        }
+      },
+      "constraints": {
+        "finance_stress": {
+          "value": 0.212847,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.212847,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/finance/stress"
+            }
+          ]
+        },
+        "state_capacity": {
+          "value": 0.732161,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.732161,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/politics/state_capacity"
+            }
+          ]
+        }
+      },
+      "military_posture": {
+        "mobilization": {
+          "value": 0.29565,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.29565,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/military/mobilization"
+            }
+          ]
+        },
+        "personnel": {
+          "value": 296818,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 296818,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/military/personnel"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.66696,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.66696,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/military/readiness"
+            }
+          ]
+        },
+        "threat": {
+          "value": 0.319308,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.319308,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/military/threat"
+            }
+          ]
+        },
+        "war_exhaustion": {
+          "value": 0.078897,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.078897,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/military/war_exhaustion"
+            }
+          ]
+        }
+      },
+      "diplomacy": {
+        "threat_mean": {
+          "value": 0.207554,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.207554,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/diplomacy/threat_mean"
+            }
+          ]
+        },
+        "trust_mean": {
+          "value": 0.451057,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.451057,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/GBR/diplomacy/trust_mean"
+            }
+          ]
+        }
+      },
+      "political_tendency": {
+        "value": "LEGITIMACY_ORIENTED",
+        "classification": "DERIVED_MODEL_FEATURE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "ARGMAX_GOAL_LEXICAL_TIEBREAK_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government/goals/fiscal_stability"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government/goals/growth"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government/goals/legitimacy"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government/goals/peace"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government/goals/security"
+          }
+        ]
+      },
+      "diplomatic_memory": {
+        "entries": [],
+        "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "IDENTITY_EMPTY_MAPPING_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/GBR::government/memory"
+          }
+        ]
+      }
+    },
+    "OTT::government": {
+      "metadata": {
+        "country_id": "OTT",
+        "role": "government",
+        "legacy_actor_id": "OTT::government",
+        "v3_actor_id": "urn:elba:v3:actor:europe1890:ott-government",
+        "v3_entity_id": "urn:elba:v3:entity:europe1890:ott",
+        "qualification_class": "EXPLICIT_HWS_CORE_TECHNICAL_PRIOR",
+        "historical_person_claimed": false,
+        "identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government"
+          },
+          {
+            "source_id": "v3-legacy-id-map",
+            "selector": "/actor_ids/158"
+          }
+        ]
+      },
+      "runtime_values": {
+        "influence": {
+          "value": 0.8355734733784976,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.8355734733784976,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/authority"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.473829,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.473829,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/military/readiness"
+            }
+          ]
+        },
+        "resources": {
+          "value": 36.312412,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 36.312412,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/economy/real_gdp"
+            }
+          ]
+        },
+        "risk_tolerance": {
+          "value": 0.49845180622857505,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.49845180622857505,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/risk_tolerance"
+            }
+          ]
+        },
+        "sensitivity": {
+          "value": 0.36320099104715864,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "ONE_MINUS_V1",
+          "inputs": [
+            {
+              "value": 0.6367990089528414,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/information_quality"
+            }
+          ]
+        }
+      },
+      "goals": {
+        "fiscal_stability": {
+          "value": 0.15625,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.15625,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/goals/fiscal_stability"
+            }
+          ]
+        },
+        "growth": {
+          "value": 0.25,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.25,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/goals/growth"
+            }
+          ]
+        },
+        "legitimacy": {
+          "value": 0.239583,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.239583,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/goals/legitimacy"
+            }
+          ]
+        },
+        "peace": {
+          "value": 0.104167,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.104167,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/goals/peace"
+            }
+          ]
+        },
+        "security": {
+          "value": 0.25,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.25,
+              "source_id": "day0-realization",
+              "selector": "/actors/OTT::government/goals/security"
+            }
+          ]
+        }
+      },
+      "constraints": {
+        "finance_stress": {
+          "value": 0.210794,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.210794,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/finance/stress"
+            }
+          ]
+        },
+        "state_capacity": {
+          "value": 0.326182,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.326182,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/politics/state_capacity"
+            }
+          ]
+        }
+      },
+      "military_posture": {
+        "mobilization": {
+          "value": 0.103805,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.103805,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/military/mobilization"
+            }
+          ]
+        },
+        "personnel": {
+          "value": 250178,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 250178,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/military/personnel"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.473829,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.473829,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/military/readiness"
+            }
+          ]
+        },
+        "threat": {
+          "value": 0.305508,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.305508,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/military/threat"
+            }
+          ]
+        },
+        "war_exhaustion": {
+          "value": 0.059107,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.059107,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/military/war_exhaustion"
+            }
+          ]
+        }
+      },
+      "diplomacy": {
+        "threat_mean": {
+          "value": 0.278136,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.278136,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/diplomacy/threat_mean"
+            }
+          ]
+        },
+        "trust_mean": {
+          "value": 0.593568,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.593568,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/OTT/diplomacy/trust_mean"
+            }
+          ]
+        }
+      },
+      "political_tendency": {
+        "value": "GROWTH_ORIENTED",
+        "classification": "DERIVED_MODEL_FEATURE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "ARGMAX_GOAL_LEXICAL_TIEBREAK_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government/goals/fiscal_stability"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government/goals/growth"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government/goals/legitimacy"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government/goals/peace"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government/goals/security"
+          }
+        ]
+      },
+      "diplomatic_memory": {
+        "entries": [],
+        "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "IDENTITY_EMPTY_MAPPING_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/OTT::government/memory"
+          }
+        ]
+      }
+    },
+    "PRU::government": {
+      "metadata": {
+        "country_id": "PRU",
+        "role": "government",
+        "legacy_actor_id": "PRU::government",
+        "v3_actor_id": "urn:elba:v3:actor:europe1890:pru-government",
+        "v3_entity_id": "urn:elba:v3:entity:europe1890:pru",
+        "qualification_class": "EXPLICIT_HWS_CORE_TECHNICAL_PRIOR",
+        "historical_person_claimed": false,
+        "identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government"
+          },
+          {
+            "source_id": "v3-legacy-id-map",
+            "selector": "/actor_ids/167"
+          }
+        ]
+      },
+      "runtime_values": {
+        "influence": {
+          "value": 0.8162541272243431,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.8162541272243431,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/authority"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.590498,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.590498,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/military/readiness"
+            }
+          ]
+        },
+        "resources": {
+          "value": 51.402681,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 51.402681,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/economy/real_gdp"
+            }
+          ]
+        },
+        "risk_tolerance": {
+          "value": 0.43033375541954766,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.43033375541954766,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/risk_tolerance"
+            }
+          ]
+        },
+        "sensitivity": {
+          "value": 0.2960286157800682,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "ONE_MINUS_V1",
+          "inputs": [
+            {
+              "value": 0.7039713842199318,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/information_quality"
+            }
+          ]
+        }
+      },
+      "goals": {
+        "fiscal_stability": {
+          "value": 0.148515,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.148515,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/goals/fiscal_stability"
+            }
+          ]
+        },
+        "growth": {
+          "value": 0.237624,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.237624,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/goals/growth"
+            }
+          ]
+        },
+        "legitimacy": {
+          "value": 0.29703,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.29703,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/goals/legitimacy"
+            }
+          ]
+        },
+        "peace": {
+          "value": 0.09901,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.09901,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/goals/peace"
+            }
+          ]
+        },
+        "security": {
+          "value": 0.217822,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.217822,
+              "source_id": "day0-realization",
+              "selector": "/actors/PRU::government/goals/security"
+            }
+          ]
+        }
+      },
+      "constraints": {
+        "finance_stress": {
+          "value": 0.159248,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.159248,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/finance/stress"
+            }
+          ]
+        },
+        "state_capacity": {
+          "value": 0.476759,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.476759,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/politics/state_capacity"
+            }
+          ]
+        }
+      },
+      "military_posture": {
+        "mobilization": {
+          "value": 0.220442,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.220442,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/military/mobilization"
+            }
+          ]
+        },
+        "personnel": {
+          "value": 179453,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 179453,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/military/personnel"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.590498,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.590498,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/military/readiness"
+            }
+          ]
+        },
+        "threat": {
+          "value": 0.407343,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.407343,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/military/threat"
+            }
+          ]
+        },
+        "war_exhaustion": {
+          "value": 0.024444,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.024444,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/military/war_exhaustion"
+            }
+          ]
+        }
+      },
+      "diplomacy": {
+        "threat_mean": {
+          "value": 0.392955,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.392955,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/diplomacy/threat_mean"
+            }
+          ]
+        },
+        "trust_mean": {
+          "value": 0.495552,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.495552,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/PRU/diplomacy/trust_mean"
+            }
+          ]
+        }
+      },
+      "political_tendency": {
+        "value": "LEGITIMACY_ORIENTED",
+        "classification": "DERIVED_MODEL_FEATURE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "ARGMAX_GOAL_LEXICAL_TIEBREAK_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government/goals/fiscal_stability"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government/goals/growth"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government/goals/legitimacy"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government/goals/peace"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government/goals/security"
+          }
+        ]
+      },
+      "diplomatic_memory": {
+        "entries": [],
+        "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "IDENTITY_EMPTY_MAPPING_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/PRU::government/memory"
+          }
+        ]
+      }
+    },
+    "RUS::government": {
+      "metadata": {
+        "country_id": "RUS",
+        "role": "government",
+        "legacy_actor_id": "RUS::government",
+        "v3_actor_id": "urn:elba:v3:actor:europe1890:rus-government",
+        "v3_entity_id": "urn:elba:v3:entity:europe1890:rus",
+        "qualification_class": "EXPLICIT_HWS_CORE_TECHNICAL_PRIOR",
+        "historical_person_claimed": false,
+        "identity_semantics": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government"
+          },
+          {
+            "source_id": "v3-legacy-id-map",
+            "selector": "/actor_ids/182"
+          }
+        ]
+      },
+      "runtime_values": {
+        "influence": {
+          "value": 0.8495857268947659,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.8495857268947659,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/authority"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.448516,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.448516,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/military/readiness"
+            }
+          ]
+        },
+        "resources": {
+          "value": 135.403934,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 135.403934,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/economy/real_gdp"
+            }
+          ]
+        },
+        "risk_tolerance": {
+          "value": 0.4618959934534354,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.4618959934534354,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/risk_tolerance"
+            }
+          ]
+        },
+        "sensitivity": {
+          "value": 0.34232061178585904,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "ONE_MINUS_V1",
+          "inputs": [
+            {
+              "value": 0.657679388214141,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/information_quality"
+            }
+          ]
+        }
+      },
+      "goals": {
+        "fiscal_stability": {
+          "value": 0.15625,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.15625,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/goals/fiscal_stability"
+            }
+          ]
+        },
+        "growth": {
+          "value": 0.25,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.25,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/goals/growth"
+            }
+          ]
+        },
+        "legitimacy": {
+          "value": 0.239583,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.239583,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/goals/legitimacy"
+            }
+          ]
+        },
+        "peace": {
+          "value": 0.104167,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.104167,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/goals/peace"
+            }
+          ]
+        },
+        "security": {
+          "value": 0.25,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.25,
+              "source_id": "day0-realization",
+              "selector": "/actors/RUS::government/goals/security"
+            }
+          ]
+        }
+      },
+      "constraints": {
+        "finance_stress": {
+          "value": 0.161707,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.161707,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/finance/stress"
+            }
+          ]
+        },
+        "state_capacity": {
+          "value": 0.354449,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.354449,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/politics/state_capacity"
+            }
+          ]
+        }
+      },
+      "military_posture": {
+        "mobilization": {
+          "value": 0.075485,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.075485,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/military/mobilization"
+            }
+          ]
+        },
+        "personnel": {
+          "value": 791586,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 791586,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/military/personnel"
+            }
+          ]
+        },
+        "readiness": {
+          "value": 0.448516,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.448516,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/military/readiness"
+            }
+          ]
+        },
+        "threat": {
+          "value": 0.283365,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.283365,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/military/threat"
+            }
+          ]
+        },
+        "war_exhaustion": {
+          "value": 0.076189,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.076189,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/military/war_exhaustion"
+            }
+          ]
+        }
+      },
+      "diplomacy": {
+        "threat_mean": {
+          "value": 0.251953,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.251953,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/diplomacy/threat_mean"
+            }
+          ]
+        },
+        "trust_mean": {
+          "value": 0.5393,
+          "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+          "projection_classification": "DERIVED_NONOFFICIAL",
+          "transform_id": "IDENTITY_V1",
+          "inputs": [
+            {
+              "value": 0.5393,
+              "source_id": "day0-realization",
+              "selector": "/structural/countries/RUS/diplomacy/trust_mean"
+            }
+          ]
+        }
+      },
+      "political_tendency": {
+        "value": "GROWTH_ORIENTED",
+        "classification": "DERIVED_MODEL_FEATURE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "ARGMAX_GOAL_LEXICAL_TIEBREAK_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government/goals/fiscal_stability"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government/goals/growth"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government/goals/legitimacy"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government/goals/peace"
+          },
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government/goals/security"
+          }
+        ]
+      },
+      "diplomatic_memory": {
+        "entries": [],
+        "value_classification": "LEGACY_HWS35_MODEL_VALUE",
+        "projection_classification": "DERIVED_NONOFFICIAL",
+        "transform_id": "IDENTITY_EMPTY_MAPPING_V1",
+        "source_bindings": [
+          {
+            "source_id": "day0-realization",
+            "selector": "/actors/RUS::government/memory"
+          }
+        ]
+      }
+    }
+  },
+  "unknown_evidence": [
+    {
+      "item_id": "capability-qualification",
+      "status": "NOT_QUALIFIED",
+      "note": "The frozen boundary explicitly does not grant capability qualification.",
+      "source_binding": {
+        "source_id": "canon-boundary",
+        "selector": "/capability_qualification"
+      }
+    },
+    {
+      "item_id": "europe-1890-quantitative-datasets",
+      "status": "OPEN_EVIDENCE",
+      "note": "Exact demographic, fiscal, industrial, military, and spatial datasets remain open evidence.",
+      "source_binding": {
+        "source_id": "canon-boundary",
+        "selector": "/open_evidence/14"
+      }
+    },
+    {
+      "item_id": "gbr-reality-inheritance",
+      "status": "REALITY_INHERITANCE_PENDING_VALIDATION",
+      "note": "GBR is not silently promoted from pending inheritance to an exact Canon actor record.",
+      "source_binding": {
+        "source_id": "canon-boundary",
+        "selector": "/reality_inheritance_pending/0"
+      }
+    },
+    {
+      "item_id": "ott-reality-inheritance",
+      "status": "REALITY_INHERITANCE_PENDING_VALIDATION",
+      "note": "OTT is not silently promoted from pending inheritance to an exact Canon actor record.",
+      "source_binding": {
+        "source_id": "canon-boundary",
+        "selector": "/reality_inheritance_pending/2"
+      }
+    },
+    {
+      "item_id": "rus-reality-inheritance",
+      "status": "REALITY_INHERITANCE_PENDING_VALIDATION",
+      "note": "RUS is not silently promoted from pending inheritance to an exact Canon actor record.",
+      "source_binding": {
+        "source_id": "canon-boundary",
+        "selector": "/reality_inheritance_pending/1"
+      }
+    }
+  ],
+  "temporal_guard": {
+    "source_cutoff": "1890-12-31T23:59:59",
+    "post_cutoff_sources_allowed": false,
+    "post_day0_outcomes_consulted": false,
+    "later_canon_used_as_initial_state": false
+  },
+  "warnings": [
+    "NONOFFICIAL DEVELOPMENT INPUT: this InitialState grants no Actual, Canon, or Publication authority.",
+    "Numeric projections are legacy HWS 3.5 model values, not historical facts or Canon assertions.",
+    "January and February 1891 Canon outcomes are intentionally excluded from initialization."
+  ],
+  "digest": "a12da31ea83c3ecb782d2b62a8893079bb4b997b88653a085b9c8a8c50dd6ffd"
+}

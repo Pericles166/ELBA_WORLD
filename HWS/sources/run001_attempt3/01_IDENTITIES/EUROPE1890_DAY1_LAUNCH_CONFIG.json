@@ -1,0 +1,1049 @@
+{
+  "actual_project_event_count": 0,
+  "actual_project_tick_count": 0,
+  "artifact_id": "EUROPE1890-DAY1-LAUNCH-CONFIG",
+  "artifact_version": "1.0.2",
+  "candidate_binding": {
+    "authority_admission_authorization_sha256": "f08b6cbea1f34bf0d492b930587eb7ee176af016c0d9c82ff6b494cb51ce4514",
+    "campaign_qualified_v1_3_1": false,
+    "capability_pack_v1_3_1_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+    "day1_authorized": false,
+    "frozen_realization_source_capability_v1_3_0_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "technical_failure_002_review_sha256": "a8de7f1434920e8cf3fae45629ce2a2d3eba7b7d6d06c95532e423a2c02ebeab"
+  },
+  "canonical_freeze": "DISABLED",
+  "checkpoint_path": "checkpoint/EUROPE1890_PRELAUNCH_CHECKPOINT.json",
+  "execution_mode": "HWS_3_5_0_DETAILED",
+  "generated_on": "2026-08-14",
+  "hws_execution_manifest": {
+    "adapters": [
+      {
+        "id": "EUROPE1890_AUTHORITY_ADMISSION_FINANCE_PERCEPTION_ADAPTER_SOURCE",
+        "sha256": "dc4bdf5902ab2ce631e4aa55497d3afc27aada7dba656a7134004bc54fa858a4"
+      },
+      {
+        "id": "EUROPE1890_DYNAMIC_QUALIFICATION_OVERLAY_V1_3_0",
+        "sha256": "9a8778b149b0bd174dc612221dbb837889f553eff11ec29b08b40eb2194b4fa9"
+      },
+      {
+        "id": "EUROPE1890_HWS35_COMPOSITE_RUNTIME_BINDING",
+        "sha256": "540abed33f7204f371967acf8f770e756111dd998b8dd2309b9db49d2acd7f49"
+      }
+    ],
+    "engine_semantics": {
+      "action_contract_registry_sha256": "4003ca64205fe4da04c1825d8ff016f6e715cc03b2b48580556fb7d3075603c1",
+      "adapter_registry_sha256": "e7a91b65f2635c25736863c3448da55b00b30c984e820a7ffc9dc2c931f8911b",
+      "engine_source_sha256": "fdda225ce9c50033aa736e08d5929857e6f28f735adfdcbb8919186b4f11e214",
+      "model_version": "3.5.0",
+      "procedure_registry_sha256": "b78f37fb7cdadeebb020599dc85c8eb8f59c531819a4a603d9e839dbe06ffc7b",
+      "process_registry_sha256": "bab28d3942a8930189ceb796d44e4603f500aed4012582646566026cd6e254e4",
+      "rng_address_schema": "HWS-RNG-ADDRESS-1",
+      "state_schema": "HWS-STATE-3.5",
+      "treaty_clause_registry_sha256": "e8a8e0c6961e33d36dfff01dfa0c7a0e6fb7d757b0d12a1fef9aad33a49acdd7"
+    },
+    "environment": {
+      "mutable_host_identity_bound": false,
+      "profile": "PORTABLE_FROZEN_SEMANTICS",
+      "required_runtime": "CPython 3.11+ with NumPy and frozen HWS 3.5.0 source",
+      "wall_clock_identity_bound": false
+    },
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "federates": [
+      {
+        "cadence_months": 1,
+        "class": "PeaceImplementationFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "structural.countries.*.peace",
+            "structural.countries.*.military"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "structural.countries.*.peace",
+            "structural.countries.*.military.personnel"
+          ]
+        },
+        "domain": "peace",
+        "implementation_module_sha256": "e1c0f888c7603335a70811d6d4a66e060ab93900739fb795a989178906e75d6f",
+        "implementation_runtime_sha256": "1d56004eb178c2498bb45343dd84e8c8a08a8e69b01d779130ae3a5904b7bbc5",
+        "module": "hws32.federates.peace",
+        "name": "PEACE_IMPLEMENTATION"
+      },
+      {
+        "cadence_months": 1,
+        "class": "EnvironmentFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "environment",
+        "implementation_module_sha256": "16b08afa9647d082d3c3639139ee7977fce7cd64219a1d41c1c47076a319f33e",
+        "implementation_runtime_sha256": "318f49a9ac2ee6a07c00e95db08a433f3c8668ed6a07a0a2ae259dbe61966524",
+        "module": "hws32.federates.environment",
+        "name": "ENVIRONMENT"
+      },
+      {
+        "cadence_months": 1,
+        "class": "AgricultureFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "agriculture",
+        "implementation_module_sha256": "4bde95fc9db226269e695f31d7edffb00432c8bc4ba8015ff6b91c7909bc7342",
+        "implementation_runtime_sha256": "bf2dbb392b0261310595c19d3114b993e52f1579defdf544d325072ed6ee0029",
+        "module": "hws32.federates.agriculture",
+        "name": "AGRICULTURE"
+      },
+      {
+        "cadence_months": 1,
+        "class": "HealthFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "health",
+        "implementation_module_sha256": "f82543e8a857cd8d0cc22928f24248fd5393509cfefc89ea3cfac837076e3fb1",
+        "implementation_runtime_sha256": "62b31c22a6dfdcefc36435156e7d568624761a6bb83186c92b5224acd847aa4a",
+        "module": "hws32.federates.health",
+        "name": "HEALTH"
+      },
+      {
+        "cadence_months": 1,
+        "class": "DemographyFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "demography",
+        "implementation_module_sha256": "1a2115cd7cba589c715f1ab91bfa85a0527572519db97d11f4bb4160972bebba",
+        "implementation_runtime_sha256": "2835d85ae7c2554c8ca20cf846370aa9ca0fa9fd301f1b27d300a2e3c7d9ac0f",
+        "module": "hws32.federates.demography",
+        "name": "DEMOGRAPHY"
+      },
+      {
+        "cadence_months": 3,
+        "class": "MigrationFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "demography",
+        "implementation_module_sha256": "f18b2b58e5c3982d9b6415988b112e57f9ddce6c4d63c8b9b425acfd05344019",
+        "implementation_runtime_sha256": "4a9723413b355fdb8b4a236d15b97d62bc99c2a6c86ba42909de0098a923e097",
+        "module": "hws32.federates.migration",
+        "name": "MIGRATION"
+      },
+      {
+        "cadence_months": 12,
+        "class": "EducationFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "education",
+        "implementation_module_sha256": "51e934a745262369f6ecc9a9c9c58d6ad0e285a07a5c37340bb3f7569e50dfbd",
+        "implementation_runtime_sha256": "ace721db48e81c2bd7dea993a8d6e4a84c059b485c53734dc44e3ee400daa55b",
+        "module": "hws32.federates.education",
+        "name": "EDUCATION"
+      },
+      {
+        "cadence_months": 3,
+        "class": "TechnologyFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "technology",
+        "implementation_module_sha256": "f9a61c5a2da15c80faa657c3dd21420f9bbf3b1622189569385ec209f818b04b",
+        "implementation_runtime_sha256": "06e5ea19b3c20bca73114a786a8202f9a0c36ff752a044714fd78e96c5b7ffda",
+        "module": "hws32.federates.technology",
+        "name": "TECHNOLOGY"
+      },
+      {
+        "cadence_months": 3,
+        "class": "InfrastructureFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "infrastructure",
+        "implementation_module_sha256": "56599f29d89cdfac398e25cf182671adf5e4a5439e705a99804c3e9e6c16e375",
+        "implementation_runtime_sha256": "05ce570dccafc769abbdee243ca399f1d791db607f6c3e272a9b58dbbb9d2b55",
+        "module": "hws32.federates.infrastructure",
+        "name": "INFRASTRUCTURE"
+      },
+      {
+        "cadence_months": 3,
+        "class": "EnergyResourcesFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "energy",
+        "implementation_module_sha256": "000c8a8d6656b6eb2dcd05ddda5412d70f277f4df34a5a15dd976973ea9262c6",
+        "implementation_runtime_sha256": "3879e077a39b08b7651fbdce7635e2c676699bef5156180ff9d46aadf893cb87",
+        "module": "hws32.federates.energy",
+        "name": "ENERGY_RESOURCES"
+      },
+      {
+        "cadence_months": 3,
+        "class": "IndustryFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "industry",
+        "implementation_module_sha256": "0fbe0fa66514f22120a51494d97280376f5c8eec399491671c3e0ac10b4d29d4",
+        "implementation_runtime_sha256": "1486589da5b7037ce144f021a1fb3648035d63d12c48eaff6473b478a0c66826",
+        "module": "hws32.federates.industry",
+        "name": "INDUSTRY"
+      },
+      {
+        "cadence_months": 1,
+        "class": "EconomyFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "structural.countries.*",
+            "epistemic.parameter_draw",
+            "epistemic.model_forms.economy"
+          ],
+          "stochastic_entities": "country",
+          "writes": [
+            "structural.countries.*.economy"
+          ]
+        },
+        "domain": "economy",
+        "implementation_module_sha256": "089b1ed399d3e0d0cb73490bb1f5950fb5cb35b5914079ec17390727ffcd8118",
+        "implementation_runtime_sha256": "372e74f4317204b40f4fcaec11701f51a382a3994732a3fd01c169e24e81abfb",
+        "module": "hws32.federates.economy",
+        "name": "ECONOMY"
+      },
+      {
+        "cadence_months": 1,
+        "class": "LaborFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "labor",
+        "implementation_module_sha256": "2f17aa3b2d5081f6d9450c2bb878d0188b423076089694a16993b40b93807fa2",
+        "implementation_runtime_sha256": "af0debdccc7844f84298b259a331237fb2086eddf6f47ff306661f8197df0c2e",
+        "module": "hws32.federates.labor",
+        "name": "LABOR"
+      },
+      {
+        "cadence_months": 3,
+        "class": "TradeFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "trade",
+        "implementation_module_sha256": "2db1fd33ad63c33e04b75099cc4852df79a5a17c1b6f65df433ae21b954021fe",
+        "implementation_runtime_sha256": "ce1379b38629f0f11b72755cda95df835f5dd5dcfaffdd4e642591a8211c0183",
+        "module": "hws32.federates.trade",
+        "name": "TRADE"
+      },
+      {
+        "cadence_months": 1,
+        "class": "Europe1890RegimeFinanceFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "structural.countries.*.economy",
+            "structural.countries.*.fiscal",
+            "structural.countries.*.finance"
+          ],
+          "stochastic_entities": "country",
+          "writes": [
+            "structural.countries.*.finance"
+          ]
+        },
+        "domain": "finance",
+        "implementation_module_sha256": "dc4bdf5902ab2ce631e4aa55497d3afc27aada7dba656a7134004bc54fa858a4",
+        "implementation_runtime_sha256": "8dee14d704c2d59d3f5fd49580b5096238348bc02a7c2176108dfe532dc52cec",
+        "module": "adapters.europe1890_hws35_dynamic",
+        "name": "FINANCE"
+      },
+      {
+        "cadence_months": 1,
+        "class": "FiscalFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "structural.countries.*.economy",
+            "structural.countries.*.finance",
+            "structural.countries.*.policy"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "structural.countries.*.fiscal"
+          ]
+        },
+        "domain": "fiscal",
+        "implementation_module_sha256": "1caf9cbfca533811dd43ea5d3838076e52bbf025f9cb9cf82799ac8e7db10afc",
+        "implementation_runtime_sha256": "2a25ce6647431ff4be750ff8c7543e8f3890d0cb5b33ae00aedd7dfd373bdda7",
+        "module": "hws32.federates.fiscal",
+        "name": "FISCAL"
+      },
+      {
+        "cadence_months": 3,
+        "class": "SocialFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "social",
+        "implementation_module_sha256": "1a3fef9601f7717e6596fe3f5771415fb74b75839840035963e5a460124f071d",
+        "implementation_runtime_sha256": "af736e89ea68f6a4f26628a5417a8d3e6a8cdb774e519f0417482a8c225a27f3",
+        "module": "hws32.federates.social",
+        "name": "SOCIAL"
+      },
+      {
+        "cadence_months": 3,
+        "class": "CultureInformationFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "culture",
+        "implementation_module_sha256": "a768e71f819936f37e2dfc6cfc9dff7cd03bfa6f96fcee6bcf5c52c67793504f",
+        "implementation_runtime_sha256": "9a21d4829a3d463c86b9fbe31a498a201d4cadf21e01d113bd0c09e8571b61ff",
+        "module": "hws32.federates.culture",
+        "name": "CULTURE_INFO"
+      },
+      {
+        "cadence_months": 1,
+        "class": "Europe1890QualifiedPerceptionFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "structural.countries",
+            "structural.world.information_access_events",
+            "actors.*.information_quality",
+            "actors.*.biases",
+            "actors.*.day0_epistemic_binding",
+            "actors.*.perceptions"
+          ],
+          "stochastic_entities": "actor_id",
+          "writes": [
+            "actors.*.perceptions"
+          ]
+        },
+        "domain": "actors",
+        "implementation_module_sha256": "dc4bdf5902ab2ce631e4aa55497d3afc27aada7dba656a7134004bc54fa858a4",
+        "implementation_runtime_sha256": "8798e415b5ae1be967bc1b75f2ae07ad5543d34f672a06d091488876e404ab0d",
+        "module": "adapters.europe1890_hws35_dynamic",
+        "name": "PERCEPTION"
+      },
+      {
+        "cadence_months": 1,
+        "class": "ActorDecisionFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "actors.*.perceptions",
+            "actors.*.goals",
+            "actors.*.memory"
+          ],
+          "stochastic_entities": "actor_id",
+          "writes": [
+            "actors.*.current_action",
+            "actors.*.decision_history",
+            "actors.*.last_decision_diagnostics",
+            "actors.*.memory",
+            "structural.world.action_ledger"
+          ]
+        },
+        "domain": "actors",
+        "implementation_module_sha256": "6402d5da844cca571deab6c4af0b7c74117638537b5bda0446bedf69beb16bae",
+        "implementation_runtime_sha256": "26a85bb0dc2da33ecc53a007f6d8a18b0158d46333e8c755d53f0c98314c85f6",
+        "module": "hws32.federates.decision",
+        "name": "ACTOR_DECISIONS"
+      },
+      {
+        "cadence_months": 1,
+        "class": "Europe1890InstitutionProposalFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "actors.*.current_action",
+            "actors.*.perceptions",
+            "agency.procedures"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "agency.proposal_ledger",
+            "agency.proposal_archive_hash",
+            "agency.proposal_archive_count",
+            "runtime.warnings"
+          ]
+        },
+        "domain": "agency",
+        "implementation_module_sha256": "dc4bdf5902ab2ce631e4aa55497d3afc27aada7dba656a7134004bc54fa858a4",
+        "implementation_runtime_sha256": "45fa83e800f021ede2233dde9a12cf30253e77283e0c7e5c16f32f83e5097457",
+        "module": "adapters.europe1890_hws35_dynamic",
+        "name": "INSTITUTION_PROPOSAL"
+      },
+      {
+        "cadence_months": 1,
+        "class": "InstitutionProcedureFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "agency.proposal_ledger",
+            "agency.procedures",
+            "agency.offices",
+            "agency.members",
+            "agency.protected_target_registry"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "agency.proposal_ledger",
+            "agency.temporary_authorizations",
+            "agency.deadline_queue",
+            "agency.authorization_lifecycle_history"
+          ]
+        },
+        "domain": "agency",
+        "implementation_module_sha256": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+        "implementation_runtime_sha256": "f794c660772bf51a57a0c6e3d4e4da5ddd101f4f74697658b31e0b63bba1afb4",
+        "module": "hws32.federates.agency",
+        "name": "INSTITUTION_PROCEDURE"
+      },
+      {
+        "cadence_months": 1,
+        "class": "AuthorizedActionExecutionFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "agency.proposal_ledger",
+            "agency.temporary_authorizations"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "agency.proposal_ledger",
+            "agency.executed_actions",
+            "agency.temporary_authorizations",
+            "agency.deadline_queue",
+            "agency.authorization_lifecycle_history",
+            "structural.countries.*.policy",
+            "structural.countries.*.military",
+            "structural.world.diplomatic_action_ledger",
+            "structural.world.force_action_ledger"
+          ]
+        },
+        "domain": "agency",
+        "implementation_module_sha256": "4088050b679f7618bb1114d35bfd04379f08132001222fec81b2ec24c2c930ca",
+        "implementation_runtime_sha256": "e9f4d1932c51f930607af41fc65e0b95184b3cc7667c4be8ea81157d410d3e69",
+        "module": "hws32.federates.agency",
+        "name": "AUTHORIZED_ACTION_EXECUTION"
+      },
+      {
+        "cadence_months": 1,
+        "class": "Europe1890AuthorityGuardFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "structural.world.diplomatic_action_ledger",
+            "structural.world.force_action_ledger",
+            "structural.countries.HUN_KINGDOM.military"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "structural.countries.HUN_KINGDOM.military",
+            "structural.world.authority_guard_ledger"
+          ]
+        },
+        "domain": "agency",
+        "implementation_module_sha256": "dc4bdf5902ab2ce631e4aa55497d3afc27aada7dba656a7134004bc54fa858a4",
+        "implementation_runtime_sha256": "fc8df7a0cb9b3f21eba94aedd7aa7adf37ac816c4df35aafbe44fd78473094a9",
+        "module": "adapters.europe1890_hws35_dynamic",
+        "name": "EUROPE1890_AUTHORITY_GUARD"
+      },
+      {
+        "cadence_months": 1,
+        "class": "PoliticsFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "structural.countries.*.economy",
+            "structural.countries.*.policy"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "structural.countries.*.politics"
+          ]
+        },
+        "domain": "politics",
+        "implementation_module_sha256": "738e035195eca3186da944d39f1263ee2c8885e6ae8a7033de1f67aefa844481",
+        "implementation_runtime_sha256": "759cdb02545019b40af97a42d912f638d3ecbf0b9bc987de5d93be2e7937921a",
+        "module": "hws32.federates.politics",
+        "name": "POLITICS"
+      },
+      {
+        "cadence_months": 1,
+        "class": "PoliticalTransitionFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "actors",
+            "structural.countries.*.politics",
+            "structural.countries.*.military"
+          ],
+          "stochastic_entities": "country",
+          "writes": [
+            "structural.countries.*.politics"
+          ]
+        },
+        "domain": "politics",
+        "implementation_module_sha256": "362661ef6e9737353d489fb867594aa2ec80610a853e834e4428cd75c998ea92",
+        "implementation_runtime_sha256": "39e9974dca2911743e0724956c2bde3062d04ee56c527583ad7fe28c552d83d9",
+        "module": "hws32.federates.political_transition",
+        "name": "POLITICAL_TRANSITION"
+      },
+      {
+        "cadence_months": 1,
+        "class": "MultilateralDiplomacyFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "structural.world.diplomatic_action_ledger",
+            "structural.world.diplomatic_edges",
+            "structural.world.multilateral_treaties",
+            "agency.proposal_ledger"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "agency.proposal_ledger",
+            "structural.world.diplomatic_edges",
+            "structural.world.multilateral_treaties",
+            "structural.world.crises",
+            "structural.world.treaty_obligations",
+            "structural.countries.*.diplomacy"
+          ]
+        },
+        "domain": "diplomacy",
+        "implementation_module_sha256": "1f036ca01c099797426caaf263a1cc89d68ec0bce926baf4f042432503a24f90",
+        "implementation_runtime_sha256": "884daf2f6fdd0b00b7a5bd572dc22bfeff5dc482bfa39261d65497c57343fa56",
+        "module": "hws32.federates.multilateral",
+        "name": "MULTILATERAL_DIPLOMACY"
+      },
+      {
+        "cadence_months": 1,
+        "class": "MultilateralConflictFederate",
+        "contract": {
+          "canonical_status": "qualified_contract",
+          "reads": [
+            "structural.world.force_action_ledger",
+            "agency.proposal_ledger",
+            "structural.world.diplomatic_edges",
+            "structural.world.multilateral_treaties",
+            "structural.world.crises",
+            "structural.countries.*.military"
+          ],
+          "stochastic_entities": "bilateral_edge",
+          "writes": [
+            "agency.proposal_ledger",
+            "structural.world.conflicts",
+            "structural.world.crises",
+            "structural.world.treaty_obligations",
+            "structural.countries.*.military.conflict_intensity"
+          ]
+        },
+        "domain": "conflict",
+        "implementation_module_sha256": "1f036ca01c099797426caaf263a1cc89d68ec0bce926baf4f042432503a24f90",
+        "implementation_runtime_sha256": "76ef04a9e3f3d9e0f11ed56542782cd351ab0885f72f7f5ce4677741202a8adf",
+        "module": "hws32.federates.multilateral",
+        "name": "MULTILATERAL_CONFLICT"
+      },
+      {
+        "cadence_months": 3,
+        "class": "InternationalOrderFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "international_order",
+        "implementation_module_sha256": "a4d13c9c58b73f683b10b57a661e0a8ce71cc255bb3bae1f4b1470bc1796176b",
+        "implementation_runtime_sha256": "102e2d6f6d7aecac3936d675d3fa0a86978002ac9b931de6fdda99d8a706ec07",
+        "module": "hws32.federates.international_order",
+        "name": "INTERNATIONAL_ORDER"
+      },
+      {
+        "cadence_months": 1,
+        "class": "MilitaryFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [
+            "structural.countries.*.diplomacy",
+            "structural.countries.*.policy",
+            "structural.world.conflicts"
+          ],
+          "stochastic_entities": "none",
+          "writes": [
+            "structural.countries.*.military"
+          ]
+        },
+        "domain": "military",
+        "implementation_module_sha256": "c9fe612a238eacdd30445129d5e0c68d2ebe01142e561ea2fdb4a777bdd32276",
+        "implementation_runtime_sha256": "a3d6662f49a179c82f63ad532a4977fac524922120e1cbf158548c47c964b6aa",
+        "module": "hws32.federates.military",
+        "name": "MILITARY"
+      },
+      {
+        "cadence_months": 1,
+        "class": "ContingencyFederate",
+        "contract": {
+          "canonical_status": "unassessed",
+          "reads": [],
+          "stochastic_entities": "none",
+          "writes": []
+        },
+        "domain": "contingency",
+        "implementation_module_sha256": "b19e80f0be7577105aff44a9d610a54861459f9dc2e1810f434ca2feeea6edcb",
+        "implementation_runtime_sha256": "2f742b09594b443180278603908a9edfc0bf3e1b767c8e2f77a0e64637c7db68",
+        "module": "hws32.federates.contingency",
+        "name": "CONTINGENCY"
+      }
+    ],
+    "fidelity": "DETAILED",
+    "model_version": "3.5.0",
+    "numerical_settings": {
+      "float_semantics": "IEEE-754 binary64",
+      "prelaunch_actual_ticks_executed": 0,
+      "time_step": "1 month"
+    },
+    "realization_id": "a157930c46953f002846d9a583178ecd1701fc255da20502f08517d81009bce7",
+    "schema": "HWS35-EXECUTION-MANIFEST-1"
+  },
+  "initial_state_path": "realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json",
+  "launch_authorization": "NOT_GRANTED",
+  "launch_entrypoint": "tools/prelaunch/launch_actual_realization.py",
+  "planned_launch_batch_months": 1,
+  "realization_manifest": {
+    "actor_policy": {
+      "action_contract_registry_sha256": "574aa2039f5af3331b3cb6bac4e073836345242af96840f54846ca74942b66fe",
+      "action_semantics_registry_sha256": "4003ca64205fe4da04c1825d8ff016f6e715cc03b2b48580556fb7d3075603c1",
+      "actor_configuration_sha256": "9953ed00773a71753da56d00456589b511a99bcfc515daeb709ccbaec81b475c",
+      "adapter_registry_sha256": "e7a91b65f2635c25736863c3448da55b00b30c984e820a7ffc9dc2c931f8911b",
+      "agency_configuration_sha256": "d6583f99d8c54380e97731384ec02ca6229be067fb733612fff0967c92e63f9e",
+      "agency_semantics_registry_sha256": "b78f37fb7cdadeebb020599dc85c8eb8f59c531819a4a603d9e839dbe06ffc7b",
+      "decision_model_form": "softmax_bounded_rationality",
+      "policy_descriptors": [
+        {
+          "id": "CAMPAIGN_QUALIFICATION_ACCEPTANCE",
+          "sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458"
+        },
+        {
+          "id": "DAY0_ACTUAL_REALIZATION_CLASSIFICATION",
+          "sha256": "9822afe148d4a95b8aa44c3037f462081b269b05a1c268716aa37af904989c38"
+        },
+        {
+          "id": "DAY0_ACTUAL_REALIZATION_POLICY_PRECOMMIT",
+          "sha256": "97c67293ffa8ceeca76ae60db24f8f31541dcf5cedbbe6ad040c84ce6fd97fe0"
+        }
+      ],
+      "policy_semantics": "hws32.actors@3.5.0",
+      "procedure_registry_sha256": "751c80501f7f1ca98339934f2445fb2978ab9cd46fcf117928b426b9f6923420",
+      "treaty_clause_registry_sha256": "e8a8e0c6961e33d36dfff01dfa0c7a0e6fb7d757b0d12a1fef9aad33a49acdd7"
+    },
+    "coverage": {
+      "complete": true,
+      "model_form_domain_count": 10,
+      "model_form_registry_domain_count": 10,
+      "parameter_count": 77,
+      "parameter_registry_count": 77,
+      "status": "QUALIFIED",
+      "stochastic_process_count": 12
+    },
+    "exogenous_inputs": [
+      {
+        "id": "EUROPE1890_AUTHORITY_FINANCE_PERCEPTION_ADAPTER_SOURCE",
+        "sha256": "4ded1d4d6dff97fa5d275b016b7510b4e303599c5c543bc08c48c2a5adac5a9f"
+      },
+      {
+        "id": "EUROPE1890_DYNAMIC_QUALIFICATION_OVERLAY_V1_3_0",
+        "sha256": "9a8778b149b0bd174dc612221dbb837889f553eff11ec29b08b40eb2194b4fa9"
+      },
+      {
+        "id": "EUROPE1890_HWS35_COMPOSITE_RUNTIME_BINDING",
+        "sha256": "540abed33f7204f371967acf8f770e756111dd998b8dd2309b9db49d2acd7f49"
+      }
+    ],
+    "model_form_registry_sha256": "5e34fcd3389f4084b8394ca1e3e1bd7f1d34056faffcf36666df3b2431090d76",
+    "model_forms": {
+      "actors": "softmax_bounded_rationality",
+      "conflict": "misperception_escalation",
+      "demography": "shock_sensitive_cohort",
+      "diplomacy": "security_dilemma",
+      "economy": "hybrid_stock_flow",
+      "finance": "gold_constraint",
+      "fiscal": "balanced_budget",
+      "health": "network_import_pressure",
+      "politics": "structural_pressure",
+      "technology": "capability_diffusion"
+    },
+    "model_version": "3.5.0",
+    "parameter_registry_sha256": "f9345103fd9631bea8ed9ccc3fc971d881b4385fbaff3e3d113110f05f11d76b",
+    "parameters": {
+      "actors.choice_temperature": 0.1051167713935727,
+      "actors.foreign_observation_noise": 0.07909751462948764,
+      "actors.memory_decay": 0.9015457524206434,
+      "actors.observation_noise": 0.03756094664342978,
+      "actors.perception_persistence": 0.6721948709097247,
+      "actors.policy_inertia": 0.2602437865737191,
+      "conflict.crisis_threshold": 0.6349615126080814,
+      "conflict.deescalation_threshold": 0.38916995934043697,
+      "conflict.monthly_shock_sd": 0.023303133459869937,
+      "conflict.termination_exhaustion": 0.6986499161752393,
+      "conflict.war_threshold": 0.7783399186808739,
+      "diplomacy.armament_threat": 0.1627771554622982,
+      "diplomacy.cooperation_trust": 0.042537124473332986,
+      "diplomacy.dispute_threat": 0.10726075601847662,
+      "diplomacy.hostility_trust": 0.07874255326020768,
+      "diplomacy.threat_persistence": 0.7219489504849135,
+      "diplomacy.trade_trust": 0.017002728857166322,
+      "diplomacy.trust_persistence": 0.7538740874510871,
+      "economy.base_investment_rate": 0.1917476689019545,
+      "economy.capital_elasticity": 0.31454528074204263,
+      "economy.demand_energy_drag": 0.07812697560446984,
+      "economy.demand_finance_drag": 0.13444726408671992,
+      "economy.demand_food_drag": 0.08250646516633785,
+      "economy.demand_health_drag": 0.1409544865718533,
+      "economy.demand_war_drag": 0.1725446274835339,
+      "economy.depreciation_rate": 0.04948845722832651,
+      "economy.energy_inflation_response": 0.07433167053903791,
+      "economy.food_inflation_response": 0.11103166824514075,
+      "economy.inflation_persistence": 0.8514028322088834,
+      "economy.inflation_target": 0.010074620973883966,
+      "economy.investment_output_response": 0.06344665231560916,
+      "economy.investment_stress_response": 0.08296484272447993,
+      "economy.money_inflation_response": 0.1932758939277015,
+      "economy.okun_response": 0.268364607656603,
+      "economy.output_adjustment": 0.571062875262056,
+      "economy.output_shock_sd": 0.001790380174650843,
+      "economy.phillips_response": 0.1911772150303016,
+      "economy.reconstruction_impulse": 0.08440870135155801,
+      "economy.tfp_base_growth": 0.0059822598514675755,
+      "economy.tfp_knowledge_response": 0.008668281401415064,
+      "finance.bank_recapitalization": 0.04147672491102513,
+      "finance.crisis_rate_relief": 0.06731921440142974,
+      "finance.debt_response": 0.04131752453431341,
+      "finance.money_persistence": 0.727229204592868,
+      "finance.money_potential_growth": 0.020697284385165847,
+      "finance.money_stress_response": 0.05257794938252976,
+      "finance.neutral_real_rate": 0.018374906167550165,
+      "finance.npl_recession_response": 0.09789741100222468,
+      "finance.npl_resolution_rate": 0.02491549919040322,
+      "finance.npl_response": 0.028706053405599924,
+      "finance.output_gap_response": 0.07592968544895988,
+      "finance.policy_adjustment": 0.37297952792816885,
+      "finance.stress_persistence": 0.7035930919506129,
+      "finance.stress_shock_sd": 0.0031282609619268415,
+      "finance.taylor_inflation": 1.2110049342601412,
+      "finance.taylor_output": 0.31721517019532275,
+      "fiscal.cyclical_stabilizer": 0.07395174144235386,
+      "fiscal.debt_feedback_threshold": 0.9226191823583008,
+      "fiscal.distress_threshold": 2.466084185699641,
+      "fiscal.health_cost": 0.015153598728829185,
+      "fiscal.military_cost": 0.04421568675327154,
+      "fiscal.reconstruction_cost": 0.04268111435884979,
+      "fiscal.restructuring_haircut": 0.2491548881482093,
+      "fiscal.revenue_feedback": 0.02650794549055338,
+      "fiscal.spending_feedback": 0.031507945490553385,
+      "military.mobilization_adjustment": 0.08928003685920315,
+      "military.peacetime_personnel_share": 0.004138857957902744,
+      "military.personnel_adjustment": 0.10928003685920315,
+      "military.threat_personnel_response": 0.012002701149066824,
+      "peace.demobilization_pace": 0.07332530596893781,
+      "peace.execution_base": 0.032582747127836674,
+      "peace.execution_capacity": 0.05635281588958971,
+      "peace.execution_transport": 0.018482352858942626,
+      "politics.crisis_cooldown": 20.422301579999566,
+      "politics.crisis_threshold": 0.6177236937242679,
+      "politics.resolution_threshold": 0.41907451368578164,
+      "politics.transition_temperature": 0.1371059744475989
+    },
+    "realization_id": "a157930c46953f002846d9a583178ecd1701fc255da20502f08517d81009bce7",
+    "realization_initial_structural_sha256": "acfdab90918ece229a79fd1193496447d4603b5e0386d61b6695d02d1c2007ce",
+    "scenario": {
+      "action_contract_registry_sha256": "574aa2039f5af3331b3cb6bac4e073836345242af96840f54846ca74942b66fe",
+      "action_semantics_registry_sha256": "4003ca64205fe4da04c1825d8ff016f6e715cc03b2b48580556fb7d3075603c1",
+      "adapter_registry_sha256": "e7a91b65f2635c25736863c3448da55b00b30c984e820a7ffc9dc2c931f8911b",
+      "agency_semantics_registry_sha256": "b78f37fb7cdadeebb020599dc85c8eb8f59c531819a4a603d9e839dbe06ffc7b",
+      "boundary": {
+        "calendar_step": "month",
+        "first_prohibited_without_separate_authorization": "1891-01-01T00:00:00",
+        "frozen_prelaunch_time": "1890-12-31T23:59:59",
+        "launch_authorization": "NOT_GRANTED",
+        "planned_launch_batch_months": 1,
+        "world_scope": "EUROPE1890_DECLARED_STATE"
+      },
+      "canonical_anchor_sha256": "71df3a7aa00d338fb7d43be015c251866d6359ee927249cb0c9b24c19c4e63de",
+      "country_names": [
+        "ANH",
+        "AUT",
+        "BAD",
+        "BAV",
+        "BEL",
+        "BRA_TRANS",
+        "BRE",
+        "BRU",
+        "BUL",
+        "CHE",
+        "CSA",
+        "DNK",
+        "EGY",
+        "ELB",
+        "ESP",
+        "FRA_2E",
+        "FRA_CITY",
+        "GBR",
+        "GBR_CAN",
+        "GRC",
+        "HAM",
+        "HAN",
+        "HES_DAR",
+        "HES_KAS",
+        "HUN_KINGDOM",
+        "LIE",
+        "LIP",
+        "LUB",
+        "LUX",
+        "MAH_SDN",
+        "MEC_SCH",
+        "MEC_STR",
+        "MEX_EMP",
+        "MNE",
+        "MUR_SOUTH",
+        "NAS",
+        "NLD",
+        "NOR",
+        "OLD",
+        "OTT",
+        "PAP",
+        "PRT",
+        "PRU",
+        "REU_ELD",
+        "REU_YNG",
+        "RHE_SYS",
+        "ROU",
+        "RUS",
+        "SAV_ITA",
+        "SAX",
+        "SAX_ALT",
+        "SAX_COB_GOT",
+        "SAX_MEI",
+        "SAX_WEI",
+        "SCH_LIP",
+        "SCH_RUD",
+        "SCH_SON",
+        "SHL_DUCHIES",
+        "SMR",
+        "SRB",
+        "SWE",
+        "USA",
+        "WAL_PYR",
+        "WUR"
+      ],
+      "datasets": [
+        {
+          "id": "EUROPE1890_CAPABILITY_PACK_V1_3_0",
+          "sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d"
+        },
+        {
+          "id": "EUROPE1890_DAY0_ACTOR_PERCEPTION_STATE",
+          "sha256": "a0addbed36cc76e595e8c28e0767aa1947172e2a9faab13e3242315287f35eb4"
+        },
+        {
+          "id": "EUROPE1890_QUALIFIED_DAY0_HARD_STATE",
+          "sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+        }
+      ],
+      "initial_actor_state_sha256": "9953ed00773a71753da56d00456589b511a99bcfc515daeb709ccbaec81b475c",
+      "initial_agency_state_sha256": "d6583f99d8c54380e97731384ec02ca6229be067fb733612fff0967c92e63f9e",
+      "initial_structural_state_sha256": "a1a8ff1e8a63eaa076f16b10c93b3f79c7afbaa7f05c9743ba173ccec95eca45",
+      "model_version": "3.5.0",
+      "months": 1,
+      "procedure_registry_sha256": "751c80501f7f1ca98339934f2445fb2978ab9cd46fcf117928b426b9f6923420",
+      "scenario_id": "734cf1a2bd44b727df48b6d96eda90671d886b04ec87a32845c977ca60ce0abd",
+      "scenario_source_sha256": "18f1fb97f5d9c25e7e8631203e744472247d514a1add1266982846708f48fed3",
+      "schema": "HWS35-SCENARIO-MANIFEST-1",
+      "start_time": "1890-12-31T23:59:59",
+      "state_schema": "HWS-STATE-3.5",
+      "treaty_clause_registry_sha256": "e8a8e0c6961e33d36dfff01dfa0c7a0e6fb7d757b0d12a1fef9aad33a49acdd7"
+    },
+    "scenario_id": "734cf1a2bd44b727df48b6d96eda90671d886b04ec87a32845c977ca60ce0abd",
+    "schema": "HWS35-REALIZATION-MANIFEST-1",
+    "stochastic_root": {
+      "address_schema": "HWS-RNG-ADDRESS-1",
+      "master_seed": 14756008541955171393077520398739766798422602378926575426959527898215197771296,
+      "process_registry_sha256": "bab28d3942a8930189ceb796d44e4603f500aed4012582646566026cd6e254e4",
+      "process_versions": {
+        "actors.choice": "1",
+        "actors.observation": "1",
+        "agriculture.harvest": "1",
+        "conflict.escalation": "2",
+        "contingency.hazard": "1",
+        "economy.output": "1",
+        "enterprise.innovation": "1",
+        "environment.weather": "1",
+        "finance.stress": "1",
+        "politics.transition_outcome": "1",
+        "technology.adoption": "1",
+        "technology.knowledge": "1"
+      },
+      "sample_index": 0
+    }
+  },
+  "required_external_authority": {
+    "authority": "PROJECT_AUTHOR_OR_MAIN_GOVERNANCE_AS_DELEGATED",
+    "currently_present": false,
+    "decision": "DAY-1 LAUNCH AUTHORIZED",
+    "must_bind_execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec"
+  },
+  "scenario_manifest": {
+    "action_contract_registry_sha256": "574aa2039f5af3331b3cb6bac4e073836345242af96840f54846ca74942b66fe",
+    "action_semantics_registry_sha256": "4003ca64205fe4da04c1825d8ff016f6e715cc03b2b48580556fb7d3075603c1",
+    "adapter_registry_sha256": "e7a91b65f2635c25736863c3448da55b00b30c984e820a7ffc9dc2c931f8911b",
+    "agency_semantics_registry_sha256": "b78f37fb7cdadeebb020599dc85c8eb8f59c531819a4a603d9e839dbe06ffc7b",
+    "boundary": {
+      "calendar_step": "month",
+      "first_prohibited_without_separate_authorization": "1891-01-01T00:00:00",
+      "frozen_prelaunch_time": "1890-12-31T23:59:59",
+      "launch_authorization": "NOT_GRANTED",
+      "planned_launch_batch_months": 1,
+      "world_scope": "EUROPE1890_DECLARED_STATE"
+    },
+    "canonical_anchor_sha256": "71df3a7aa00d338fb7d43be015c251866d6359ee927249cb0c9b24c19c4e63de",
+    "country_names": [
+      "ANH",
+      "AUT",
+      "BAD",
+      "BAV",
+      "BEL",
+      "BRA_TRANS",
+      "BRE",
+      "BRU",
+      "BUL",
+      "CHE",
+      "CSA",
+      "DNK",
+      "EGY",
+      "ELB",
+      "ESP",
+      "FRA_2E",
+      "FRA_CITY",
+      "GBR",
+      "GBR_CAN",
+      "GRC",
+      "HAM",
+      "HAN",
+      "HES_DAR",
+      "HES_KAS",
+      "HUN_KINGDOM",
+      "LIE",
+      "LIP",
+      "LUB",
+      "LUX",
+      "MAH_SDN",
+      "MEC_SCH",
+      "MEC_STR",
+      "MEX_EMP",
+      "MNE",
+      "MUR_SOUTH",
+      "NAS",
+      "NLD",
+      "NOR",
+      "OLD",
+      "OTT",
+      "PAP",
+      "PRT",
+      "PRU",
+      "REU_ELD",
+      "REU_YNG",
+      "RHE_SYS",
+      "ROU",
+      "RUS",
+      "SAV_ITA",
+      "SAX",
+      "SAX_ALT",
+      "SAX_COB_GOT",
+      "SAX_MEI",
+      "SAX_WEI",
+      "SCH_LIP",
+      "SCH_RUD",
+      "SCH_SON",
+      "SHL_DUCHIES",
+      "SMR",
+      "SRB",
+      "SWE",
+      "USA",
+      "WAL_PYR",
+      "WUR"
+    ],
+    "datasets": [
+      {
+        "id": "EUROPE1890_CAPABILITY_PACK_V1_3_0",
+        "sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d"
+      },
+      {
+        "id": "EUROPE1890_DAY0_ACTOR_PERCEPTION_STATE",
+        "sha256": "a0addbed36cc76e595e8c28e0767aa1947172e2a9faab13e3242315287f35eb4"
+      },
+      {
+        "id": "EUROPE1890_QUALIFIED_DAY0_HARD_STATE",
+        "sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b"
+      }
+    ],
+    "initial_actor_state_sha256": "9953ed00773a71753da56d00456589b511a99bcfc515daeb709ccbaec81b475c",
+    "initial_agency_state_sha256": "d6583f99d8c54380e97731384ec02ca6229be067fb733612fff0967c92e63f9e",
+    "initial_structural_state_sha256": "a1a8ff1e8a63eaa076f16b10c93b3f79c7afbaa7f05c9743ba173ccec95eca45",
+    "model_version": "3.5.0",
+    "months": 1,
+    "procedure_registry_sha256": "751c80501f7f1ca98339934f2445fb2978ab9cd46fcf117928b426b9f6923420",
+    "scenario_id": "734cf1a2bd44b727df48b6d96eda90671d886b04ec87a32845c977ca60ce0abd",
+    "scenario_source_sha256": "18f1fb97f5d9c25e7e8631203e744472247d514a1add1266982846708f48fed3",
+    "schema": "HWS35-SCENARIO-MANIFEST-1",
+    "start_time": "1890-12-31T23:59:59",
+    "state_schema": "HWS-STATE-3.5",
+    "treaty_clause_registry_sha256": "e8a8e0c6961e33d36dfff01dfa0c7a0e6fb7d757b0d12a1fef9aad33a49acdd7"
+  },
+  "schema": "EUROPE1890-DAY1-LAUNCH-CONFIG-1",
+  "self_grant_permitted": false,
+  "status": "CANDIDATE_READY_BUT_NOT_AUTHORIZED"
+}

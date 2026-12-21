@@ -1,0 +1,231 @@
+{
+  "actual_effect": "NONE",
+  "authority_effect": "NONE",
+  "canon_effect": "NONE",
+  "content_binding": {
+    "algorithm": "SHA-256/RFC8785",
+    "payload_sha256": "e4ab79b488dd8be4818963e8258ee6a130e38dbffbea716bdca4854752d1cfa3"
+  },
+  "durable_idempotency_reload": [
+    true,
+    true
+  ],
+  "evidence_kind": "WP15_CONTROL_PLANE_INTEGRATION_HARDENING",
+  "official_execution_effect": "NONE",
+  "predecessor": {
+    "commit": "0e76b39ad6f93a1f51bd203f3d79816c02898247",
+    "tag": "round2/wp15-control-plane-complete"
+  },
+  "qualification_effect": "NONE",
+  "receipt_hash_chain": [
+    {
+      "content_sha256": "d2dbca3e1106c5ee7ef8c05ab1aa634eac5e8ee376d9b59310fb4412c7de17db",
+      "correlation_id": "correlation-spoof",
+      "kind": "command.rejected",
+      "payload": {
+        "command_id": "command-action-spoof",
+        "command_type": "diagnostics_bundle.export",
+        "error": {
+          "allowed_next_actions": [],
+          "code": "EW-AUTH-403-ACCESS_DENIED",
+          "component": "elba_control",
+          "details": {
+            "expected_action": "CONTROL_COMMAND::diagnostics_bundle.export"
+          },
+          "reason_key": "ACCESS_DENIED",
+          "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+          "severity": "ERROR",
+          "summary": "Requested action is not the fixed capability for this command type."
+        },
+        "requested_action": "CONTROL_COMMAND::world_execution.start",
+        "zero_domain_writes": true
+      },
+      "previous_receipt_sha256": null,
+      "receipt_version": "3.0.0",
+      "recorded_at": "2099-01-01T00:00:00+00:00",
+      "signature": null
+    },
+    {
+      "content_sha256": "7eb53cdd9c0c64bdf87f93eb0a1859dc991d4a173eed81bea675025844c8f97c",
+      "correlation_id": "correlation-untrusted",
+      "kind": "command.rejected",
+      "payload": {
+        "command_id": "command-untrusted",
+        "command_type": "diagnostics_bundle.export",
+        "error": {
+          "allowed_next_actions": [],
+          "code": "EW-TRUST-403-SIGNER_UNTRUSTED",
+          "component": "elba_control",
+          "details": {},
+          "reason_key": "SIGNER_UNTRUSTED",
+          "retry_policy": "DO_NOT_RETRY_AUTOMATICALLY",
+          "severity": "ERROR",
+          "summary": "No command trust policy is configured."
+        },
+        "requested_action": "CONTROL_COMMAND::diagnostics_bundle.export",
+        "zero_domain_writes": true
+      },
+      "previous_receipt_sha256": "d2dbca3e1106c5ee7ef8c05ab1aa634eac5e8ee376d9b59310fb4412c7de17db",
+      "receipt_version": "3.0.0",
+      "recorded_at": "2099-01-01T00:00:00+00:00",
+      "signature": null
+    }
+  ],
+  "rejections": [
+    {
+      "audit_receipt_ref": {
+        "artifact_path_hint": null,
+        "object_id": "urn:elba:audit-receipt:d2dbca3e1106c5ee7ef8c05ab1aa634eac5e8ee376d9b59310fb4412c7de17db",
+        "ref_type": "object",
+        "revision_id": "0",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "d2dbca3e1106c5ee7ef8c05ab1aa634eac5e8ee376d9b59310fb4412c7de17db",
+        "valid_time": null
+      },
+      "authorization_decision_ref": null,
+      "changed_destinations": [],
+      "command_id": "command-action-spoof",
+      "committed_revision_refs": [],
+      "completed_at": "2099-01-01T00:00:00+00:00",
+      "correlation_id": "correlation-spoof",
+      "error_code": "EW-AUTH-403-ACCESS_DENIED",
+      "execution_ref": null,
+      "executor_ref": {
+        "artifact_path_hint": null,
+        "object_id": "urn:elba:evidence:executor",
+        "ref_type": "object",
+        "revision_id": "1",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "8fba13dab71d6fdd8a9b9db1f06e81315dfbfd69167b6097f724604db3c91cdf",
+        "valid_time": null
+      },
+      "outcome": null,
+      "post_state_ref": null,
+      "pre_state_ref": null,
+      "started_at": "2099-01-01T00:00:00+00:00",
+      "status": "REJECTED",
+      "validation_receipt_ref": null,
+      "write_plan": null,
+      "write_plan_hash": null
+    },
+    {
+      "audit_receipt_ref": {
+        "artifact_path_hint": null,
+        "object_id": "urn:elba:audit-receipt:7eb53cdd9c0c64bdf87f93eb0a1859dc991d4a173eed81bea675025844c8f97c",
+        "ref_type": "object",
+        "revision_id": "787",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "7eb53cdd9c0c64bdf87f93eb0a1859dc991d4a173eed81bea675025844c8f97c",
+        "valid_time": null
+      },
+      "authorization_decision_ref": null,
+      "changed_destinations": [],
+      "command_id": "command-untrusted",
+      "committed_revision_refs": [],
+      "completed_at": "2099-01-01T00:00:00+00:00",
+      "correlation_id": "correlation-untrusted",
+      "error_code": "EW-TRUST-403-SIGNER_UNTRUSTED",
+      "execution_ref": null,
+      "executor_ref": {
+        "artifact_path_hint": null,
+        "object_id": "urn:elba:evidence:executor",
+        "ref_type": "object",
+        "revision_id": "1",
+        "schema_sha256": null,
+        "selector": null,
+        "sha256": "8fba13dab71d6fdd8a9b9db1f06e81315dfbfd69167b6097f724604db3c91cdf",
+        "valid_time": null
+      },
+      "outcome": null,
+      "post_state_ref": null,
+      "pre_state_ref": null,
+      "started_at": "2099-01-01T00:00:00+00:00",
+      "status": "REJECTED",
+      "validation_receipt_ref": null,
+      "write_plan": null,
+      "write_plan_hash": null
+    }
+  ],
+  "release_date_context": "2026-08-25",
+  "remediation_effect": "NONE",
+  "schema": "ELBA-V3-WP15-CONTROL-REJECTION-RECEIPTS-1",
+  "source_file_count": 119,
+  "source_manifest_sha256": "189e9ae6e5db1e6faf9321697d571ea2e09bfd911e0c6eedd5922da6bfb6ccf6",
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "successor_patch_binding": {
+    "commit_binding": "ANNOTATED_TAG_BINDS_POST_COMMIT_TREE",
+    "kind": "SOURCE_MANIFEST_CONTENT_ROOT",
+    "required_checkpoint_tag": "round2/wp15-control-plane-integration-hardened",
+    "source_manifest_sha256": "189e9ae6e5db1e6faf9321697d571ea2e09bfd911e0c6eedd5922da6bfb6ccf6"
+  },
+  "supersedes": {
+    "artifact_paths": [
+      "evidence/conformance/control-command-permission-matrix.json",
+      "evidence/conformance/control-plane-authority.json",
+      "evidence/conformance/control-rejection-receipts.json",
+      "evidence/conformance/legacy-tranche-hash-projection.json",
+      "evidence/conformance/successor-tranche-admission.json"
+    ],
+    "preserved_at_tag": {
+      "commit": "0e76b39ad6f93a1f51bd203f3d79816c02898247",
+      "tag": "round2/wp15-control-plane-complete"
+    },
+    "work_package": "WP15"
+  },
+  "test_attestation": {
+    "measured_matrix": [
+      {
+        "command": "python -m pytest tests/python/unit/control tests/python/integration/test_control_plane_end_to_end.py -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 68,
+        "skipped": 0,
+        "suite": "WP15_1_OWNED_CONTROL_AND_SERVER_INTEGRATION"
+      },
+      {
+        "command": "python -m pytest tests/python/unit -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 213,
+        "skipped": 0,
+        "suite": "COMPLETE_PYTHON_UNIT_REGRESSION"
+      },
+      {
+        "command": "python -m pytest tests/python/contract -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 27,
+        "skipped": 0,
+        "suite": "COMPLETE_PYTHON_CONTRACT_REGRESSION"
+      },
+      {
+        "command": "python -m pytest tests/python/integration/test_control_plane_end_to_end.py -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 4,
+        "skipped": 0,
+        "suite": "CONTROL_SERVER_INTEGRATION"
+      },
+      {
+        "command": "python -m pytest tests/python/unit/control/test_command_result_write_plan_contract.py tests/python/contract/test_command_result_write_plan_contract.py -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0,
+        "suite": "COMMAND_RESULT_SCHEMA_AND_RUNTIME"
+      }
+    ],
+    "official_run_executed": false,
+    "requalification_performed": false,
+    "simulation_executed": false,
+    "status": "PASS",
+    "suite_counts_overlap": true,
+    "total_passed": 68,
+    "total_passed_semantics": "PRIMARY_OWNED_SUITE_NONADDITIVE"
+  },
+  "work_package": "WP15.1",
+  "zero_domain_writes": true
+}

@@ -1,0 +1,197 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/proposal/proposal-envelope.schema.json",
+  "title": "ELBA WORLD V3 Proposal Envelope",
+  "type": "object",
+  "required": [
+    "proposal_id",
+    "revision",
+    "previous_revision_ref",
+    "proposal_kind",
+    "status",
+    "creator_ref",
+    "created_at",
+    "base_snapshot_ref",
+    "target_subject_refs",
+    "proposed_valid_time",
+    "input_refs",
+    "rationale",
+    "uncertainty_refs",
+    "payload",
+    "payload_sha256",
+    "proposal_permission_ref",
+    "provenance_refs"
+  ],
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "previous_revision_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "proposal_kind": {
+      "type": "string",
+      "enum": [
+        "RESOLUTION_CHANGE",
+        "ENTITY_CHANGE",
+        "BRANCH_INTERVENTION"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "SUBMITTED",
+        "WITHDRAWN",
+        "SUPERSEDED"
+      ]
+    },
+    "creator_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "base_snapshot_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "target_subject_refs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "proposed_valid_time": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/status/historical-instant.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "input_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 1
+    },
+    "uncertainty_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "payload": {
+      "type": "object"
+    },
+    "payload_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "proposal_permission_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "provenance_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "revision": {
+            "const": 1
+          }
+        },
+        "required": [
+          "revision"
+        ]
+      },
+      "then": {
+        "properties": {
+          "previous_revision_ref": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "previous_revision_ref": {
+            "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+          }
+        }
+      }
+    },
+    {
+      "oneOf": [
+        {
+          "properties": {
+            "proposal_kind": {
+              "const": "RESOLUTION_CHANGE"
+            },
+            "payload": {
+              "$ref": "https://schemas.elba.world/v3/proposal/resolution-change-proposal.schema.json"
+            }
+          }
+        },
+        {
+          "properties": {
+            "proposal_kind": {
+              "const": "ENTITY_CHANGE"
+            },
+            "payload": {
+              "$ref": "https://schemas.elba.world/v3/proposal/entity-change-proposal.schema.json"
+            }
+          }
+        },
+        {
+          "properties": {
+            "proposal_kind": {
+              "const": "BRANCH_INTERVENTION"
+            },
+            "payload": {
+              "$ref": "https://schemas.elba.world/v3/proposal/branch-intervention-proposal.schema.json"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

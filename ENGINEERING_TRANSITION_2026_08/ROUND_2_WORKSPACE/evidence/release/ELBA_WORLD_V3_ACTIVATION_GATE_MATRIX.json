@@ -1,0 +1,68 @@
+{
+  "activation_authorized": false,
+  "authority_effect": "NONE",
+  "deployment_ready": false,
+  "external_authority_reconciliation": "EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+  "gates": [
+    {
+      "basis": "WP19_EXACT_EVIDENCE",
+      "gate": "IMPLEMENTATION_CANDIDATE",
+      "granted": true
+    },
+    {
+      "basis": "SEPARATE_AUTHORITY_REQUIRED",
+      "gate": "FORMAL_QUALIFICATION",
+      "granted": false
+    },
+    {
+      "basis": "EXTERNAL_SIGNER_NOT_AVAILABLE",
+      "gate": "RELEASE_SIGNING",
+      "granted": false
+    },
+    {
+      "basis": "NOT_AUTHORIZED_IN_CURRENT_ROUND",
+      "gate": "A0_ACTIVATION",
+      "granted": false
+    },
+    {
+      "basis": "A0_AND_SIGNED_RELEASE_REQUIRED",
+      "gate": "PRODUCTION_INSTALL",
+      "granted": false
+    },
+    {
+      "basis": "SEPARATE_AUTHORITY_REQUIRED",
+      "gate": "OFFICIAL_EXECUTION",
+      "granted": false
+    },
+    {
+      "basis": "PROHIBITED",
+      "gate": "ACTUAL_OR_CANON_CHANGE",
+      "granted": false
+    }
+  ],
+  "schema": "ELBA-V3-WP19-ACTIVATION-GATE-MATRIX-1",
+  "sections": {
+    "activation_authorized": {
+      "basis": "EXACT_A0_AUTHORITY_REQUIRED",
+      "granted": false,
+      "status": "NOT_AUTHORIZED_IN_CURRENT_ROUND"
+    },
+    "implementation_complete": {
+      "basis": [
+        "WP18_ANNOTATED_PREDECESSOR",
+        "TWO_CLEAN_CHECKOUTS_REPRODUCED",
+        "SOURCE_MIGRATION_GUI_AND_EVIDENCE_IDENTITIES_BOUND",
+        "ISOLATED_INSTALL_ROLLBACK_UNINSTALL_PASS",
+        "ONE_BYTE_MUTATIONS_REJECTED"
+      ],
+      "granted": true,
+      "status": "PASS_EXACT_WP19_IMPLEMENTATION_CANDIDATE"
+    },
+    "qualification_granted": {
+      "basis": "SEPARATE_EXACT_AUTHORITY_REQUIRED",
+      "granted": false,
+      "status": "NOT_GRANTED_BY_IMPLEMENTATION_EVIDENCE"
+    }
+  },
+  "status": "ENGINEERING_CANDIDATE_COMPLETE_EXTERNAL_GATES_FAIL_CLOSED"
+}

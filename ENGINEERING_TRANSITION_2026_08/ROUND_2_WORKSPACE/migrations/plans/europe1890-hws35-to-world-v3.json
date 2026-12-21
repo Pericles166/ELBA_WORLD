@@ -1,0 +1,14 @@
+{
+  "schema": "ELBA-V3-MIGRATION-PLAN-1",
+  "plan_id": "europe1890-hws35-to-world-v3",
+  "version": "1.0.0",
+  "source_subjects": ["day0-realization", "latest-actual-checkpoint", "latest-actual-state", "europe1890-capability"],
+  "target_lane": "DERIVED_NONOFFICIAL_MIGRATION",
+  "target_schema": "ELBA-WORLD-V3",
+  "identity_policy": "PRESERVE_LEGACY_IDS_AS_ALIASES",
+  "unknown_policy": "LATENT_UNKNOWN_OR_OMITTED_UNRESOLVED",
+  "field_policy": "MAP_PRESERVE_OPAQUE_OR_RECORD_LOSS",
+  "output_boundary": "runtime/scratch/migration-rehearsal",
+  "official_output_forbidden": true
+}
+

@@ -1,0 +1,17 @@
+{
+  "schema": "HWS350-ARCHIVE-VALIDATION-1",
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "archive_name": "HWS_3.5.0_RELEASE.zip",
+  "archive_prefix": "HWS_3.5.0_RELEASE/",
+  "fixed_timestamp": "2026-08-13T00:00:00Z",
+  "manifested_files_excluding_checksum_self": 211,
+  "regular_files_in_archive": 212,
+  "zip_integrity_passed": true,
+  "independent_archive_builds": 2,
+  "independent_build_hashes_equal": true,
+  "clean_unpack_complete_inventory_passed": true,
+  "clean_unpack_audit_passed": true,
+  "clean_unpack_cli_smoke_passed": true,
+  "outer_archive_sha256": "DETACHED_IN_HWS_3.5.0_RELEASE.sha256"
+}

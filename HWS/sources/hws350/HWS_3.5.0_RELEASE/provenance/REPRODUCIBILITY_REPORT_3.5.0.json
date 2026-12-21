@@ -1,0 +1,30 @@
+{
+  "schema": "HWS350-REPRODUCIBILITY-REPORT-1",
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "source": {
+    "semantic_qualification_commit": "47f8834690ecfe81aedcce751c29cd8497434e19",
+    "python_bytecode_excluded": true,
+    "pytest_cache_excluded": true,
+    "complete_sha256_inventory": true
+  },
+  "wheel": {
+    "independent_build_count": 2,
+    "fixed_source_date_epoch": 1786579200,
+    "sha256_a": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "sha256_b": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "byte_identical": true,
+    "clean_install_passed": true
+  },
+  "archive": {
+    "builder": "tools/build_release_archive.py",
+    "fixed_timestamp": "2026-08-13T00:00:00Z",
+    "fixed_permissions": true,
+    "lexical_entry_order": true,
+    "independent_build_count": 2,
+    "byte_identical": true,
+    "clean_unpack_inventory_passed": true,
+    "clean_unpack_audit_passed": true
+  },
+  "limitations": "The outer archive hash is detached to avoid a self-referential hash. See HWS_3.5.0_RELEASE.sha256 and HWS_3.5.0_ACCEPTANCE_CANDIDATE.json."
+}

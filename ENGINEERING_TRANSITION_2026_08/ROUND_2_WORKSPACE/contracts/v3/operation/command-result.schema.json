@@ -1,0 +1,557 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/operation/command-result.schema.json",
+  "title": "ELBA WORLD V3 Command Result",
+  "type": "object",
+  "required": [
+    "command_id",
+    "correlation_id",
+    "status",
+    "outcome",
+    "error_code",
+    "write_plan",
+    "write_plan_hash",
+    "validation_receipt_ref",
+    "authorization_decision_ref",
+    "execution_ref",
+    "committed_revision_refs",
+    "audit_receipt_ref",
+    "pre_state_ref",
+    "post_state_ref",
+    "changed_destinations",
+    "started_at",
+    "completed_at",
+    "executor_ref"
+  ],
+  "properties": {
+    "command_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "correlation_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ACCEPTED",
+        "REJECTED",
+        "CONFLICT",
+        "COMPLETED"
+      ]
+    },
+    "outcome": {
+      "oneOf": [
+        {
+          "type": "string",
+          "enum": [
+            "COMMITTED",
+            "STOPPED_SAFE_BOUNDARY",
+            "NO_OP",
+            "FAILED_ROLLED_BACK"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "error_code": {
+      "oneOf": [
+        {
+          "type": "string",
+          "enum": [
+            "EW-AUTH-403-ACCESS_DENIED",
+            "EW-AUTH-403-AUTHORITY_EXPIRED",
+            "EW-AUTH-403-AUTHORITY_REVOKED",
+            "EW-AUTH-403-COMMAND_EXPIRED",
+            "EW-AUTH-403-DATA_REDACTED",
+            "EW-AUTH-403-DELEGATION_INVALID",
+            "EW-AUTH-403-GOVERNANCE_PACKAGE_UNAUTHORIZED",
+            "EW-AUTH-403-NOT_AUTHORIZED_IN_CURRENT_ROUND",
+            "EW-AUTH-403-NO_EFFECTIVE_AUTHORITY",
+            "EW-AUTH-403-NO_EFFECTIVE_LOCAL_AUTHORITY",
+            "EW-AUTH-403-TRUST_ROOT_MUTATION_PROHIBITED",
+            "EW-AUTH-403-UNASSIGNED_PROFILE",
+            "EW-AUTH-409-AMBIGUOUS_SUPERSESSION",
+            "EW-AUTH-409-EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+            "EW-CANON-422-BINDING_MISMATCH",
+            "EW-CANON-422-BINDING_MISSING",
+            "EW-CAP-403-EHS_COMMAND_PROHIBITED",
+            "EW-CAP-503-COMMAND_GATEWAY_UNAVAILABLE",
+            "EW-CAP-503-GATEWAY_NOT_CONFIGURED",
+            "EW-CLAIM-422-CEILING_EXCEEDED",
+            "EW-CLAIM-422-EVIDENCE_CEILING",
+            "EW-CMD-409-CONFLICT",
+            "EW-CMD-422-COMMAND_REJECTED",
+            "EW-COMP-503-CONTROL_PLANE_UNAVAILABLE",
+            "EW-COMP-503-HWS_UNAVAILABLE",
+            "EW-COMP-503-PARTIAL",
+            "EW-COMP-503-PROJECT_ROOT_UNAVAILABLE",
+            "EW-COMP-503-SERVICE_UNAVAILABLE",
+            "EW-COMP-503-SUCCESSOR_RUNTIME_UNAVAILABLE",
+            "EW-COVER-422-SILENT_BOUNDARY",
+            "EW-EHS-409-DEPENDENCY_STALE",
+            "EW-EHS-422-AGENT_PROVENANCE_INCOMPLETE",
+            "EW-EHS-500-DEPENDENCY_FOR_EXECUTION_PROHIBITED",
+            "EW-EVIDENCE-422-CITATION_BROKEN",
+            "EW-EVIDENCE-422-SPAN_REQUIRED",
+            "EW-EVIDENCE-503-EVIDENCE_UNAVAILABLE",
+            "EW-EXEC-403-ADMISSION_DENIED",
+            "EW-EXEC-409-STOPPED_NO_RETRY",
+            "EW-GUI-500-QUERY_FAILED",
+            "EW-HARM-403-POLICY_UNASSIGNED",
+            "EW-HARM-422-REVIEW_REQUIRED",
+            "EW-HASH-422-CONTENT_MISMATCH",
+            "EW-INTEGRITY-409-MODULE_ORIGIN_DRIFT",
+            "EW-INTEGRITY-409-RUNTIME_IDENTITY_DRIFT",
+            "EW-INTEGRITY-422-EXPORT_HASH_MISMATCH",
+            "EW-INTEGRITY-422-MANIFEST_MISMATCH",
+            "EW-INTEGRITY-422-MEMBER_HASH_MISMATCH",
+            "EW-INTEGRITY-422-PARAMETERS_HASH_MISMATCH",
+            "EW-INTEGRITY-422-REFERENCE_BROKEN",
+            "EW-INTEGRITY-422-SCHEMA_CATALOG_INVALID",
+            "EW-LIFE-422-INCOMPLETE_ALLOCATION",
+            "EW-OBS-403-TRUTH_ACCESS_DENIED",
+            "EW-PKG-422-MANIFEST_INVALID",
+            "EW-PKG-422-PACKAGE_KEY_NOT_ALLOWED",
+            "EW-PKG-422-PACKAGE_MEMBER_NOT_ALLOWED",
+            "EW-PROTO-400-COMMAND_FIELDS_MISSING",
+            "EW-PROTO-400-FRAME_INVALID",
+            "EW-PROTO-400-MALFORMED_FRAME",
+            "EW-PROTO-400-MESSAGE_TYPE_INVALID",
+            "EW-PROTO-400-PAYLOAD_INVALID",
+            "EW-PROTO-404-ROUTE_NOT_FOUND",
+            "EW-PROTO-409-HANDSHAKE_INCOMPATIBLE",
+            "EW-PROTO-409-HANDSHAKE_REQUIRED",
+            "EW-PROTO-409-PROTOCOL_INCOMPATIBLE",
+            "EW-PROTO-413-FRAME_TOO_LARGE",
+            "EW-PROTO-422-ALIAS_ROUTE_INVALID",
+            "EW-PROTO-422-COMMAND_ROUTE_MISMATCH",
+            "EW-PROTO-422-RESPONSE_INVALID",
+            "EW-PROTO-422-ROUTE_CATALOG_INVALID",
+            "EW-PROTO-500-ALIAS_HANDLER_MISSING",
+            "EW-QUAL-403-QUALIFICATION_EXPIRED",
+            "EW-QUAL-403-QUALIFICATION_MISSING",
+            "EW-QUAL-409-SUBJECT_DRIFT",
+            "EW-QUAL-422-QUALIFICATION_PROFILE_MISMATCH",
+            "EW-QUAL-422-SUBJECT_MISMATCH",
+            "EW-QUERY-422-PAGE_LIMIT_INVALID",
+            "EW-QUERY-422-SNAPSHOT_REQUIRED",
+            "EW-RES-422-EVIDENCE_CEILING",
+            "EW-RES-422-LOSS_BUDGET_EXCEEDED",
+            "EW-REVIEW-403-INDEPENDENCE_PROFILE_UNASSIGNED",
+            "EW-REVIEW-409-REVIEWER_CONFLICT",
+            "EW-REVIEW-422-INDEPENDENCE_FAILED",
+            "EW-RUNTIME-500-FAILED_ROLLED_BACK",
+            "EW-SCHED-403-UNDECLARED_READ",
+            "EW-SCHED-403-UNDECLARED_WRITE",
+            "EW-SCHED-409-WRITE_CONFLICT",
+            "EW-SCHED-422-FEEDBACK_NONCONVERGENCE",
+            "EW-SCHED-422-ORDER_DEPENDENCE",
+            "EW-SCHEMA-422-EHS_OBJECT_INVALID",
+            "EW-SCHEMA-422-INCOMPATIBLE_REVISION",
+            "EW-SCHEMA-422-PROPOSAL_CREATE_INVALID",
+            "EW-SCHEMA-422-PROPOSAL_INVALID",
+            "EW-SCHEMA-422-PROPOSAL_KIND_MISMATCH",
+            "EW-SCHEMA-422-PROPOSAL_PREDECESSOR_REQUIRED",
+            "EW-STATE-409-BRANCH_BINDING_MISMATCH",
+            "EW-STATE-409-CANON_TARGET_EXISTS",
+            "EW-STATE-409-CONFIRMATION_STALE",
+            "EW-STATE-409-FRONTIER_INCONSISTENT",
+            "EW-STATE-409-IMMUTABLE_REVISION_EXISTS",
+            "EW-STATE-409-LANE_CONFLICT",
+            "EW-STATE-409-PARENT_CHANGED",
+            "EW-STATE-409-PROPOSAL_PREDECESSOR_STALE",
+            "EW-STATE-409-REVISION_CONFLICT",
+            "EW-STATE-409-SNAPSHOT_STALE",
+            "EW-STATE-409-SUBMISSION_CHANGED",
+            "EW-STATE-422-UNKNOWN_STATE",
+            "EW-TRUST-403-SIGNER_UNTRUSTED",
+            "EW-TRUST-422-SIGNATURE_INVALID",
+            "EW-WB-403-PROTECTED_EXPORT_TARGET",
+            "EW-WB-403-WRITE_BOUNDARY_DENIED",
+            "EW-WB-409-WRITE_PLAN_CHANGED",
+            "EW-WB-422-EXPORT_DESTINATION_REQUIRED",
+            "EW-WB-500-ATOMIC_COMMIT_FAILED"
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "write_plan": {
+      "oneOf": [
+        {
+          "type": "object",
+          "minProperties": 1
+        },
+        {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object"
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "write_plan_hash": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "validation_receipt_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "authorization_decision_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "execution_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "committed_revision_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "audit_receipt_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "pre_state_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "post_state_ref": {
+      "oneOf": [
+        {
+          "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "changed_destinations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "started_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "completed_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "executor_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "2.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-change-record": {
+    "supersedes_schema_version": "1.0.0",
+    "classification": "BREAKING_REQUIRED_WIRE_FIELDS",
+    "reason": "Authoritative write_plan and write_plan_hash are required-nullable command-result fields."
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  },
+  "x-elba-write-plan-profile": {
+    "variants": [
+      "single-target-object",
+      "ordered-multi-target-array"
+    ],
+    "hash": "RFC8785-SHA-256",
+    "runtime-verification-required": true
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "write_plan": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "write_plan_hash": {
+            "const": null
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "write_plan_hash": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "write_plan_hash": {
+            "type": "null"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "write_plan": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ACCEPTED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outcome": {
+            "const": null
+          },
+          "error_code": {
+            "const": null
+          },
+          "write_plan": {
+            "const": null
+          },
+          "write_plan_hash": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "REJECTED",
+              "CONFLICT"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outcome": {
+            "const": null
+          },
+          "error_code": {
+            "type": "string",
+            "enum": [
+              "EW-AUTH-403-ACCESS_DENIED",
+              "EW-AUTH-403-AUTHORITY_EXPIRED",
+              "EW-AUTH-403-AUTHORITY_REVOKED",
+              "EW-AUTH-403-COMMAND_EXPIRED",
+              "EW-AUTH-403-DATA_REDACTED",
+              "EW-AUTH-403-DELEGATION_INVALID",
+              "EW-AUTH-403-GOVERNANCE_PACKAGE_UNAUTHORIZED",
+              "EW-AUTH-403-NOT_AUTHORIZED_IN_CURRENT_ROUND",
+              "EW-AUTH-403-NO_EFFECTIVE_AUTHORITY",
+              "EW-AUTH-403-NO_EFFECTIVE_LOCAL_AUTHORITY",
+              "EW-AUTH-403-TRUST_ROOT_MUTATION_PROHIBITED",
+              "EW-AUTH-403-UNASSIGNED_PROFILE",
+              "EW-AUTH-409-AMBIGUOUS_SUPERSESSION",
+              "EW-AUTH-409-EXTERNAL_AUTHORITY_RECONCILIATION_REQUIRED",
+              "EW-CANON-422-BINDING_MISMATCH",
+              "EW-CANON-422-BINDING_MISSING",
+              "EW-CAP-403-EHS_COMMAND_PROHIBITED",
+              "EW-CAP-503-COMMAND_GATEWAY_UNAVAILABLE",
+              "EW-CAP-503-GATEWAY_NOT_CONFIGURED",
+              "EW-CLAIM-422-CEILING_EXCEEDED",
+              "EW-CLAIM-422-EVIDENCE_CEILING",
+              "EW-CMD-409-CONFLICT",
+              "EW-CMD-422-COMMAND_REJECTED",
+              "EW-COMP-503-CONTROL_PLANE_UNAVAILABLE",
+              "EW-COMP-503-HWS_UNAVAILABLE",
+              "EW-COMP-503-PARTIAL",
+              "EW-COMP-503-PROJECT_ROOT_UNAVAILABLE",
+              "EW-COMP-503-SERVICE_UNAVAILABLE",
+              "EW-COMP-503-SUCCESSOR_RUNTIME_UNAVAILABLE",
+              "EW-COVER-422-SILENT_BOUNDARY",
+              "EW-EHS-409-DEPENDENCY_STALE",
+              "EW-EHS-422-AGENT_PROVENANCE_INCOMPLETE",
+              "EW-EHS-500-DEPENDENCY_FOR_EXECUTION_PROHIBITED",
+              "EW-EVIDENCE-422-CITATION_BROKEN",
+              "EW-EVIDENCE-422-SPAN_REQUIRED",
+              "EW-EVIDENCE-503-EVIDENCE_UNAVAILABLE",
+              "EW-EXEC-403-ADMISSION_DENIED",
+              "EW-EXEC-409-STOPPED_NO_RETRY",
+              "EW-GUI-500-QUERY_FAILED",
+              "EW-HARM-403-POLICY_UNASSIGNED",
+              "EW-HARM-422-REVIEW_REQUIRED",
+              "EW-HASH-422-CONTENT_MISMATCH",
+              "EW-INTEGRITY-409-MODULE_ORIGIN_DRIFT",
+              "EW-INTEGRITY-409-RUNTIME_IDENTITY_DRIFT",
+              "EW-INTEGRITY-422-EXPORT_HASH_MISMATCH",
+              "EW-INTEGRITY-422-MANIFEST_MISMATCH",
+              "EW-INTEGRITY-422-MEMBER_HASH_MISMATCH",
+              "EW-INTEGRITY-422-PARAMETERS_HASH_MISMATCH",
+              "EW-INTEGRITY-422-REFERENCE_BROKEN",
+              "EW-INTEGRITY-422-SCHEMA_CATALOG_INVALID",
+              "EW-LIFE-422-INCOMPLETE_ALLOCATION",
+              "EW-OBS-403-TRUTH_ACCESS_DENIED",
+              "EW-PKG-422-MANIFEST_INVALID",
+              "EW-PKG-422-PACKAGE_KEY_NOT_ALLOWED",
+              "EW-PKG-422-PACKAGE_MEMBER_NOT_ALLOWED",
+              "EW-PROTO-400-COMMAND_FIELDS_MISSING",
+              "EW-PROTO-400-FRAME_INVALID",
+              "EW-PROTO-400-MALFORMED_FRAME",
+              "EW-PROTO-400-MESSAGE_TYPE_INVALID",
+              "EW-PROTO-400-PAYLOAD_INVALID",
+              "EW-PROTO-404-ROUTE_NOT_FOUND",
+              "EW-PROTO-409-HANDSHAKE_INCOMPATIBLE",
+              "EW-PROTO-409-HANDSHAKE_REQUIRED",
+              "EW-PROTO-409-PROTOCOL_INCOMPATIBLE",
+              "EW-PROTO-413-FRAME_TOO_LARGE",
+              "EW-PROTO-422-ALIAS_ROUTE_INVALID",
+              "EW-PROTO-422-COMMAND_ROUTE_MISMATCH",
+              "EW-PROTO-422-RESPONSE_INVALID",
+              "EW-PROTO-422-ROUTE_CATALOG_INVALID",
+              "EW-PROTO-500-ALIAS_HANDLER_MISSING",
+              "EW-QUAL-403-QUALIFICATION_EXPIRED",
+              "EW-QUAL-403-QUALIFICATION_MISSING",
+              "EW-QUAL-409-SUBJECT_DRIFT",
+              "EW-QUAL-422-QUALIFICATION_PROFILE_MISMATCH",
+              "EW-QUAL-422-SUBJECT_MISMATCH",
+              "EW-QUERY-422-PAGE_LIMIT_INVALID",
+              "EW-QUERY-422-SNAPSHOT_REQUIRED",
+              "EW-RES-422-EVIDENCE_CEILING",
+              "EW-RES-422-LOSS_BUDGET_EXCEEDED",
+              "EW-REVIEW-403-INDEPENDENCE_PROFILE_UNASSIGNED",
+              "EW-REVIEW-409-REVIEWER_CONFLICT",
+              "EW-REVIEW-422-INDEPENDENCE_FAILED",
+              "EW-RUNTIME-500-FAILED_ROLLED_BACK",
+              "EW-SCHED-403-UNDECLARED_READ",
+              "EW-SCHED-403-UNDECLARED_WRITE",
+              "EW-SCHED-409-WRITE_CONFLICT",
+              "EW-SCHED-422-FEEDBACK_NONCONVERGENCE",
+              "EW-SCHED-422-ORDER_DEPENDENCE",
+              "EW-SCHEMA-422-EHS_OBJECT_INVALID",
+              "EW-SCHEMA-422-INCOMPATIBLE_REVISION",
+              "EW-SCHEMA-422-PROPOSAL_CREATE_INVALID",
+              "EW-SCHEMA-422-PROPOSAL_INVALID",
+              "EW-SCHEMA-422-PROPOSAL_KIND_MISMATCH",
+              "EW-SCHEMA-422-PROPOSAL_PREDECESSOR_REQUIRED",
+              "EW-STATE-409-BRANCH_BINDING_MISMATCH",
+              "EW-STATE-409-CANON_TARGET_EXISTS",
+              "EW-STATE-409-CONFIRMATION_STALE",
+              "EW-STATE-409-FRONTIER_INCONSISTENT",
+              "EW-STATE-409-IMMUTABLE_REVISION_EXISTS",
+              "EW-STATE-409-LANE_CONFLICT",
+              "EW-STATE-409-PARENT_CHANGED",
+              "EW-STATE-409-PROPOSAL_PREDECESSOR_STALE",
+              "EW-STATE-409-REVISION_CONFLICT",
+              "EW-STATE-409-SNAPSHOT_STALE",
+              "EW-STATE-409-SUBMISSION_CHANGED",
+              "EW-STATE-422-UNKNOWN_STATE",
+              "EW-TRUST-403-SIGNER_UNTRUSTED",
+              "EW-TRUST-422-SIGNATURE_INVALID",
+              "EW-WB-403-PROTECTED_EXPORT_TARGET",
+              "EW-WB-403-WRITE_BOUNDARY_DENIED",
+              "EW-WB-409-WRITE_PLAN_CHANGED",
+              "EW-WB-422-EXPORT_DESTINATION_REQUIRED",
+              "EW-WB-500-ATOMIC_COMMIT_FAILED"
+            ]
+          },
+          "write_plan": {
+            "const": null
+          },
+          "write_plan_hash": {
+            "const": null
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "COMPLETED"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "COMMITTED",
+              "STOPPED_SAFE_BOUNDARY",
+              "NO_OP",
+              "FAILED_ROLLED_BACK"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "x-elba-error-code-catalog": {
+    "path": "../protocol/error-code-catalog.json",
+    "schema_version": "1.1.0",
+    "entry_count": 113,
+    "sha256": "be1847e1f51d9e817eee35bbbb08922b9c7045c61a99fa51eb0beca4e767f011"
+  }
+}

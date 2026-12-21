@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools==70.2.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "elba-simulation-runtime"
+version = "0.2.0"
+description = "Operational command-line runtime for nonofficial ELBA WORLD simulations"
+requires-python = ">=3.13"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.0.2"]
+
+[project.scripts]
+elba = "elba_simulation_runtime.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["elba_simulation_runtime*"]
+
+[tool.setuptools.package-data]
+elba_simulation_runtime = [
+  "resources/scenarios/*.json",
+  "resources/initial_states/*.json",
+  "resources/world_packages/*.json",
+  "resources/world_states/*.json",
+  "resources/reconciliation/*.json",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra --strict-markers --basetemp=runtime/pytest-temp"
+markers = [
+  "integration: runtime integration behavior",
+  "reproducibility: deterministic and checkpoint/resume behavior",
+]

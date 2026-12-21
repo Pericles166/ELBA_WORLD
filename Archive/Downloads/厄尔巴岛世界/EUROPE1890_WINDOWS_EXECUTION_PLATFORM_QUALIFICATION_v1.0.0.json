@@ -1,0 +1,132 @@
+{
+  "schema": "EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_1",
+  "artifact_id": "EUROPE1890-WINDOWS-EXECUTION-PLATFORM-QUALIFICATION",
+  "artifact_version": "1.0.0",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "generated_by": "MAIN_GOVERNANCE",
+  "classification": "QUALIFIED",
+  "gate_disposition": "GATE_L2_CLOSED_PASS_WITH_DOCUMENTED_LEGACY_CROSS_PLATFORM_LIMITATION",
+  "execution_profile_id": "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1",
+  "qualified_runtime": {
+    "os_family": "Windows",
+    "architecture": "x86_64",
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "scipy": "1.15.2",
+    "scikit_learn": "1.6.1",
+    "joblib": "1.5.3",
+    "threadpoolctl": "3.6.0",
+    "hws": "3.5.0",
+    "profile_env": {
+      "PYTHONHASHSEED": "0",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    }
+  },
+  "authoritative_engine_identity": {
+    "hws_350_release_zip_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "day1_launch_v102_zip_sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c",
+    "run001_attempt3_zip_sha256": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+    "hws_wheel_sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec"
+  },
+  "qualification_evidence": {
+    "gate_l2a_official_event_replay": {
+      "classification": "PASS_OFFICIAL_EVENT_REPLAY_EXACT",
+      "official_event_count": 22,
+      "official_contribution_count": 21,
+      "final_state_sha256": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0",
+      "final_event_sha256": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a",
+      "checkpoint_payload_sha256": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717"
+    },
+    "gate_l2b1_cross_platform_recomputation": {
+      "classification": "FAIL_FULL_LOCAL_REPRODUCTION_SEMANTIC_MISMATCH",
+      "disposition": "NONBLOCKING_LEGACY_CROSS_PLATFORM_LIMITATION",
+      "windows_final_state_sha256": "a9c773251e756af8568e4e93a8813c930e3721f78ab105002fe533e2b03308f3",
+      "windows_final_event_sha256": "e8a590663393c0ba6869a6c7940165e202c90750af359106680798f378af3f64",
+      "windows_checkpoint_payload_sha256": "948683d1a5bbf56eae493b7c817fa7d555abd7c7a68b38789c82131bcd14b8ff",
+      "first_observed_numeric_divergence": "1 ULP at event sequence 3, ENVIRONMENT/USA weather_anomaly"
+    },
+    "gate_l2b2_limited_forensic": {
+      "classification": "CLOSED_NONBLOCKING_STRONG_EVIDENCE_BOX_MULLER_LIBM_ROUNDING",
+      "report_sha256": "1812ec256848a8e0c8be2ec8efef7fc5f17ca076e72c8219e4634f990b6ca4f5",
+      "linux_environment_weather_reconstruction_exact": "64/64",
+      "blocks_windows_localization": false
+    },
+    "gate_l2c_windows_native_determinism": {
+      "classification": "PASS_WINDOWS_NATIVE_BITWISE_DETERMINISM_3_OF_3",
+      "evidence_zip_sha256": "dd57df73d362b49df047dcef715d4d2e8e11f31db8aa1328b7fb41069fc8bafc",
+      "evidence_zip_bytes": 15589,
+      "zip_crc": "PASS",
+      "internal_checksum_ledger": "30/30 PASS",
+      "determinism_checks": "17/17 PASS",
+      "runs": [
+        "A",
+        "B",
+        "C"
+      ],
+      "precommitted_run_count": 3,
+      "successful_run_count": 3,
+      "automatic_retry": false,
+      "outcome_selection": false,
+      "byte_exact_3_of_3": true,
+      "matches_prior_l2b1_windows_fingerprint_6_of_6": true,
+      "observed_identical_windows_execution_count_including_l2b1": 4,
+      "qualified_windows_fingerprint": {
+        "state_file_sha256": "5c165c9044ce6ce07526ac17222b5db9d27626055109d9a5f5ef186661753917",
+        "events_file_sha256": "916d70be6a6eddec89b717dd4f9ee7992c7df1c3b9f3f85394c5059b79ad5f21",
+        "checkpoint_file_sha256": "4930ec8f9e75b3ffd7cfeca5ca1fa3747e5c0ec633da673e990438ccaadf73fe",
+        "final_state_sha256": "a9c773251e756af8568e4e93a8813c930e3721f78ab105002fe533e2b03308f3",
+        "final_event_sha256": "e8a590663393c0ba6869a6c7940165e202c90750af359106680798f378af3f64",
+        "checkpoint_payload_sha256": "948683d1a5bbf56eae493b7c817fa7d555abd7c7a68b38789c82131bcd14b8ff"
+      },
+      "protected_artifacts_unchanged": true,
+      "zero_tick_preflight": {
+        "invariance": "PASS",
+        "independent": "PASS",
+        "formal_prelaunch": "PASS",
+        "runtime_representation": "PASS"
+      }
+    }
+  },
+  "determinism_policy": {
+    "frozen_history_requires_exact_replay": true,
+    "native_formal_run_requires_bitwise_reproducibility_on_its_qualified_execution_platform": true,
+    "cross_platform_bitwise_identity_required": false,
+    "cross_platform_requirement": "NUMERICAL_STRUCTURAL_SEMANTIC_EQUIVALENCE",
+    "cross_platform_threshold_branch_change_requires_special_audit": true
+  },
+  "legacy_limitation": {
+    "subject": "JANUARY_1891_RUN001_LINUX_TO_WINDOWS_FULL_RECOMPUTATION",
+    "bitwise_exact": false,
+    "historical_exact_replay_on_windows": true,
+    "impact_on_windows_qualification": "NONBLOCKING",
+    "linux_container_reconstruction_required": false
+  },
+  "platform_use_policy": {
+    "qualified_for": [
+      "EUROPE1890_REPLAY",
+      "EUROPE1890_LOCAL_REPRODUCTION",
+      "NONCANONICAL_RESEARCH_EXECUTION",
+      "FUTURE_CANON_ADJACENT_EXECUTION_AFTER_SEPARATE_PROJECT_AUTHORIZATION"
+    ],
+    "environment_change_requires_requalification": true,
+    "package_upgrade_without_requalification": false
+  },
+  "current_governance_boundary": {
+    "official_boundary": "1891-01-31T24:00:00",
+    "january_run001_replaced": false,
+    "official_second_tick_authorized": false,
+    "february_1891_authorized": false,
+    "canon_granted_by_this_artifact": false,
+    "canonical_freeze_changed_by_this_artifact": false
+  },
+  "next_phase": {
+    "name": "HWSCTL_LOCAL_CONTROL_PLANE",
+    "goal": "replace one-off qualification scripts with reusable local orchestration",
+    "february_official_tick_before_controller_qualification": "NOT_RECOMMENDED"
+  }
+}

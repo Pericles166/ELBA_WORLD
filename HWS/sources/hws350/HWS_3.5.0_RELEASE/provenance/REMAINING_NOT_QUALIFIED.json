@@ -1,0 +1,42 @@
+{
+  "schema": "HWS350-REMAINING-NOT-QUALIFIED-1",
+  "generated_on": "2026-08-13",
+  "candidate_status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "items": [
+    {
+      "id": "GOVERNANCE-ACCEPTANCE",
+      "status": "PENDING",
+      "effect": "HWS 3.4.1 remains the frozen authoritative Core"
+    },
+    {
+      "id": "EUROPE-1890-PACK",
+      "status": "NOT_QUALIFIED / BLOCKED_AT_EP7",
+      "effect": "No consumer mainline continuation or pack acceptance"
+    },
+    {
+      "id": "1891-PLUS",
+      "status": "NOT_STARTED",
+      "effect": "No future-period simulation work is authorized or claimed"
+    },
+    {
+      "id": "CANONICAL-FREEZE",
+      "status": "DISABLED",
+      "effect": "No Canonical certificate can be issued"
+    },
+    {
+      "id": "HISTORICAL-CONTENT",
+      "status": "NOT_QUALIFIED",
+      "effect": "The Core contains no newly researched or qualified historical ontology"
+    },
+    {
+      "id": "ROM-TRAJECTORY-ACCURACY",
+      "status": "NOT_QUALIFIED",
+      "effect": "ROM/Detailed identity and RNG coupling do not imply trajectory accuracy"
+    },
+    {
+      "id": "HWS341-CHECKPOINT-AND-EVENT-BINARY-COMPATIBILITY",
+      "status": "NOT_CLAIMED",
+      "effect": "Migration is state-only and starts a new identified execution"
+    }
+  ]
+}

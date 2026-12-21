@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class EntityExplorerViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Entities & Actors", "entity-read-service", "QueryEntities", ["entity_change_proposal.create", "entity_change_proposal.revise"], "elba://entities", "Immutable entity identity with lifecycle, lineage, political facets, relationships, agency episodes, and memory.", ["Identity assertions and aliases", "Lifecycle transitions", "Lineage and allocation", "Political-order facets", "Agency episodes", "Cognition with field-level restriction", "Membership and relationship networks", "Sources, claims, and resolution history"]);

@@ -1,0 +1,118 @@
+{
+  "accepted_canonical_scope": [
+    "Exact official February continuation from the frozen January full checkpoint.",
+    "February sequences 23-44 and resulting final-state identity.",
+    "Official negative boundary facts: no treaty semantic event; no crisis/war/armistice; no political transition; no contingency event.",
+    "Exact qualified quantitative state at 1891-02-28T24:00:00, including population and accounting identities.",
+    "64 institutionally authorized effects only at generic process/policy-effect level.",
+    "HUN independent external-force non-admission and absence of external HUN effect."
+  ],
+  "anomaly_disposition": {
+    "MIL-STOCK-INTERP-001": "NARRATIVE_CONSTRAINT",
+    "MODEL-TARGET-001": "PERSISTENT_NONBLOCKING_WITH_TARGET_SPECIFIC_NARRATIVE_EXCLUDED",
+    "PROC-COVERAGE-ELB-001": "NONBLOCKING_FAIL_CLOSED",
+    "PROC-COVERAGE-GERCONF-002": "NONBLOCKING_FAIL_CLOSED",
+    "release_blocking_defects": 0
+  },
+  "artifact_id": "ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION",
+  "artifact_version": "1.0",
+  "author_gate": {
+    "author_docket_required": false,
+    "reason": "No Foundational Canon change, material HWS/realization change, reroll/replacement, unresolved material anomaly, or major interpretation choice is required.",
+    "reserved_project_author_issue_found": false
+  },
+  "binding_exclusions": [
+    "No target-specific FRA_2E external-action narrative.",
+    "No perception/choice/proposal/rejected warning as completed act.",
+    "No invented named law/decree/treaty/mobilization/recruitment/incident/battle/political transition.",
+    "101 latent conflict records are not 101 historical conflicts.",
+    "ELB military pressure_government warning is non-admitted process trace, not a historical confrontation.",
+    "GER_CONF technical-role warnings are non-admitted process trace.",
+    "Small aggregate GDP decline is not a robust recession claim.",
+    "Military personnel stock movement is not recruitment/mobilization without semantic evidence."
+  ],
+  "bound_audits": {
+    "01_INDEPENDENT_REPLAY_AUDIT.json": "7ca016beea645255cc2da10c5c100ddd621e3c5515d82ee85b5443fc6bda794e",
+    "02_DETAILED_TRACE_HISTORICAL_SEMANTIC_AUDIT.json": "d41038fa0379dda1f716308f10e45cd7201e581579b6fdbfbe3d4a0bf71dc4a0",
+    "03_AUTHORITY_PROCEDURE_AUDIT.json": "276d725abb1832c466fb599308db29818e9939f2fdd4383842ebd2c64dcdb7cd",
+    "04_QUANTITATIVE_CONSERVATION_AUDIT.json": "29a7a3a21ae028b0f21540f6c48904384bdf0b75eb8ff899971a14f6a2c86a6f",
+    "05_ROBUSTNESS_AUDIT.json": "9b1acc3ff1570c6efa4e2b7c1326bbec6d14559e077b36a0a4a193f171bc1fda",
+    "06_ANOMALY_REGISTER.json": "7c35a24141d488f3a8646915cce83344b727b275fbe2a10b668fad289967291f",
+    "07_CANONICAL_SCOPE_PROPOSAL.json": "8c0e46db8f114eefa06e2f647408f92c699e3b8b1dfea6a93f6935fd2fd74c0d"
+  },
+  "canon_granted": true,
+  "canonical_facts": [
+    {
+      "fact": "No treaty semantic event occurred in February 1891.",
+      "id": "FEB1891-NEG-01",
+      "robustness": "OFFICIAL_REALIZATION_FACT; NO_NEW_CROSS_REALIZATION_LABEL"
+    },
+    {
+      "fact": "No crisis, war, armistice, political transition, or contingency semantic event occurred in February 1891; all 101 tracked conflict records remained latent.",
+      "id": "FEB1891-NEG-02",
+      "robustness": "OFFICIAL_REALIZATION_FACT_WITH_QUALIFIED_THRESHOLD_MARGIN_SUPPORT"
+    },
+    {
+      "fact": "Aggregate population rose from about 504,027,623 to 504,497,435 (+469,812; +0.09321%); all 64 modeled units increased.",
+      "id": "FEB1891-DEM-01",
+      "robustness": "STRONGLY_SUPPORTED_OFFICIAL_AND_INHERITED_MECHANISM"
+    },
+    {
+      "fact": "95 proposals entered registered institutional procedure; 64 were authorized and produced generic policy effects, while 31 were procedurally rejected; 13 additional non-hold preferences failed closed before registration.",
+      "id": "FEB1891-INST-01",
+      "robustness": "OFFICIAL_REALIZATION_PROCESS_FACT; GENERIC_EFFECT_LEVEL_ONLY"
+    },
+    {
+      "fact": "The Hungarian Kingdom did not obtain authority for an independent external force action; its military arm preference was rejected before registration and produced no external ledger effect.",
+      "id": "FEB1891-HUN-01",
+      "robustness": "DETERMINISTIC_FAIL_CLOSED_AUTHORITY_RESULT"
+    },
+    {
+      "fact": "Official aggregate real GDP changed by about -0.15285% (10 units up, 54 down), but this must not be narrated as a robust Europe-wide recession.",
+      "id": "FEB1891-ECO-01",
+      "robustness": "NOT_ROBUST_INTERPRETIVE_CONSTRAINT"
+    }
+  ],
+  "continuation": {
+    "automatic_future_execution": false,
+    "checkpoint_file_sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+    "checkpoint_payload_sha256": "267e9de649c68c4fc797943ef55b1f7be9bf563ccbe0d1c72029a6a0baa9f143",
+    "march_1891_authorized_by_this_decision": false,
+    "sole_next_continuation_head": "February 1891 full postbatch checkpoint",
+    "state_only_resume": "PROHIBITED"
+  },
+  "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE",
+  "freeze_scope": {
+    "canonical_boundary_after_decision": "1891-02-28T24:00:00",
+    "end": "1891-02-28T24:00:00",
+    "meaning": "The qualified February 1891 actual-history scope is admitted to Canon subject to the binding semantic and narrative restrictions below.",
+    "start": "1891-02-01T00:00:00"
+  },
+  "issuer": "MAIN_GOVERNANCE",
+  "issuer_basis": {
+    "delegated_scope": "routine_scoped_freeze_and_canon",
+    "standing_delegation_artifact": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json",
+    "standing_delegation_sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6"
+  },
+  "official_run": {
+    "automatic_retry": false,
+    "checkpoint_payload_sha256": "267e9de649c68c4fc797943ef55b1f7be9bf563ccbe0d1c72029a6a0baa9f143",
+    "contribution_count_cumulative": 42,
+    "event_count_cumulative": 44,
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c",
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "formal_output_status_before_freeze": "VALID_ACTUAL_OUTPUT_PENDING_FREEZE_GATE",
+    "input_checkpoint_file_sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af",
+    "input_checkpoint_payload_sha256": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717",
+    "invocation_count": 1,
+    "job_id": "ELBA1890_1891_02_OFFICIAL_RUN_001",
+    "new_february_transition_count": 22,
+    "output_checkpoint_file_sha256": "64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70",
+    "output_events_file_sha256": "63f6e73836a341b1ddc72d74f3111290ed9fd15a571b6318e015277402847765",
+    "output_state_file_sha256": "eec523d72dc0a4254b108a08daf2fac0377aa57a91387cc711fe27d35517813a"
+  },
+  "project": "厄尔巴岛世界 / ELBA_WORLD_EUROPE_1890",
+  "schema": "ELBA-WORLD-FEBRUARY-1891-FREEZE-GATE-MAIN-GOVERNANCE-DECISION-1",
+  "status": "FINAL_MAIN_GOVERNANCE_ROUTINE_DECISION"
+}

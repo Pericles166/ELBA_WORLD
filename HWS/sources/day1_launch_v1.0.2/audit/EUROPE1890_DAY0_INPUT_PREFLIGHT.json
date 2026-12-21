@@ -1,0 +1,33 @@
+{
+  "artifact_id": "EUROPE1890-DAY0-ACTUAL-REALIZATION-INPUT-PREFLIGHT",
+  "artifact_version": "1.0.0",
+  "campaign_qualification_status": "CAMPAIGN_QUALIFIED",
+  "canonical_freeze": "DISABLED",
+  "capability_manifest_member_count": 319,
+  "capability_manifest_member_verification": "319_OF_319_PASS",
+  "day0_hard_state_sha256": "f0a6f4b24914cbc95866c0b3f444e7e32f15e19a1c8c0f57036b49b24698738b",
+  "day0_hard_state_time": "1890-12-31T23:59:59",
+  "exact_input_hashes": {
+    "campaign_qualification_acceptance_sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458",
+    "capability_pack_archive_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "capability_pack_manifest_sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee",
+    "capability_pack_packaging_audit_sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5",
+    "day0_preparation_authorization_sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82",
+    "hws_3_5_0_release_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+    "main_governance_review_sha256": "79517af5be99881a25afc16a209c29feb4f5d7a1f6fba1ea7f48edbedd03ce5e"
+  },
+  "future_peek_performed": false,
+  "generated_on": "2026-08-14",
+  "hws_release_sha256_recomputed": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af",
+  "recomputed_local_hashes": {
+    "campaign_qualification_acceptance_sha256": "ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458",
+    "capability_pack_archive_sha256": "114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d",
+    "capability_pack_manifest_sha256": "b91b6071889a7c1fecb9cc2e485f831cd9827a56c37944cbe243031ac57dc7ee",
+    "capability_pack_packaging_audit_sha256": "a7460a518fe95a628f83a1fdc87cc473d51722cc58660659b494551e250017a5",
+    "day0_preparation_authorization_sha256": "d977eb204de5d177f7b58ed59029813f1d05852271f5398818259789df875a82",
+    "main_governance_review_sha256": "79517af5be99881a25afc16a209c29feb4f5d7a1f6fba1ea7f48edbedd03ce5e"
+  },
+  "schema": "EUROPE1890-DAY0-ACTUAL-REALIZATION-INPUT-PREFLIGHT-1",
+  "simulation_1891_plus_started": false,
+  "status": "PASS_INPUT_CONFORMANT"
+}

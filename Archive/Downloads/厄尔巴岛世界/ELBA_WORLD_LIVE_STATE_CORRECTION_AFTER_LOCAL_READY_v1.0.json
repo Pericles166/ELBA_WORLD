@@ -1,0 +1,122 @@
+{
+  "schema": "ELBA-WORLD-LIVE-STATE-CORRECTION-AFTER-LOCAL-READY-1",
+  "artifact_id": "ELBA_WORLD_LIVE_STATE_CORRECTION_AFTER_LOCAL_READY",
+  "artifact_version": "1.0",
+  "status": "CURRENT_LIVE_STATE_OVERLAY",
+  "generated_at": "2026-08-17T17:28:00+08:00",
+  "correction_basis": {
+    "directive": "ELBA_WORLD_MAIN_GOVERNANCE_WORKFLOW_CALIBRATION_AND_CORRECTION_DIRECTIVE_v1.0.md",
+    "directive_sha256": "7eb4af0b13cf2b80db19fb4c578dfd52125f0640e116fb7b3950ae44cd23d83a"
+  },
+  "historical_checkpoint": {
+    "artifact": "ELBA_WORLD_PROJECT_STATE_CHECKPOINT_1891_01_LOCAL_READY_v1.0.zip",
+    "sha256": "ff776ad60aee5ab30fada03c0f07d7078d1019ee9a01fbfc559b3620501f89a4",
+    "role": "HISTORICAL_PROJECT_STATE_CHECKPOINT",
+    "snapshot_fields_preserved": {
+      "january_1891_canon": "NOT_GRANTED",
+      "canonical_freeze": "DISABLED"
+    },
+    "current_status_scope": "SUPERSEDED_BY_LATER_HASH_BOUND_AUTHORITY",
+    "bytes_modified": false
+  },
+  "current_january_canon_authority": {
+    "artifact": "ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+    "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859",
+    "status": "FINAL_PROJECT_AUTHOR_MAIN_GOVERNANCE_DECISION",
+    "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE",
+    "january_1891": "CANON_FROZEN",
+    "canonical_boundary": "1891-01-31T24:00:00",
+    "scope": [
+      "exact Run 001 Attempt 3 checkpoint/event chain and final-state identity",
+      "qualified January transitions subject to narratability classifications",
+      "robust negative boundary facts",
+      "qualified conserved quantitative state",
+      "robust population direction",
+      "HUN fail-closed authority outcome",
+      "authorized effects only within qualified generic process/effect scope"
+    ],
+    "narrative_exclusions_remain_binding": true,
+    "february_authorized": false
+  },
+  "canonical_timeline": {
+    "artifact": "ELBA_WORLD_CANONICAL_TIMELINE_1891_01_v1.0.json",
+    "sha256": "03cc6713c9d94407b57c05e50b74ef570a6b7d6798e3187d27c9ace5642f9f26",
+    "status": "CURRENT_JANUARY_CANONICAL_TIMELINE"
+  },
+  "historical_prose_authority": {
+    "style_standard": {
+      "artifact": "HISTORICAL_PROSE_STYLE_STANDARD_v1.0.md",
+      "sha256": "9722a7dbc93640ed81d4ffd7de104b540c61f0e891abd670ac08bd0ae6d90cd8",
+      "status": "ACTIVE_BASELINE"
+    },
+    "current_general_history": {
+      "artifact": "ELBA_WORLD_GENERAL_HISTORY_1891_01_v1.0.docx",
+      "sha256": "576350ab0c50252db8e2b28e804b220be917b085ce1b15f046215cfc70b3e6f3",
+      "status": "CURRENT_FORMAL_GENERAL_HISTORY"
+    },
+    "prose_audit": {
+      "artifact": "ELBA_WORLD_GENERAL_HISTORY_1891_01_PROSE_AUDIT_v1.0.json",
+      "sha256": "8ef3c6ca58b442b8244f61bcc1830dc739f5c334b73afaffd7dbae6777398300",
+      "status": "PASS"
+    },
+    "superseded_prose_product": {
+      "artifact": "ELBA_WORLD_JANUARY_1891_CANONICAL_HISTORY_v1.0.docx",
+      "sha256": "0a18391b1df686e2b29ae4cc3185a4e51c938ade1bcd4d97c4d6ac4aa92e7116",
+      "role": "CANONICAL_RECORD_AND_AUTHOR_BRIEF / HISTORIOGRAPHICAL_DRAFT",
+      "delete": false
+    }
+  },
+  "qualified_infrastructure": {
+    "windows_execution_platform": "QUALIFIED_PERSISTENT",
+    "hwsctl_v1_0": "QUALIFIED_PERSISTENT",
+    "monthly_requalification_required": false,
+    "normal_mode": "PERSISTENT_QUALIFIED_INFRASTRUCTURE_PLUS_PER_RUN_IDENTITY_PREFLIGHT",
+    "requalification_triggers": [
+      "material HWS Core change",
+      "material Capability change",
+      "material controller/execution-profile change",
+      "qualified environment integrity break",
+      "regression",
+      "semantic divergence",
+      "explicit governance requirement"
+    ]
+  },
+  "continuation_governance": {
+    "artifact": "ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION_v1.0.json",
+    "sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+    "continuation_head_binding": "REMAINS_VALID",
+    "qualified_local_lane_binding": "REMAINS_VALID",
+    "monthly_authorization_semantics": {
+      "old_project_author_every_month_requirement": "METHODOLOGY_SUPERSEDED_BY_WORKFLOW_CORRECTION",
+      "replacement_rule": "each batch requires scoped single-use authority; issuer may be Main Governance when covered by an accepted standing delegation",
+      "standing_delegation": "PROPOSED_NOT_YET_ACCEPTED"
+    },
+    "runtime_official_mode": "TECHNICALLY_LOCKED_PENDING_ONE_TIME_GENERIC_POLICY_ACTIVATION",
+    "note": "The technical hard lock is not a monthly author gate. Any one-time policy activation is infrastructure work, not requalification of Windows/hwsctl merely because a new month begins."
+  },
+  "current_world_state": {
+    "foundational_canon": "FROZEN_1814_THROUGH_1890",
+    "actual_boundary": "1891-01-31T24:00:00",
+    "january_1891": "CANON_FROZEN",
+    "canonical_freeze": "SCOPED_ACTIVE_THROUGH_1891-01-31T24:00:00",
+    "february_1891": "NOT_AUTHORIZED",
+    "official_second_tick": "NOT_AUTHORIZED",
+    "future_run_executed_by_this_correction": false
+  },
+  "workflow_state": {
+    "system_layers": 10,
+    "terminal_product_layer": "HISTORICAL_PRODUCT_HISTORIOGRAPHY",
+    "monthly_sop": "ELBA_WORLD_MONTHLY_CANONICAL_PRODUCTION_LOOP_v1.0",
+    "large_checkpoint_policy": "MAJOR_BOUNDARY_ONLY",
+    "author_default_products": [
+      "what happened this month",
+      "what entered Canon / what remained excluded or uncertain",
+      "formal historical prose"
+    ]
+  },
+  "standing_delegation": {
+    "proposal_location": "WORKFLOW_CALIBRATION_RESPONSE.md section 4",
+    "artifact_name_if_accepted": "ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0",
+    "status": "DRAFT_FOR_PROJECT_AUTHOR_DECISION"
+  }
+}

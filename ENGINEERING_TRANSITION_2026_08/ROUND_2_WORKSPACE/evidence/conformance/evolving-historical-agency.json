@@ -1,0 +1,181 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP07-A01",
+      "statement": "Agency episodes are time-bounded and distinct from entity existence.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_actor_memory_affects_decision.py",
+        "tests/python/unit/world/test_actor_truth_access_denied.py",
+        "tests/python/unit/world/test_perception_information_cutoff.py",
+        "tests/python/unit/world/test_actor_constraints_and_future_leakage.py"
+      ]
+    },
+    {
+      "assertion_id": "WP07-A02",
+      "statement": "Belief, memory, constraints, capabilities, repertoire and strategic context are explicit decision inputs.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_actor_memory_affects_decision.py",
+        "tests/python/unit/world/test_actor_truth_access_denied.py",
+        "tests/python/unit/world/test_perception_information_cutoff.py",
+        "tests/python/unit/world/test_actor_constraints_and_future_leakage.py"
+      ]
+    },
+    {
+      "assertion_id": "WP07-A03",
+      "statement": "Actor projections deny world truth and exclude observations or memories beyond the information cutoff.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_actor_memory_affects_decision.py",
+        "tests/python/unit/world/test_actor_truth_access_denied.py",
+        "tests/python/unit/world/test_perception_information_cutoff.py",
+        "tests/python/unit/world/test_actor_constraints_and_future_leakage.py"
+      ]
+    },
+    {
+      "assertion_id": "WP07-A04",
+      "statement": "Decision traces bind perceived alternatives, memory inputs, authorization and deterministic selection.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_actor_memory_affects_decision.py",
+        "tests/python/unit/world/test_actor_truth_access_denied.py",
+        "tests/python/unit/world/test_perception_information_cutoff.py",
+        "tests/python/unit/world/test_actor_constraints_and_future_leakage.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-006",
+    "DEC-ARCH-014",
+    "DEC-ARCH-016"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 7846,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/agency.py",
+        "sha256": "586a502fc16a5ad792233f8dd3088a5e74a788167a9679c48cb1a7c39ef2e9c6"
+      },
+      {
+        "bytes": 2360,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/memory.py",
+        "sha256": "fad5361adb25cbb42f6cd488553cceb281a467f1dcc8e7fa71ec4c3035c318ad"
+      }
+    ],
+    "source_set_sha256": "a313a67052112f91276e39917ec71e35f3f5a5f64196e5438ff0ed82883335a9",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 1347,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_actor_memory_affects_decision.py",
+        "sha256": "06ae6127eac934fa7da3807d6de4d5566b3ffd260e717aa86a6ffc41ee407ab5"
+      },
+      {
+        "bytes": 490,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_actor_truth_access_denied.py",
+        "sha256": "8e546f2a16b94674140cf6a3387a561eedbd94f5b4acb95e7549270d43af76c5"
+      },
+      {
+        "bytes": 778,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_perception_information_cutoff.py",
+        "sha256": "a1823240911b74948c0a2a3049c1f5a816e0dc245e5d79a4f2e1d654814bc5aa"
+      },
+      {
+        "bytes": 2549,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_actor_constraints_and_future_leakage.py",
+        "sha256": "8488faf9dc2f6634eb3889eabf836abb5c1094e21d380d6fe7bd2033979ba06b"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp07-agency-complete",
+    "exact_predecessor_tag": "round2/wp06-dynamic-resolution-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp07:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_actor_memory_affects_decision.py",
+    "tests/python/unit/world/test_actor_truth_access_denied.py",
+    "tests/python/unit/world/test_perception_information_cutoff.py",
+    "tests/python/unit/world/test_actor_constraints_and_future_leakage.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/agency.py",
+    "src/python/elba_world_runtime/memory.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Evolving historical agency",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP07"
+}

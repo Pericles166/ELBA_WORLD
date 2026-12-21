@@ -1,0 +1,83 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Controls.DomainPageHeader"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ xmlns:controls="clr-namespace:ElbaWorld.ControlCenter.Controls"
+ xmlns:loc="clr-namespace:ElbaWorld.ControlCenter.Localization">
+  <Grid Margin="0,0,0,8">
+    <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="Auto"/></Grid.ColumnDefinitions>
+    <StackPanel>
+      <TextBlock FontSize="24" FontWeight="SemiBold" Text="{Binding Title}"/>
+      <TextBlock Text="{Binding DomainSummary}" TextWrapping="Wrap" MaxWidth="1100"/>
+      <StackPanel Orientation="Horizontal">
+        <TextBlock Text="{Binding LoadState, StringFormat=Load state: {0}}" AutomationProperties.Name="Current page load state" AutomationProperties.LiveSetting="Polite" Margin="0,0,16,0"/>
+        <TextBlock Text="{Binding RawStatus, StringFormat=Source status: {0}}" Margin="0,0,16,0"/>
+        <TextBlock Text="{Binding SnapshotId, StringFormat=Snapshot: {0}}" TextTrimming="CharacterEllipsis" MaxWidth="420" Margin="0,0,16,0"/>
+        <TextBlock Text="{Binding IntegritySummary, StringFormat=Integrity: {0}}"/>
+      </StackPanel>
+    </StackPanel>
+    <Button Grid.Column="1" Command="{Binding RefreshCommand}" Content="{loc:Loc Key=RefreshSnapshot}" AutomationProperties.Name="Refresh page snapshot" MinWidth="130"/>
+    <TextBox Grid.Row="1" Grid.ColumnSpan="2" Margin="0,6,0,0" IsReadOnly="True" Text="{Binding CurrentDeepLink, Mode=OneWay}" AutomationProperties.Name="Immutable snapshot deep link" AutomationProperties.HelpText="Copyable content-bound snapshot address; object detail links also include exact revision and hash."/>
+    <StackPanel Grid.Row="2" Grid.ColumnSpan="2" Orientation="Horizontal" Margin="0,4,0,0">
+      <Button Command="{Binding CopyDeepLinkCommand}" Content="{loc:Loc Key=CopyDeepLink}" AutomationProperties.Name="Copy immutable deep link"/>
+      <Button Command="{Binding OpenEvidenceCommand}" Content="{loc:Loc Key=OpenEvidence}" AutomationProperties.Name="Navigate to evidence inside Control Center" Margin="6,0,0,0"/>
+      <TextBlock Text="{Binding LastNavigationResult}" Margin="12,4,0,0" AutomationProperties.LiveSetting="Polite"/>
+    </StackPanel>
+    <Expander Grid.Row="3" Grid.ColumnSpan="2" Header="Typed query and detail workbench" AutomationProperties.Name="Typed query and detail workbench" Margin="0,4,0,0">
+      <StackPanel>
+        <Grid>
+          <Grid.ColumnDefinitions><ColumnDefinition Width="2*"/><ColumnDefinition Width="*"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+          <Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+          <StackPanel Grid.ColumnSpan="3" Orientation="Horizontal">
+            <ComboBox Width="420" ItemsSource="{Binding AvailableQueries}" DisplayMemberPath="Display" SelectedItem="{Binding SelectedQuery}" AutomationProperties.Name="Select exact typed query operation"/>
+            <Button Command="{Binding RunSelectedQueryCommand}" Content="Run selected query" AutomationProperties.Name="Run selected typed query at rendered snapshot" Margin="6,0,0,0"/>
+            <Button Command="{Binding LoadRequiredWorkflowsCommand}" Content="Load page workflows" AutomationProperties.Name="Load independently available page query workflows at one snapshot" Margin="6,0,0,0"/>
+            <TextBlock Text="{Binding QueryWorkflowStatus}" Margin="12,4,0,0" AutomationProperties.LiveSetting="Polite"/>
+          </StackPanel>
+          <TextBlock Grid.Row="1" Grid.ColumnSpan="3" Text="{Binding SelectedQueryRequirement}" TextWrapping="Wrap" Foreground="{StaticResource SecondaryText}"/>
+          <StackPanel Grid.Row="2" Grid.Column="0" Margin="2">
+            <TextBlock Text="Object ID"/><TextBox Text="{Binding QueryObjectId, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Exact object ID selector"/>
+            <TextBlock Text="Revision ID"/><TextBox Text="{Binding QueryRevisionId, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Exact governed revision ID"/>
+            <TextBlock Text="SHA-256"/><TextBox Text="{Binding QuerySha256, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Exact immutable content hash"/>
+          </StackPanel>
+          <StackPanel Grid.Row="2" Grid.Column="1" Margin="2">
+            <TextBlock Text="Selector / JSON Pointer"/><TextBox Text="{Binding QuerySelector, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Exact sub-object selector"/>
+            <TextBlock Text="Filter"/><TextBox Text="{Binding QueryFilter, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Typed list filter"/>
+            <TextBlock Text="Additional selectors (key=value&amp;key=value)"/><TextBox Text="{Binding QueryParameters, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Additional exact query selectors"/>
+          </StackPanel>
+          <StackPanel Grid.Row="2" Grid.Column="2" Margin="2">
+            <TextBlock Text="Cursor"/><TextBox Text="{Binding QueryCursor, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Query cursor"/>
+            <TextBlock Text="Limit (1-500)"/><TextBox Text="{Binding QueryLimit, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Query page limit"/>
+            <TextBlock Text="Sort"/><TextBox Text="{Binding QuerySort, UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="Stable query sort"/>
+          </StackPanel>
+          <TextBlock Grid.Row="3" Grid.ColumnSpan="3" Text="{Binding QueryBindingSummary}" TextWrapping="Wrap" AutomationProperties.Name="Exact query binding summary"/>
+        </Grid>
+        <Border BorderBrush="#D2A84A" BorderThickness="2" Padding="8" Margin="0,6"
+                Visibility="{Binding RevisionChooserVisible, Converter={StaticResource BooleanToVisibility}}"
+                AutomationProperties.Name="Ambiguous revision chooser">
+          <StackPanel>
+            <TextBlock FontWeight="Bold" Text="Revision chooser required"/>
+            <TextBlock Text="No revision is inferred from path, filename, or time. Enter the governed revision (and hash when available), then resolve." TextWrapping="Wrap"/>
+            <Button Command="{Binding ResolveRevisionCommand}" Content="Resolve exact revision" AutomationProperties.Name="Resolve entered governed revision" HorizontalAlignment="Left"/>
+          </StackPanel>
+        </Border>
+        <controls:StructuredQueryWorkbench/>
+        <ItemsControl ItemsSource="{Binding DetailWorkbenches}" AutomationProperties.Name="Populated accessible detail workbenches">
+          <ItemsControl.ItemTemplate>
+            <DataTemplate>
+              <Expander Header="{Binding BindingSummary}" Margin="0,2" AutomationProperties.Name="{Binding BindingSummary}">
+                <StackPanel Margin="12,4">
+                  <ItemsControl ItemsSource="{Binding Fields}">
+                    <ItemsControl.ItemTemplate><DataTemplate><TextBlock Text="{Binding AccessibleSummary}" TextWrapping="Wrap"/></DataTemplate></ItemsControl.ItemTemplate>
+                  </ItemsControl>
+                  <ItemsControl ItemsSource="{Binding EvidenceRefs}"><ItemsControl.ItemTemplate><DataTemplate><TextBox IsReadOnly="True" Text="{Binding Mode=OneWay}"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+                  <ItemsControl ItemsSource="{Binding ValidationFindings}"><ItemsControl.ItemTemplate><DataTemplate><TextBlock Text="{Binding}" TextWrapping="Wrap"/></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+                </StackPanel>
+              </Expander>
+            </DataTemplate>
+          </ItemsControl.ItemTemplate>
+        </ItemsControl>
+      </StackPanel>
+    </Expander>
+  </Grid>
+</UserControl>

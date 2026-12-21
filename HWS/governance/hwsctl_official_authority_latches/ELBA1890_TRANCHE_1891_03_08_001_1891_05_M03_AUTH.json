@@ -1,0 +1,10 @@
+{
+  "schema": "HWSCTL-OFFICIAL-AUTHORITY-CONSUMPTION-LATCH-1",
+  "authority_id": "ELBA1890_TRANCHE_1891_03_08_001_1891_05_M03_AUTH",
+  "authority_sha256": "66f6d9a851b715c4616f1c95a5be43e39c78046d9d222a74cef98c497315fae9",
+  "job_id": "ELBA1890_TRANCHE_1891_03_08_001_1891_05_M03",
+  "status": "CONSUMED_FOR_SINGLE_INVOCATION",
+  "automatic_retry": false,
+  "reroll": false,
+  "reusable": false
+}

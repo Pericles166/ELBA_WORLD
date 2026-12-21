@@ -1,0 +1,49 @@
+{
+  "authority_id": "fixture",
+  "revision_id": "fixture",
+  "subject_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "action": "fixture",
+  "scope": {},
+  "status": "DRAFT",
+  "valid_from": "2026-08-25T00:00:00Z",
+  "valid_until": "fixture",
+  "supersedes": [],
+  "authority_refs": [],
+  "trust_policy_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "payload_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "signature": {
+    "profile": "ED25519/JCS-SHA256/v1",
+    "key_id": "key-fixture",
+    "signer_subject": "urn:elba:principal:fixture",
+    "signature_base64url": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "signed_at": "2026-08-25T00:00:00Z",
+    "trust_policy_ref": {
+      "ref_type": "object",
+      "object_id": "urn:elba:fixture:object",
+      "revision_id": "urn:elba:fixture:revision:1",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "schema_sha256": null,
+      "artifact_path_hint": null,
+      "valid_time": null,
+      "selector": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "anomalies": [
+    {
+      "disposition": "Exclude target-specific external action narrative.",
+      "finding": "Order-dependent target selection under tied perceived mobilization maxima produces FRA_2E concentration.",
+      "id": "MODEL-TARGET-001",
+      "severity": "NONBLOCKING_WITH_CANONICAL_SCOPE_RESTRICTION",
+      "status": "PERSISTENT_FROM_JANUARY"
+    },
+    {
+      "disposition": "Non-admitted process trace only.",
+      "finding": "11 GER_CONF chair/delegate choices cannot reach eligible country procedures.",
+      "id": "PROC-COVERAGE-GERCONF-002",
+      "severity": "NONBLOCKING_FAIL_CLOSED",
+      "status": "OPEN_KNOWN_COVERAGE_GAP"
+    },
+    {
+      "disposition": "Do not narrate as completed act; no unauthorized state effect.",
+      "finding": "ELB military pressure_government has administration scope but the administration-capable cabinet excludes the war-minister office; security council admits the office but lacks administration scope.",
+      "id": "PROC-COVERAGE-ELB-001",
+      "severity": "NONBLOCKING_FAIL_CLOSED",
+      "status": "OPEN_NEW_NONMATERIAL_COVERAGE_GAP"
+    },
+    {
+      "disposition": "Do not narrate as recruitment/mobilization without semantic evidence.",
+      "finding": "Low-base military personnel stock convergence can produce large percentage changes.",
+      "id": "MIL-STOCK-INTERP-001",
+      "severity": "NARRATIVE_CONSTRAINT",
+      "status": "PERSISTENT"
+    }
+  ],
+  "author_docket_required": false,
+  "reserved_project_author_issue_found": false,
+  "schema": "EUROPE1890-FEB1891-ANOMALY-REGISTER-1",
+  "status": "NO_RELEASE_BLOCKING_DEFECTS"
+}

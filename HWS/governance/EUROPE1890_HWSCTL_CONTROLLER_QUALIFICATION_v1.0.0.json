@@ -1,0 +1,77 @@
+{
+  "schema": "EUROPE1890-HWSCTL-CONTROLLER-QUALIFICATION-1",
+  "artifact_version": "1.0.0",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "controller_version": "1.0.0",
+  "classification": "QUALIFIED",
+  "authority": {
+    "schema": "HWSCTL-CONTROLLER-QUALIFICATION-AUTHORITY-1",
+    "artifact_id": "EUROPE1890-HWSCTL-V1-CONTROLLER-QUALIFICATION-AUTHORITY",
+    "artifact_version": "1.0.0",
+    "project": "ELBA_WORLD_EUROPE_1890",
+    "grantor": "PROJECT_AUTHOR",
+    "self_granted": false,
+    "authorization_basis": {
+      "message_timestamp_utc": "2026-08-17T05:23:40Z",
+      "authorization_text": "那就开始吧。",
+      "context_scope": "Instruction to begin the approved long-term local control system construction phase, whose agreed plan included one automatic controller qualification."
+    },
+    "scope": {
+      "purpose": "HWSCTL_V1_CONTROLLER_QUALIFICATION",
+      "workload": "JANUARY_1891_NONCANONICAL_REPRODUCTION_FROM_FROZEN_PRELAUNCH",
+      "precommitted_run_labels": [
+        "A",
+        "B",
+        "C"
+      ],
+      "precommitted_run_count": 3,
+      "months_per_run": 1,
+      "automatic_retry": false,
+      "outcome_selection": false,
+      "reroll": false,
+      "official_project_tick_authorized": false,
+      "official_second_tick": false,
+      "replaces_run001": false,
+      "canon_authority": false,
+      "canonical_freeze_change": false,
+      "february_1891_authorized": false
+    },
+    "status": "FORMAL_PROJECT_AUTHOR_TECHNICAL_QUALIFICATION_GRANT"
+  },
+  "preflight": {
+    "doctor": "PASS",
+    "official_replay": "PASS"
+  },
+  "precommitted_runs": [
+    "A",
+    "B",
+    "C"
+  ],
+  "successful_runs": 3,
+  "automatic_retry": false,
+  "outcome_selection": false,
+  "byte_exact_3_of_3": true,
+  "matches_prior_l2c_windows_fingerprint": true,
+  "fingerprint": {
+    "state": "5c165c9044ce6ce07526ac17222b5db9d27626055109d9a5f5ef186661753917",
+    "events": "916d70be6a6eddec89b717dd4f9ee7992c7df1c3b9f3f85394c5059b79ad5f21",
+    "checkpoint": "4930ec8f9e75b3ffd7cfeca5ca1fa3747e5c0ec633da673e990438ccaadf73fe",
+    "final_state": "a9c773251e756af8568e4e93a8813c930e3721f78ab105002fe533e2b03308f3",
+    "final_event": "e8a590663393c0ba6869a6c7940165e202c90750af359106680798f378af3f64",
+    "checkpoint_payload": "948683d1a5bbf56eae493b7c817fa7d555abd7c7a68b38789c82131bcd14b8ff",
+    "rng_access_trace_sha256": "1fdeeb5a4968c408704db131526f81f31e8fa8299fe3a73fd6329d2902442d14"
+  },
+  "governance_boundary": {
+    "official_project_tick_increment": 0,
+    "official_second_tick": false,
+    "replaces_run001": false,
+    "canon_granted": false,
+    "canonical_freeze_changed": false,
+    "february_1891_authorized": false
+  },
+  "capabilities_granted": {
+    "read_only_commands": true,
+    "noncanonical_run_job": true,
+    "official_month_run": false
+  }
+}

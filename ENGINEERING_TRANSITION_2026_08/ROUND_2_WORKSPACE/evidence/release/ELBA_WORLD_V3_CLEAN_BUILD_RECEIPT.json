@@ -1,0 +1,169 @@
+{
+  "authority_effect": "NONE",
+  "clean_checkout_verification": {
+    "all_tests_passed": true,
+    "authority_effect": "NONE",
+    "candidate_reproduction_equal": true,
+    "input_receipt": {
+      "path": "runtime/scratch/r19q/clean-build-input.json",
+      "sha256": "7d0901ce3676554254556a7f900ffda1d5622ac574cda894608e3e84b41678d4",
+      "size": 4692
+    },
+    "official_execution": false,
+    "production_installation": false,
+    "protected_roots_unchanged": true,
+    "rehydration_toolchain": {
+      "dotnet_executable_sha256": "ab1b71fd3dd71062e074c9fab8312081a81b7f2b3e0327c48c4d249c8d1a3135",
+      "python_executable_sha256": "d70fced7f461f38f9f224d8673fb74e96e4facb4283ff4e8697543b457fea8a0",
+      "uv_executable_sha256": "8da6cedef60c27ac997ebf400fbfc6d373c5b0a7ae6a299b9d52be7fe63723fb",
+      "uv_version": "uv 0.12.5 (210d1f678 2026-08-14 x86_64-pc-windows-msvc)"
+    },
+    "rollback_reproduction_equal": true,
+    "runs": [
+      {
+        "candidate_sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+        "git_clean_before_build": true,
+        "protected_before_after_equal": true,
+        "rollback_sha256": "4fe31f4c071c6ec8ca24253a1c18981122c5beb390d50296a3a6431f89fea7b3",
+        "run_id": "clean-clone-a",
+        "snapshot_file_sha256": "2661020f72114a6841e03d5812ee83cc466f85505067c5d052451c35eaad50cf",
+        "snapshot_sha256": "2d849cae2740aa0ca707dcab1213e58507d1a4b159f9b87519b6be1550967370",
+        "source_commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+        "source_tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac",
+        "status": "PASS",
+        "test_status": "PASS",
+        "wheel_sha256": "9a15516cd608b82cacf5143a99d47dde881b76697c0270b6b2c0479900da0841"
+      },
+      {
+        "candidate_sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+        "git_clean_before_build": true,
+        "protected_before_after_equal": true,
+        "rollback_sha256": "4fe31f4c071c6ec8ca24253a1c18981122c5beb390d50296a3a6431f89fea7b3",
+        "run_id": "clean-clone-b",
+        "snapshot_file_sha256": "2661020f72114a6841e03d5812ee83cc466f85505067c5d052451c35eaad50cf",
+        "snapshot_sha256": "2d849cae2740aa0ca707dcab1213e58507d1a4b159f9b87519b6be1550967370",
+        "source_commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+        "source_tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac",
+        "status": "PASS",
+        "test_status": "PASS",
+        "wheel_sha256": "9a15516cd608b82cacf5143a99d47dde881b76697c0270b6b2c0479900da0841"
+      }
+    ],
+    "schema": "ELBA-V3-WP19-CLEAN-BUILD-INPUT-2",
+    "selected_release_inputs": {
+      "candidate": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-candidate.zip",
+        "sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+        "size": 85061051
+      },
+      "clean_checkout_snapshot": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/clean-checkout-snapshot.json",
+        "sha256": "2661020f72114a6841e03d5812ee83cc466f85505067c5d052451c35eaad50cf",
+        "size": 3834
+      },
+      "control_center_build_receipt": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-build.json",
+        "sha256": "418297cdc13fb3d0dac31d4146c869bf82e169b1c3e00ad275a18fa1d0eeea80",
+        "size": 6113
+      },
+      "control_center_rehearsal_receipt": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-install-rehearsal.json",
+        "sha256": "785065cc37e723c312129456c2354221f6d2d77b41a048ba11a3e290c13f54f6",
+        "size": 2303
+      },
+      "installer_security_result": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/installer-security-result.json",
+        "sha256": "c65b00afa06abc22e95596c85a00fa784e6fe3f726191a22a383a31fac4a92be",
+        "size": 7714
+      },
+      "migration_dry_run_input": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/migration-rehearsal-receipt.json",
+        "sha256": "408f4350d4bb2796a66ddad5571ad511e73eace5efb39da4bf9cd45469bf2521",
+        "size": 1682
+      },
+      "python_wheel": {
+        "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/elba_world_v3-3.0.0-py3-none-any.whl",
+        "sha256": "9a15516cd608b82cacf5143a99d47dde881b76697c0270b6b2c0479900da0841",
+        "size": 315230
+      }
+    },
+    "snapshot_reproduction_equal": true,
+    "source_commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+    "source_tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac",
+    "status": "PASS_TWO_CLEAN_CHECKOUT_BUILD_PRODUCTS_REPRODUCED",
+    "wheel_reproduction_equal": true,
+    "wp18_predecessor_commit": "aeafe085262de3b0f3b2009132847a21f04a1c78",
+    "wp18_predecessor_tag": "round2/wp18-conformance-complete"
+  },
+  "mutation_category_count": 6,
+  "mutation_verification": [
+    {
+      "category": "configuration",
+      "detection": "PASS_ADMISSION_VERIFIER_REJECTED_ONE_BYTE_MUTATION",
+      "expected_root_sha256": "cb59fa3734cb667a50fa1a14ad863264d14f020790e8d0e0e43440c685376fb0",
+      "mutated_root_sha256": "9bcbe47272e394cd325cc1deea5f4c69fea3f9e13899d18835bba0823810e6a5",
+      "mutation_offset": 0,
+      "subject_path": "Directory.Build.props",
+      "verifier_error": "configuration release admission root mismatch",
+      "write_scope": "IN_MEMORY_ONLY"
+    },
+    {
+      "category": "contract",
+      "detection": "PASS_ADMISSION_VERIFIER_REJECTED_ONE_BYTE_MUTATION",
+      "expected_root_sha256": "543673033c7b91a49e627630335efde0b3bcd7252d0488a99829b85795fc9c5b",
+      "mutated_root_sha256": "7bd5293076f638d9eb7fdbd919aad8e769ccc0cc7b319925ffec3b7788924928",
+      "mutation_offset": 0,
+      "subject_path": "contracts/v3/authority/authority-envelope.schema.json",
+      "verifier_error": "contract release admission root mismatch",
+      "write_scope": "IN_MEMORY_ONLY"
+    },
+    {
+      "category": "dependency",
+      "detection": "PASS_ADMISSION_VERIFIER_REJECTED_ONE_BYTE_MUTATION",
+      "expected_root_sha256": "4e52785354f9fb2bf76408f9cdce2a60950ab6b47d29d9ce630acb9b1ad21a92",
+      "mutated_root_sha256": "d0de46e67ee0d43a2cd96d7fc1870e5140bad02229cbbc350fb4207ceb961d2b",
+      "mutation_offset": 0,
+      "subject_path": "Directory.Build.props",
+      "verifier_error": "dependency release admission root mismatch",
+      "write_scope": "IN_MEMORY_ONLY"
+    },
+    {
+      "category": "gui_package",
+      "detection": "PASS_ADMISSION_VERIFIER_REJECTED_ONE_BYTE_MUTATION",
+      "expected_sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+      "mutated_sha256": "998b083ab39a99c00ee9351c1f13f4fa00514b11e2c034a27623f026679700db",
+      "mutation_offset": 0,
+      "subject_path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-candidate.zip",
+      "verifier_error": "gui_package release admission payload mismatch",
+      "write_scope": "IN_MEMORY_ONLY"
+    },
+    {
+      "category": "model",
+      "detection": "PASS_ADMISSION_VERIFIER_REJECTED_ONE_BYTE_MUTATION",
+      "expected_root_sha256": "13b33191cc692beab434a379dcd206f534a6d0d0939d145e302460fb16fa89ec",
+      "mutated_root_sha256": "34f3d29a99f068cf67e55685932a087a126fddde86f5cd062e86d008d698f6be",
+      "mutation_offset": 0,
+      "subject_path": "contracts/v3/schema_catalog.json",
+      "verifier_error": "model release admission root mismatch",
+      "write_scope": "IN_MEMORY_ONLY"
+    },
+    {
+      "category": "source",
+      "detection": "PASS_ADMISSION_VERIFIER_REJECTED_ONE_BYTE_MUTATION",
+      "expected_root_sha256": "881a6746d510d63e4da23bb7485c03b47baa0790824f48bbb5760c42ea4f5245",
+      "mutated_root_sha256": "d9ad54dff721927bd66cfe0ea2e977e04e0d8c231a77060de79230c136f137f8",
+      "mutation_offset": 0,
+      "subject_path": ".editorconfig",
+      "verifier_error": "source release admission root mismatch",
+      "write_scope": "IN_MEMORY_ONLY"
+    }
+  ],
+  "official": false,
+  "schema": "ELBA-V3-WP19-CLEAN-BUILD-RECEIPT-2",
+  "source_subject": {
+    "commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+    "commit_timestamp": "2026-09-05T03:42:45Z",
+    "tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac"
+  },
+  "status": "PASS_TWO_CLEAN_CHECKOUT_BUILD_PRODUCTS_AND_ONE_BYTE_MUTATIONS"
+}

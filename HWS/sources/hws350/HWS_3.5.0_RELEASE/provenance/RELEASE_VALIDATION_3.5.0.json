@@ -1,0 +1,270 @@
+{
+  "authoritative_predecessor": "HWS 3.4.1 = FROZEN AUTHORITATIVE CORE",
+  "candidate_status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "canonical_accreditation": "TECHNICALLY_QUALIFIED_CANDIDATE_PENDING_GOVERNANCE",
+  "canonical_freeze_policy": "DISABLED_PENDING_EUROPE_1890_CAPABILITY_PACK",
+  "detailed_360_month": {
+    "audit": {
+      "errors": [],
+      "metrics": {
+        "actors": 6,
+        "countries": 2,
+        "max_abs_inflation": 0.041163834179564096,
+        "max_debt_ratio": 0.5517543952342787
+      },
+      "passed": true
+    },
+    "bounds": {
+      "max_abs_inflation": 0.041163834179564096,
+      "max_abs_money_growth": 0.04552034216543321,
+      "max_debt_ratio": 0.5517543952342787,
+      "min_capital_stock": 584.6849047894689,
+      "min_personnel": 9774.756585814383,
+      "min_population": 1309834.6986743978
+    },
+    "months": 360,
+    "schema": "HWS350-LONG-RUN-EVIDENCE-1",
+    "trace_manifest": {
+      "event_count": 8670,
+      "execution_id": null,
+      "final_event_sha256": "62fa4973b3e7bea07b33d21bcdc078b031674fb4e5d97512d6ad7e36ef777015",
+      "final_state_sha256": "833390658933e266117ef4c225a1217cfb487c2e29a313fd817c93d69be67ec8",
+      "genesis_state_sha256": "0e25826903823eae55624c981a9b8c469bddb2d4d0ada0fcb755b3a2f9326954",
+      "master_seed": 31,
+      "model_version": "3.5.0",
+      "realization_id": "TEST",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "426a3f4681494485fbd079a256dfe077ca77bc942760d6c61656c2f03b9bd54d",
+      "schema": "HWS32-TRACE-1"
+    },
+    "version": "3.5.0"
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.13",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "explicit_exclusions": [
+    "governance acceptance",
+    "Europe-1890 pack qualification",
+    "EP-7 acceptance",
+    "1891+ work",
+    "Canonical Freeze",
+    "ROM trajectory accuracy",
+    "new historical content"
+  ],
+  "generated_on": "2026-08-13",
+  "identified_detailed_24_month": {
+    "audit": {
+      "errors": [],
+      "metrics": {
+        "actors": 12,
+        "countries": 4,
+        "max_abs_inflation": 0.029304130220452904,
+        "max_debt_ratio": 0.6503637600715716
+      },
+      "passed": true
+    },
+    "coverage": {
+      "complete": true,
+      "model_form_domain_count": 10,
+      "model_form_registry_domain_count": 10,
+      "parameter_count": 77,
+      "parameter_registry_count": 77,
+      "status": "QUALIFIED",
+      "stochastic_process_count": 12
+    },
+    "execution_id": "699ad6fd869664c246d38da632d1d8be057329aa5aa1d75fe5c753008f935175",
+    "months": 24,
+    "observed_processes": [
+      "actors.choice",
+      "actors.observation",
+      "agriculture.harvest",
+      "conflict.escalation",
+      "economy.output",
+      "environment.weather",
+      "finance.stress",
+      "technology.adoption",
+      "technology.knowledge"
+    ],
+    "realization_id": "c3f060f87115d8a6ba2d9a3076479898ab9eb60d4b8fe6c1491c10d822f0f767",
+    "rng_access_count": 8720,
+    "rng_access_trace_sha256": "d3fdcf76e01d445528082b5cbffe6101f46c46b09ba68c8530747c68e12bf234",
+    "scenario_id": "9dd075d9ce6474fc92323754b8c1998b42ebbc21086ec346ed1cab89586b4e1a",
+    "schema": "HWS350-IDENTIFIED-DETAILED-EVIDENCE-1",
+    "semantic_event_count": 909,
+    "trace_manifest": {
+      "event_count": 578,
+      "execution_id": "699ad6fd869664c246d38da632d1d8be057329aa5aa1d75fe5c753008f935175",
+      "final_event_sha256": "0ab8ec7e3dd1e8b505accdf55417090d283feae085ce0d39b209940fbcfc866f",
+      "final_state_sha256": "b0f09085661440da761d06b285012106969858445779c1a22f0f7a7c86ee5645",
+      "genesis_state_sha256": "a6a6f0181400c85cc5725663fd9373028407c7f9fa3e7ec7c89ddcdfd02f3803",
+      "master_seed": 3500001,
+      "model_version": "3.5.0",
+      "realization_id": "c3f060f87115d8a6ba2d9a3076479898ab9eb60d4b8fe6c1491c10d822f0f767",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "d3fdcf76e01d445528082b5cbffe6101f46c46b09ba68c8530747c68e12bf234",
+      "schema": "HWS35-TRACE-MANIFEST-1",
+      "trace_id": "a1b8f3a8a12ebf6fe32a85298cb6627d4c0435396c116b62f7c327dc37613a1d"
+    },
+    "version": "3.5.0"
+  },
+  "independent_audit": {
+    "check_count": 19,
+    "failed_checks": [],
+    "passed": true
+  },
+  "institution_pipeline_passed": true,
+  "mutation_review": {
+    "killed_count": 7,
+    "mutation_count": 7,
+    "passed": true,
+    "survived_count": 0
+  },
+  "passed": true,
+  "qualification_scope": "Generic backward-compatible HWS 3.5.0 Core candidate: explicit compound institutional procedures, affected-member consent, exact deadlines, temporary authorization lifecycle, event replay, checkpoint restore, and HWS 3.4.1 state migration.",
+  "registry_checks": {
+    "action_contract": true,
+    "adapter": true,
+    "model_form": true,
+    "parameter": true,
+    "procedure": true,
+    "stochastic_process": true,
+    "treaty_clause": true
+  },
+  "registry_sha256": {
+    "action_contract": "4003ca64205fe4da04c1825d8ff016f6e715cc03b2b48580556fb7d3075603c1",
+    "adapter": "e7a91b65f2635c25736863c3448da55b00b30c984e820a7ffc9dc2c931f8911b",
+    "model_form": "5e34fcd3389f4084b8394ca1e3e1bd7f1d34056faffcf36666df3b2431090d76",
+    "parameter": "f9345103fd9631bea8ed9ccc3fc971d881b4385fbaff3e3d113110f05f11d76b",
+    "procedure": "b78f37fb7cdadeebb020599dc85c8eb8f59c531819a4a603d9e839dbe06ffc7b",
+    "stochastic_process": "bab28d3942a8930189ceb796d44e4603f500aed4012582646566026cd6e254e4",
+    "treaty_clause": "e8a8e0c6961e33d36dfff01dfa0c7a0e6fb7d757b0d12a1fef9aad33a49acdd7"
+  },
+  "rom_benchmark": {
+    "candidate_sha256": "4a1e5f3342be6f2b34422d8c794e9141684380d6ac81ec27549ea68c49c20fd8",
+    "coverage": {
+      "complete": true,
+      "model_form_domain_count": 10,
+      "model_form_registry_domain_count": 10,
+      "parameter_count": 77,
+      "parameter_registry_count": 77,
+      "status": "QUALIFIED",
+      "stochastic_process_count": 12
+    },
+    "finite": true,
+    "macrostate_counts": {
+      "NORMAL": 2000
+    },
+    "months": 120,
+    "realization_id": "8a350a6bc62c5e96b05b20a27b4fe4b9bfe985a22b6395caa9ebe5c97f6fa2ff",
+    "rom_rng_access_count": 960,
+    "samples": 2000,
+    "schema": "HWS350-ROM-BENCHMARK-EVIDENCE-1",
+    "selector": {
+      "actual_realization": true,
+      "cluster_count": 227,
+      "cluster_id": 2,
+      "clusters_fitted": 20,
+      "feature_names_sha256": "b582bc98921d8cefa52c2c754d8de2aa717a27c1e31011f067ae5e96178676fb",
+      "macrostate": "NORMAL",
+      "macrostate_count": 2000,
+      "representative_method": "exact_weighted_medoid",
+      "sample_index": 439,
+      "seed": 3500001,
+      "selected_feature_sha256": "dc3a2fecd550f2eb41221ea25ce8db8b78fbd038531fb2ec68aa0c87acc9baea",
+      "selector_algorithm_sha256": "90b43e58e17872f9925b26067080d0457b09ffafec9e191d15c8bc3a672a6b98",
+      "selector_environment": {
+        "numpy": "2.3.5",
+        "scikit_learn": "1.8.0"
+      },
+      "selector_schema": "HWS32-CANONICAL-SELECTOR-1"
+    },
+    "version": "3.5.0"
+  },
+  "rom_detailed_realization_integrity": {
+    "detailed_trace_manifest": {
+      "event_count": 480,
+      "execution_id": "895224deddd19501c83bf13d980ac0e842416c247ba9ab2de18d2c5521d603ad",
+      "final_event_sha256": "8259e1245fdf0f58ee3453566d7ac8c47be48304b9d95d66e5504c99c556da5d",
+      "final_state_sha256": "2aff0e67e7ec18c1e139d10d24d7691233f28ef73581fb18a6aebdd52b50bab1",
+      "genesis_state_sha256": "a3c01ab7a582a74f081d97483f3937bced7b01ff4f9c96d61905950f3a7d4bbe",
+      "master_seed": 3500001,
+      "model_version": "3.5.0",
+      "realization_id": "8a350a6bc62c5e96b05b20a27b4fe4b9bfe985a22b6395caa9ebe5c97f6fa2ff",
+      "replay_verified": true,
+      "rng_access_trace_sha256": "ae4689aaa3e552477e66a595d814ef457015120f656b34b7616807bbcafc0b16",
+      "schema": "HWS35-TRACE-MANIFEST-1",
+      "trace_id": "f64e00895e20a947d020948ba8d8542b9182836d6950d4b1354ec1036534636b"
+    },
+    "execution_ids_distinct": true,
+    "identity_passed": true,
+    "rng_coupling": {
+      "extra_in_detailed": [],
+      "missing_in_detailed": [],
+      "missing_required_processes": [],
+      "observed_shared_processes": [
+        "economy.output",
+        "finance.stress"
+      ],
+      "passed": true,
+      "primitive_mismatches": [],
+      "realization_id": "8a350a6bc62c5e96b05b20a27b4fe4b9bfe985a22b6395caa9ebe5c97f6fa2ff",
+      "report_sha256": "6ebad73f124a3720b09236b7db4dd0c9f8954a6c2b727cd15daeb885d8bd956c",
+      "required_shared_processes": [
+        "economy.output",
+        "finance.stress"
+      ],
+      "schema": "HWS35-RNG-COUPLING-REPORT-1",
+      "shared_access_count": 960
+    },
+    "same_model_forms": true,
+    "same_parameter_values": true,
+    "same_realization_id": true,
+    "same_scenario_id": true,
+    "schema": "HWS350-ROM-DETAILED-EVIDENCE-1",
+    "trajectory_accuracy_status": "NOT_QUALIFIED",
+    "trajectory_comparison_count": 32,
+    "trajectory_comparison_passed": false,
+    "trajectory_failed_count": 4,
+    "trajectory_max_relative_error": 0.32608590350673317
+  },
+  "rom_stress_100_year": {
+    "bounds": {
+      "max_abs_inflation": 0.10185950376217975,
+      "max_debt_ratio": 2.5853990648742546,
+      "min_population": 19563480.54386224
+    },
+    "finite": true,
+    "months": 1200,
+    "passed": true,
+    "samples": 400,
+    "schema": "HWS350-ROM-STRESS-EVIDENCE-1",
+    "version": "3.5.0"
+  },
+  "schema": "HWS350-RELEASE-VALIDATION-1",
+  "schema_checks": {
+    "hws35_agency.schema.json": true,
+    "hws35_execution_manifest.schema.json": true,
+    "hws35_freeze_manifest.schema.json": true,
+    "hws35_procedure_report.schema.json": true,
+    "hws35_realization_manifest.schema.json": true,
+    "hws35_rng_access_trace.schema.json": true,
+    "hws35_rom_candidate.schema.json": true,
+    "hws35_scenario_manifest.schema.json": true,
+    "hws35_state.schema.json": true,
+    "hws35_trace_manifest.schema.json": true
+  },
+  "tests": {
+    "command": "python -m pytest -q -p no:cacheprovider --disable-warnings",
+    "complete": true,
+    "deselected": 0,
+    "failed": 0,
+    "passed": 127,
+    "returncode": 0,
+    "schema": "HWS350-TEST-EVIDENCE-1",
+    "selection": "COMPLETE_TEST_SUITE"
+  },
+  "version": "3.5.0"
+}

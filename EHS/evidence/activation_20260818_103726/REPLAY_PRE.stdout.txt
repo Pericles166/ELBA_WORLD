@@ -1,0 +1,17 @@
+{
+  "schema": "HWSCTL-REPLAY-RESULT-1",
+  "passed": true,
+  "exit_code": 0,
+  "checks": {
+    "hws_replay_passed": true,
+    "event_count": true,
+    "final_state_sha256": true,
+    "final_event_sha256": true
+  },
+  "result": {
+    "passed": true,
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  }
+}

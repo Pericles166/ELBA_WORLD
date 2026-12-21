@@ -1,0 +1,698 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/sr1/initial-state.schema.json",
+  "title": "ELBA WORLD SR-1 Provenance-Bound InitialState",
+  "description": "A nonofficial derived projection of the frozen 1890-12-31 boundary. This schema grants no Actual, Canon, or Publication authority.",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "initial_state_id",
+    "title",
+    "valid_date",
+    "source_time",
+    "next_runtime_date",
+    "official",
+    "lane",
+    "classification",
+    "authority_grants",
+    "actual_authority",
+    "canon_authority",
+    "publication_authority",
+    "source_refs",
+    "canon_boundary",
+    "world_projections",
+    "actors",
+    "unknown_evidence",
+    "temporal_guard",
+    "warnings",
+    "digest"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ELBA-SR1-INITIAL-STATE-1"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "initial_state_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "valid_date": {
+      "const": "1890-12-31"
+    },
+    "source_time": {
+      "const": "1890-12-31T23:59:59"
+    },
+    "next_runtime_date": {
+      "const": "1891-01-01"
+    },
+    "official": {
+      "const": false
+    },
+    "lane": {
+      "const": "DERIVED_NONOFFICIAL"
+    },
+    "classification": {
+      "const": "NONOFFICIAL_DEVELOPMENT"
+    },
+    "authority_grants": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "actual_authority": {
+      "const": false
+    },
+    "canon_authority": {
+      "const": false
+    },
+    "publication_authority": {
+      "const": false
+    },
+    "source_refs": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "$ref": "#/$defs/sourceRef"
+      }
+    },
+    "canon_boundary": {
+      "type": "object",
+      "required": [
+        "snapshot_id",
+        "source_id",
+        "selector"
+      ],
+      "properties": {
+        "snapshot_id": {
+          "const": "ELBA_WORLD_DAY0_1890_12_31_V1"
+        },
+        "source_id": {
+          "const": "canon-boundary"
+        },
+        "selector": {
+          "const": "/snapshot/id"
+        }
+      },
+      "additionalProperties": false
+    },
+    "world_projections": {
+      "$ref": "#/$defs/worldProjections"
+    },
+    "actors": {
+      "type": "object",
+      "required": [
+        "AUT::government",
+        "GBR::government",
+        "OTT::government",
+        "PRU::government",
+        "RUS::government"
+      ],
+      "properties": {
+        "AUT::government": {
+          "$ref": "#/$defs/actor"
+        },
+        "GBR::government": {
+          "$ref": "#/$defs/actor"
+        },
+        "OTT::government": {
+          "$ref": "#/$defs/actor"
+        },
+        "PRU::government": {
+          "$ref": "#/$defs/actor"
+        },
+        "RUS::government": {
+          "$ref": "#/$defs/actor"
+        }
+      },
+      "additionalProperties": false
+    },
+    "unknown_evidence": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "item_id",
+          "status",
+          "note",
+          "source_binding"
+        ],
+        "properties": {
+          "item_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "OPEN_EVIDENCE",
+              "NOT_QUALIFIED",
+              "REALITY_INHERITANCE_PENDING_VALIDATION"
+            ]
+          },
+          "note": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_binding": {
+            "$ref": "#/$defs/binding"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "temporal_guard": {
+      "type": "object",
+      "required": [
+        "source_cutoff",
+        "post_cutoff_sources_allowed",
+        "post_day0_outcomes_consulted",
+        "later_canon_used_as_initial_state"
+      ],
+      "properties": {
+        "source_cutoff": {
+          "const": "1890-12-31T23:59:59"
+        },
+        "post_cutoff_sources_allowed": {
+          "const": false
+        },
+        "post_day0_outcomes_consulted": {
+          "const": false
+        },
+        "later_canon_used_as_initial_state": {
+          "const": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "warnings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "digest": {
+      "$ref": "#/$defs/sha256"
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "binding": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "selector"
+      ],
+      "properties": {
+        "source_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "selector": {
+          "type": "string",
+          "pattern": "^/"
+        }
+      },
+      "additionalProperties": false
+    },
+    "numericInput": {
+      "type": "object",
+      "required": [
+        "value",
+        "source_id",
+        "selector"
+      ],
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "source_id": {
+          "const": "day0-realization"
+        },
+        "selector": {
+          "type": "string",
+          "pattern": "^/"
+        }
+      },
+      "additionalProperties": false
+    },
+    "numericProjection": {
+      "type": "object",
+      "required": [
+        "value",
+        "value_classification",
+        "projection_classification",
+        "transform_id",
+        "inputs"
+      ],
+      "properties": {
+        "value": {
+          "type": "number"
+        },
+        "value_classification": {
+          "const": "LEGACY_HWS35_MODEL_VALUE"
+        },
+        "projection_classification": {
+          "const": "DERIVED_NONOFFICIAL"
+        },
+        "transform_id": {
+          "enum": [
+            "IDENTITY_V1",
+            "ONE_MINUS_V1",
+            "ARITHMETIC_MEAN_V1"
+          ]
+        },
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/numericInput"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceRef": {
+      "type": "object",
+      "required": [
+        "source_id",
+        "source_kind",
+        "artifact_sha256",
+        "artifact_path_hint",
+        "revision_id",
+        "schema_id",
+        "classification",
+        "valid_time",
+        "member_path",
+        "member_sha256"
+      ],
+      "properties": {
+        "source_id": {
+          "enum": [
+            "canon-boundary",
+            "day0-realization",
+            "v3-legacy-id-map"
+          ]
+        },
+        "source_kind": {
+          "enum": [
+            "ARCHIVE_MEMBER",
+            "JSON_ARTIFACT"
+          ]
+        },
+        "artifact_sha256": {
+          "$ref": "#/$defs/sha256"
+        },
+        "artifact_path_hint": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "schema_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "classification": {
+          "enum": [
+            "FIXED_FOUNDATIONAL_CANON",
+            "LEGACY_ACTUAL_MODEL_STATE_NOT_CANON",
+            "MECHANICAL_IMPORT_BINDING_NOT_HISTORICAL_ASSERTION"
+          ]
+        },
+        "valid_time": {
+          "enum": [
+            "1890-12-31T23:59:59",
+            null
+          ]
+        },
+        "member_path": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "member_sha256": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/sha256"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "actorMetadata": {
+      "type": "object",
+      "required": [
+        "country_id",
+        "role",
+        "legacy_actor_id",
+        "v3_actor_id",
+        "v3_entity_id",
+        "qualification_class",
+        "historical_person_claimed",
+        "identity_semantics",
+        "source_bindings"
+      ],
+      "properties": {
+        "country_id": {
+          "enum": [
+            "AUT",
+            "GBR",
+            "OTT",
+            "PRU",
+            "RUS"
+          ]
+        },
+        "role": {
+          "const": "government"
+        },
+        "legacy_actor_id": {
+          "type": "string",
+          "pattern": "^(AUT|GBR|OTT|PRU|RUS)::government$"
+        },
+        "v3_actor_id": {
+          "type": "string",
+          "pattern": "^urn:elba:v3:actor:europe1890:"
+        },
+        "v3_entity_id": {
+          "type": "string",
+          "pattern": "^urn:elba:v3:entity:europe1890:"
+        },
+        "qualification_class": {
+          "const": "EXPLICIT_HWS_CORE_TECHNICAL_PRIOR"
+        },
+        "historical_person_claimed": {
+          "const": false
+        },
+        "identity_semantics": {
+          "const": "HWS35_GENERIC_TECHNICAL_POLICY_AGENT; NOT_A_HISTORICAL_PERSON; NOT_INDEPENDENT_HISTORICAL_EVIDENCE"
+        },
+        "source_bindings": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "$ref": "#/$defs/binding"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "runtimeValues": {
+      "type": "object",
+      "required": [
+        "influence",
+        "readiness",
+        "resources",
+        "risk_tolerance",
+        "sensitivity"
+      ],
+      "properties": {
+        "influence": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "readiness": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "resources": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "risk_tolerance": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "sensitivity": {
+          "$ref": "#/$defs/numericProjection"
+        }
+      },
+      "additionalProperties": false
+    },
+    "goals": {
+      "type": "object",
+      "required": [
+        "fiscal_stability",
+        "growth",
+        "legitimacy",
+        "peace",
+        "security"
+      ],
+      "properties": {
+        "fiscal_stability": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "growth": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "legitimacy": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "peace": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "security": {
+          "$ref": "#/$defs/numericProjection"
+        }
+      },
+      "additionalProperties": false
+    },
+    "constraints": {
+      "type": "object",
+      "required": [
+        "finance_stress",
+        "state_capacity"
+      ],
+      "properties": {
+        "finance_stress": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "state_capacity": {
+          "$ref": "#/$defs/numericProjection"
+        }
+      },
+      "additionalProperties": false
+    },
+    "militaryPosture": {
+      "type": "object",
+      "required": [
+        "mobilization",
+        "personnel",
+        "readiness",
+        "threat",
+        "war_exhaustion"
+      ],
+      "properties": {
+        "mobilization": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "personnel": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "readiness": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "threat": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "war_exhaustion": {
+          "$ref": "#/$defs/numericProjection"
+        }
+      },
+      "additionalProperties": false
+    },
+    "diplomacy": {
+      "type": "object",
+      "required": [
+        "threat_mean",
+        "trust_mean"
+      ],
+      "properties": {
+        "threat_mean": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "trust_mean": {
+          "$ref": "#/$defs/numericProjection"
+        }
+      },
+      "additionalProperties": false
+    },
+    "worldProjections": {
+      "type": "object",
+      "required": [
+        "economic_activity",
+        "external_pressure",
+        "institutional_capacity",
+        "last_event_count",
+        "resource_pressure",
+        "social_tension",
+        "stability",
+        "tension",
+        "trade_connectivity"
+      ],
+      "properties": {
+        "economic_activity": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "external_pressure": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "institutional_capacity": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "last_event_count": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "resource_pressure": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "social_tension": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "stability": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "tension": {
+          "$ref": "#/$defs/numericProjection"
+        },
+        "trade_connectivity": {
+          "$ref": "#/$defs/numericProjection"
+        }
+      },
+      "additionalProperties": false
+    },
+    "actor": {
+      "type": "object",
+      "required": [
+        "metadata",
+        "runtime_values",
+        "goals",
+        "constraints",
+        "military_posture",
+        "diplomacy",
+        "political_tendency",
+        "diplomatic_memory"
+      ],
+      "properties": {
+        "metadata": {
+          "$ref": "#/$defs/actorMetadata"
+        },
+        "runtime_values": {
+          "$ref": "#/$defs/runtimeValues"
+        },
+        "goals": {
+          "$ref": "#/$defs/goals"
+        },
+        "constraints": {
+          "$ref": "#/$defs/constraints"
+        },
+        "military_posture": {
+          "$ref": "#/$defs/militaryPosture"
+        },
+        "diplomacy": {
+          "$ref": "#/$defs/diplomacy"
+        },
+        "political_tendency": {
+          "type": "object",
+          "required": [
+            "value",
+            "classification",
+            "projection_classification",
+            "transform_id",
+            "source_bindings"
+          ],
+          "properties": {
+            "value": {
+              "enum": [
+                "GROWTH_ORIENTED",
+                "LEGITIMACY_ORIENTED"
+              ]
+            },
+            "classification": {
+              "const": "DERIVED_MODEL_FEATURE"
+            },
+            "projection_classification": {
+              "const": "DERIVED_NONOFFICIAL"
+            },
+            "transform_id": {
+              "const": "ARGMAX_GOAL_LEXICAL_TIEBREAK_V1"
+            },
+            "source_bindings": {
+              "type": "array",
+              "minItems": 5,
+              "maxItems": 5,
+              "items": {
+                "$ref": "#/$defs/binding"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        "diplomatic_memory": {
+          "type": "object",
+          "required": [
+            "entries",
+            "value_classification",
+            "projection_classification",
+            "transform_id",
+            "source_bindings"
+          ],
+          "properties": {
+            "entries": {
+              "type": "array",
+              "maxItems": 0
+            },
+            "value_classification": {
+              "const": "LEGACY_HWS35_MODEL_VALUE"
+            },
+            "projection_classification": {
+              "const": "DERIVED_NONOFFICIAL"
+            },
+            "transform_id": {
+              "const": "IDENTITY_EMPTY_MAPPING_V1"
+            },
+            "source_bindings": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 1,
+              "items": {
+                "$ref": "#/$defs/binding"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "x-elba-canonicalization": {
+    "profile": "SORTED_UTF8_JSON_NO_WHITESPACE",
+    "content-digest": "SHA-256",
+    "self-hash-field": "digest"
+  },
+  "x-elba-authority": {
+    "official": false,
+    "actual": false,
+    "canon": false,
+    "publication": false
+  }
+}

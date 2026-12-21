@@ -1,0 +1,64 @@
+{
+  "schema": "ELBA-WORLD-HISTORICAL-PROSE-AUDIT-1",
+  "artifact_id": "ELBA_WORLD_GENERAL_HISTORY_1891_02_PROSE_AUDIT",
+  "artifact_version": "1.0",
+  "source_style_standard": {
+    "filename": "HISTORICAL_PROSE_STYLE_STANDARD_v1.0.md",
+    "sha256": "9722a7dbc93640ed81d4ffd7de104b540c61f0e891abd670ac08bd0ae6d90cd8",
+    "status": "ACTIVE_BASELINE"
+  },
+  "reviewed_prose": {
+    "filename": "ELBA_WORLD_GENERAL_HISTORY_1891_02_v1.0.docx",
+    "sha256": "f53ad2c33cc231fbd30b1e21bcd59b6396350bcee515507b429adb073cff3a2c",
+    "rendered_pages": 3,
+    "visual_qa": "PASS_ALL_3_PAGES"
+  },
+  "fact_consistency": {
+    "february_no_war_armistice_treaty_crisis_transition": true,
+    "population_start_approx": 504027623,
+    "population_end_approx": 504497435,
+    "population_change_approx": 469812,
+    "population_monthly_change_pct_approx": 0.0932,
+    "population_units_up": "64/64",
+    "aggregate_real_gdp_change_pct_approx": -0.153,
+    "gdp_units_up": 10,
+    "gdp_units_down": 54,
+    "registered_proposals": 95,
+    "authorized_generic_effects": 64,
+    "procedurally_rejected": 31,
+    "pre_registration_stops": 13,
+    "hungarian_independent_external_force_action": false,
+    "elba_named_law_or_specific_external_target_claimed": false
+  },
+  "checks": {
+    "engineering_language_in_body": {},
+    "high_risk_template_phrases": {},
+    "project_meta_narrative_in_body": false,
+    "unsupported_dialogue": false,
+    "unsupported_scene_detail": false,
+    "unsupported_psychology": false,
+    "invented_named_law_treaty_crisis": false,
+    "target_specific_FRA_2E_narrative": false,
+    "latent_conflict_records_historicized": false,
+    "rejected_or_warning_trace_historicized_as_completed_act": false,
+    "military_stock_change_called_recruitment_or_mobilization": false,
+    "aggregate_gdp_called_european_recession": false,
+    "causal_strength_upgrade_detected": false,
+    "teleological_foreshadowing_detected": false,
+    "record_layer_and_narrative_layer_mixed": false,
+    "formal_profile": "GENERAL_HISTORY"
+  },
+  "ai_inflation_test": {
+    "assessment": "PASS",
+    "finding": "No large layer of redundant emphasis, summary, metaphor, or sentence-level restatement remains; removing roughly one-third would materially reduce historical information rather than simply improve concision."
+  },
+  "assessment": "PASS",
+  "notes": [
+    "正文只保留二月已冻结的历史事实与允许的统计解释，不引入工程或治理术语。",
+    "经济段明确保留短期方向的不稳定性，不将约0.153%的合计回落升级为欧洲性衰退。",
+    "制度活动按提案、授权、拒绝和程序停止的可确认尺度叙述，不为generic effects补造法令名称。",
+    "匈牙利段只记录权力边界与未形成独立对外军事行动的结果；不历史化被拒绝的底层偏好。",
+    "厄尔巴段只写有限财政刺激与缓和取向，不赋予特定对外目标；军事统计变化不写成征募或动员。",
+    "最终DOCX已按正式docx工作流渲染并逐页视觉检查，3/3页面排版通过。"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "HWS350-CONTINUATION-CHECKPOINT-1",
+  "updated_on": "2026-08-13",
+  "status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "last_clean_milestone": "TECHNICAL_QUALIFICATION_AND_PACKAGE_VALIDATION_COMPLETE",
+  "source_lineage": {
+    "baseline_commit": "59d06185db34d5b9cd3b933d1109dff6296ecaea",
+    "design_test_commit": "37c81cd",
+    "implementation_commit": "cf4bd26",
+    "qualification_commit": "47f8834690ecfe81aedcce751c29cd8497434e19",
+    "baseline_archive_sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42"
+  },
+  "completed": [
+    "input and baseline preflight",
+    "explicit procedure and temporal specifications",
+    "test-first generic implementation",
+    "backward-compatible legacy state migration",
+    "unchanged EP-7 probe fail-closed verification",
+    "complete regression and long-run qualification",
+    "independent audit and mutation review",
+    "deterministic wheel and clean-install qualification",
+    "complete candidate documentation and evidence"
+  ],
+  "qualification": {
+    "tests": "PASS_127_OF_127",
+    "independent_audit": "PASS_19_OF_19",
+    "mutation_review": "PASS_7_KILLED_0_SURVIVED",
+    "detailed_360_month": "PASS_WITH_REPLAY",
+    "rom_100_year_stress": "PASS",
+    "package_clean_install": "PASS"
+  },
+  "pending": [
+    "governance review and explicit acceptance or rejection"
+  ],
+  "blocked": [
+    "Europe-1890 EP-7 continuation",
+    "1891+ work",
+    "Canonical Freeze"
+  ],
+  "exact_resume_instruction": "Resume only for governance review of HWS 3.5.0. Do not continue Europe-1890 EP-7, do not start 1891+, and do not open Canonical Freeze unless an explicit subsequent governance authorization changes those statuses."
+}

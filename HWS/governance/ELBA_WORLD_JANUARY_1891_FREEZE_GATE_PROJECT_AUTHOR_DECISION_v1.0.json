@@ -1,0 +1,121 @@
+{
+  "schema": "ELBA-WORLD-JAN1891-FREEZE-GATE-PROJECT-AUTHOR-DECISION-1",
+  "project": "厄尔巴岛世界 / ELBA_WORLD_EUROPE_1890",
+  "artifact_id": "ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION",
+  "artifact_version": "1.0",
+  "decision_time": "2026-08-17T16:51:04+08:00",
+  "decision_authority": "PROJECT_AUTHOR_DELEGATED_MAIN_GOVERNANCE",
+  "delegation_basis": {
+    "grantor": "PROJECT_AUTHOR",
+    "method": "EXPLICIT_CHAT_DELEGATION",
+    "user_instruction": "你认为怎么做比较好就怎么做吧",
+    "meaning": "Project Author delegated the January 1891 Freeze Gate Main Governance judgment to the assistant for this decision."
+  },
+  "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE",
+  "status": "FINAL_PROJECT_AUTHOR_MAIN_GOVERNANCE_DECISION",
+  "bound_current_state_checkpoint": {
+    "filename": "ELBA_WORLD_PROJECT_STATE_CHECKPOINT_1891_01_LOCAL_READY_v1.0.zip",
+    "sha256": "ff776ad60aee5ab30fada03c0f07d7078d1019ee9a01fbfc559b3620501f89a4",
+    "checkpoint_acceptance_sha256": "876adebdb28b08b6dc09647d67e7ec75c007d5aa579f89d985d10bd149e5687a"
+  },
+  "bound_freeze_gate_candidate": {
+    "filename": "ELBA_WORLD_EUROPE1890_JAN1891_FREEZE_GATE_CANDIDATE_v1.0.0.zip",
+    "sha256": "06942dd633ee316f2696e30426e46958cd0728d5b076321cac0bb7cd8504790a",
+    "detached_validation": {
+      "artifact": "EUROPE1890_JAN1891_FREEZE_GATE_CANDIDATE_VALIDATION_v1.0.0.json",
+      "status": "PASS",
+      "checks": "13/13",
+      "release_blocking_defects": 0,
+      "january_only_robustness_branches": 38,
+      "deterministic_rebuild_byte_identical": true,
+      "official_result_unchanged": "61/61"
+    }
+  },
+  "canonical_actual_run": {
+    "run": "Run 001 Attempt 3",
+    "package_sha256": "d2c76b54e280934b617737d90774ec70e870da22d0a86d493822b029891fafc0",
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "start_boundary": "1890-12-31T23:59:59",
+    "frozen_through": "1891-01-31T24:00:00",
+    "committed_ticks": 1,
+    "committed_events": 22,
+    "contributions": 21,
+    "state_file_sha256": "27325d3450d635adfd363b2578381899e40f4dd6705e7cca4555b674288d48e3",
+    "events_file_sha256": "711542537891908d900db1039533466ac3531bbf4859b0d1f81adf327214e3a3",
+    "checkpoint_file_sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af",
+    "final_state_semantic_hash": "cf6e1a14213b051847c42e2039a3ab27853873245f53cebbd35535a5316d8cd0",
+    "final_event_hash": "abdf421040c188a96e00b25773c95729decf51944b59edc4bb3d2186c9ee619a",
+    "checkpoint_payload_hash": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717"
+  },
+  "canon_freeze": {
+    "status": "SCOPED_CANON_FREEZE_ACTIVE",
+    "canonical_timeline_through": "1891-01-31T24:00:00",
+    "meaning": "The accepted January 1891 actual-history scope is frozen into the Canonical Timeline. The freeze is bounded at the post-January checkpoint and does not authorize continuation."
+  },
+  "accepted_canonical_scope": [
+    "The exact Run 001 Attempt 3 checkpoint/event chain and final-state identity.",
+    "The 22 official transitions as technical/meso trace, subject to their narratability classifications.",
+    "Robust negative boundary facts supported by the January trace and robustness audit.",
+    "Exact conserved January quantitative state where the audit establishes conservation/exactness.",
+    "Robust population direction supported by the qualified robustness surface.",
+    "The HUN fail-closed authority outcome.",
+    "The 33 institutionally authorized effects only as generic process/effect records within their qualified scope."
+  ],
+  "historical_semantic_boundary_facts": {
+    "no_treaty_event": true,
+    "no_crisis_war_armistice": true,
+    "no_contingency_event": true,
+    "no_political_transition": true,
+    "no_hun_independent_external_force_effect_admitted": true,
+    "named_positive_historical_event_supported": false,
+    "routine_monthly_state_progression": true
+  },
+  "explicit_exclusions_and_narrative_constraints": [
+    "Do not Canonize FRA_2E external-action concentration as a target-specific historical action; MODEL-TARGET-001 remains a material canonical narrative risk.",
+    "Do not characterize the small aggregate GDP movement as a robust historical downturn without later independent support.",
+    "Do not write perception, rejected preference, proposal, warning, or other non-completed process trace as a completed historical act.",
+    "Do not invent or Canonize named laws, decrees, treaties, mobilizations, recruitment actions, incidents, crises, battles, or political transitions not present in the official trace.",
+    "Do not interpret the 101 latent bilateral conflict records as 101 historical conflicts.",
+    "GER_CONF chair/delegate choices lacking an eligible-member procedure remain non-admitted process trace.",
+    "ESP opposition-organize choice that failed closed is not a completed historical action.",
+    "Diplomatic first-month summary/edge-mean reconciliation is not a discrete diplomatic event.",
+    "Low-base military personnel convergence is a model stock adjustment, not a recruitment or mobilization event.",
+    "Raw Day-0 redundant snapshot fields are not the live continuation chain head; continuation authority follows the complete checkpoint/event log."
+  ],
+  "retained_anomalies": [
+    "MODEL-TARGET-001",
+    "PROC-COVERAGE-001",
+    "PROC-COVERAGE-002",
+    "DIPLO-SUMMARY-001",
+    "MIL-STOCK-001",
+    "CONFLICT-LEDGER-001",
+    "ROBUST-HARNESS-001",
+    "INPUT-SCOPE-001",
+    "RAW-SNAPSHOT-001"
+  ],
+  "governance_effect": {
+    "january_1891_canon": "GRANTED_WITH_SCOPED_SEMANTIC_CONSTRAINTS",
+    "canonical_freeze": "ACTIVE_THROUGH_1891-01-31T24:00:00",
+    "run001_reroll_or_replacement": "PROHIBITED",
+    "official_continuation_checkpoint": "Run 001 Attempt 3 full postbatch checkpoint",
+    "state_only_resume": "PROHIBITED"
+  },
+  "not_granted_by_this_decision": [
+    "February 1891 execution authorization",
+    "official second tick authorization",
+    "hwsctl OFFICIAL_MONTH_RUN unlock",
+    "a new realization, reroll, retry, or replacement of Run 001",
+    "retroactive modification of the Pre-Simulation Baseline",
+    "permission to relax the January narrative exclusions",
+    "permission to silently fix raw output or redundant snapshot fields"
+  ],
+  "next_governance_state": {
+    "january_freeze_gate": "CLOSED_ACCEPTED",
+    "january_1891": "CANON_FROZEN",
+    "current_canonical_boundary": "1891-01-31T24:00:00",
+    "february_1891": "NOT_AUTHORIZED",
+    "official_second_tick": "NOT_AUTHORIZED",
+    "hwsctl_official_month_run": "LOCKED",
+    "next_required_action": "Prepare a separate official local continuation authority/qualification package bound to the frozen January postbatch checkpoint and qualified Windows+hwsctl execution lane; only after that may the Project Author consider February 1891 authorization."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "request_id": "fixture",
+  "correlation_id": "fixture",
+  "method": "fixture",
+  "contract_version": "fixture",
+  "snapshot_token": "fixture",
+  "principal_context_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "deadline": "fixture",
+  "payload": {}
+}

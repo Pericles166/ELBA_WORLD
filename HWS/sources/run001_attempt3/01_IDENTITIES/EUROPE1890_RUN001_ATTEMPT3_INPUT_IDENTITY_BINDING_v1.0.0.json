@@ -1,0 +1,41 @@
+{
+  "schema": "EUROPE1890-RUN001-ATTEMPT3-INPUT-IDENTITY-BINDING-1",
+  "artifact_id": "EUROPE1890-RUN001-ATTEMPT3-INPUT-IDENTITY-BINDING",
+  "artifact_version": "1.0.0",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "run_id": "EUROPE1890-ACTUAL-RUN-001",
+  "attempt": 3,
+  "migration_package": {
+    "filename": "ELBA_WORLD_PRIVATE_ACCOUNT_CANONICAL_SIMULATION_HANDOFF_v1.0.zip",
+    "bytes": 80329373,
+    "sha256": "54133b93ee12fcab461f4c816570e041c12141a94b7d50c232f4f5fb51dfaab9"
+  },
+  "attempt3_handoff": {
+    "filename": "ELBA_WORLD_EUROPE_1890_ACTUAL_RUN_001_ATTEMPT_3_WORK_HANDOFF.zip",
+    "sha256": "e13db8eb58e46b5753d8c9b926101304caaebd2273bd51a78b6d661c9b29e094"
+  },
+  "hws_core": {
+    "version": "3.5.0",
+    "status": "FROZEN AUTHORITATIVE CORE",
+    "archive_sha256": "75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af"
+  },
+  "capability_pack": {
+    "version": "1.3.1",
+    "status": "CAMPAIGN_QUALIFIED",
+    "archive_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d"
+  },
+  "day1_launch_package": {
+    "version": "1.0.2",
+    "status": "CURRENT ACCEPTED EXECUTABLE",
+    "archive_sha256": "46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c"
+  },
+  "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+  "execution_identity_canonical_sha256": "c4b2aba4d58b0d89ab06724ede3d5bd2387194c10522cac144dd73eef09d9bcf",
+  "launch_config_file_sha256": "2065414c2b2b23393e8369b422e5503e23a178dd8f551c3162ffd982545a838f",
+  "prelaunch_checkpoint_file_sha256": "f60269a7a3ab045e9b28fb5cd0ea3ae1cdb4ab95ddc829b7effb53deb38204c0",
+  "authoritative_seed_semantic_sha256": "209f9ad86f254624378d1f416394f26fe702f6e4a3bd86ac03c685b80f490620",
+  "launch_authority_file_sha256": "203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a",
+  "attempt3_authorization_file_sha256": "28540993203bdbfebf56fb3bbbbd5affa5f876a8e92065d6fc732de445450227",
+  "sealed_launcher_file_sha256": "092019867a30b3567be0ea2b3d7f474a531beadeaafc54e303b4778a36292159",
+  "identity_validation": "PASS"
+}

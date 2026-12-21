@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://schemas.elba.world/v3/world/resolution-profile.schema.json",
+  "title": "ELBA WORLD V3 Resolution Profile",
+  "type": "object",
+  "required": [
+    "resolution_profile_id",
+    "revision_id",
+    "target_ref",
+    "current_vector",
+    "evidence_ceiling",
+    "causal_floor",
+    "latent_backing_refs",
+    "promotion_rules",
+    "demotion_rules",
+    "minimum_dwell",
+    "promotion_threshold",
+    "demotion_threshold",
+    "retained_invariants",
+    "conservation_rules",
+    "information_loss_budget",
+    "reversibility",
+    "qualification_scope"
+  ],
+  "properties": {
+    "resolution_profile_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "target_ref": {
+      "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+    },
+    "current_vector": {
+      "type": "object",
+      "required": [
+        "temporal",
+        "spatial",
+        "actor",
+        "institutional",
+        "material",
+        "informational",
+        "causal",
+        "observational"
+      ],
+      "properties": {
+        "temporal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spatial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institutional": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material": {
+          "type": "string",
+          "minLength": 1
+        },
+        "informational": {
+          "type": "string",
+          "minLength": 1
+        },
+        "causal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observational": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence_ceiling": {
+      "type": "object",
+      "required": [
+        "temporal",
+        "spatial",
+        "actor",
+        "institutional",
+        "material",
+        "informational",
+        "causal",
+        "observational"
+      ],
+      "properties": {
+        "temporal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spatial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institutional": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material": {
+          "type": "string",
+          "minLength": 1
+        },
+        "informational": {
+          "type": "string",
+          "minLength": 1
+        },
+        "causal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observational": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "causal_floor": {
+      "type": "object",
+      "required": [
+        "temporal",
+        "spatial",
+        "actor",
+        "institutional",
+        "material",
+        "informational",
+        "causal",
+        "observational"
+      ],
+      "properties": {
+        "temporal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "spatial": {
+          "type": "string",
+          "minLength": 1
+        },
+        "actor": {
+          "type": "string",
+          "minLength": 1
+        },
+        "institutional": {
+          "type": "string",
+          "minLength": 1
+        },
+        "material": {
+          "type": "string",
+          "minLength": 1
+        },
+        "informational": {
+          "type": "string",
+          "minLength": 1
+        },
+        "causal": {
+          "type": "string",
+          "minLength": 1
+        },
+        "observational": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "latent_backing_refs": {
+      "type": "array",
+      "items": {
+        "$ref": "https://schemas.elba.world/v3/identity/typed-ref.schema.json"
+      }
+    },
+    "promotion_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "demotion_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "minimum_dwell": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "promotion_threshold": {
+      "type": "number"
+    },
+    "demotion_threshold": {
+      "type": "number"
+    },
+    "retained_invariants": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "conservation_rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "minProperties": 1
+      }
+    },
+    "information_loss_budget": {
+      "type": "object"
+    },
+    "reversibility": {
+      "type": "boolean"
+    },
+    "qualification_scope": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "x-elba-schema-version": "1.0.0",
+  "x-elba-compatibility": {
+    "minimum-reader": "3.0.0",
+    "policy": "same-major"
+  },
+  "x-elba-deprecation": {
+    "deprecated": false,
+    "replacement": null
+  },
+  "x-elba-canonicalization": {
+    "profile": "RFC8785",
+    "content-digest": "SHA-256"
+  }
+}

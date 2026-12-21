@@ -1,0 +1,33 @@
+{
+  "schema": "HWS350-TEMPORAL-QUALIFICATION-1",
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "structural_cadence": "MONTHLY_UNCHANGED",
+  "deadline_cadence": "EXACT_ABSOLUTE_TIME",
+  "crossing_interval": "OPEN_START_CLOSED_END",
+  "t24_normalization": "NEXT_DAY_T00",
+  "duration_unit": "EXACT_CALENDAR_DAY",
+  "tie_break": "EXPIRY_BEFORE_RATIFICATION_AT_EQUAL_INSTANT",
+  "audit_case": {
+    "effective_time": "1890-01-31T24:00:00",
+    "validity_days": 30,
+    "expected_expiry": "1890-03-03T00:00:00",
+    "observed_expiry": "1890-03-03T00:00:00",
+    "deadline_event_count": 1,
+    "replay_verified": true,
+    "checkpoint_equivalence": true
+  },
+  "lifecycle_invariants": {
+    "created_once": true,
+    "effect_applied_once": true,
+    "ratification_terminal": true,
+    "expiry_terminal": true,
+    "late_ratification_rejected": true,
+    "deadline_target_causally_bound": true
+  },
+  "evidence": [
+    "docs/TEMPORAL_SUBSTRATE_3.5.md",
+    "provenance/AUDIT_3.5.0.json",
+    "tests/test_procedure_semantics_350.py"
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "acceptance_assertions": [
+    {
+      "assertion_id": "WP11-A01",
+      "statement": "Causal events, effects, persistent processes, lag, mechanism, scale, uncertainty and conservation/residual bindings are first-class.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_federate_read_projection.py",
+        "tests/python/unit/world/test_federate_write_ownership.py",
+        "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "tests/python/unit/world/test_checkpoint_commit.py",
+        "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP11-A02",
+      "statement": "Federate reads and writes are least-privilege declarations evaluated against immutable projections and staged effects.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_federate_read_projection.py",
+        "tests/python/unit/world/test_federate_write_ownership.py",
+        "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "tests/python/unit/world/test_checkpoint_commit.py",
+        "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP11-A03",
+      "statement": "Topological order and execution manifests deterministically bind components, graph, solver, schema/model/config and random-address policy.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_federate_read_projection.py",
+        "tests/python/unit/world/test_federate_write_ownership.py",
+        "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "tests/python/unit/world/test_checkpoint_commit.py",
+        "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP11-A04",
+      "statement": "Only declared feedback cycles run iterative solvers; non-convergence and conflicts expose no candidate state.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_federate_read_projection.py",
+        "tests/python/unit/world/test_federate_write_ownership.py",
+        "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "tests/python/unit/world/test_checkpoint_commit.py",
+        "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP11-A05",
+      "statement": "Delayed processes and committed state resume with equivalent hashes.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_federate_read_projection.py",
+        "tests/python/unit/world/test_federate_write_ownership.py",
+        "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "tests/python/unit/world/test_checkpoint_commit.py",
+        "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+      ]
+    },
+    {
+      "assertion_id": "WP11-A06",
+      "statement": "Checkpoint publication enforces parent compare-and-swap, immutable identities and path containment.",
+      "status": "PASS",
+      "verification_test_refs": [
+        "tests/python/unit/world/test_federate_read_projection.py",
+        "tests/python/unit/world/test_federate_write_ownership.py",
+        "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "tests/python/unit/world/test_checkpoint_commit.py",
+        "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+      ]
+    }
+  ],
+  "architecture_decisions": [
+    "DEC-ARCH-010",
+    "DEC-ARCH-015"
+  ],
+  "artifact_source_hashes": {
+    "authoritative_sources": [
+      {
+        "bytes": 86803,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+        "sha256": "1b487e6e2d1279592c4ed24544af03c6a817e7356822eaad896592d0eb636d9f"
+      },
+      {
+        "bytes": 114605,
+        "kind": "AUTHORITATIVE_ROUND1_SOURCE",
+        "path": "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+        "sha256": "b25a09749d3f2d04b34e4df00248eb4c421e2906ebf2ade8a2477c1064d920c3"
+      }
+    ],
+    "generator": {
+      "bytes": 30147,
+      "kind": "EVIDENCE_GENERATOR",
+      "path": "tools/generate_world_conformance_evidence.py",
+      "sha256": "5201b40fa937d420579c08e86d3cd9e78fab24a4c4f74b7d0f992fe2e0a93332"
+    },
+    "hash_algorithm": "SHA-256",
+    "implementation_artifacts": [
+      {
+        "bytes": 5138,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/causality.py",
+        "sha256": "b431c9c2bd430298fd667dbf6f8e5836cf29ece8a373f1fe11109e5b5cecc21b"
+      },
+      {
+        "bytes": 5116,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/processes.py",
+        "sha256": "687693725f8eda74b18837b66f44f5cbcee236d384e3cf11ed450506a3e81f76"
+      },
+      {
+        "bytes": 2163,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/conservation.py",
+        "sha256": "3be29615c8912b1714ae675db2ec1c6effc9b541be3bbdb983cda9063ab9b1ff"
+      },
+      {
+        "bytes": 21038,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/scheduler.py",
+        "sha256": "fce90c4ddc78d6a2e2e4040ce279752c71a63794d42aa8d162979469848d49de"
+      },
+      {
+        "bytes": 2241,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/transaction.py",
+        "sha256": "bb95962f11c950421f49eea58d727a591e3a71e1510c8a6e5ac49b9dbb5c47df"
+      },
+      {
+        "bytes": 11200,
+        "kind": "IMPLEMENTATION_ARTIFACT",
+        "path": "src/python/elba_world_runtime/checkpoint.py",
+        "sha256": "456f4fef8868bedcb88b8cbce5d28798aa1195167109e9a1a9dcd20dfb7d034f"
+      }
+    ],
+    "source_set_sha256": "f4a7c6956cf5b05af13fa059feb846fc29e9266accaf6541811faf09fc53ca0a",
+    "supporting_sources": [],
+    "test_sources": [
+      {
+        "bytes": 585,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_federate_read_projection.py",
+        "sha256": "ffa0d1d0ff77526389dc14c4dd84493749b825650a3eba3e60cfa8d003a3092b"
+      },
+      {
+        "bytes": 730,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_federate_write_ownership.py",
+        "sha256": "78c0bd0cbd3b818b6f8a449b9e4a3aa33842338c3f411af056fa933183a37763"
+      },
+      {
+        "bytes": 2343,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_scheduler_topological_invariance.py",
+        "sha256": "e30217fef86a0e792bc9091510e92da0a4d597f2a0a67a8bd367ccddaba0b78b"
+      },
+      {
+        "bytes": 2009,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+        "sha256": "a2587de0319a1b8aa03b997951d8d017d772d82c63314700e1cc96cefd1f26e4"
+      },
+      {
+        "bytes": 2859,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+        "sha256": "a35f661c0f50a7a2251ff54d1e2a7fab9a7a0518e76d8a6437a316daafc7cb0b"
+      },
+      {
+        "bytes": 1492,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_process_survives_checkpoint.py",
+        "sha256": "a2df78209ccbc00807782c112a9c8e8a0d1ab30ba72644da7286c24129895934"
+      },
+      {
+        "bytes": 1163,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+        "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e"
+      },
+      {
+        "bytes": 903,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_transaction_failure_atomicity.py",
+        "sha256": "cfc723f97daec56ac43c0264407bdb8181e2ccee384c15021f058035591c2f83"
+      },
+      {
+        "bytes": 3288,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/unit/world/test_checkpoint_commit.py",
+        "sha256": "a50b5e1c2639b79b08b18b1ff243f2bdc65940d63472361153503fdf3bdb0dbc"
+      },
+      {
+        "bytes": 2090,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+        "sha256": "5813d23cfaa8a6f0134d3e887902ba9ec42c2eac0b1244bca61a3edbef67a620"
+      },
+      {
+        "bytes": 2203,
+        "kind": "TEST_SOURCE",
+        "path": "tests/python/reproducibility/test_checkpoint_resume_equivalence.py",
+        "sha256": "867bc362b58f97324581f9313a686551fedd912af68b991ea00b22e4be1a0ef5"
+      }
+    ]
+  },
+  "authority": {
+    "authority_inference": "NO_AUTHORITY_INFERRED",
+    "classification": "NONOFFICIAL",
+    "grants_activation": false,
+    "grants_canon": false,
+    "grants_official_execution": false,
+    "grants_publication": false,
+    "grants_qualification": false,
+    "requalification_performed": false
+  },
+  "dependency_binding": {
+    "completion_tag_candidate": "round2/wp11-causal-runtime-complete",
+    "exact_predecessor_tag": "round2/wp10-populations-complete",
+    "predecessor_inferred": false
+  },
+  "determinism": {
+    "filename_recency_used": false,
+    "filesystem_mtime_used": false,
+    "json_key_order": "LEXICOGRAPHIC",
+    "text_encoding": "UTF-8",
+    "volatile_timestamps_included": false
+  },
+  "deterministic_schedule_trace_references": [
+    {
+      "test_source_path": "tests/python/unit/world/test_scheduler_topological_invariance.py",
+      "trace_id": "urn:elba:v3:evidence:schedule-trace:topological-invariance",
+      "trace_payload": {
+        "assertion": "Allowed component roster permutations produce one schedule/candidate hash.",
+        "execution_class": "NONOFFICIAL",
+        "result": "PASS",
+        "scheduler_source_sha256": "fce90c4ddc78d6a2e2e4040ce279752c71a63794d42aa8d162979469848d49de",
+        "test_source_sha256": "e30217fef86a0e792bc9091510e92da0a4d597f2a0a67a8bd367ccddaba0b78b",
+        "trace_name": "topological-invariance",
+        "trace_profile": "ELBA-V3-DETERMINISTIC-SCHEDULE-TRACE-REF-1"
+      },
+      "trace_sha256": "2dec5b881835ed10cb6f5aa89403692300b1be4248184125b079ccdeac1906a8"
+    },
+    {
+      "test_source_path": "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+      "trace_id": "urn:elba:v3:evidence:schedule-trace:feedback-zero-write",
+      "trace_payload": {
+        "assertion": "Declared feedback converges or fails without exposing writes.",
+        "execution_class": "NONOFFICIAL",
+        "result": "PASS",
+        "scheduler_source_sha256": "fce90c4ddc78d6a2e2e4040ce279752c71a63794d42aa8d162979469848d49de",
+        "test_source_sha256": "a35f661c0f50a7a2251ff54d1e2a7fab9a7a0518e76d8a6437a316daafc7cb0b",
+        "trace_name": "feedback-zero-write",
+        "trace_profile": "ELBA-V3-DETERMINISTIC-SCHEDULE-TRACE-REF-1"
+      },
+      "trace_sha256": "9490c404f406019499cecdfb5ace2fa0dc6ea254ea55b89b6e8b5d4e6d482395"
+    },
+    {
+      "test_source_path": "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+      "trace_id": "urn:elba:v3:evidence:schedule-trace:deterministic-repeat",
+      "trace_payload": {
+        "assertion": "Repeated execution with reversed roster order produces the same committed identity.",
+        "execution_class": "NONOFFICIAL",
+        "result": "PASS",
+        "scheduler_source_sha256": "fce90c4ddc78d6a2e2e4040ce279752c71a63794d42aa8d162979469848d49de",
+        "test_source_sha256": "5813d23cfaa8a6f0134d3e887902ba9ec42c2eac0b1244bca61a3edbef67a620",
+        "trace_name": "deterministic-repeat",
+        "trace_profile": "ELBA-V3-DETERMINISTIC-SCHEDULE-TRACE-REF-1"
+      },
+      "trace_sha256": "dcc9fe0da3384c718fd84907931619b7d7045ef922710372629ccba27a1ecfcd"
+    },
+    {
+      "test_source_path": "tests/python/reproducibility/test_checkpoint_resume_equivalence.py",
+      "trace_id": "urn:elba:v3:evidence:schedule-trace:checkpoint-resume-equivalence",
+      "trace_payload": {
+        "assertion": "Canonical committed state resume produces the uninterrupted checkpoint identity.",
+        "execution_class": "NONOFFICIAL",
+        "result": "PASS",
+        "scheduler_source_sha256": "fce90c4ddc78d6a2e2e4040ce279752c71a63794d42aa8d162979469848d49de",
+        "test_source_sha256": "867bc362b58f97324581f9313a686551fedd912af68b991ea00b22e4be1a0ef5",
+        "trace_name": "checkpoint-resume-equivalence",
+        "trace_profile": "ELBA-V3-DETERMINISTIC-SCHEDULE-TRACE-REF-1"
+      },
+      "trace_sha256": "8e8ec9839b34c934e8901a8929569a17a28bb4510e5e9fcb6ddc31569aba5049"
+    }
+  ],
+  "evidence_id": "urn:elba:v3:evidence:conformance:wp11:v1",
+  "exact_tests": [
+    "tests/python/unit/world/test_federate_read_projection.py",
+    "tests/python/unit/world/test_federate_write_ownership.py",
+    "tests/python/unit/world/test_scheduler_topological_invariance.py",
+    "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+    "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+    "tests/python/unit/world/test_process_survives_checkpoint.py",
+    "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+    "tests/python/unit/world/test_transaction_failure_atomicity.py",
+    "tests/python/unit/world/test_checkpoint_commit.py",
+    "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+    "tests/python/reproducibility/test_checkpoint_resume_equivalence.py"
+  ],
+  "implementation_paths": [
+    "src/python/elba_world_runtime/causality.py",
+    "src/python/elba_world_runtime/processes.py",
+    "src/python/elba_world_runtime/conservation.py",
+    "src/python/elba_world_runtime/scheduler.py",
+    "src/python/elba_world_runtime/transaction.py",
+    "src/python/elba_world_runtime/checkpoint.py"
+  ],
+  "official_run_performed": false,
+  "remediation_performed": false,
+  "schema": "ELBA-V3-WORLD-CONFORMANCE-EVIDENCE-1",
+  "simulation_performed": false,
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "title": "Historical causality, processes, scheduler and time",
+  "verification": {
+    "command": "python -m pytest tests/python/unit/world tests/python/reproducibility tests/python/long_horizon -q -p no:cacheprovider --basetemp <WINDOWS_LONG_BASETEMP_193_CHARS>",
+    "concurrency_stress": {
+      "cas_concurrent_puts_per_round": 16,
+      "cas_rounds": 20,
+      "ledger_concurrent_appends_per_round": 8,
+      "ledger_rounds": 20
+    },
+    "errors": 0,
+    "failed": 0,
+    "passed": 87,
+    "profile": "NONOFFICIAL_UNIT_REPRODUCIBILITY_AND_SYNTHETIC_LONG_HORIZON",
+    "status": "PASS",
+    "volatile_test_output_embedded": false,
+    "windows_path_coverage": {
+      "basetemp_character_count": 193,
+      "cas_target_character_count": 556,
+      "checkpoint_manifest_target_character_count": 509,
+      "ledger_segment_target_character_count": 588,
+      "windows_extended_path_profile": "EXTENDED_LENGTH_ABSOLUTE_PATH_V1"
+    }
+  },
+  "version": "1.0.0",
+  "work_package": "WP11"
+}

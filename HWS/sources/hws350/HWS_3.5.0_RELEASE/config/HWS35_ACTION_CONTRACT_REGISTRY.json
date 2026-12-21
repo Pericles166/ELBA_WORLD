@@ -1,0 +1,41 @@
+{
+  "action_scopes": {
+    "accept_separate_peace": "foreign_policy",
+    "accept_settlement": "foreign_policy",
+    "arm": "force",
+    "armistice": "force",
+    "austerity": "budget",
+    "challenge": "legislation",
+    "conciliate": "foreign_policy",
+    "convene_peace_conference": "foreign_policy",
+    "deescalate": "force",
+    "deter": "foreign_policy",
+    "hold": "agenda",
+    "intervene": "force",
+    "invoke_alliance": "foreign_policy",
+    "issue_ultimatum": "foreign_policy",
+    "mediate": "foreign_policy",
+    "mobilize": "force",
+    "negotiate": "agenda",
+    "offer_separate_peace": "foreign_policy",
+    "open_hostilities": "force",
+    "organize": "agenda",
+    "pressure_government": "administration",
+    "ratify_temporary_authorization": "legislation",
+    "ratify_treaty": "legislation",
+    "reform": "legislation",
+    "repress": "administration",
+    "sign_treaty": "foreign_policy",
+    "stimulate": "budget"
+  },
+  "execution_stages": [
+    "proposed",
+    "authorized",
+    "executed",
+    "effect_applied",
+    "failed"
+  ],
+  "model_version": "3.5.0",
+  "registry_sha256": "4003ca64205fe4da04c1825d8ff016f6e715cc03b2b48580556fb7d3075603c1",
+  "schema": "HWS35-ACTION-CONTRACT-REGISTRY-1"
+}

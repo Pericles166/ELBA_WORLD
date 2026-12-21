@@ -1,0 +1,44 @@
+{
+  "activation_authorized": false,
+  "authority_effect": "NONE",
+  "complete_source_root_sha256": "881a6746d510d63e4da23bb7485c03b47baa0790824f48bbb5760c42ea4f5245",
+  "dependency_root_sha256": "4e52785354f9fb2bf76408f9cdce2a60950ab6b47d29d9ce630acb9b1ad21a92",
+  "environment_identity_sha256": "c7dead9b77f9fe5f05f4b7690a764341b361c12db66fb1afa3feb76d69ca3762",
+  "packages": [
+    {
+      "kind": "PYTHON_WHEEL",
+      "member_root_sha256": "1d06befb2f717f989fcd755b731ff0d49a858c89dbad297aea0330235d9e2709",
+      "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/elba_world_v3-3.0.0-py3-none-any.whl",
+      "sha256": "9a15516cd608b82cacf5143a99d47dde881b76697c0270b6b2c0479900da0841",
+      "size": 315230
+    },
+    {
+      "candidate_id": "elba-control-center-v3-6f829b99c9fbdcff143bb066c9893daac9b27566df0bb76ef927eddec135f401",
+      "kind": "CONTROL_CENTER_GUI_COMPONENT",
+      "path": "runtime/scratch/wp19-release-inputs/d21d3bf7c6939d798bfa348d29ace3d4018c819d/control-center-candidate.zip",
+      "sha256": "83e67cf852ff3dce48d055b31ec108d3e4ce6193f1777deff675cacc94782159",
+      "size": 85061051
+    },
+    {
+      "kind": "MIGRATION_COMPATIBILITY_COMPONENT",
+      "path": "runtime/scratch/wp19-release/d21d3bf7c693/ELBA_WORLD_V3_MIGRATION_3.0.0.zip",
+      "sha256": "5d73f921878397dad01c4c5b42128b942b524cc7e4468df07d361f1338ecd64b",
+      "size": 95772
+    },
+    {
+      "kind": "ROLLBACK_COMPONENT",
+      "member_root_sha256": "b79745e2b36a1f281ee4d1c105806abad3eb0b08c910bff05a9751f64b206729",
+      "path": "runtime/scratch/wp19-release/d21d3bf7c693/ELBA_WORLD_V3_ROLLBACK_3.0.0.zip",
+      "sha256": "4fe31f4c071c6ec8ca24253a1c18981122c5beb390d50296a3a6431f89fea7b3",
+      "size": 3715
+    }
+  ],
+  "release_signing_status": "NOT_AVAILABLE",
+  "schema": "ELBA-V3-WP19-PACKAGE-MANIFEST-1",
+  "source_subject": {
+    "commit": "d21d3bf7c6939d798bfa348d29ace3d4018c819d",
+    "commit_timestamp": "2026-09-05T03:42:45Z",
+    "tree": "d5277d4bc376d0d7676dcc7847701aeb089b7cac"
+  },
+  "status": "PASS_COMPONENT_PACKAGES_BOUND"
+}

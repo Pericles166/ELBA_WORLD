@@ -1,0 +1,41 @@
+{
+  "bytes": 26888910,
+  "canonical_state_sha256": "57630f0e8781274d8b34e1d5c0796ebcd8236dc727ee7e60aee28f552ed4b32b",
+  "content_sha256": "948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+  "copy": {
+    "destination": "runtime/scratch/protected-imports/latest-actual-state/948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19",
+    "performed": true,
+    "tracked": false
+  },
+  "files": [
+    {
+      "bytes": 26888910,
+      "path": "EUROPE1890_DAY1_POST_BATCH_STATE.json",
+      "sha256": "948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19"
+    }
+  ],
+  "kind": "file",
+  "license": {
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only.",
+    "status": "UNKNOWN"
+  },
+  "manifest": null,
+  "provenance": {
+    "import_tool": "tools/import_protected_artifacts.py@1.0.0",
+    "round1_authority": [
+      "../ROUND_1/ELBA_WORLD_V3_FINAL_ENGINEERING_SPECIFICATION_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_V3_ROUND2_IMPLEMENTATION_BLUEPRINT_v1.0.md",
+      "../ROUND_1/ELBA_WORLD_ROUND1_ENGINEERING_HANDOFF_v1.0.md"
+    ],
+    "subject_set": "migrations/import-manifests/import-subjects.json",
+    "subject_set_sha256": "cb10019d077eafaa8c2a4e2740c712ff9346726da844458eda127dfa9eed2316",
+    "verified_at_utc": "2026-08-25T08:00:41.279645Z",
+    "workspace_git_commit": "00db3ccf62fa5f2504d1c91cfb1d2621174aeee8"
+  },
+  "role": "legacy Actual state",
+  "schema": "ELBA-V3-IMPORTED-DEPENDENCY-RECORD-1",
+  "source": "D:\\ELBA_WORLD\\HWS\\official_runs\\hwsctl\\ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06\\output\\EUROPE1890_DAY1_POST_BATCH_STATE.json",
+  "source_relative": "HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06/output/EUROPE1890_DAY1_POST_BATCH_STATE.json",
+  "subject_id": "latest-actual-state",
+  "version": "1.0.0"
+}

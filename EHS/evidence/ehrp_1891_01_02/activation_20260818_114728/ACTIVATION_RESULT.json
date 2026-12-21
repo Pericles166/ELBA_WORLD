@@ -1,0 +1,24 @@
+{
+  "schema": "ELBA-EHRP-ACTIVATION-RESULT-1",
+  "classification": "PASS_EHRP_1891_01_02_INSTALLED_AND_HWS_NONINTERFERENCE_VERIFIED",
+  "release_sha256": "84b77e87ed84d060b22972db50e498282599575b46f48972859ef37e1b87e235",
+  "path": "D:\\ELBA_WORLD\\EHS\\research\\pilots\\evidence_horizon\\1891-01_02\\v1.0.0",
+  "pre_hws_identity": {
+    "boundary": "1891-02-28T24:00:00",
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  },
+  "post_hws_identity": {
+    "boundary": "1891-02-28T24:00:00",
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  },
+  "policy_tests": "10/10 PASS",
+  "canon_modified": false,
+  "simulation_invocations": 0,
+  "march_authorized": false,
+  "march_executed": false,
+  "general_history_triggered": false
+}

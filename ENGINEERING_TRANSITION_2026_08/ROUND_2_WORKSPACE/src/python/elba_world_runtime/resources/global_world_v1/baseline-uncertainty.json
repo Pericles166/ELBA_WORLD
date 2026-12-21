@@ -1,0 +1,34 @@
+{
+  "uncertainty_context_id": "urn:elba:uncertainty:global-world-v1",
+  "version": "1.0.0",
+  "carriers": [
+    {
+      "id": "global-coverage-structural",
+      "type": "STRUCTURAL",
+      "representation": "narrative-limit",
+      "parameters": {
+        "known": "Coverage provides causal presence, not uniform historical detail"
+      }
+    },
+    {
+      "id": "aggregate-boundary-model-form",
+      "type": "MODEL_FORM",
+      "representation": "set",
+      "parameters": {
+        "classes": [
+          "AGGREGATE",
+          "LATENT",
+          "EXOGENOUS"
+        ]
+      }
+    },
+    {
+      "id": "semantic-category-uncertainty",
+      "type": "SEMANTIC",
+      "representation": "categorical",
+      "parameters": {
+        "rule": "No default actor self-description"
+      }
+    }
+  ]
+}

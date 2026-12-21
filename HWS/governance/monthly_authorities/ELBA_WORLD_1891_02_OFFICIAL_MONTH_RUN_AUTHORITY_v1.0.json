@@ -1,0 +1,49 @@
+{
+  "schema": "ELBA-WORLD-OFFICIAL-MONTH-RUN-AUTHORITY-1",
+  "status": "ACTIVE_SINGLE_USE_SCOPED_RUN_AUTHORITY",
+  "authority_id": "ELBA_WORLD_1891_02_OFFICIAL_MONTH_RUN_AUTHORITY_v1_0",
+  "project": "ELBA_WORLD_EUROPE_1890",
+  "issuer": "MAIN_GOVERNANCE",
+  "issuer_basis": "PROJECT_AUTHOR_STANDING_DELEGATION",
+  "standing_delegation_sha256": "46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6",
+  "continuation_qualification_sha256": "0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f",
+  "job_id": "ELBA1890_1891_02_OFFICIAL_RUN_001",
+  "operation": "OFFICIAL_MONTH_RUN",
+  "target_month": "1891-02",
+  "start_boundary": "1891-01-31T24:00:00",
+  "hard_stop_boundary": "1891-02-28T24:00:00",
+  "input_checkpoint_sha256": "882b2473a6ce3fff21b7fbc1feb0c9613439ea95eaee519ea56a4eaf244f72af",
+  "input_checkpoint_payload_sha256": "928c734eff5623e16cd73c37b617e27db55026eb9355cc0e040c148d76c0c717",
+  "canonical_head_authority": {
+    "path": "governance/ELBA_WORLD_JANUARY_1891_FREEZE_GATE_PROJECT_AUTHOR_DECISION_v1.0.json",
+    "sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859"
+  },
+  "months": 1,
+  "automatic_retry": false,
+  "reroll": false,
+  "outcome_selection": false,
+  "canon_authority": false,
+  "self_granted": false,
+  "project_author_direct_signature_required": false,
+  "qualified_execution_profile_id": "EUROPE1890_WINDOWS_EXECUTION_PROFILE_V1",
+  "controller_version": "1.1.0",
+  "formal_output_status": "VALID_ACTUAL_OUTPUT_PENDING_FREEZE_GATE",
+  "issued_at_utc": "2026-08-17T14:21:09Z",
+  "governance_bindings": {
+    "official_mode_policy_qualification_sha256": "babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75",
+    "clean_production_environment_qualification_sha256": "17d7d84b92b5aebe7c2c753257b1ba354a1df6700df95c916ddf503286990e19",
+    "hws_localization_completion_sha256": "ba8dcd53e4303039ab015e1d98b07380197a3e904bffb2c6cf1c0a3a0edafc23"
+  },
+  "scope_notes": {
+    "authorizes_only": "February 1891 single official month from the frozen January full postbatch checkpoint",
+    "does_not_authorize": [
+      "March 1891 or later",
+      "automatic future execution",
+      "automatic retry",
+      "reroll or alternate realization",
+      "outcome selection",
+      "Canon self-grant",
+      "modification of January Canon or raw Run001"
+    ]
+  }
+}

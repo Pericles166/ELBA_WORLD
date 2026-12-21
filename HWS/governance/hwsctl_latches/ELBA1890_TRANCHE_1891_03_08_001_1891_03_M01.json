@@ -1,0 +1,18 @@
+{
+  "schema": "HWSCTL-ONE-SHOT-LATCH-1",
+  "job_id": "ELBA1890_TRANCHE_1891_03_08_001_1891_03_M01",
+  "status": "TERMINAL_STOP",
+  "armed_at_utc": "2026-08-18T05:50:53.121645Z",
+  "automatic_retry": false,
+  "invocation_limit": 1,
+  "invocation_count": 1,
+  "execution_kind": "OFFICIAL_MONTH_RUN",
+  "qualification_mode": false,
+  "qualification_run_label": null,
+  "official_project_tick_increment": 1,
+  "canon_authority": false,
+  "invoked_at_utc": "2026-08-18T05:50:53.141004Z",
+  "exit_code": 0,
+  "completed_at_utc": "2026-08-18T05:53:39.654416Z",
+  "classification": "PASS"
+}

@@ -1,0 +1,1170 @@
+{
+  "architecture_conformance_sha256": "0eed385dd4eb66aa6e2e598c556984b8dca2be267997b67d1c8c6aae755a41e6",
+  "complete_implementation_source_root_sha256": "6c7adc43bd2e3f3a1294e04001173caf0877468f25ee59fed00aeed8f44ab1a0",
+  "complete_python_test_source_artifacts": [
+    {
+      "bytes": 54,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/conformance/__init__.py",
+      "sha256": "f2be9592c95491e8f7309bd0501121d8aa3314fe456d4413c621c60fa5ac4cd3"
+    },
+    {
+      "bytes": 45366,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/conformance/test_architecture_conformance_runner.py",
+      "sha256": "74558040dca94599ff6f16879e30e75c547fbd422e8419cf68f5477bbb2765bf"
+    },
+    {
+      "bytes": 6507,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/conformance/test_evidence_index_closure.py",
+      "sha256": "6c75b84c906b010bd5d2aa0c929cf6bb2a81b591aab929a817b92923a2907ef6"
+    },
+    {
+      "bytes": 13631,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/conformance/test_long_horizon_semantics_and_archive.py",
+      "sha256": "c21acf66b5dbec2457c921b2a48cd1bf20f2c0bf6bd927a7a8831ae927cdcf72"
+    },
+    {
+      "bytes": 7165,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/conformance/test_required_named_conformance.py",
+      "sha256": "6d1f87c32b15ff62f2c4deeaeee639108ffb8ea27bc7cf954acdfa1035497f30"
+    },
+    {
+      "bytes": 1424,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_command_result_write_plan_contract.py",
+      "sha256": "408df155dbe9fa5c068047225faf48abae107325713a74852e900ddaacd96cdc"
+    },
+    {
+      "bytes": 3340,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_cross_language_contract_examples.py",
+      "sha256": "be3b693bb55817a4f52fdc620ff4bc6d1ad854ec9f9eef9570670f77fe6013c9"
+    },
+    {
+      "bytes": 3496,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_dependency_lock_identity.py",
+      "sha256": "71c311bf3584c6001042118a76e8f58e3f990ba0c3b13107c068fc179cf3659c"
+    },
+    {
+      "bytes": 8386,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_error_catalog_authority.py",
+      "sha256": "26381cddad3e565c59f9fb6c61acd2bb30e3752e6bfa151c1fe994bbf437c347"
+    },
+    {
+      "bytes": 1796,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_invalid_fixtures.py",
+      "sha256": "285a29565e08b3149c2a31a006ea7a84582d9a09140290da4c7ecf1a7c63f607"
+    },
+    {
+      "bytes": 13469,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_schema_catalog.py",
+      "sha256": "0c0a428bc6e817b5cb54fc44feb8720ec45f3c7b042e08bbc51ce44918e2c223"
+    },
+    {
+      "bytes": 829,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/contract/test_valid_fixtures.py",
+      "sha256": "4a81708eb80b645760b2494a3cd991f86e6dbdbf2fff13b6686f85714a13c1ae"
+    },
+    {
+      "bytes": 49018,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/integration/ehs/test_governed_historiography_path.py",
+      "sha256": "49c6db34f0eef9f8fe05c7e24e00653b0a43d43064f783071b7520abb33290da"
+    },
+    {
+      "bytes": 4701,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/integration/gui_command_signature_probe.py",
+      "sha256": "6ebad1964d88063226db47097493c2883bf2babe454a7a3560082791b144b086"
+    },
+    {
+      "bytes": 20565,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/integration/test_control_plane_end_to_end.py",
+      "sha256": "d2bb7bd16bc1ae903ea0484fde916371c2303aee14434f368502dba365102063"
+    },
+    {
+      "bytes": 12929,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/integration/test_gui_protocol_end_to_end.py",
+      "sha256": "fc458a50ca70bbff9b1f609b7b4a4e6fc6132869b36f58c1b8816de77a72f4d5"
+    },
+    {
+      "bytes": 28752,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/integration/test_wp17_nonofficial_e2e_contract.py",
+      "sha256": "e0a5cbb819fca3c0408a440de3bd4e4d51c2c5369afaba6b1a3cb860cb9b2576"
+    },
+    {
+      "bytes": 60,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/long_horizon/__init__.py",
+      "sha256": "c1e7902c0cf0019e47d31b2c286713c83c48dc706d98722d82703fc5330dd8f3"
+    },
+    {
+      "bytes": 3196,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/long_horizon/test_century_entity_ecology.py",
+      "sha256": "e4e51aac98f6916ad26890bdb29f82c81b6d762ba725e1f58793380f9a0b0188"
+    },
+    {
+      "bytes": 4222,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/long_horizon/test_century_process_and_archive_continuity.py",
+      "sha256": "46c236e993b63ddbbe74d25d420fb788c94adad8032640f24a42139136a75e77"
+    },
+    {
+      "bytes": 2197,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/long_horizon/test_century_resolution_transitions.py",
+      "sha256": "547a4796e3d9290555c27442bbd443b03a96d15fad2c7a9daa94f4e724df4a01"
+    },
+    {
+      "bytes": 906,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_ehs_v1_import.py",
+      "sha256": "d98ef971353a61e0aeec6121d8a4c3198da630a3ebf8d93bca9b4bb14924ab26"
+    },
+    {
+      "bytes": 1205,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_europe1890_mapping_completeness.py",
+      "sha256": "e4f232a188f2863fe2efe0c4d4716fccf6c162dc3f7d1c44feca398945c71af1"
+    },
+    {
+      "bytes": 897,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_europe1890_path_preservation.py",
+      "sha256": "444fc7c50a597a3bacb6fe676454703e6a1ed9db5cd2e780d8b29d50599d25df"
+    },
+    {
+      "bytes": 2545,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_hws35_adapter_boundary.py",
+      "sha256": "0b0bb5b79e7759e94654fd0f78584e9ff15e710e69742379b0c1bb0748dd6f9b"
+    },
+    {
+      "bytes": 859,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_legacy_projection_equivalence.py",
+      "sha256": "422565fc43962bb5988f472e3c441cb8643a8d1c5ca1465fa8f8c06645f2793f"
+    },
+    {
+      "bytes": 1336,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_migration_forward_and_rollback.py",
+      "sha256": "e4988a60ad98ac9bfdc2f6d2a173ba49e964529d6d1291d3c731574331f8cf72"
+    },
+    {
+      "bytes": 4011,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_protected_source_hashes.py",
+      "sha256": "a1d210a955c757a7d86c8e974b707d551b591b1b239eabaa0e077fbffe093a0b"
+    },
+    {
+      "bytes": 2969,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/migration/test_v3_migration.py",
+      "sha256": "43e7aecededa18ab29015c110e36243f3253051623469c6d49531b8a56071df9"
+    },
+    {
+      "bytes": 71,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/reproducibility/__init__.py",
+      "sha256": "76036a073852f00768d26ad74168f42ca70846a7c99ae15e19aea49ef90d3c9e"
+    },
+    {
+      "bytes": 2203,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/reproducibility/test_checkpoint_resume_equivalence.py",
+      "sha256": "867bc362b58f97324581f9313a686551fedd912af68b991ea00b22e4be1a0ef5"
+    },
+    {
+      "bytes": 1040,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/reproducibility/test_legacy_replay_regression.py",
+      "sha256": "68697e70e93a9c5abb8b74e57b841c90819e49d1ad2d168db806d59072348860"
+    },
+    {
+      "bytes": 2090,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/reproducibility/test_v3_deterministic_repeat.py",
+      "sha256": "5813d23cfaa8a6f0134d3e887902ba9ec42c2eac0b1244bca61a3edbef67a620"
+    },
+    {
+      "bytes": 32,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/__init__.py",
+      "sha256": "f3646b9992f94c2ae7c49150bdf0b6bb8c4d40b06b1f5addff9338b6300dd252"
+    },
+    {
+      "bytes": 870,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/_admission.py",
+      "sha256": "1b07d0d158c3bcc2b6d3417a7ef8b3991f6b90a411f42b36aa63fc4bbfb46d92"
+    },
+    {
+      "bytes": 10510,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_authority_bound_gateway_routing.py",
+      "sha256": "b87628d3bba835f8243a1740e47542da3ac893aeaf2f8e73d89e402b476876c6"
+    },
+    {
+      "bytes": 15969,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_canon_command_processor_commit.py",
+      "sha256": "8e542cfd291b4c0fc227582d9b08c63316403b1e15970d5f1c96ccb353aa9934"
+    },
+    {
+      "bytes": 798,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_canon_exact_binding.py",
+      "sha256": "7e34ba8f7ed7213678277fbe3d560039b689fbb2d0fca599232bac2289eb49d7"
+    },
+    {
+      "bytes": 946,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_canon_package_trust_mutation_zero_writes.py",
+      "sha256": "b64a93206dac6128aeee24545837b8a71cbf055ba89b4f24049933db6fba3719"
+    },
+    {
+      "bytes": 3949,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_canon_proposals_audit.py",
+      "sha256": "dbe2bf210d2a690415e5614ffaaff99d25767f2e28803a073cf6ae58e27b39d2"
+    },
+    {
+      "bytes": 2149,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_command_result_write_plan_contract.py",
+      "sha256": "465e4f4707f91a682e14415afe4ba218b2633c7b338e6337b2d27c6ffd1ec88f"
+    },
+    {
+      "bytes": 19196,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_command_security_and_durability.py",
+      "sha256": "0e5cb48be57c49d80ea5c8662d085433e3d8bd9c4375b7fd65e502f19819cc08"
+    },
+    {
+      "bytes": 450,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_default_deny_commands.py",
+      "sha256": "9cfed015d158b13f5c636bbb4067443a350de8a5c375c3955431a648b46dc4f8"
+    },
+    {
+      "bytes": 2021,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_doctor_source_drift.py",
+      "sha256": "92bbafc5a7fbfb2f06c5a7b65d3fb8e40c90cf80b1dc6da7c15287ba3c86c31c"
+    },
+    {
+      "bytes": 809,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_ehs_unavailable_does_not_block_run.py",
+      "sha256": "cd75b083d3e9cea9adadb3ff2de12f5b3129c6691fed9aafe7349b769a98a9cb"
+    },
+    {
+      "bytes": 592,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_nonexecution_profile_does_not_block_run.py",
+      "sha256": "5484f1e5da8b9af988bc4e02c50e0f23d6aa8b6aa9ef0b894a4c7f951702b63f"
+    },
+    {
+      "bytes": 321,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_operations_gate_binding.py",
+      "sha256": "cfd6e6aef08534889431adb9ba733adcdd7dd576da3a3969f6084010b39d2693"
+    },
+    {
+      "bytes": 1059,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_present_state_independent_clocks.py",
+      "sha256": "39b6793fda2afca606a46bf25f4415b65766ded1951017d38792d505b0961873"
+    },
+    {
+      "bytes": 1017,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_proposal_gateway_kind_isolation.py",
+      "sha256": "a9258c1fd3863daf7759c7afa15733d6901647780116eae80cf660fa9459823e"
+    },
+    {
+      "bytes": 3194,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_protocol.py",
+      "sha256": "60a0e63c270050d824d88276b3e737b2132d6870b4868884174e7b1ba796705f"
+    },
+    {
+      "bytes": 1900,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_protocol_framing.py",
+      "sha256": "83954e5dc12c4bdab29ab28f5407abdf7f43219efa538a60575aca40dab1c614"
+    },
+    {
+      "bytes": 6728,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_route_catalog_completeness.py",
+      "sha256": "fd32d59bc09106fcca5d6f6afce6ac6b6967ac80cb76c0e6e41d7d9646dddc7f"
+    },
+    {
+      "bytes": 578,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_stale_declaration_detection.py",
+      "sha256": "f8001732bf3becae9bcfad2a8dc0535cdfcb22aceccb12cb94a0beb5d6c095d3"
+    },
+    {
+      "bytes": 1578,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_state_root_containment.py",
+      "sha256": "9b3d070c5889336a2d3d74f30b34dd7d896598c648d95884df92a9ca0d9f79c2"
+    },
+    {
+      "bytes": 3324,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_status_authority_boundaries.py",
+      "sha256": "769d91fd3e730abaf32d798b5fc1dedcdac24c48332ada6f42015eb4a8ef7efa"
+    },
+    {
+      "bytes": 5154,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_successor_admission_verified_registry.py",
+      "sha256": "0bda87216ffcb4c3b49d33725bbf4d6eda7afc8b0b6519d09407408d28a9c0f0"
+    },
+    {
+      "bytes": 292,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_successor_tranche_admission_excludes_ehs.py",
+      "sha256": "b1319e7a5adbc4bfaa97bf2222edc74339f2ec03daa3da052f3700c7ba27c6f0"
+    },
+    {
+      "bytes": 4085,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_typed_ehs_gateway.py",
+      "sha256": "0b7e16d766e69d7bc07c0a183cbef90ef3e8321db58c73e6938933df2af04af1"
+    },
+    {
+      "bytes": 1501,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_valid_ed25519_envelope.py",
+      "sha256": "c9897997169666aa5a729e1895629176977bcb47ff4ad248580866530bd51030"
+    },
+    {
+      "bytes": 677,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/control/test_write_boundary.py",
+      "sha256": "17b385adcdd2373a288d874196535a13342655c92754d2e2b725f1d012c8bd7e"
+    },
+    {
+      "bytes": 52,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/__init__.py",
+      "sha256": "a6cd2221d5b0691172a1d1e6cac2eb49f31ce74414c989e55f0922bdeef7a1a1"
+    },
+    {
+      "bytes": 5539,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/fixtures.py",
+      "sha256": "d5872164f3e2d012081aa458bafa29b1be8df5ccf2a19dad4e6048f7cac582a1"
+    },
+    {
+      "bytes": 17039,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_agent_model_tool_provenance.py",
+      "sha256": "22618a2ed87db005f050998ed990e2fad4cb73fefd1ece01398060203eebf401"
+    },
+    {
+      "bytes": 12206,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_canonical_contract_boundary.py",
+      "sha256": "962bbe4155da56a6cd90f4429e6f042fca2878bbcf194a7679a518e609522c54"
+    },
+    {
+      "bytes": 2887,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_canonical_observation_reader.py",
+      "sha256": "758d9604e7c149ee628281438749f7aff050fb119eb8b4d32e837677f5f1dd7a"
+    },
+    {
+      "bytes": 2675,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_claim_content_binding.py",
+      "sha256": "2d58e1e5a40def8e4cb80ac09db67c2f9ec5b30da121ac76c43e587d435a70d8"
+    },
+    {
+      "bytes": 3704,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_claim_policy_language.py",
+      "sha256": "e18b463d01e272d15afe28db52d2711c6f5490adff074692ef277ce1ae8a3704"
+    },
+    {
+      "bytes": 8000,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_command_canonical_boundary.py",
+      "sha256": "5f9c7219798aee3422c3fb8281afc5eebeccb731f259dd2307466b839aa18956"
+    },
+    {
+      "bytes": 16641,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_complete_workflow.py",
+      "sha256": "da3dc591a146fc8e176c91526b358b2a159e63157f83fff655b18ff6cca561bf"
+    },
+    {
+      "bytes": 5601,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_dependency_staleness_propagation.py",
+      "sha256": "ac615365764e342ce29853c24dcc662a0f7923c75ad23b36c01bef8af1556d40"
+    },
+    {
+      "bytes": 1095,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_ehs_cannot_control_simulation.py",
+      "sha256": "9eebe0415c6125ad6d885d59cdb878c7d7aa7b570d96eee84f79de615bd018c7"
+    },
+    {
+      "bytes": 2632,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_ehs_permissions_default_deny.py",
+      "sha256": "827b9baeca54e094360a3458f0c9b76c4e16fb9cae29effa573c6fe334964692"
+    },
+    {
+      "bytes": 764,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_ehs_static_dependency_has_no_hws_adapter.py",
+      "sha256": "8c9e6db9c5218f738a146aa256ed63e8da19b3444293f6b0f5c9810be2263af3"
+    },
+    {
+      "bytes": 1764,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_evidence_admission.py",
+      "sha256": "05b6a35619adeae31c704b76a1bb7f94b13c56dfc4ec2b9e734a18a89423e448"
+    },
+    {
+      "bytes": 3719,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_explanation_counterfactual.py",
+      "sha256": "2fa4b94be22f580b3c718e7d89a277fc28b8be60a3cfc2cd9fdfc02440498b0a"
+    },
+    {
+      "bytes": 5175,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_harm_review_gate.py",
+      "sha256": "39ff61aa094f4e9284925b2aa3ab54b17e1cf1ec6b1f4f4b7801a40338d60d7d"
+    },
+    {
+      "bytes": 1985,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_immutable_submission.py",
+      "sha256": "e61f67bbe95187c77f9916154714105208f7bd7742b7510d0ac8cc7e7c1ea77f"
+    },
+    {
+      "bytes": 1334,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_query_staleness.py",
+      "sha256": "90905bbc5b2952be0ac7a1b6f64f237bd05e0cda0e09cf3d312a98148ebb7e50"
+    },
+    {
+      "bytes": 1243,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_research_question_lifecycle.py",
+      "sha256": "a8c8d35ea29ed366b3b5eff6fc7fce3d8fdea283bf769a7ac2dfa585b4b2b031"
+    },
+    {
+      "bytes": 4918,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_revision_supersession.py",
+      "sha256": "35f7e95d26ce72dc2117291df2a53d0034f0904f75570f4cae1372d5e5589893"
+    },
+    {
+      "bytes": 983,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_shared_contract_canonicalization.py",
+      "sha256": "75181476a26a2100565e3bd6c9e8a71ac5838bb606e59c8f22b080097958f322"
+    },
+    {
+      "bytes": 3261,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_source_observation_boundary.py",
+      "sha256": "5f60beb99cfb1018148235bafc89d98f3a41f6f25010a1f31844c322651c80ee"
+    },
+    {
+      "bytes": 3290,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_structural_reviewer_independence.py",
+      "sha256": "dcf9509a2b810d29dd48e61a1b299ca4533d3ac3190f1ef0e07079ff161ce2ac"
+    },
+    {
+      "bytes": 1,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/__init__.py",
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    {
+      "bytes": 911,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/helpers.py",
+      "sha256": "ac6d4208706e362ced233c5af059448fc20d91bc2d25e74b911e1e59396ee271"
+    },
+    {
+      "bytes": 2549,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_actor_constraints_and_future_leakage.py",
+      "sha256": "8488faf9dc2f6634eb3889eabf836abb5c1094e21d380d6fe7bd2033979ba06b"
+    },
+    {
+      "bytes": 1347,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_actor_memory_affects_decision.py",
+      "sha256": "06ae6127eac934fa7da3807d6de4d5566b3ffd260e717aa86a6ffc41ee407ab5"
+    },
+    {
+      "bytes": 490,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_actor_truth_access_denied.py",
+      "sha256": "8e546f2a16b94674140cf6a3387a561eedbd94f5b4acb95e7549270d43af76c5"
+    },
+    {
+      "bytes": 1133,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_actual_rerun_nonreplacement.py",
+      "sha256": "c2504fb8491390a0c36a25d73abf1051646d840b602d31d129e8304ab173b0e6"
+    },
+    {
+      "bytes": 3520,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_authority_signature_time_and_delegation.py",
+      "sha256": "936ad9b5b8f1cf75074dded9b480b2adc192729392ee9ef31f1d95f7f4da3536"
+    },
+    {
+      "bytes": 2521,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_authority_supersession_resolution.py",
+      "sha256": "c2acbe6b723d81c347f4242c6162a4153617ebe22130408ee7b77194afbbf1f5"
+    },
+    {
+      "bytes": 2578,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_branch_identity_and_lane_isolation.py",
+      "sha256": "16e9727960027db5511b564941a2de3a4d8473c40afe75d55f0c7d26653d41df"
+    },
+    {
+      "bytes": 1596,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_canonical_json_and_signature_vectors.py",
+      "sha256": "945088e45d0df28129178d26587aed90f7277e4980b70e0dc7f38ebe8027a00d"
+    },
+    {
+      "bytes": 3288,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_checkpoint_commit.py",
+      "sha256": "a50b5e1c2639b79b08b18b1ff243f2bdc65940d63472361153503fdf3bdb0dbc"
+    },
+    {
+      "bytes": 1163,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_conservation_and_residual_accounts.py",
+      "sha256": "b203d8bca35518c2b2e1b305c8f40639da22a7bb96b5a67c1c39ade8188a711e"
+    },
+    {
+      "bytes": 4965,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+      "sha256": "0d1dd0a3cb7411d3492a6966d99ef76de0a29f2bbde801d92f8f0b0bb2ed582b"
+    },
+    {
+      "bytes": 585,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_federate_read_projection.py",
+      "sha256": "ffa0d1d0ff77526389dc14c4dd84493749b825650a3eba3e60cfa8d003a3092b"
+    },
+    {
+      "bytes": 730,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_federate_write_ownership.py",
+      "sha256": "78c0bd0cbd3b818b6f8a449b9e4a3aa33842338c3f411af056fa933183a37763"
+    },
+    {
+      "bytes": 2859,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_feedback_nonconvergence_rollback.py",
+      "sha256": "a35f661c0f50a7a2251ff54d1e2a7fab9a7a0518e76d8a6437a316daafc7cb0b"
+    },
+    {
+      "bytes": 1116,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_global_boundary_no_silent_zero.py",
+      "sha256": "16d899d8bf57e06727126ebb1bd71cce26eaefaead21aed2ac1dc653c09c2d37"
+    },
+    {
+      "bytes": 1116,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_global_domain_coverage_manifest.py",
+      "sha256": "4ba1f778e9a9c325549e63a1571be50f21a60e9925f808ac8811a44506190359"
+    },
+    {
+      "bytes": 958,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_global_reciprocal_boundary_effects.py",
+      "sha256": "1e985deb2aa196359480d9ff58cb79877a3900607f94cfb27fc70d6a4dbb428c"
+    },
+    {
+      "bytes": 1264,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_harm_responsibility_uncertainty.py",
+      "sha256": "2a6724fd617734a422d4961bebbf08dc9102696ab03793fe7b988da01dafa214"
+    },
+    {
+      "bytes": 897,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_lineage_and_inheritance_balance.py",
+      "sha256": "0f3ab8bbc821c9d2ccf33a3ae5779831d61b9dfd8afe57241b140c40c3b9557b"
+    },
+    {
+      "bytes": 747,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_multiclock_nonconflation.py",
+      "sha256": "e93d1f746d94ae5bfb88f9450b4d2c2604c092bacba28f579726e45104ac8ea5"
+    },
+    {
+      "bytes": 1177,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+      "sha256": "09a71be5ac50f924bff45f02cbcbcf5c25aa040f47d2ebaf45a039032ad1db0f"
+    },
+    {
+      "bytes": 778,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_perception_information_cutoff.py",
+      "sha256": "a1823240911b74948c0a2a3049c1f5a816e0dc245e5d79a4f2e1d654814bc5aa"
+    },
+    {
+      "bytes": 2751,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_political_transition_cross_facet_consistency.py",
+      "sha256": "47e14a20c1f226ddc976dfd71629bdfa5c6a197b04f98e6e835f91fe6f601514"
+    },
+    {
+      "bytes": 2464,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_population_identity_semantics.py",
+      "sha256": "5e5f558f168a7a705ad26f6c7dbee078a4bd07686f1c05e24c163ec5f55c999b"
+    },
+    {
+      "bytes": 1492,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_process_survives_checkpoint.py",
+      "sha256": "a2df78209ccbc00807782c112a9c8e8a0d1ab30ba72644da7286c24129895934"
+    },
+    {
+      "bytes": 1170,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_qualification_nontransitivity.py",
+      "sha256": "33518eb139380934e0cd5f09b7502c5d2ba8827f6263bddf39cdb0a42391c7cb"
+    },
+    {
+      "bytes": 1368,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_resolution_evidence_ceiling.py",
+      "sha256": "5affb1f4c4ee4a0985a96164d5b892c58b6167595a23390142d700361cc706a6"
+    },
+    {
+      "bytes": 853,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_resolution_hysteresis.py",
+      "sha256": "39e9e124e26895b87ea1b681b3fe7e7c928052f0cd2e396df6d233fca952d87c"
+    },
+    {
+      "bytes": 1663,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_resolution_roundtrip_and_loss_ledger.py",
+      "sha256": "82fa14754ece7b44fb33e1a447fc5d647ec781e03e8ef83975bdfae05b9e61d9"
+    },
+    {
+      "bytes": 1530,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+      "sha256": "7f13389800ce4b9f0d47ad23af9151c71a29fc3c7b47a8397d62a67ec333d925"
+    },
+    {
+      "bytes": 1003,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_runtime_cli.py",
+      "sha256": "ac96f5f6f72122c982f1614fb950ffa88f87fb06586127a08a4f082adb9f2851"
+    },
+    {
+      "bytes": 2009,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_scheduler_execution_manifest_binding.py",
+      "sha256": "a2587de0319a1b8aa03b997951d8d017d772d82c63314700e1cc96cefd1f26e4"
+    },
+    {
+      "bytes": 2343,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_scheduler_topological_invariance.py",
+      "sha256": "e30217fef86a0e792bc9091510e92da0a4d597f2a0a67a8bd367ccddaba0b78b"
+    },
+    {
+      "bytes": 9186,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_source_observation_evidence_chain.py",
+      "sha256": "7ed41bfb23cc558b41da6a33b7d9fcd0adae5344c961526e2ba676b687fd14fc"
+    },
+    {
+      "bytes": 3191,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_source_suppression_and_access.py",
+      "sha256": "76cecb418bd6a64eaa7c05c5e8278b3723574d35765e5e639a6eaaa301a75538"
+    },
+    {
+      "bytes": 1486,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_stale_declaration_resolution.py",
+      "sha256": "6748e7dfb5f303d5388c288ebe579f479ce017532001a50e6917f39486c24701"
+    },
+    {
+      "bytes": 4197,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_storage_append_only.py",
+      "sha256": "9f2fbee37b35906d2ff48a6af3226efce1c8148f285a3d985d7cdb878f09fa00"
+    },
+    {
+      "bytes": 903,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_transaction_failure_atomicity.py",
+      "sha256": "cfc723f97daec56ac43c0264407bdb8181e2ccee384c15021f058035591c2f83"
+    },
+    {
+      "bytes": 7317,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_uncertainty_and_path_dependence.py",
+      "sha256": "6ed9dcba0efb8710aa712a357764db16b31a149b2e1c03343e28a3923cd6031c"
+    },
+    {
+      "bytes": 1166,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_unknown_zero_absent_semantics.py",
+      "sha256": "9d51330467e939b66f200a93e1785b93173d3bb10cb0d3ea45226bbcba8610db"
+    },
+    {
+      "bytes": 921,
+      "kind": "COMPLETE_PYTHON_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_world_state_referential_closure.py",
+      "sha256": "6ad352b566b807f2acf1785b248f4d053fbd36fdb619bb53908dedd3442baf0c"
+    }
+  ],
+  "complete_python_test_source_root_sha256": "5903d227184f362845d0d1cc4bef05967963ef481425522acd9bfc149a42ca88",
+  "deterministic_replay_test_refs": [
+    "tests/python/reproducibility/test_legacy_replay_regression.py::test_hash_bound_legacy_fixture_replay_is_deterministic_and_nonofficial",
+    "tests/python/unit/world/test_rng_address_stability_under_roster_change.py::test_rng_address_stability_under_roster_change",
+    "tests/python/unit/world/test_process_survives_checkpoint.py::test_process_survives_checkpoint"
+  ],
+  "dotnet_test_execution": {
+    "assertions_passed": 291,
+    "command": "dotnet run --project <EACH_OF_FOUR_CONTROL_CENTER_TEST_HARNESSES> --configuration Release --no-restore --no-launch-profile",
+    "completion_markers": [
+      "UNIT TEST HARNESS PASSED",
+      "CONTRACT TEST HARNESS PASSED",
+      "ACCESSIBILITY TEST HARNESS PASSED",
+      "INTEGRATION TEST HARNESS PASSED"
+    ],
+    "harnesses_failed": 0,
+    "harnesses_passed": 4,
+    "projects": [
+      "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ElbaWorld.ControlCenter.UnitTests.csproj",
+      "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/ElbaWorld.ControlCenter.ContractTests.csproj",
+      "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/ElbaWorld.ControlCenter.AccessibilityTests.csproj",
+      "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ElbaWorld.ControlCenter.IntegrationTests.csproj"
+    ],
+    "status": "PASS"
+  },
+  "dotnet_test_source_artifacts": [
+    {
+      "bytes": 1079,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "Directory.Build.props",
+      "sha256": "e31845d01d07447544a9452ba9ab3ff9d58b7f5655bba4695895fcbb45cba2bd"
+    },
+    {
+      "bytes": 3201,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/ElbaWorld.ControlCenter.sln",
+      "sha256": "e7b71699f780175eb90c913db11b27d926bb1748eca7989176cb2df33e45e559"
+    },
+    {
+      "bytes": 4156,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/AccessibilityTests.cs",
+      "sha256": "caef3ab7ac380b0234957e2c52ece62930f1808dbf1c4d3087751da56b42a55e"
+    },
+    {
+      "bytes": 639,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/ElbaWorld.ControlCenter.AccessibilityTests.csproj",
+      "sha256": "0e0af7cf8abc9dfdee18fb44d07cbee9769f7ff6685a1401fb761942049590ef"
+    },
+    {
+      "bytes": 149,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/packages.lock.json",
+      "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+    },
+    {
+      "bytes": 1998,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.AccessibilityTests/Program.cs",
+      "sha256": "a7bc3744df62594cf0e332a88735548bdb2670bb123cdf9bfca1ae0b68b4282d"
+    },
+    {
+      "bytes": 6533,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/CommandIntentContractTests.cs",
+      "sha256": "4cef2788143d3a13083189fd5ebb2a872930e957f142a719da789e44e6a545c8"
+    },
+    {
+      "bytes": 634,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/ElbaWorld.ControlCenter.ContractTests.csproj",
+      "sha256": "ee81979fa3b41483e48edc081bf5a5af35e6280debba00b0d03740d587b4bac7"
+    },
+    {
+      "bytes": 2243,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/GeneratedContractTests.cs",
+      "sha256": "26772d548e356afb34efa779b89fa2633e8edd3764ef7a08cfac123e89fb9251"
+    },
+    {
+      "bytes": 54,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/GlobalUsings.cs",
+      "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+    },
+    {
+      "bytes": 12017,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/PackagedBootstrapSecurityTests.cs",
+      "sha256": "e37177b00739db02b51d189f781298252ff2e609850ec5ba839f2cf08caae278"
+    },
+    {
+      "bytes": 149,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/packages.lock.json",
+      "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+    },
+    {
+      "bytes": 1820,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/Program.cs",
+      "sha256": "d890b938893e589ef2385ec6f9b42e5194c653a8ddb3101f811b1db2db963ed9"
+    },
+    {
+      "bytes": 8525,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.ContractTests/TransportProtocolTests.cs",
+      "sha256": "9475825a5d8ffb101331e541630e58a41916ec19fc1abe4ee74f3dabb089fa71"
+    },
+    {
+      "bytes": 2854,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/CommandBrokerFixture.cs",
+      "sha256": "7065b44558a6a8ba1227f66044814899d6846ebbdd8f521eb13366dc8be335f7"
+    },
+    {
+      "bytes": 7437,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/CommandSignatureIntegrationTests.cs",
+      "sha256": "6d4e7355205ab559ea9a7ec8a74dccbeb676ff80b6f2a8ca361ab20a4374f4db"
+    },
+    {
+      "bytes": 441,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ControlPlaneIntegrationTests.cs",
+      "sha256": "b75bf692b0b8f5808003b283ec598dc31b6ed696a7dce9901d8b3d00302a5fe2"
+    },
+    {
+      "bytes": 637,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/ElbaWorld.ControlCenter.IntegrationTests.csproj",
+      "sha256": "12e267a2216b6975388763e8c0c91432e778857a146706d5a49ee7414529a05e"
+    },
+    {
+      "bytes": 54,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/GlobalUsings.cs",
+      "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+    },
+    {
+      "bytes": 4193,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/LifecycleIntegrationTests.cs",
+      "sha256": "3fe5bfb7c606bd8266082eca7be247831b729aa31c49471df4567850ade42ab4"
+    },
+    {
+      "bytes": 149,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/packages.lock.json",
+      "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+    },
+    {
+      "bytes": 11577,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.IntegrationTests/Program.cs",
+      "sha256": "866441a54d09a29516831abc821398857862cdf4ea332472283de63b7a2fa35c"
+    },
+    {
+      "bytes": 437,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CanonBindingTests.cs",
+      "sha256": "8d50752c40eb4aff6d7a50ad464b065172db3ba47e78fd593415e92fd39c2f23"
+    },
+    {
+      "bytes": 412,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CommandGateTests.cs",
+      "sha256": "e2b9a4aed858129e971ebc29f21415a2fd25356d21e7f6d8ece2db5a67d16eef"
+    },
+    {
+      "bytes": 19675,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/CommandWorkflowTests.cs",
+      "sha256": "852ffdab355bc3e1b5f0ca966d11b6590af32fbb52f05f456e7b6ad3784ef6d9"
+    },
+    {
+      "bytes": 630,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ElbaWorld.ControlCenter.UnitTests.csproj",
+      "sha256": "bceacee934aed3f15f054cf01e881fca41e2452dd81fb7a40fd2f4e92c97432f"
+    },
+    {
+      "bytes": 12102,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/FunctionalGuiWorkflowTests.cs",
+      "sha256": "71bc3275ee208618d354fa01b0129222b897031ebac980e4a25251a989c2e140"
+    },
+    {
+      "bytes": 54,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/GlobalUsings.cs",
+      "sha256": "faf3b94f0af46164b9ffddabd1e651e9d73ff764bbf4d3b03c5b61ea46385428"
+    },
+    {
+      "bytes": 488,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/LaneSeparationTests.cs",
+      "sha256": "d5d3a0dc0cd327dcd6fe0cbc52242d5a60be305ce2c59483d55ace08770a93d7"
+    },
+    {
+      "bytes": 149,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/packages.lock.json",
+      "sha256": "d231e86f28672c801e4fb93d627d1381811909171993091aef086288aa84f5ae"
+    },
+    {
+      "bytes": 1964,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/Program.cs",
+      "sha256": "a99ecf14bcc39f91f32829a000ad45df545641784af9e62619c47d7dbfcd49d6"
+    },
+    {
+      "bytes": 402,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/StatusPresentationTests.cs",
+      "sha256": "91b6ada8fa66b98694f4577e5846eb013385662a629d0a81745de1786deb8365"
+    },
+    {
+      "bytes": 1714,
+      "kind": "COMPLETE_DOTNET_TEST_SOURCE",
+      "path": "src/dotnet/ElbaWorld.ControlCenter/tests/ElbaWorld.ControlCenter.UnitTests/ViewModelStateTests.cs",
+      "sha256": "dfbd797b1fe36f5daf26a847f7dadcf241bac4734ffa583493e529ed6f42e5f1"
+    }
+  ],
+  "dotnet_test_source_root_sha256": "5624be28b8641ca1c0437bbf1083c57e8fc95cd752a6fc12383c8a06eba601b7",
+  "explicit_horizons_years": [
+    10,
+    50,
+    101
+  ],
+  "long_horizon_dimension_coverage": {
+    "archives": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_archived_schema_objects_at_10_50_100_years_remain_readable_and_rollback_selects_parent"
+    ],
+    "entity_ecology": [
+      "tests/python/conformance/test_required_named_conformance.py::test_long_horizon_entity_ecology_10y_50y_100y"
+    ],
+    "formation": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_formation_succession_and_stale_product_at_10_50_101_year_horizons"
+    ],
+    "migrations": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_archived_schema_objects_at_10_50_100_years_remain_readable_and_rollback_selects_parent",
+      "tests/python/migration/test_migration_forward_and_rollback.py::test_forward_migration_is_repeatable_and_rollback_selects_immutable_parent"
+    ],
+    "process_persistence": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_process_persistence_at_10_50_100_years_preserves_delayed_transition_identity"
+    ],
+    "resolution": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_resolution_transitions_at_10_50_100_years_preserve_floor_ceiling_and_loss_debt"
+    ],
+    "semantic_change": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_semantic_revisions_at_10_50_100_years_preserve_mapping_and_perspective"
+    ],
+    "split_merge_dissolution": [
+      "tests/python/conformance/test_required_named_conformance.py::test_long_horizon_entity_ecology_10y_50y_100y"
+    ],
+    "stale_products": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_formation_succession_and_stale_product_at_10_50_101_year_horizons"
+    ],
+    "succession": [
+      "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_formation_succession_and_stale_product_at_10_50_101_year_horizons"
+    ]
+  },
+  "long_horizon_test_refs": [
+    "tests/python/conformance/test_required_named_conformance.py::test_long_horizon_entity_ecology_10y_50y_100y",
+    "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_semantic_revisions_at_10_50_100_years_preserve_mapping_and_perspective",
+    "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_process_persistence_at_10_50_100_years_preserves_delayed_transition_identity",
+    "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_resolution_transitions_at_10_50_100_years_preserve_floor_ceiling_and_loss_debt",
+    "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_archived_schema_objects_at_10_50_100_years_remain_readable_and_rollback_selects_parent",
+    "tests/python/conformance/test_long_horizon_semantics_and_archive.py::test_formation_succession_and_stale_product_at_10_50_101_year_horizons",
+    "tests/python/long_horizon/test_century_entity_ecology.py::test_century_entity_ecology_retains_identity_and_balanced_lineage",
+    "tests/python/long_horizon/test_century_process_and_archive_continuity.py::test_century_process_queue_and_committed_trace_archive_remain_continuous",
+    "tests/python/long_horizon/test_century_resolution_transitions.py::test_century_resolution_transitions_preserve_floor_ceiling_and_loss_history",
+    "tests/python/unit/world/test_entity_lifecycle_atomicity.py::test_entity_lifecycle_atomicity",
+    "tests/python/unit/world/test_office_succession_actor_rebinding.py::test_office_succession_actor_rebinding",
+    "tests/python/unit/ehs/test_dependency_staleness_propagation.py::test_changed_evidence_marks_claim_stale_and_product_suspended_transitively",
+    "tests/python/unit/ehs/test_dependency_staleness_propagation.py::test_nonmaterial_decision_does_not_propagate",
+    "tests/python/unit/ehs/test_revision_supersession.py::test_store_requires_exact_predecessor_and_preserves_old_revision",
+    "tests/python/unit/ehs/test_revision_supersession.py::test_revision_record_binds_successor_without_mutating_predecessor",
+    "tests/python/unit/ehs/test_revision_supersession.py::test_sqlite_ledger_rehydrates_typed_objects_after_restart",
+    "tests/python/migration/test_migration_forward_and_rollback.py::test_forward_migration_is_repeatable_and_rollback_selects_immutable_parent"
+  ],
+  "mapped_test_execution": {
+    "additional_exact_test_count": 6,
+    "command": "python -m pytest <ALL_PYTHON_TEST_FAMILIES> -q -p no:cacheprovider --basetemp <WP18_TEMP> --junitxml <WP18_TEMP>/junit.xml",
+    "errors": 0,
+    "failed": 0,
+    "mapped_selector_count": 87,
+    "passed": 347,
+    "required_canonical_test_count": 51,
+    "skipped": 0,
+    "status": "PASS",
+    "supplemental_execution_selector_count": 14,
+    "test_paths": [
+      "tests/python/conformance",
+      "tests/python/contract",
+      "tests/python/integration",
+      "tests/python/long_horizon",
+      "tests/python/migration",
+      "tests/python/reproducibility",
+      "tests/python/unit"
+    ],
+    "total_exact_selector_count": 95
+  },
+  "platform_boundary_test_refs": [
+    "tests/python/unit/world/test_storage_append_only.py::test_storage_atomic_operations_support_windows_extended_length_paths",
+    "tests/python/unit/world/test_checkpoint_commit.py::test_checkpoint_atomic_commit_supports_windows_extended_length_paths",
+    "tests/python/unit/world/test_storage_append_only.py::test_cas_concurrent_publication_never_replaces_addressed_content"
+  ],
+  "qualification_candidate_index_sha256": "ea594c02c3fe73e5aba348e5b8a93fcb85eee6ca8cb0f0e81bbd1c4a75520758",
+  "rom_stress_claim_boundary": "ENGINEERING_CONFORMANCE_ONLY_NOT_HISTORICAL_TRAJECTORY_TRUTH_OR_CALIBRATED_PROBABILITY",
+  "schema": "ELBA-V3-WP18-REPRODUCIBILITY-EVIDENCE-1",
+  "status": "PASS_NONOFFICIAL_REPRODUCIBILITY_CONFORMANCE",
+  "test_source_artifacts": [
+    {
+      "bytes": 13631,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/conformance/test_long_horizon_semantics_and_archive.py",
+      "sha256": "c21acf66b5dbec2457c921b2a48cd1bf20f2c0bf6bd927a7a8831ae927cdcf72"
+    },
+    {
+      "bytes": 7165,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/conformance/test_required_named_conformance.py",
+      "sha256": "6d1f87c32b15ff62f2c4deeaeee639108ffb8ea27bc7cf954acdfa1035497f30"
+    },
+    {
+      "bytes": 3196,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/long_horizon/test_century_entity_ecology.py",
+      "sha256": "e4e51aac98f6916ad26890bdb29f82c81b6d762ba725e1f58793380f9a0b0188"
+    },
+    {
+      "bytes": 4222,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/long_horizon/test_century_process_and_archive_continuity.py",
+      "sha256": "46c236e993b63ddbbe74d25d420fb788c94adad8032640f24a42139136a75e77"
+    },
+    {
+      "bytes": 2197,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/long_horizon/test_century_resolution_transitions.py",
+      "sha256": "547a4796e3d9290555c27442bbd443b03a96d15fad2c7a9daa94f4e724df4a01"
+    },
+    {
+      "bytes": 1336,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/migration/test_migration_forward_and_rollback.py",
+      "sha256": "e4988a60ad98ac9bfdc2f6d2a173ba49e964529d6d1291d3c731574331f8cf72"
+    },
+    {
+      "bytes": 1040,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/reproducibility/test_legacy_replay_regression.py",
+      "sha256": "68697e70e93a9c5abb8b74e57b841c90819e49d1ad2d168db806d59072348860"
+    },
+    {
+      "bytes": 5601,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_dependency_staleness_propagation.py",
+      "sha256": "ac615365764e342ce29853c24dcc662a0f7923c75ad23b36c01bef8af1556d40"
+    },
+    {
+      "bytes": 4918,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/ehs/test_revision_supersession.py",
+      "sha256": "35f7e95d26ce72dc2117291df2a53d0034f0904f75570f4cae1372d5e5589893"
+    },
+    {
+      "bytes": 3288,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_checkpoint_commit.py",
+      "sha256": "a50b5e1c2639b79b08b18b1ff243f2bdc65940d63472361153503fdf3bdb0dbc"
+    },
+    {
+      "bytes": 4965,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_entity_lifecycle_atomicity.py",
+      "sha256": "0d1dd0a3cb7411d3492a6966d99ef76de0a29f2bbde801d92f8f0b0bb2ed582b"
+    },
+    {
+      "bytes": 1177,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_office_succession_actor_rebinding.py",
+      "sha256": "09a71be5ac50f924bff45f02cbcbcf5c25aa040f47d2ebaf45a039032ad1db0f"
+    },
+    {
+      "bytes": 1492,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_process_survives_checkpoint.py",
+      "sha256": "a2df78209ccbc00807782c112a9c8e8a0d1ab30ba72644da7286c24129895934"
+    },
+    {
+      "bytes": 1530,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_rng_address_stability_under_roster_change.py",
+      "sha256": "7f13389800ce4b9f0d47ad23af9151c71a29fc3c7b47a8397d62a67ec333d925"
+    },
+    {
+      "bytes": 4197,
+      "kind": "REPRODUCIBILITY_TEST_SOURCE",
+      "path": "tests/python/unit/world/test_storage_append_only.py",
+      "sha256": "9f2fbee37b35906d2ff48a6af3226efce1c8148f285a3d985d7cdb878f09fa00"
+    }
+  ],
+  "version": "1.0.0",
+  "wp19_release_handoff_sha256": "26f7e8429443895a94d6049dd35797b5232ebcb3b4fef2f22a24c18327752451"
+}

@@ -1,0 +1,246 @@
+{
+  "actual_effect": "NONE",
+  "all_nonexecution_variants_same_binding": true,
+  "authority_effect": "NONE",
+  "canon_effect": "NONE",
+  "content_binding": {
+    "algorithm": "SHA-256/RFC8785",
+    "payload_sha256": "ca5d792ab5571c56a1f2baec6de9fba197fb2be039242bbc2fe3b95918b217ab"
+  },
+  "each_unresolved_execution_binding_denies": {
+    "branch": {
+      "decision": "DENY",
+      "reason_keys": [
+        "BRANCH_EVIDENCE_UNRESOLVED"
+      ]
+    },
+    "controller_runtime": {
+      "decision": "DENY",
+      "reason_keys": [
+        "CONTROLLER_RUNTIME_EVIDENCE_UNRESOLVED"
+      ]
+    },
+    "execution_authority": {
+      "decision": "DENY",
+      "reason_keys": [
+        "EXECUTION_AUTHORITY_EVIDENCE_UNRESOLVED"
+      ]
+    },
+    "input_checkpoint": {
+      "decision": "DENY",
+      "reason_keys": [
+        "INPUT_CHECKPOINT_EVIDENCE_UNRESOLVED"
+      ]
+    },
+    "run_profile": {
+      "decision": "DENY",
+      "reason_keys": [
+        "RUN_PROFILE_EVIDENCE_UNRESOLVED"
+      ]
+    },
+    "simulation_qualification": {
+      "decision": "DENY",
+      "reason_keys": [
+        "SIMULATION_QUALIFICATION_EVIDENCE_UNRESOLVED"
+      ]
+    }
+  },
+  "ehs_grant_effect": "NONE",
+  "ehs_veto_effect": "NONE",
+  "evidence_kind": "WP15_CONTROL_PLANE_INTEGRATION_HARDENING",
+  "nonexecution_profile_gate": {
+    "reason_keys": [
+      "NON_EXECUTION_PROFILE_INFORMATIONAL:Causal Model:FAILED",
+      "NON_EXECUTION_PROFILE_INFORMATIONAL:EHS:MISSING",
+      "NON_EXECUTION_PROFILE_INFORMATIONAL:Historical World:SUSPENDED",
+      "NON_EXECUTION_PROFILE_INFORMATIONAL:Historiographical Product:EXPIRED"
+    ],
+    "simulation_progression_allowed": true
+  },
+  "official_execution_effect": "NONE",
+  "predecessor": {
+    "commit": "0e76b39ad6f93a1f51bd203f3d79816c02898247",
+    "tag": "round2/wp15-control-plane-complete"
+  },
+  "qualification_effect": "NONE",
+  "release_date_context": "2026-08-25",
+  "remediation_effect": "NONE",
+  "required_bindings": [
+    "execution_authority",
+    "controller_runtime",
+    "simulation_qualification",
+    "branch",
+    "run_profile",
+    "input_checkpoint"
+  ],
+  "schema": "ELBA-V3-WP15-SUCCESSOR-TRANCHE-ADMISSION-EVIDENCE-1",
+  "source_file_count": 119,
+  "source_manifest_sha256": "189e9ae6e5db1e6faf9321697d571ea2e09bfd911e0c6eedd5922da6bfb6ccf6",
+  "status": "PASS_NONOFFICIAL_CONFORMANCE",
+  "successor_patch_binding": {
+    "commit_binding": "ANNOTATED_TAG_BINDS_POST_COMMIT_TREE",
+    "kind": "SOURCE_MANIFEST_CONTENT_ROOT",
+    "required_checkpoint_tag": "round2/wp15-control-plane-integration-hardened",
+    "source_manifest_sha256": "189e9ae6e5db1e6faf9321697d571ea2e09bfd911e0c6eedd5922da6bfb6ccf6"
+  },
+  "supersedes": {
+    "artifact_paths": [
+      "evidence/conformance/control-command-permission-matrix.json",
+      "evidence/conformance/control-plane-authority.json",
+      "evidence/conformance/control-rejection-receipts.json",
+      "evidence/conformance/legacy-tranche-hash-projection.json",
+      "evidence/conformance/successor-tranche-admission.json"
+    ],
+    "preserved_at_tag": {
+      "commit": "0e76b39ad6f93a1f51bd203f3d79816c02898247",
+      "tag": "round2/wp15-control-plane-complete"
+    },
+    "work_package": "WP15"
+  },
+  "test_attestation": {
+    "measured_matrix": [
+      {
+        "command": "python -m pytest tests/python/unit/control tests/python/integration/test_control_plane_end_to_end.py -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 68,
+        "skipped": 0,
+        "suite": "WP15_1_OWNED_CONTROL_AND_SERVER_INTEGRATION"
+      },
+      {
+        "command": "python -m pytest tests/python/unit -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 213,
+        "skipped": 0,
+        "suite": "COMPLETE_PYTHON_UNIT_REGRESSION"
+      },
+      {
+        "command": "python -m pytest tests/python/contract -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 27,
+        "skipped": 0,
+        "suite": "COMPLETE_PYTHON_CONTRACT_REGRESSION"
+      },
+      {
+        "command": "python -m pytest tests/python/integration/test_control_plane_end_to_end.py -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 4,
+        "skipped": 0,
+        "suite": "CONTROL_SERVER_INTEGRATION"
+      },
+      {
+        "command": "python -m pytest tests/python/unit/control/test_command_result_write_plan_contract.py tests/python/contract/test_command_result_write_plan_contract.py -q",
+        "deselected": 0,
+        "failed": 0,
+        "passed": 6,
+        "skipped": 0,
+        "suite": "COMMAND_RESULT_SCHEMA_AND_RUNTIME"
+      }
+    ],
+    "official_run_executed": false,
+    "requalification_performed": false,
+    "simulation_executed": false,
+    "status": "PASS",
+    "suite_counts_overlap": true,
+    "total_passed": 68,
+    "total_passed_semantics": "PRIMARY_OWNED_SUITE_NONADDITIVE"
+  },
+  "valid_admission_refs": {
+    "branch": {
+      "artifact_path_hint": null,
+      "object_id": "urn:elba:successor-admission:branch:f38c764c8aa00b6578f4254a4dc6d9b50f88fa926e270ea7859bd1b707cd8662",
+      "ref_type": "object",
+      "revision_id": "1",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "d8f91a9af0a7b9f14de1dd3e821f92a78349214e4e65245682ae13dbfdbfd4fa",
+      "valid_time": null
+    },
+    "controller_runtime": {
+      "artifact_path_hint": null,
+      "object_id": "urn:elba:successor-admission:controller_runtime:5e7fb93d47b9d33f390e8be4c284ae8d6369caef7624cff4ec684d6976d1bfd9",
+      "ref_type": "object",
+      "revision_id": "1",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "1bbb5912b6718decf247200f779beda1b56197cfe401dd367e931c3c853f2d44",
+      "valid_time": null
+    },
+    "execution_authority": {
+      "artifact_path_hint": null,
+      "object_id": "urn:elba:successor-admission:execution_authority:8567f754ada91cdbe2c3cb96af66497a470da8efa5eeb65f552112ebd521da33",
+      "ref_type": "object",
+      "revision_id": "1",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "c686af175462d079cfe98506fc3e4d73cde4e803042792edf9297acda4e32189",
+      "valid_time": null
+    },
+    "input_checkpoint": {
+      "artifact_path_hint": null,
+      "object_id": "urn:elba:successor-admission:input_checkpoint:e0b192cba725c5d2f19dc0f36423a43b1d464e39cad801d22f0b25afbbc3f03b",
+      "ref_type": "object",
+      "revision_id": "1",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "c9624756b49a2d7ad423c525e72ad266d07b87d09558819b9a0ced4b2858f801",
+      "valid_time": null
+    },
+    "run_profile": {
+      "artifact_path_hint": null,
+      "object_id": "urn:elba:successor-admission:run_profile:1fc6b6ef981a045fac512f5bd7d636daed07d90f46d9e2c7ba6932d5bfe5217b",
+      "ref_type": "object",
+      "revision_id": "1",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "33763859b632d9fae8fc3c9e42ef704a70f31597991c3000dbbb94a17ad561f6",
+      "valid_time": null
+    },
+    "simulation_qualification": {
+      "artifact_path_hint": null,
+      "object_id": "urn:elba:successor-admission:simulation_qualification:067be484731474c574d0afaac98a0bfb31c7cfac8f7ce052e2c73408ba55253d",
+      "ref_type": "object",
+      "revision_id": "1",
+      "schema_sha256": null,
+      "selector": null,
+      "sha256": "93399f4e3f9d93ba2046fdf600662c72631410ea3cc02db52a279248e58df479",
+      "valid_time": null
+    }
+  },
+  "variant_results": {
+    "absent": {
+      "binding_sha256": "29409b4c6918feb15cd646ed43e67365ef2b0396ecc5211f83e80b5b30333be8",
+      "decision": "ALLOW",
+      "ignored_non_execution_inputs": []
+    },
+    "hash_different": {
+      "binding_sha256": "29409b4c6918feb15cd646ed43e67365ef2b0396ecc5211f83e80b5b30333be8",
+      "decision": "ALLOW",
+      "ignored_non_execution_inputs": [
+        "EHS",
+        "PUBLICATION",
+        "SOURCE_ECOLOGY"
+      ]
+    },
+    "stale": {
+      "binding_sha256": "29409b4c6918feb15cd646ed43e67365ef2b0396ecc5211f83e80b5b30333be8",
+      "decision": "ALLOW",
+      "ignored_non_execution_inputs": [
+        "EHS",
+        "SOURCE_ECOLOGY"
+      ]
+    },
+    "unavailable": {
+      "binding_sha256": "29409b4c6918feb15cd646ed43e67365ef2b0396ecc5211f83e80b5b30333be8",
+      "decision": "ALLOW",
+      "ignored_non_execution_inputs": [
+        "EHS",
+        "SOURCE_ECOLOGY"
+      ]
+    }
+  },
+  "work_package": "WP15.1"
+}

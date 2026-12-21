@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws33_scenario_manifest.schema.json",
+  "title": "HWS 3.3 Scenario Manifest",
+  "type": "object",
+  "required": [
+    "schema", "model_version", "state_schema", "start_time", "months",
+    "country_names", "canonical_anchor_sha256", "initial_structural_state_sha256",
+    "initial_actor_state_sha256", "scenario_source_sha256", "datasets", "boundary",
+    "scenario_id"
+  ],
+  "properties": {
+    "schema": {"const": "HWS33-SCENARIO-MANIFEST-1"},
+    "model_version": {"const": "3.3.0"},
+    "state_schema": {"const": "HWS-STATE-3.2"},
+    "start_time": {"type": "string", "minLength": 1},
+    "months": {"type": "integer", "minimum": 0},
+    "country_names": {
+      "type": "array", "minItems": 1, "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "canonical_anchor_sha256": {"$ref": "#/$defs/sha256"},
+    "initial_structural_state_sha256": {"$ref": "#/$defs/sha256"},
+    "initial_actor_state_sha256": {"$ref": "#/$defs/sha256"},
+    "scenario_source_sha256": {"$ref": "#/$defs/sha256"},
+    "datasets": {"type": "array", "items": {"$ref": "#/$defs/descriptor"}},
+    "boundary": {"type": "object"},
+    "scenario_id": {"$ref": "#/$defs/sha256"}
+  },
+  "$defs": {
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "descriptor": {
+      "type": "object", "required": ["id", "sha256"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    }
+  },
+  "additionalProperties": false
+}

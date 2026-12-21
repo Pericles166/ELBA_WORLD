@@ -1,0 +1,28 @@
+{
+  "schema": "ELBA-EHS-LOCAL-ACTIVATION-RESULT-1",
+  "classification": "PASS_EHS_V1_INSTALLED_AND_HWS_NONINTERFERENCE_VERIFIED",
+  "ehs_version": "1.0.0",
+  "release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+  "installation_path": "D:\\ELBA_WORLD\\EHS\\v1.0.0",
+  "current_pointer": "D:\\ELBA_WORLD\\EHS\\current.json",
+  "pre_hws_identity": {
+    "boundary": "1891-02-28T24:00:00",
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  },
+  "post_hws_identity": {
+    "boundary": "1891-02-28T24:00:00",
+    "event_count": 44,
+    "final_state_sha256": "1d42dfa03a1b3ad4ae3b260723c72232706a182337017c7e6527e4f7b29d81ab",
+    "final_event_sha256": "a6d8de27e81b1e933a6ae585c0fc4b00a264c2c6497ff7993bc7f893e339269c"
+  },
+  "hws_core": "3.5.0_UNCHANGED",
+  "capability_pack": "v1.3.1_UNCHANGED",
+  "canon_modified": false,
+  "simulation_invocations_by_installer": 0,
+  "march_1891_authorized": false,
+  "march_1891_executed": false,
+  "future_outcomes_inspected": false,
+  "policy_tests": "5/5 PASS"
+}

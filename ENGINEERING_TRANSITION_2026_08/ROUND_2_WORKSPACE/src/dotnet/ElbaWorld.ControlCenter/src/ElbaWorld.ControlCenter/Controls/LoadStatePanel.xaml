@@ -1,0 +1,7 @@
+<UserControl x:Class="ElbaWorld.ControlCenter.Controls.LoadStatePanel" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Border Padding="6"><StackPanel>
+    <TextBlock Text="{Binding LoadState, StringFormat=Load state: {0}}" AutomationProperties.Name="Current page load state" AutomationProperties.LiveSetting="Polite"/>
+    <TextBlock Text="{Binding RawStatus, StringFormat=Source status: {0}}"/>
+    <TextBlock Text="{Binding SnapshotAsOf, StringFormat=Snapshot as-of: {0:O}}"/>
+  </StackPanel></Border>
+</UserControl>

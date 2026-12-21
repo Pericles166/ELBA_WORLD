@@ -1,0 +1,48 @@
+{
+  "schema": "ELBA-V3-IMPORT-SUBJECT-SET-1",
+  "version": "1.0.0",
+  "source_root": "D:\\ELBA_WORLD",
+  "license_default": {
+    "status": "UNKNOWN",
+    "reason": "No standalone license artifact is asserted by the Round-1 authority package; retain as controlled project-internal evidence only."
+  },
+  "subjects": [
+    {"id":"hws-3.5-release","kind":"file","path":"HWS/authoritative/sealed/HWS_3.5.0_RELEASE.zip","sha256":"75a1eb96b2d0f3443e969dd1689abb960b4f925bcc16d34c99e41340c3f723af","role":"sealed legacy release"},
+    {"id":"hws-3.5-wheel","kind":"file","path":"HWS/sources/hws350/HWS_3.5.0_RELEASE/dist/hws32-3.5.0-py3-none-any.whl","sha256":"466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2","role":"hash-bound legacy kernel payload"},
+    {"id":"hws-governance-acceptance","kind":"file","path":"HWS/sources/run001_attempt3/00_AUTHORITY/HWS_3.5.0_GOVERNANCE_ACCEPTANCE.json","sha256":"792ee6e0a2f62d664be36b469c304c3ffd1683acc9f27d3ed9b2eddca7eb091c","role":"legacy authority evidence"},
+    {"id":"windows-platform-qualification","kind":"file","path":"HWS/governance/EUROPE1890_WINDOWS_EXECUTION_PLATFORM_QUALIFICATION_v1.0.0.json","sha256":"bd6c6d2d8622767f62a9842ecdca3c17ff517017d5bee3571b8df41bb0aace32","role":"legacy qualification evidence"},
+    {"id":"production-python-identity","kind":"file","path":"HWS/envs/europe1890-win31210/Scripts/python.exe","sha256":"0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14","role":"runtime identity evidence; never executable here"},
+    {"id":"day1-launch-archive","kind":"file","path":"HWS/authoritative/sealed/ELBA_WORLD_EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2.zip","sha256":"46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c","role":"sealed launch evidence"},
+    {"id":"europe1890-capability","kind":"file","path":"HWS/sources/day1_launch_v1.0.2/baseline/ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1.zip","sha256":"f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d","role":"legacy Europe capability"},
+    {"id":"campaign-qualification-acceptance","kind":"file","path":"HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.1.json","sha256":"7d640de0bd13fa1742080aacd22023c3aebce67a20b50ca978698eaaa4370b8b","role":"legacy campaign acceptance"},
+    {"id":"campaign-governance-review","kind":"file","path":"HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.1_MAIN_GOVERNANCE_REVIEW.json","sha256":"23946006b075675e9f2df5832feaec5c64c8a7ce3fea0b9ebe6d056b0e3b56e0","role":"governance review evidence"},
+    {"id":"day1-launch-authority","kind":"file","path":"HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_AUTHORITY_v1.0.2.json","sha256":"203e0568b96319518c744c269af14cd705f419014ad0e913c57ebd4d2b02336a","role":"historical launch authority"},
+    {"id":"day1-governance-review","kind":"file","path":"HWS/sources/run001_attempt3/00_AUTHORITY/EUROPE_1890_DAY1_LAUNCH_PACKAGE_v1.0.2_MAIN_GOVERNANCE_REVIEW.json","sha256":"2553a8e517dd4c2d99adfe286798d6589aecbcd549feed2f8ed54291f1da87b4","role":"governance review evidence"},
+    {"id":"day0-realization","kind":"file","path":"HWS/sources/day1_launch_v1.0.2/realization/EUROPE1890_DAY0_ACTUAL_REALIZATION.json","sha256":"7516a2079050c2e5044c00bf2afc9209f162bea9cf28e07233d2632de5340ecd","role":"immutable legacy baseline"},
+    {"id":"february-canon-checkpoint","kind":"file","path":"HWS/sources/canonical_1891_02/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json","sha256":"64037d67e79287017f658a2970d8eaec3e888d4b07f9f75df64cd1de77c86e70","role":"legacy Canon checkpoint evidence"},
+    {"id":"february-canon-decision","kind":"file","path":"Governance/Monthly/1891_02/ELBA_WORLD_FEBRUARY_1891_FREEZE_GATE_MAIN_GOVERNANCE_DECISION_v1.0.json","sha256":"17d353c44ff1591d494d9ec4cdd91d91d64dcad14669fb551418a48296bd52e1","role":"exact Canon decision evidence"},
+    {"id":"february-canonical-timeline","kind":"file","path":"History/CanonicalTimeline/ELBA_WORLD_CANONICAL_TIMELINE_1891_02_v1.0.json","sha256":"d5764a86ad77dae0e05f91354232190adb396ce759c746d9558ba9b05b52f44e","role":"Canon timeline projection"},
+    {"id":"february-canon-publication","kind":"file","path":"Archive/CanonicalReleases/1891_02/ELBA_WORLD_1891_02_CANON_PUBLICATION_PACKAGE_v1.0.zip","sha256":"7ac39753d860614824b667da287a6d3ab87e0f25fc92abe732380010391e74e4","role":"Canon release evidence"},
+    {"id":"latest-actual-checkpoint","kind":"file","path":"HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06/output/EUROPE1890_DAY1_POST_BATCH_CHECKPOINT.json","sha256":"2af580449ccb623ef29aece11a67abedf30e76bde73fa1e7e1d6bc1e1c5d4fde","role":"legacy Actual checkpoint"},
+    {"id":"latest-actual-state","kind":"file","path":"HWS/official_runs/hwsctl/ELBA1890_TRANCHE_1891_03_08_001_1891_08_M06/output/EUROPE1890_DAY1_POST_BATCH_STATE.json","sha256":"948fb1489743f743c62f3a834a2cf82fa16dfc1f3265ed0adabcb7c166f6cd19","canonical_state_sha256":"57630f0e8781274d8b34e1d5c0796ebcd8236dc727ee7e60aee28f552ed4b32b","role":"legacy Actual state"},
+    {"id":"controller-base-qualification","kind":"file","path":"HWS/governance/EUROPE1890_HWSCTL_CONTROLLER_QUALIFICATION_v1.0.0.json","sha256":"1293f369282e1e7e70227ea1ad92101da35bef70840c57ab07000ca56e6f71d2","role":"narrow predecessor qualification"},
+    {"id":"controller-policy-qualification","kind":"file","path":"HWS/governance/EUROPE1890_HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_v1.1.0.json","sha256":"babbc604da1e898ddc086013485b7e50c622704d0e9beece25bd1a45f2053d75","role":"policy-specific qualification evidence"},
+    {"id":"controller-activation-authority","kind":"file","path":"HWS/governance/ELBA_WORLD_HWSCTL_V1_1_OFFICIAL_MODE_POLICY_ACTIVATION_AUTHORITY_v1.0.json","sha256":"ca9f6bef6e658a761928c606e7a12046d2c174f9d332e0f9b49e2633a8ce5cd8","role":"predecessor activation authority"},
+    {"id":"controller-qualification-latch","kind":"file","path":"HWS/governance/HWSCTL_OFFICIAL_MODE_POLICY_QUALIFICATION_LATCH_v1.1.0.json","sha256":"7a13a65e19a6bbccd7ff3e4c11e66ee407104b519f424112c4f08b5d71c60bf9","role":"predecessor qualification latch"},
+    {"id":"controller-activation-evidence","kind":"file","path":"HWS/evidence/qualification/HWSCTL_V1_1_OFFICIAL_MODE_ACTIVATION_EVIDENCE.zip","sha256":"69432ca2740ac31b724390938117013f5f98e90c50554d5f52ea2c3ec348f014","role":"41-file predecessor inventory evidence"},
+    {"id":"current-controller-source","kind":"manifest_directory","path":"HWS/controller/hwsctl","manifest":"PROJECT_INVENTORY.json","manifest_sha256":"a2a1a08440607eaa119efbbf79e84687c22dbd63a6de4b0d9c7c0695a93e8f7d","member_count":40,"role":"live unqualified-successor source evidence"},
+    {"id":"active-controller-config","kind":"file","path":"HWS/config/hwsctl/europe1890.json","sha256":"e0c395bc146e2922b321cc0eda426293c708a699db7042c3591f8360750daf52","role":"current configuration evidence"},
+    {"id":"legacy-tranchectl","kind":"file","path":"HWS/tools/tranchectl/tranchectl.py","sha256":"3b446f98512ae828b973193ea70ba814f49a98c0b87d7bd1cf7f7fce11aa5253","role":"historical controller evidence; never successor admission"},
+    {"id":"standing-delegation","kind":"file","path":"HWS/governance/ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_v1.0.json","sha256":"46909f362e7f8ca4236495984942da626d0d0e187f49303f76e5296323b18af6","role":"historical delegation evidence"},
+    {"id":"tranche-workflow-decision","kind":"file","path":"Governance/Methodology/Tranche/ELBA_WORLD_PROJECT_AUTHOR_TRANCHE_WORKFLOW_DECISION_v1.0.json","sha256":"5b936557be36b6a3d7511ec7a74a80ba815fc732a7ee9a477824ea5a3a4f80ac","role":"historical workflow decision"},
+    {"id":"tranche-delegation-addendum","kind":"file","path":"Governance/Methodology/Tranche/ELBA_WORLD_MAIN_GOVERNANCE_STANDING_DELEGATION_ADDENDUM_v1.1.json","sha256":"90d98016f479ba74e28b04ba8690b52adc253c056305618388c73e3985c4c844","role":"historical delegation addendum"},
+    {"id":"continuation-qualification","kind":"file","path":"HWS/governance/ELBA_WORLD_OFFICIAL_LOCAL_CONTINUATION_AUTHORITY_QUALIFICATION_v1.0.json","sha256":"0f11006795a5a0a19ee4970ef8b26c9f1ee74ff634cbd540aca3e25b2964e48f","role":"historical continuation qualification"},
+    {"id":"parent-tranche-authority","kind":"file","path":"HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_AUTHORITY.json","sha256":"0a454f3cc5d9239737b57af63d92debaab196cd6eebe9a1925e91234bc3c890f","role":"single-use historical authority evidence"},
+    {"id":"parent-tranche-state","kind":"file","path":"HWS/official_tranches/tranchectl/ELBA1890_TRANCHE_1891_03_08_001/TRANCHE_STATE.json","sha256":"1542f96a8fbdbab5e2d381fcb645883bb834f0ef4a13bd76ffc83cc98db7d27e","role":"terminal historical tranche state"},
+    {"id":"ehs-v1","kind":"manifest_directory","path":"EHS/v1.0.0","manifest":"MANIFEST.json","member_count":35,"role":"legacy EHS methodology and evidence"},
+    {"id":"source-ecology-v1","kind":"manifest_directory","path":"EHS/baselines/source_ecology/Europe-1890/v1.0.0","manifest":"MANIFEST.json","member_count":37,"role":"legacy source ecology baseline"},
+    {"id":"ehrp-v1","kind":"manifest_directory","path":"EHS/research/pilots/evidence_horizon/1891-01_02/v1.0.0","manifest":"MANIFEST.json","member_count":33,"role":"qualified-scope research pilot evidence"},
+    {"id":"control-center-v1.2-source","kind":"manifest_directory","path":"HWS/apps/HWSControlCenter/src/v1.2.0","manifest":"SOURCE_INVENTORY.json","member_count":19,"role":"legacy GUI source reference"}
+  ]
+}
+

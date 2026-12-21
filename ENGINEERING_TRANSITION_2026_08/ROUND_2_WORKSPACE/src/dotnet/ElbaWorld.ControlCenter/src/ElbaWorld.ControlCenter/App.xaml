@@ -1,0 +1,35 @@
+<Application x:Class="ElbaWorld.ControlCenter.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:vm="clr-namespace:ElbaWorld.ControlCenter.ViewModels"
+             xmlns:views="clr-namespace:ElbaWorld.ControlCenter.Views"
+             ShutdownMode="OnMainWindowClose">
+  <Application.Resources>
+    <ResourceDictionary>
+      <ResourceDictionary.MergedDictionaries>
+        <ResourceDictionary Source="Themes/HighContrast.xaml" />
+      </ResourceDictionary.MergedDictionaries>
+      <SolidColorBrush x:Key="ShellBackground" Color="#101820" />
+      <SolidColorBrush x:Key="PanelBackground" Color="#182630" />
+      <SolidColorBrush x:Key="PrimaryText" Color="#F5F7F8" />
+      <SolidColorBrush x:Key="SecondaryText" Color="#C4D0D7" />
+      <BooleanToVisibilityConverter x:Key="BooleanToVisibility" />
+      <Style TargetType="TextBlock"><Setter Property="Foreground" Value="{StaticResource PrimaryText}" /></Style>
+      <Style TargetType="Button"><Setter Property="Padding" Value="10,6" /><Setter Property="Margin" Value="2" /><Setter Property="FocusVisualStyle" Value="{StaticResource KeyboardFocusStyle}"/><Setter Property="MinHeight" Value="34"/></Style>
+      <Style TargetType="ComboBox"><Setter Property="FocusVisualStyle" Value="{StaticResource KeyboardFocusStyle}"/><Setter Property="MinHeight" Value="34"/></Style>
+      <Style TargetType="TextBox"><Setter Property="FocusVisualStyle" Value="{StaticResource KeyboardFocusStyle}"/><Setter Property="MinHeight" Value="30"/></Style>
+      <DataTemplate DataType="{x:Type vm:OverviewViewModel}"><views:OverviewView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:OperationsViewModel}"><views:OperationsView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:WorldExplorerViewModel}"><views:WorldExplorerView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:EntityExplorerViewModel}"><views:EntityExplorerView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:TimelineCausalityViewModel}"><views:TimelineCausalityView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:BranchUncertaintyViewModel}"><views:BranchUncertaintyView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:SourcesObservationsViewModel}"><views:SourcesObservationsView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:ResearchClaimsViewModel}"><views:ResearchClaimsView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:ReviewProductsViewModel}"><views:ReviewProductsView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:GovernanceQualificationViewModel}"><views:GovernanceQualificationView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:ProvenanceIntegrityViewModel}"><views:ProvenanceIntegrityView /></DataTemplate>
+      <DataTemplate DataType="{x:Type vm:DiagnosticsSettingsViewModel}"><views:DiagnosticsSettingsView /></DataTemplate>
+    </ResourceDictionary>
+  </Application.Resources>
+</Application>

@@ -1,0 +1,20 @@
+# EUROPE-1890 DAY-0 ACTUAL REALIZATION PREPARATION — WORK HANDOFF
+
+Purpose: final pre-launch engineering only.
+
+Authoritative campaign-qualified predecessor:
+ELBA_WORLD_EUROPE_1890_CAPABILITY_PACK_DYNAMIC_CAMPAIGN_HARDENED_CANDIDATE_v1.3.0.zip
+SHA-256: 114b8f2037a1194f2886c769df7efde7c890e14c2770341283a2a1b2b793055d
+
+Campaign Qualification Acceptance:
+EUROPE_1890_CAMPAIGN_QUALIFICATION_ACCEPTANCE_v1.3.0.json
+SHA-256: ecc430c3c19d86261f85e1f6210f3e38e45778e7075c8e91bd4230797da6c458
+
+Execution authority:
+EUROPE_1890_DAY0_ACTUAL_REALIZATION_PREPARATION_AUTHORIZATION.md
+
+Required stop:
+EUROPE-1890 DAY-1 LAUNCH PACKAGE READY
+
+Hard prohibition:
+Do not advance the actual project worldline into 1891. Do not self-grant Day-1 launch.

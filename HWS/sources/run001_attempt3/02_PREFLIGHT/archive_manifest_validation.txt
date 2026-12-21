@@ -1,0 +1,10 @@
+launch: archive_sha256=46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c
+launch: members=59/59 missing=0 extra=0 mismatches=0
+launch: uncompressed_bytes=104607506/104607506
+launch: archive_bytes=40234686/40234686
+launch: declared_archive_sha256=46882cbd2ac5af02fde48b4d623765fbd3cf2b367a871eab208a5686b78bbc8c
+launch: RESULT=PASS
+capability: archive_sha256=f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d
+capability: members=328/328 missing=0 extra=0 mismatches=0
+capability: uncompressed_bytes=67760546/67760546
+capability: RESULT=PASS

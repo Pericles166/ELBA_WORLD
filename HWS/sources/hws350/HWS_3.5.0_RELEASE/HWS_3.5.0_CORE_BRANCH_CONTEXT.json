@@ -1,0 +1,26 @@
+{
+  "schema": "HWS350-CORE-BRANCH-CONTEXT-1",
+  "created_on": "2026-08-13",
+  "branch_class": "SEALED_CORE_SUCCESSOR_ENGINEERING_BRANCH",
+  "target": "BACKWARD_COMPATIBLE_ADDITIVE_GENERIC_HWS_3.5.0_CORE",
+  "candidate_status": "TECHNICALLY_QUALIFIED_CANDIDATE / PENDING_GOVERNANCE_ACCEPTANCE",
+  "authoritative_predecessor": "HWS 3.4.1 = FROZEN AUTHORITATIVE CORE",
+  "consumer_pack_status": "Europe-1890 Pack = NOT_QUALIFIED / BLOCKED_AT_EP7",
+  "future_period_status": "1891+ = NOT STARTED",
+  "canonical_freeze": "DISABLED",
+  "immutable_baseline_sha256": "e1d1af43875bd1f8605f144fc2038f6fac3e1b6b20d7ce9d854fcb3de4a3bd42",
+  "consumer_checkpoint_sha256": "7848bbe67d55463701812e145e0d6e457499c140648bc3b201a4d874827f2501",
+  "consumer_manifest_sha256": "6b3a149048114d691708f45be4ed6d0279c080c69ce336024296c5d7c9c91ab9",
+  "authorial_resolution_sha256": "8abc8698be3a341a2c6ca3f5674fa27f34fff4c243b4849b73de270aed1377b6",
+  "prohibited_scope": [
+    "modify HWS 3.4.1",
+    "continue Europe-1890 EP-7",
+    "rebuild EP-1 through EP-6",
+    "research new historical evidence",
+    "modify Canon, Day 0, or Authorial Resolution",
+    "redesign Europe-1890 institutions",
+    "start 1891+",
+    "open Canonical Freeze",
+    "hard-code consumer content into the Core"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "HWS350-MIGRATION-QUALIFICATION-1",
+  "generated_on": "2026-08-13",
+  "source": "HWS 3.4.1 state contract",
+  "target": "HWS 3.5.0 state contract",
+  "passed": true,
+  "legacy_procedure_count": 6,
+  "legacy_semantics_preserved": true,
+  "semantic_mode": "HWS34-LEGACY-1",
+  "source_state_sha256": "9504318056f25066dc58ef9876c85c822322e195de82d9e81fa95a7acb405950",
+  "migrated_state_sha256": "e86580f7531f4c8ad97fb449a088ef646d386c56b16f1bb7a691e75a0ca3b354",
+  "validation_errors": [],
+  "state_validation_passed": true,
+  "binary_checkpoint_compatibility": "NOT_CLAIMED",
+  "event_trace_compatibility": "NOT_CLAIMED",
+  "new_execution_identity_required": true,
+  "canonical_status": "BLOCKED_PENDING_NEW_HWS35_IDENTITY_AND_GOVERNANCE",
+  "evidence": "provenance/AUDIT_3.5.0.json#migration.legacy_semantics_explicit"
+}

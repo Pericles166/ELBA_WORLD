@@ -1,0 +1,8 @@
+{
+  "schema": "ELBA-EHRP-INSTALLATION-IDENTITY-1",
+  "release_sha256": "84b77e87ed84d060b22972db50e498282599575b46f48972859ef37e1b87e235",
+  "installed_at_local": "20260818_114728",
+  "canon_modified": false,
+  "simulation_invocations": 0,
+  "march_authorized": false
+}

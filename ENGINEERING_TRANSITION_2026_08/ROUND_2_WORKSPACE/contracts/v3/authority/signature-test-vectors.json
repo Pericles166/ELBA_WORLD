@@ -1,0 +1,81 @@
+{
+  "catalog_id": "urn:elba:authority:signature-test-vectors:v1.0.0",
+  "version": "1.0.0",
+  "signature_profile": "ED25519/JCS-SHA256/v1",
+  "canonicalization": "RFC8785",
+  "digest": "SHA-256",
+  "signature_algorithm": "Ed25519",
+  "context_ascii": "ELBA-WORLD-AUTHORITY-v1",
+  "context_terminator_hex": "00",
+  "rfc8032_vectors": [
+    {
+      "vector_id": "RFC8032-TEST-1-EMPTY-MESSAGE",
+      "source": "RFC 8032 section 7.1 test 1",
+      "seed_hex": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+      "public_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+      "message_hex": "",
+      "signature_hex": "e5564300c360ac729086e2cc806e828a84877f1eb8e5d974d873e065224901555fb8821590a33bacc61e39701cf9b46bd25bf5f0595bbe24655141438e7a100b",
+      "expected": "VALID"
+    },
+    {
+      "vector_id": "RFC8032-TEST-2-ONE-OCTET",
+      "source": "RFC 8032 section 7.1 test 2",
+      "seed_hex": "4ccd089b28ff96da9db6c346ec114e0f5b8a319f35aba624da8cf6ed4fb8a6fb",
+      "public_key_hex": "3d4017c3e843895a92b70aa74d1b7ebc9c982ccf2ec4968cc0cd55f12af4660c",
+      "message_hex": "72",
+      "signature_hex": "92a009a9f0d4cab8720e820b5f642540a2b27b5416503f8fb3762223ebdb69da085ac1e43e15996e458f3613d0f11d8c387b2eaeb4302aeeb00d291612bb0c00",
+      "expected": "VALID"
+    }
+  ],
+  "profile_vectors": [
+    {
+      "vector_id": "ELBA-AUTHORITY-V1-POSITIVE-1",
+      "unsigned_envelope": {
+        "authority_id": "urn:elba:test:authority:1",
+        "payload_sha256": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        "schema_uri": "https://schemas.elba.world/v3/authority/authority-envelope.schema.json"
+      },
+      "canonical_utf8": "{\"authority_id\":\"urn:elba:test:authority:1\",\"payload_sha256\":\"0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\",\"schema_uri\":\"https://schemas.elba.world/v3/authority/authority-envelope.schema.json\"}",
+      "canonical_sha256": "638e09be269ff0ad81dd4c7b656e67b3215129695e600410a2af2c8f916c842e",
+      "signing_message_hex": "454c42412d574f524c442d415554484f524954592d763100638e09be269ff0ad81dd4c7b656e67b3215129695e600410a2af2c8f916c842e",
+      "seed_hex": "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60",
+      "public_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+      "public_key_base64url": "11qYAYKxCrfVS_7TyWQHOg7hcvPapiMlrwIaaPcHURo",
+      "signature_hex": "de658f5614d4658ff10bdc35682f873c6e3c6088ffe8b3556262b7ed62e53eabacbe6b194679dfbf92a2a39e6482a0e9397d68876d400c51e5fd8d24cda91b00",
+      "signature_base64url": "3mWPVhTUZY_xC9w1aC-HPG48YIj_6LNVYmK37WLlPqusvmsZRnnfv5Kio55kgqDpOX1oh21ADFHl_Y0kzakbAA",
+      "expected": "VALID"
+    }
+  ],
+  "negative_vectors": [
+    {
+      "vector_id": "ELBA-AUTHORITY-V1-NEGATIVE-DIRECT-CANONICAL-BYTES",
+      "base_vector_id": "ELBA-AUTHORITY-V1-POSITIVE-1",
+      "mutation": "verify the valid signature over canonical_utf8 bytes instead of context-NUL-SHA256(canonical_utf8)",
+      "expected": "INVALID"
+    },
+    {
+      "vector_id": "ELBA-AUTHORITY-V1-NEGATIVE-HEX-DIGEST",
+      "base_vector_id": "ELBA-AUTHORITY-V1-POSITIVE-1",
+      "mutation": "verify the valid signature over context-NUL followed by ASCII canonical_sha256 hex",
+      "expected": "INVALID"
+    },
+    {
+      "vector_id": "ELBA-AUTHORITY-V1-NEGATIVE-NO-CONTEXT",
+      "base_vector_id": "ELBA-AUTHORITY-V1-POSITIVE-1",
+      "mutation": "verify the valid signature over the raw 32-byte canonical digest without context",
+      "expected": "INVALID"
+    },
+    {
+      "vector_id": "ELBA-AUTHORITY-V1-NEGATIVE-PAYLOAD-MUTATION",
+      "base_vector_id": "ELBA-AUTHORITY-V1-POSITIVE-1",
+      "mutation": "replace authority_id with urn:elba:test:authority:2 before canonicalization",
+      "expected": "INVALID"
+    },
+    {
+      "vector_id": "ELBA-AUTHORITY-V1-NEGATIVE-SIGNATURE-BIT-FLIP",
+      "base_vector_id": "ELBA-AUTHORITY-V1-POSITIVE-1",
+      "mutation": "xor the first signature octet with 0x01",
+      "expected": "INVALID"
+    }
+  ]
+}

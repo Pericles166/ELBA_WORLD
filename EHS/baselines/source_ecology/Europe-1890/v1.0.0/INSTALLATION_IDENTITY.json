@@ -1,0 +1,13 @@
+{
+  "schema": "ELBA-SEB-LOCAL-INSTALLATION-IDENTITY-1",
+  "version": "1.0.0",
+  "release_sha256": "14d880e3c54189d93a715eacbc9173e845e40abf7dbd52cffa481a96aea5b3c5",
+  "parent_ehs_release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+  "installed_at_local": "20260818_111017",
+  "production_root": "D:\\ELBA_WORLD",
+  "hws_core_modified": false,
+  "capability_pack_modified": false,
+  "canon_modified": false,
+  "simulation_invocations": 0,
+  "march_authorized": false
+}

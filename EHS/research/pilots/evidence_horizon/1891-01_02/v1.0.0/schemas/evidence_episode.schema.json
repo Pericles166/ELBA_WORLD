@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EHRP Evidence Episode",
+  "type": "object",
+  "required": [
+    "schema",
+    "evidence_id",
+    "source_origin",
+    "source_family",
+    "origin_route_ids",
+    "production_period",
+    "time_precision",
+    "access_state",
+    "institution_id",
+    "authority_scope",
+    "procedural_outcome",
+    "historian_claim_ceiling",
+    "model_only_input",
+    "synthetic_primary_source",
+    "record_title",
+    "document_text",
+    "forbidden_historian_export"
+  ],
+  "properties": {
+    "schema": {
+      "const": "ELBA-EHRP-EVIDENCE-EPISODE-1"
+    },
+    "evidence_id": {
+      "type": "string"
+    },
+    "trace_id": {
+      "type": "string"
+    },
+    "source_origin": {
+      "const": "INSTITUTIONALLY_ENTAILED_RECORD"
+    },
+    "source_family": {
+      "type": "string"
+    },
+    "origin_route_ids": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    },
+    "production_period": {
+      "pattern": "^1891-0[12]$"
+    },
+    "time_precision": {
+      "const": "MONTH"
+    },
+    "access_state": {
+      "enum": [
+        "INSTITUTIONAL_CONTEMPORARY",
+        "PUBLIC_CONTEMPORARY"
+      ]
+    },
+    "public_horizon_admissible": {
+      "type": "boolean"
+    },
+    "institutional_envelope_admissible": {
+      "type": "boolean"
+    },
+    "institution_id": {
+      "type": "string"
+    },
+    "institution_display_name": {
+      "type": "string"
+    },
+    "procedure_id": {
+      "type": "string"
+    },
+    "authority_scope": {
+      "type": "string"
+    },
+    "procedural_outcome": {
+      "enum": [
+        "REJECTED",
+        "MEASURE_TOOK_EFFECT"
+      ]
+    },
+    "historian_claim_ceiling": {
+      "type": "string"
+    },
+    "epistemic_class": {
+      "const": "DOCUMENTED_DIRECT"
+    },
+    "model_only_input": {
+      "const": false
+    },
+    "synthetic_primary_source": {
+      "const": false
+    },
+    "record_title": {
+      "type": "null"
+    },
+    "document_text": {
+      "type": "null"
+    },
+    "internal_occurrence_provenance": {
+      "type": "object"
+    },
+    "forbidden_historian_export": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "type": "string"
+      }
+    },
+    "precision_ceiling": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

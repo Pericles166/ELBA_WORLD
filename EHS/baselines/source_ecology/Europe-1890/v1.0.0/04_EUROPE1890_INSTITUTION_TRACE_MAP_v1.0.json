@@ -1,0 +1,823 @@
+{
+  "schema": "ELBA-SEB-INSTITUTION-TRACE-MAP-1",
+  "institution_count": 45,
+  "records": [
+    {
+      "institution_id": "INS_AUT_VIENNA_CENTER",
+      "actor_id": "AUT",
+      "display_name": "Vienna Imperial Center",
+      "institution_type": "IMPERIAL_CENTER",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_AUT_WAR_MINISTRY",
+      "actor_id": "AUT",
+      "display_name": "Imperial War Ministry",
+      "institution_type": "WAR_MINISTRY",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_CHAMBER",
+      "actor_id": "ELB",
+      "display_name": "Elban Representative Chamber",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_CHANCERY",
+      "actor_id": "ELB",
+      "display_name": "Elban Royal Chancery and Foreign Affairs Function",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "DIPLOMATIC",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "external correspondence/foreign-affairs trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_COUNCIL_MIN",
+      "actor_id": "ELB",
+      "display_name": "Elban Council of Ministers",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_COUNCIL_STATE",
+      "actor_id": "ELB",
+      "display_name": "Elban Council of State",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_MUNICIPAL",
+      "actor_id": "ELB",
+      "display_name": "Elban Municipal Administrations",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "local administrative trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_SUPREME_COURT",
+      "actor_id": "ELB",
+      "display_name": "Elban Supreme Court",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "case/judgment/procedural trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ELB_WAR_MARINE",
+      "actor_id": "ELB",
+      "display_name": "Elban War and Marine / Neutrality Enforcement Function",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ESP_CONGRESS",
+      "actor_id": "ESP",
+      "display_name": "Spanish Congress",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ESP_COUNCIL_MIN",
+      "actor_id": "ESP",
+      "display_name": "Spanish Council of Ministers",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ESP_COURTS",
+      "actor_id": "ESP",
+      "display_name": "Spanish Courts",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "case/judgment/procedural trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ESP_MIL_COMMAND",
+      "actor_id": "ESP",
+      "display_name": "Independent Spanish Military Command",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ESP_SENATE",
+      "actor_id": "ESP",
+      "display_name": "Spanish Senate",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_GER_ARBITRATION",
+      "actor_id": "GER_CONF",
+      "display_name": "Federal Arbitration Tribunal",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "case/judgment/procedural trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_GER_CHANCELLERY",
+      "actor_id": "GER_CONF",
+      "display_name": "Federal Chancellery",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_GER_CUSTOMS_COMMISSION",
+      "actor_id": "GER_CONF",
+      "display_name": "Customs and Transit Commission",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "MATERIAL_SPATIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "administrative network/traffic/accounting trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_GER_DIET",
+      "actor_id": "GER_CONF",
+      "display_name": "Federal Diet at Frankfurt",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_GER_MIL_COMMITTEE",
+      "actor_id": "GER_CONF",
+      "display_name": "Federal Military Committee",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_GER_RPT_COMMISSION",
+      "actor_id": "GER_CONF",
+      "display_name": "Rail-Post-Telegraph Commission",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "MATERIAL_SPATIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "administrative network/traffic/accounting trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_HUN_DIET",
+      "actor_id": "HUN_KINGDOM",
+      "display_name": "Hungarian Diet at Budapest",
+      "institution_type": "AUTONOMOUS_LEGISLATURE",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_HUN_HOME_DEFENSE",
+      "actor_id": "HUN_KINGDOM",
+      "display_name": "Hungarian Home-Defense Administration",
+      "institution_type": "HOME_DEFENSE_ADMINISTRATION",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ITA_ARBITRATION",
+      "actor_id": "ITA_CONF",
+      "display_name": "Italian Confederal Arbitration Tribunal",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "case/judgment/procedural trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ITA_COUNCIL",
+      "actor_id": "ITA_CONF",
+      "display_name": "Italian Confederal Council",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ITA_CRC_COMMISSION",
+      "actor_id": "ITA_CONF",
+      "display_name": "Italian Customs, Rail and Communications Commission",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "MATERIAL_SPATIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "administrative network/traffic/accounting trace",
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_ITA_SECRETARIAT",
+      "actor_id": "ITA_CONF",
+      "display_name": "Italian Confederal Secretariat",
+      "institution_type": "AUTHOR_LOCKED_ORGAN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_RHE_FEDERAL_GOVERNMENT",
+      "actor_id": "RHE_SYS",
+      "display_name": "Rhine Federal Government",
+      "institution_type": "FEDERAL_EXECUTIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS_RHE_FEDERAL_LEGISLATURE",
+      "actor_id": "RHE_SYS",
+      "display_name": "Rhine Federal Legislature",
+      "institution_type": "FEDERAL_LEGISLATURE",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-AUT-GER-LEAD",
+      "actor_id": "AUT",
+      "display_name": "Austrian German-Confederal Leadership Mechanism",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-BIH-PROTECTORATE",
+      "actor_id": "BIH_PROT",
+      "display_name": "Bosnia Protectorate Structure",
+      "institution_type": "INTER_ACTOR_OR_COMPOSITE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-ARMY",
+      "actor_id": "ELB",
+      "display_name": "Royal Land Forces",
+      "institution_type": "MILITARY",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-COAST",
+      "actor_id": "ELB",
+      "display_name": "Coastal Defence System",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-CROWN",
+      "actor_id": "ELB",
+      "display_name": "Elban Crown",
+      "institution_type": "CROWN",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-GOV",
+      "actor_id": "ELB",
+      "display_name": "Elban State Administration",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-LOCAL",
+      "actor_id": "ELB",
+      "display_name": "Local Administration",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "LEGAL_JUDICIAL",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "local administrative trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-MARITIME",
+      "actor_id": "ELB",
+      "display_name": "Maritime Patrol / Port Defence",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "MILITARY",
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace",
+        "orders/returns/administrative military trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ELB-REP",
+      "actor_id": "ELB",
+      "display_name": "Elban Representative Institution",
+      "institution_type": "LEGISLATIVE_OR_REPRESENTATIVE",
+      "source_family_routes": [
+        "FISCAL_STATISTICAL",
+        "LEGAL_JUDICIAL",
+        "PARLIAMENTARY_POLITICAL"
+      ],
+      "abstract_record_functions": [
+        "proceedings/votes/budgetary trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-GER-COMMON",
+      "actor_id": "GER_CONF",
+      "display_name": "German Confederation Common Organ",
+      "institution_type": "INTER_ACTOR_OR_COMPOSITE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-ITA-COMMON",
+      "actor_id": "ITA_CONF",
+      "display_name": "Italian Confederation Common Organ",
+      "institution_type": "INTER_ACTOR_OR_COMPOSITE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-MUR-GOV",
+      "actor_id": "MUR_SOUTH",
+      "display_name": "Murat Southern Government",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-PAP-GOV",
+      "actor_id": "PAP",
+      "display_name": "Papal Government",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-PRU-GOV",
+      "actor_id": "PRU",
+      "display_name": "Prussian Government",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-RHE-COMMON",
+      "actor_id": "RHE_SYS",
+      "display_name": "Rhine System Common Organ",
+      "institution_type": "INTER_ACTOR_OR_COMPOSITE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-SAV-GOV",
+      "actor_id": "SAV_ITA",
+      "display_name": "Savoy Government",
+      "institution_type": "EXECUTIVE_OR_ADMINISTRATIVE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    },
+    {
+      "institution_id": "INS-SWE-NOR-UNION",
+      "actor_id": "SWE",
+      "display_name": "Swedish-Norwegian Union Mechanism",
+      "institution_type": "INTER_ACTOR_OR_COMPOSITE",
+      "source_family_routes": [
+        "OFFICIAL_ADMINISTRATIVE"
+      ],
+      "abstract_record_functions": [
+        "correspondence/register trace",
+        "decision/procedure trace"
+      ],
+      "record_title_generation": "PROHIBITED",
+      "actual_record_existence": "NOT_ASSERTED_BY_BASELINE",
+      "basis": "Qualified Europe-1890 institutional ontology; trace functions are EHS methodological mappings.",
+      "evidence_status": "TRACE_ROUTE_MODEL_ONLY_UNTIL_SOURCE_OR_ENTAILED_RECORD_EXISTS"
+    }
+  ]
+}

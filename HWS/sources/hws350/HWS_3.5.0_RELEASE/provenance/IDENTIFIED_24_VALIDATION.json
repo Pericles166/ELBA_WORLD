@@ -1,0 +1,57 @@
+{
+  "months": 24,
+  "seconds": 21.647331953048706,
+  "engine_source_sha256": "6780c0988fb9fc8e350dfc747d9d2bf224b961a8457498b1215ae65ab19e53b4",
+  "scenario_id": "f7eefcf1caf51f159739123b4e356af53aba5e0111870217b99dfc52e548cd35",
+  "realization_id": "85ad76b037b2101f0597917457616ddbfdcd014eb480986181384e7b4a4b2455",
+  "execution_id": "7426cd737b3afd342620298c47d4b5bd0a597d7b6bf4ff1cae484864b121f8b6",
+  "coverage": {
+    "status": "QUALIFIED",
+    "parameter_count": 77,
+    "parameter_registry_count": 77,
+    "model_form_domain_count": 10,
+    "model_form_registry_domain_count": 10,
+    "stochastic_process_count": 12,
+    "complete": true
+  },
+  "audit": {
+    "passed": true,
+    "errors": [],
+    "metrics": {
+      "countries": 4,
+      "actors": 12,
+      "max_debt_ratio": 0.645496980480499,
+      "max_abs_inflation": 0.02921337359135818
+    }
+  },
+  "trace_manifest": {
+    "schema": "HWS34-TRACE-MANIFEST-1",
+    "model_version": "3.4.1",
+    "master_seed": 3400001,
+    "realization_id": "85ad76b037b2101f0597917457616ddbfdcd014eb480986181384e7b4a4b2455",
+    "execution_id": "7426cd737b3afd342620298c47d4b5bd0a597d7b6bf4ff1cae484864b121f8b6",
+    "genesis_state_sha256": "2490ff77b9e814c82393010364984444620f62eb86b5ac7d021ef6931f2022b6",
+    "final_state_sha256": "960f47c19a52114d54fddaf9ede61b3565fddbf3406a5e5d02a20a9850ce0153",
+    "event_count": 578,
+    "final_event_sha256": "6bfb1b9e735fb54f39380ff337fb7586bdc1021d13243a04ae068a7d70f256d1",
+    "replay_verified": true,
+    "rng_access_trace_sha256": "a60b1b2bc2fc6157a5e3e8da078b87c71d27685d7bdeede13b3b99b7e2bc69c6",
+    "trace_id": "acef0a149981c90af0120c5d3a8599cb4f912e401df9c776b47d771c6f94eb4a"
+  },
+  "rng_access_count": 8720,
+  "rng_access_trace_sha256": "a60b1b2bc2fc6157a5e3e8da078b87c71d27685d7bdeede13b3b99b7e2bc69c6",
+  "observed_processes": [
+    "actors.choice",
+    "actors.observation",
+    "agriculture.harvest",
+    "conflict.escalation",
+    "economy.output",
+    "environment.weather",
+    "finance.stress",
+    "technology.adoption",
+    "technology.knowledge"
+  ],
+  "semantic_event_count": 725,
+  "proposal_archive_count": 181,
+  "live_proposals": 10
+}

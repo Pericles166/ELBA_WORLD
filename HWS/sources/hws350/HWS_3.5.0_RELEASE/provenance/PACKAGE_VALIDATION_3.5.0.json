@@ -1,0 +1,23 @@
+{
+  "schema": "HWS350-PACKAGE-VALIDATION-1",
+  "generated_on": "2026-08-13",
+  "passed": true,
+  "wheel": "dist/hws32-3.5.0-py3-none-any.whl",
+  "wheel_sha256": "466fe279754241be69dabe3b816c9e69d70a3c2a6ed20623d691a5683e8144f2",
+  "wheel_size_bytes": 155597,
+  "wheel_regular_entries": 83,
+  "wheel_integrity_passed": true,
+  "independent_builds": 2,
+  "independent_build_hashes_equal": true,
+  "fixed_source_date_epoch": 1786579200,
+  "clean_install": {
+    "source_tree_on_pythonpath": false,
+    "import_location": "[clean-environment]/venv/lib/python3.12/site-packages/hws32/__init__.py",
+    "installed_version": "3.5.0",
+    "dependency_check_passed": true,
+    "cli_selftest_months": 2,
+    "cli_selftest_events": 42,
+    "audit_passed": true,
+    "event_replay_verified": true
+  }
+}

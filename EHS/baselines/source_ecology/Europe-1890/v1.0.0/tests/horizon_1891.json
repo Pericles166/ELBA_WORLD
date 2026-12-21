@@ -1,0 +1,14 @@
+{
+  "schema": "EHS-EVIDENCE-HORIZON-2",
+  "historiographical_present": "1891-12-31",
+  "source_date_ceiling": "1891-12-31",
+  "access_scope": [
+    "PUBLIC",
+    "QUALIFIED_ARCHIVE"
+  ],
+  "language_catalogue_limits": [],
+  "reconstruction_methods": [
+    "SOURCE_CRITICISM"
+  ],
+  "future_knowledge_excluded": true
+}

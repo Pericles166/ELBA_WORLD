@@ -1,0 +1,51 @@
+migration schema: PASS
+HWS version: PASS
+HWS status: PASS
+HWS archive SHA-256: PASS
+Capability version: PASS
+Capability status: PASS
+Capability archive SHA-256: PASS
+Nested Capability SHA-256: PASS
+Launch version: PASS
+Launch status: PASS
+Launch archive SHA-256: PASS
+Execution ID in migration state: PASS
+Execution ID in launch config: PASS
+Execution identity canonical SHA-256: PASS
+Execution identity declared SHA-256: PASS
+Launch config file SHA-256: PASS
+Checkpoint file SHA-256: PASS
+Seed material semantic SHA-256: PASS
+Seed declared SHA-256: PASS
+Campaign acceptance SHA-256: PASS
+Corrective addendum SHA-256: PASS
+Launch authority SHA-256: PASS
+Attempt-3 authorization SHA-256: PASS
+Frozen baseline SHA-256: PASS
+Technical Failure 001 SHA-256: PASS
+Technical Failure 002 SHA-256: PASS
+Migration state time: PASS
+Addendum state time: PASS
+Checkpoint state time: PASS
+Migration tick count: PASS
+Addendum tick count: PASS
+Checkpoint tick count: PASS
+Migration event count: PASS
+Addendum event count: PASS
+Checkpoint event count: PASS
+Checkpoint event sequence: PASS
+Migration 1891+: PASS
+Addendum 1891+: PASS
+Migration Canonical Freeze: PASS
+Addendum Canonical Freeze: PASS
+Checkpoint Canonical Freeze: PASS
+Attempt 3 governance state: PASS
+Attempt 1 valid ticks: PASS
+Attempt 2 valid ticks: PASS
+Campaign acceptance status: PASS
+Launch authority decision: PASS
+Launch authority execution ID: PASS
+One launcher invocation: PASS
+Authorized months: PASS
+Second batch prohibited: PASS
+RESULT=PASS checks=50/50

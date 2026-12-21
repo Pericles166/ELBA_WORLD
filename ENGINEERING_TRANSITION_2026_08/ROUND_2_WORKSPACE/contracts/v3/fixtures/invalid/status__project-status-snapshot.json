@@ -1,0 +1,140 @@
+{
+  "revision_id": "fixture",
+  "actual_execution_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "local_canon_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "governance_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "ehs_research_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "tranche_review_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "qualification_frontiers": [],
+  "publication_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "control_display_frontier": {
+    "frontier_id": "urn:elba:fixture:frontier",
+    "lane": "ACTUAL",
+    "frontier_kind": "EXECUTION",
+    "status": "KNOWN",
+    "frontier_time": {
+      "calendar_id": "proleptic-gregorian",
+      "original_label": "1891-01-01T00:00:00",
+      "normalized_ordinal": 690309,
+      "subday_fraction": 0,
+      "precision": "INSTANT",
+      "boundary_convention": "START_INCLUSIVE",
+      "uncertainty": {}
+    },
+    "source_refs": [],
+    "confidence": 1,
+    "staleness": "FRESH"
+  },
+  "transaction_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "source_refs": []
+}

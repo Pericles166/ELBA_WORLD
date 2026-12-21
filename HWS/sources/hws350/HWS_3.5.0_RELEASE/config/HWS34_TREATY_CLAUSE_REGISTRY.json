@@ -1,0 +1,26 @@
+{
+  "clause_types": {
+    "arbitration": "dispute_resolution_obligation",
+    "consultation": "conditional_consultation",
+    "guarantee": "conditional_positive_obligation",
+    "mobilization_limit": "continuous_force_obligation",
+    "mutual_defense": "conditional_positive_obligation",
+    "non_aggression": "prohibitory",
+    "sanctions": "conditional_economic_obligation",
+    "separate_peace_prohibition": "wartime_prohibitory",
+    "territorial_settlement": "continuous_status_obligation"
+  },
+  "model_version": "3.5.0",
+  "registry_sha256": "e8a8e0c6961e33d36dfff01dfa0c7a0e6fb7d757b0d12a1fef9aad33a49acdd7",
+  "schema": "HWS34-TREATY-CLAUSE-REGISTRY-1",
+  "trigger_fields": [
+    "event_type",
+    "actor_any_of",
+    "target_any_of",
+    "crisis_status"
+  ],
+  "visibility_kinds": [
+    "public",
+    "restricted"
+  ]
+}

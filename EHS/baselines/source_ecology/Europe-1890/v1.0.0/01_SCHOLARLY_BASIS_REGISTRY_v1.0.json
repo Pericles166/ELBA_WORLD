@@ -1,0 +1,126 @@
+{
+  "schema": "ELBA-SEB-SCHOLARLY-BASIS-1",
+  "status": "REFERENCE_BASIS_NOT_PROJECT_CANON",
+  "retrieval_cutoff": "2026-08-18",
+  "records": [
+    {
+      "id": "SCH-AHA-STANDARDS-2023",
+      "citation": "American Historical Association. Statement on Standards of Professional Conduct. Current page revised 2023.",
+      "role": "BROAD_PROFESSIONAL_NORM",
+      "use": "Source integrity, documentation, counterevidence, methodological accountability.",
+      "url": "https://www.historians.org/resource/statement-on-standards-of-professional-conduct/"
+    },
+    {
+      "id": "SCH-ICA-RIC-CM-1.0",
+      "citation": "International Council on Archives, Records in Contexts Conceptual Model (RiC-CM) 1.0, 2023.",
+      "role": "ARCHIVAL_STANDARD",
+      "use": "Records must be described with creators, activities, use, custody and relations; provenance is multidimensional.",
+      "url": "https://www.ica.org/ica-network/expert-groups/egad/records-in-contexts-ric/"
+    },
+    {
+      "id": "SCH-TROUILLOT-1995",
+      "citation": "Michel-Rolph Trouillot. Silencing the Past: Power and the Production of History. 1995.",
+      "role": "THEORETICAL_RESOURCE",
+      "use": "Silences enter at source creation, archive assembly, retrieval and retrospective significance.",
+      "url": "https://nyu.manifoldapp.org/read/silencing-the-past-excerpt-trulliot/section/2f251038-7193-4e95-aba1-01953ed871c3"
+    },
+    {
+      "id": "SCH-STOLER-2002",
+      "citation": "Ann Laura Stoler. “Colonial Archives and the Arts of Governance: On the Content in the Form.” Archival Science 2 (2002): 87–109.",
+      "role": "THEORETICAL_RESOURCE",
+      "use": "Archives are processes and epistemic/governance practices, not neutral containers.",
+      "url": "https://deepblue.lib.umich.edu/items/6ffdacd0-7728-4b27-bf2c-dfa8d66d79b6"
+    },
+    {
+      "id": "SCH-DURANTI-1997",
+      "citation": "Luciana Duranti. “The Archival Bond.” Archives and Museum Informatics 11 (1997): 213–218.",
+      "role": "ARCHIVAL_DIPLOMATICS",
+      "use": "Record meaning/reliability depends on documentary/procedural relationships and provenance.",
+      "url": "https://link.springer.com/article/10.1023/A%3A1009025127463"
+    },
+    {
+      "id": "SCH-AHLSKOG-2025",
+      "citation": "Jonas Ahlskog. Testimony and Historical Knowledge: Authority, Evidence and Ethics in Historiography. Cambridge University Press, 2025.",
+      "role": "HISTORICAL_EPISTEMOLOGY",
+      "use": "Testimony is transformed by historical questioning and source criticism rather than accepted as ready-made knowledge.",
+      "url": "https://assets.cambridge.org/97810094/47027/excerpt/9781009447027_excerpt.pdf"
+    },
+    {
+      "id": "SCH-DESROSIERES-1998",
+      "citation": "Alain Desrosières. The Politics of Large Numbers: A History of Statistical Reasoning. Harvard University Press, 1998.",
+      "role": "HISTORY_OF_QUANTIFICATION",
+      "use": "Statistical categories and state practices co-produce what is countable; official numbers are institutional artifacts.",
+      "url": "https://www.hup.harvard.edu/books/9780674009691"
+    },
+    {
+      "id": "SCH-PORTER-1995",
+      "citation": "Theodore M. Porter. Trust in Numbers: The Pursuit of Objectivity in Science and Public Life. Princeton University Press, 1995.",
+      "role": "HISTORY_OF_QUANTIFICATION",
+      "use": "Quantification functions through institutional standardization and accountability; numerical exactness is not self-authenticating truth.",
+      "url": "https://press.princeton.edu/books/paperback/9780691208411/trust-in-numbers"
+    },
+    {
+      "id": "SCH-DILLON-2026",
+      "citation": "Lisa Dillon. “Trust and Distrust of Historical Census Sources in the Digital Age: History under Construction.” Social Science History (2026).",
+      "role": "HISTORICAL_DEMOGRAPHY_PRACTICE",
+      "use": "Historical census research requires source criticism even when data are large, digitized and apparently precise.",
+      "url": "https://www.cambridge.org/core/journals/social-science-history/article/trust-and-distrust-of-historical-census-sources-in-the-digital-age-history-under-construction/12DE0F75C2AF78E54240E7FBFE3F05DB"
+    },
+    {
+      "id": "SCH-LANGE-1966",
+      "citation": "John Lange. “The Argument from Silence.” History and Theory 5, no. 3 (1966): 288–301.",
+      "role": "NEGATIVE_EVIDENCE",
+      "use": "Silence is diagnostically meaningful only under conditions about expected knowledge, scope and record production.",
+      "url": "https://www.jstor.org/stable/2504447"
+    },
+    {
+      "id": "SCH-HISTORAG-2026",
+      "citation": "Noah J. Kim-Baumann and Torsten Hiltmann. “HistoRAG: Embedding Historical Methodology in Retrieval-Augmented Generation Through Critical Technical Practice.” 2026.",
+      "role": "AI_HISTORIOGRAPHY_ENGINEERING",
+      "use": "Translate epistemological commitments into architecture; separate retrieval from interpretation; intermediate generated text is proposal, not finding.",
+      "url": "https://arxiv.org/abs/2606.18103"
+    },
+    {
+      "id": "SCH-GERTEIS-2026",
+      "citation": "Christopher Gerteis. “Writing Against the Machine: Computational Authorship and Historical Writing.” History 111 (2026).",
+      "role": "AI_HISTORIOGRAPHY_CRITIQUE",
+      "use": "Surface historical style cannot substitute for evidentiary and interpretive labor.",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/1468-229x.70092"
+    },
+    {
+      "id": "CAL-TNA-FO-1782-1890",
+      "citation": "The National Archives (UK). Research guide: Foreign Office correspondence 1782–1890.",
+      "role": "SOURCE_FAMILY_CALIBRATION",
+      "use": "Diplomatic correspondence is created in institutional series by central offices and overseas posts; later archival access depends on custody/arrangement.",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/foreign-office-correspondence-1782-1890/"
+    },
+    {
+      "id": "CAL-TNA-MUSTER-1730-1898",
+      "citation": "The National Archives (UK). Research guide: British Army muster rolls and pay lists c.1730–1898.",
+      "role": "SOURCE_FAMILY_CALIBRATION",
+      "use": "Military administration can produce repeated personnel/pay records distinct from operational narratives.",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-muster-rolls-pay-lists-1730-1898/"
+    },
+    {
+      "id": "CAL-UK-HANSARD",
+      "citation": "UK Parliament. Historic Hansard 1803–2005.",
+      "role": "SOURCE_FAMILY_CALIBRATION",
+      "use": "Parliamentary proceedings form a distinct public/political record route with its own reporting conventions.",
+      "url": "https://api.parliament.uk/historic-hansard/index.html"
+    },
+    {
+      "id": "CAL-US-CENSUS-1890",
+      "citation": "United States Census Bureau. About the 1890 Decennial Census; Hollerith Machine history.",
+      "role": "SOURCE_FAMILY_CALIBRATION",
+      "use": "Census categories and processing technologies shape statistical records.",
+      "url": "https://www.census.gov/programs-surveys/decennial-census/decade/1890/about-1890.html"
+    },
+    {
+      "id": "CAL-US-CENSUS-FIRE",
+      "citation": "United States Census Bureau. “January 2021: 1890 Census Fire.”",
+      "role": "PRESERVATION_CALIBRATION",
+      "use": "Production of a record does not guarantee survival; later destruction can radically alter evidence horizons.",
+      "url": "https://www.census.gov/about/history/stories/monthly/2021/january-2021.html"
+    }
+  ]
+}

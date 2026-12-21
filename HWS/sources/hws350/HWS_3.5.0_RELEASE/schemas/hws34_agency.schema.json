@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws34_agency.schema.json",
+  "title": "HWS 3.4 historical-agency graph",
+  "type": "object",
+  "required": [
+    "schema", "profile_status", "persons", "offices", "institutions",
+    "factions", "organizations", "authority_edges", "procedures",
+    "action_contracts", "proposal_ledger", "proposal_archive_count",
+    "proposal_archive_hash", "lifecycle_history"
+  ],
+  "properties": {
+    "schema": {"const": "HWS34-AGENCY-1"},
+    "profile_status": {
+      "enum": ["SYNTHETIC_SMOKE_ONLY", "HISTORICAL_EVIDENCE_BOUND", "CAMPAIGN_QUALIFIED"]
+    },
+    "persons": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "offices": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "institutions": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "factions": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "organizations": {"type": "object", "additionalProperties": {"$ref": "#/$defs/entity"}},
+    "authority_edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "edge_id", "subject_kind", "subject_id", "scope", "weight",
+          "status", "valid_from_month", "valid_to_month"
+        ],
+        "properties": {
+          "subject_kind": {"enum": ["person", "office", "institution", "faction", "organization"]},
+          "scope": {
+            "enum": [
+              "agenda", "appointment", "budget", "foreign_policy", "force",
+              "legislation", "administration", "veto"
+            ]
+          },
+          "weight": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    },
+    "procedures": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "procedure_id", "country", "status", "institution_id", "family",
+          "eligible_offices", "vote_weights", "quorum", "approval_threshold",
+          "veto_offices", "authorized_scopes"
+        ],
+        "properties": {
+          "family": {
+            "enum": [
+              "executive_council", "parliamentary_vote", "monarchical_assent",
+              "military_command", "bureaucratic_rule"
+            ]
+          },
+          "quorum": {"type": "number", "minimum": 0, "maximum": 1},
+          "approval_threshold": {"type": "number", "minimum": 0, "maximum": 1}
+        }
+      }
+    },
+    "action_contracts": {"type": "object", "minProperties": 1},
+    "proposal_ledger": {"type": "object"},
+    "proposal_archive_count": {"type": "integer", "minimum": 0},
+    "proposal_archive_hash": {
+      "anyOf": [
+        {"const": "GENESIS"},
+        {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      ]
+    },
+    "lifecycle_history": {"type": "array"}
+  },
+  "$defs": {
+    "entity": {
+      "type": "object",
+      "required": ["country", "status"],
+      "properties": {
+        "country": {"type": "string", "minLength": 1},
+        "status": {
+          "enum": ["active", "inactive", "vacant", "split", "merged", "dissolved"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "ELBA-WORLD-CANONICAL-HISTORY-PROSE-DISPOSITION-1",
+  "artifact_id": "ELBA_WORLD_JANUARY_1891_CANONICAL_HISTORY_v1.0_PROSE_DISPOSITION",
+  "artifact_version": "1.0",
+  "review_target": {
+    "filename": "ELBA_WORLD_JANUARY_1891_CANONICAL_HISTORY_v1.0.docx",
+    "sha256": "0a18391b1df686e2b29ae4cc3185a4e51c938ade1bcd4d97c4d6ac4aa92e7116"
+  },
+  "decision": "SUPERSEDE_AS_FORMAL_HISTORICAL_PROSE",
+  "canon_effect": "NONE",
+  "simulation_effect": "NONE",
+  "freeze_effect": "NONE",
+  "preservation": {
+    "retain_original_file": true,
+    "recommended_role": "CANONICAL_RECORD_AND_AUTHOR_BRIEF / HISTORIOGRAPHICAL_DRAFT",
+    "do_not_delete": true
+  },
+  "reason": [
+    "正式史学正文与Canonical Record / audit / workflow说明混层。",
+    "工程和项目元叙事侵入世界史正文。",
+    "违反HISTORICAL_PROSE_STYLE_STANDARD_v1.0关于低可见度叙述者、反模板、反行政报告化和Prose Audit的要求。"
+  ],
+  "replacement": {
+    "filename": "ELBA_WORLD_GENERAL_HISTORY_1891_01_v1.0.docx",
+    "sha256": "576350ab0c50252db8e2b28e804b220be917b085ce1b15f046215cfc70b3e6f3",
+    "prose_audit_sha256": "8ef3c6ca58b442b8244f61bcc1830dc739f5c334b73afaffd7dbae6777398300",
+    "status": "FORMAL_GENERAL_HISTORY_REPLACEMENT"
+  },
+  "important": "This disposition does not revoke or alter January 1891 Canon. It only replaces the prose product."
+}

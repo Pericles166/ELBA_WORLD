@@ -1,0 +1,21 @@
+{
+  "vocabulary_refs": [],
+  "assertion_operations": [
+    {
+      "operation": "ADD_ASSERTION"
+    }
+  ],
+  "relation_operations": [],
+  "lifecycle_operations": [],
+  "proposed_valid_time": {
+    "calendar_id": "proleptic-gregorian",
+    "original_label": "1891-01-01T00:00:00",
+    "normalized_ordinal": 690309,
+    "subday_fraction": 0,
+    "precision": "INSTANT",
+    "boundary_convention": "START_INCLUSIVE",
+    "uncertainty": {}
+  },
+  "lineage_allocation_implications": {},
+  "conservation_implications": {}
+}

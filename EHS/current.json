@@ -1,0 +1,14 @@
+{
+  "schema": "ELBA-EHS-CURRENT-POINTER-1",
+  "system": "Elba Historiographical System",
+  "version": "1.0.0",
+  "status": "ACTIVE_CURRENT_HISTORIOGRAPHICAL_SYSTEM",
+  "release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+  "path": "D:\\ELBA_WORLD\\EHS\\v1.0.0",
+  "activated_at_local": "20260818_103726",
+  "canonical_boundary_at_activation": "1891-02-28T24:00:00",
+  "hws_core": "3.5.0_UNCHANGED",
+  "capability_pack": "v1.3.1_UNCHANGED",
+  "simulation_pause": "PROJECT_AUTHOR_PAUSE_ACTIVE",
+  "march_1891": "NOT_AUTHORIZED_NOT_EXECUTED"
+}

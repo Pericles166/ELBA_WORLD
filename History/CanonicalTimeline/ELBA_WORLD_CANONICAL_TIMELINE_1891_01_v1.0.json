@@ -1,0 +1,70 @@
+{
+  "schema": "ELBA-WORLD-CANONICAL-TIMELINE-MONTH-1",
+  "artifact_id": "ELBA_WORLD_CANONICAL_TIMELINE_1891_01",
+  "artifact_version": "1.0",
+  "status": "CANON_FROZEN",
+  "period": {
+    "start": "1891-01-01T00:00:00",
+    "end": "1891-01-31T24:00:00",
+    "label": "1891年1月"
+  },
+  "canonical_source": {
+    "run": "Run 001 Attempt 3",
+    "execution_id": "57826a420e493b84b3512728fa3792f8029fbb15a65f580394f69147059e73ec",
+    "freeze_gate_decision_sha256": "9ad9974ca468be4a262cf7a9dc8ce0cffbdb42935e5563429cd914a735dbb859",
+    "decision": "ACCEPT_WITH_SCOPED_CANON_FREEZE"
+  },
+  "editorial_heading": "平静的一月：旧秩序延续与常规月度调整",
+  "canonical_summary": "1891年1月没有出现条约签署或批准、国际危机、战争、停战、重大 contingency 或政权/职位更替。欧洲及相关国家体系在既有1890秩序下完成了第一个月的常规人口、经济、财政、金融、政治、外交与军事状态推进。制度层面存在政策选择、提案、授权与拒绝，但本月没有 trace-supported 的具名重大历史事件。",
+  "canonical_facts": [
+    {
+      "id": "JAN1891-NEG-01",
+      "fact": "本月没有新条约签署或批准。",
+      "robustness": "ROBUST_38_OF_38"
+    },
+    {
+      "id": "JAN1891-NEG-02",
+      "fact": "本月没有危机、战争或停战。",
+      "robustness": "ROBUST_38_OF_38"
+    },
+    {
+      "id": "JAN1891-NEG-03",
+      "fact": "本月没有 contingency event。",
+      "robustness": "ROBUST_38_OF_38"
+    },
+    {
+      "id": "JAN1891-NEG-04",
+      "fact": "本月没有政治职位或政体 transition。",
+      "robustness": "ROBUST_38_OF_38"
+    },
+    {
+      "id": "JAN1891-DEM-01",
+      "fact": "64个建模国家/政治单元的合计人口由 503,558,266 增至约 504,027,623，月增幅约 0.0932%；64/64 均为正增长。",
+      "robustness": "AGGREGATE_DIRECTION_ROBUST_38_OF_38"
+    },
+    {
+      "id": "JAN1891-INST-01",
+      "fact": "制度过程记录58项提案，其中33项获得授权并产生 generic policy effects，25项被程序拒绝；另有10项在注册/权限入口处 fail-closed。",
+      "robustness": "VOLUME_NOT_ROBUST; EXISTENCE_IN_OFFICIAL_RUN_CANONICAL_GENERIC_ONLY"
+    },
+    {
+      "id": "JAN1891-HUN-01",
+      "fact": "匈牙利王国没有获得独立外部武力行动的权限；相关效果被 fail-closed 阻止，未进入外部 force ledger。",
+      "robustness": "ROBUST_38_OF_38"
+    },
+    {
+      "id": "JAN1891-ECO-01",
+      "fact": "官方实现中合计 real GDP 月度变化约 -0.0761%（20 个单元上升、44 个下降），但方向对参数/realization 敏感，故不得表述为 Canonical “经济衰退”。",
+      "robustness": "NOT_ROBUST_INTERPRETIVE_CONSTRAINT"
+    }
+  ],
+  "narrative_constraints": [
+    "不得把 FRA_2E target concentration 解释为真实对法外交/军事集中。",
+    "不得把 perception、proposal、warning、rejected preference 写成已完成历史行为。",
+    "不得凭空命名法案、法令、条约、动员、征募、外交事件、危机、战斗或政局转折。",
+    "不得把101条 latent bilateral conflict records 写成101场历史冲突。",
+    "低基数 military personnel convergence 只能作为模型 stock adjustment，不写成征募或动员。"
+  ],
+  "canonical_boundary_after_period": "1891-01-31T24:00:00",
+  "continuation_requires_full_postbatch_checkpoint": true
+}

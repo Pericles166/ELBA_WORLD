@@ -1,0 +1,3 @@
+using ElbaWorld.ControlCenter.Services;
+namespace ElbaWorld.ControlCenter.ViewModels;
+public sealed class TimelineCausalityViewModel(IControlPlaneFacade facade) : PageViewModelBase(facade, "Timeline & Causality", "timeline-causal-read-service", "QueryTimeline", [], "elba://events", "Events, processes, causal edges, delayed effects, feedback loops, path dependence, and deterministic execution order.", ["Multi-scale historical timeline", "Events, processes, and structures", "Typed causal graph", "Scheduler order versus causal claims", "Feedback and path dependence", "Independent clock overlay", "State delta and provenance"]);

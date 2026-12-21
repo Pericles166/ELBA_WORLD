@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://hws.invalid/schema/hws35_procedure_report.schema.json",
+  "title": "HWS 3.5 compound procedure decision report",
+  "type": "object",
+  "required": [
+    "schema",
+    "procedure_id",
+    "proposal_causal_id",
+    "semantics_version",
+    "eligible_members",
+    "eligible_weight_exact",
+    "participating_members",
+    "participating_weight_exact",
+    "approval_weight_exact",
+    "rejection_weight_exact",
+    "threshold_clauses",
+    "conjunction",
+    "stable_member_count_identities",
+    "affected_member_resolution",
+    "required_consents",
+    "effective_time",
+    "temporary_authorization_id",
+    "expiry_deadline",
+    "ratification_dependency",
+    "final_authorization_state",
+    "decision",
+    "report_sha256"
+  ],
+  "properties": {
+    "schema": {"const": "HWS35-PROCEDURE-REPORT-1"},
+    "procedure_id": {"type": "string", "minLength": 1},
+    "proposal_causal_id": {"type": "string", "minLength": 1},
+    "semantics_version": {"const": "HWS35-COMPOUND-1"},
+    "eligible_members": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "eligible_weight_exact": {"$ref": "#/$defs/computedRatio"},
+    "participating_members": {
+      "type": "array", "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "participating_weight_exact": {"$ref": "#/$defs/computedRatio"},
+    "approval_weight_exact": {"$ref": "#/$defs/computedRatio"},
+    "rejection_weight_exact": {"$ref": "#/$defs/computedRatio"},
+    "threshold_clauses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "clause_id", "basis", "denominator_basis", "numerator",
+          "value", "denominator", "threshold", "passed"
+        ],
+        "properties": {
+          "clause_id": {"type": "string", "minLength": 1},
+          "basis": {"enum": ["APPROVAL_WEIGHT", "APPROVING_MEMBER_COUNT"]},
+          "denominator_basis": {"enum": ["ELIGIBLE", "PARTICIPATING"]},
+          "numerator": {"$ref": "#/$defs/computedRatio"},
+          "value": {
+            "oneOf": [
+              {"$ref": "#/$defs/computedRatio"},
+              {"type": "null"}
+            ]
+          },
+          "denominator": {"$ref": "#/$defs/computedRatio"},
+          "threshold": {"$ref": "#/$defs/computedRatio"},
+          "passed": {"type": "boolean"}
+        }
+      }
+    },
+    "conjunction": {"const": "ALL"},
+    "stable_member_count_identities": {"type": "object"},
+    "affected_member_resolution": {"type": "array"},
+    "required_consents": {"type": "array"},
+    "effective_time": {"type": "string", "minLength": 1},
+    "temporary_authorization_id": {
+      "oneOf": [{"type": "string", "pattern": "^[0-9a-f]{64}$"}, {"type": "null"}]
+    },
+    "expiry_deadline": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+    "ratification_dependency": {"oneOf": [{"type": "string"}, {"type": "null"}]},
+    "final_authorization_state": {
+      "enum": ["AUTHORIZED", "TEMPORARY_AUTHORIZED", "REJECTED", "FAIL_CLOSED"]
+    },
+    "decision": {"enum": ["authorized", "rejected"]},
+    "report_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "$defs": {
+    "computedRatio": {
+      "type": "object",
+      "required": ["numerator", "denominator", "canonical"],
+      "additionalProperties": false,
+      "properties": {
+        "numerator": {"type": "integer", "minimum": 0},
+        "denominator": {"type": "integer", "minimum": 1},
+        "canonical": {"type": "string", "pattern": "^[0-9]+/[1-9][0-9]*$"}
+      }
+    }
+  }
+}

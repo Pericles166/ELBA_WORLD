@@ -1,0 +1,202 @@
+{
+  "schema": "ELBA-SEB-RELEASE-MANIFEST-1",
+  "system": "EHS Europe-1890 Source Ecology Baseline",
+  "version": "1.0.0",
+  "status": "QUALIFIED_PENDING_LOCAL_ACTIVATION",
+  "file_count": 37,
+  "anchor": "1890-12-31T23:59:59",
+  "parent_ehs": "1.0.0",
+  "parent_ehs_release_sha256": "ca3fd3c1e2be6c41cca635bd0665062bb2b57794cff9fab2ccc793f7b6aab740",
+  "hws_core": "3.5.0_UNCHANGED",
+  "capability_pack": "1.3.1_UNCHANGED",
+  "capability_pack_sha256": "f0ac5c258612ae2cdbb14ef8febcd6e33649f7eb557250836ffe7aa9bdd0880d",
+  "qualification_artifact": "15_SOURCE_ECOLOGY_BASELINE_QUALIFICATION_v1.0.json",
+  "activation_authority": "18_SOURCE_ECOLOGY_ACTIVATION_AUTHORITY_v1.0.json",
+  "files": [
+    {
+      "path": "00_START_HERE_SOURCE_ECOLOGY_BASELINE_v1.0.md",
+      "sha256": "cbe7affc3e7d25334c3389896cc42aa8361416105b2e860ac356c71c0968c176",
+      "bytes": 2013
+    },
+    {
+      "path": "01_SCHOLARLY_BASIS_REGISTRY_v1.0.json",
+      "sha256": "d74b79436ca09b63e4dd4c6fdd00c7087b470f94d5142439c8d4259f480c94c0",
+      "bytes": 7583
+    },
+    {
+      "path": "02_SOURCE_FAMILY_TAXONOMY_v1.0.json",
+      "sha256": "448641515ba35c3c1dc12558973f3427da4ea06116c363267dcff0e436f5a114",
+      "bytes": 10429
+    },
+    {
+      "path": "03_EUROPE1890_ACTOR_SOURCE_ECOLOGY_PROFILES_v1.0.json",
+      "sha256": "7292361d46499ab89be8d9479409276fc46f601dfc9d8fc52796d17f65908730",
+      "bytes": 443863
+    },
+    {
+      "path": "04_EUROPE1890_INSTITUTION_TRACE_MAP_v1.0.json",
+      "sha256": "70e6d3cc6826918a8e2f392f4c20868fb5f9eb52b86bc9f9a10f5eb0a978bcc7",
+      "bytes": 33251
+    },
+    {
+      "path": "05_PRE1891_SOURCE_FAMILY_CALIBRATION_v1.0.json",
+      "sha256": "27b3036b5aea50b6069eeff30046e67c3520e240096616d99105aea872e9c067",
+      "bytes": 33053
+    },
+    {
+      "path": "06_THEORETICAL_AND_SCHOLARLY_BASIS_v1.0.md",
+      "sha256": "dfc77daef5068a9336418f1466a6aa8054e9834cb03c56ec8ad2125a7311454c",
+      "bytes": 4181
+    },
+    {
+      "path": "07_CONCEPTUAL_MODEL_v1.0.md",
+      "sha256": "e43f4dfc5bd46d8c50cf3b1a4a36972809880c1c9369d9d96bbc053a7239311d",
+      "bytes": 3256
+    },
+    {
+      "path": "08_TRACE_PRODUCTION_INDEPENDENCE_SILENCE_PROTOCOL_v1.0.md",
+      "sha256": "35a41b06d1a8117df4dc805ccb0756ad67ae257f83ea813f5291bb4498e70f86",
+      "bytes": 2126
+    },
+    {
+      "path": "09_PRESERVATION_ACCESS_EVIDENCE_HORIZON_PROTOCOL_v1.0.md",
+      "sha256": "822d2d852ea0e5822c58f510ddb89d31b00e5307a65e0e117e5d9d652f4d2d9b",
+      "bytes": 1808
+    },
+    {
+      "path": "10_EVIDENCE_RECONSTRUCTION_PROTOCOL_v1.0.md",
+      "sha256": "78d21acb8c1a1b9380dd1c1915f88931f5f19fe1d9096fd7fdfb1066e89423c5",
+      "bytes": 1455
+    },
+    {
+      "path": "11_HWS_CAPABILITY_INTERFACE_AND_CHANGE_ASSESSMENT_v1.0.md",
+      "sha256": "dd0663a079b8b6b1897cdc13fa5a74542adcf045d9c1f55820f1fd8be7dd115a",
+      "bytes": 1905
+    },
+    {
+      "path": "12_SOURCE_ECOLOGY_RED_TEAM_PROTOCOL_v1.0.md",
+      "sha256": "feb42d5c2aeb0d1f8137fcc085557615225765a87a50bd60ad0802a865cac8e0",
+      "bytes": 1812
+    },
+    {
+      "path": "13_EUROPE1890_SOURCE_ECOLOGY_BASELINE_v1.0.json",
+      "sha256": "d106b54dcdc70eebf9e6244e1abbdf30d16cf8fd68c4a90eb150ba3965017348",
+      "bytes": 2560
+    },
+    {
+      "path": "14_HWS_CORE_CAPABILITY_CHANGE_ASSESSMENT_v1.0.json",
+      "sha256": "587b60c163bef6210d7b80afbb7908f07d12cbd74aa7471f2557ee2511aae442",
+      "bytes": 924
+    },
+    {
+      "path": "15_SOURCE_ECOLOGY_BASELINE_QUALIFICATION_v1.0.json",
+      "sha256": "84b0fe5e444541e8d689b57ec01c883cd64994566105ce0aaae62071e4820fd0",
+      "bytes": 6422
+    },
+    {
+      "path": "16_SCHOLARLY_BASIS_AUDIT_v1.0.json",
+      "sha256": "c9de77153dc31ebddf4998ad6c1a3a1def1f7b4138836566e45c7a291c94052e",
+      "bytes": 1381
+    },
+    {
+      "path": "17_SOURCE_ECOLOGY_BASELINE_STATUS_v1.0.json",
+      "sha256": "14dcfa2b4bb311c26e29170dbab0d193fdb529378be1eeeb82aa74fe8683f211",
+      "bytes": 648
+    },
+    {
+      "path": "18_SOURCE_ECOLOGY_ACTIVATION_AUTHORITY_v1.0.json",
+      "sha256": "f36269226f5930ed8d17d8de76e245bbe0366fe496296093672c49b7ed677d70",
+      "bytes": 1002
+    },
+    {
+      "path": "19_SOURCE_ECOLOGY_IMPLEMENTATION_AUDIT_v1.0.json",
+      "sha256": "e1073746604019bd7f4073b3239c79c0c671e4db22e4f7d8564a7f0ddff46999",
+      "bytes": 1173
+    },
+    {
+      "path": "EUROPE1890_SOURCE_ECOLOGY_BASELINE_v1.0_MASTER_DOSSIER.docx",
+      "sha256": "325c85e2cac80e33e370966bd8dcf782876eab8aa6f05153947787f05fe8c8d7",
+      "bytes": 47473
+    },
+    {
+      "path": "reference/seb_validate.py",
+      "sha256": "2bcd19a68fed5d0de04a23e298a069e1d9c888ca67a9a2576f25a6c839dbf3fe",
+      "bytes": 3928
+    },
+    {
+      "path": "schemas/actor_source_ecology_profile.schema.json",
+      "sha256": "febbc8627959c6140e4b570ad6e9967a1d8efc917b3d376476c2cc2060f269bf",
+      "bytes": 3101
+    },
+    {
+      "path": "schemas/evidence_horizon_v2.schema.json",
+      "sha256": "61e9746b355b8fc40f912f3a516d351422195dbfccb89fb3b42e213f385cb1de",
+      "bytes": 902
+    },
+    {
+      "path": "schemas/evidence_object.schema.json",
+      "sha256": "1f89f789282171d528c2abcc32775153d824772cd04e0e2015c3ecf195238991",
+      "bytes": 2286
+    },
+    {
+      "path": "schemas/silence_diagnostic.schema.json",
+      "sha256": "c64e1326911f589f43171ba285b60dcb4a6e8751dd2cebc3f94969555c3fb352",
+      "bytes": 1413
+    },
+    {
+      "path": "schemas/source_family_profile.schema.json",
+      "sha256": "602221c8f5212107eb62b894bef5ff3d3c9029bc3abe164cea087f7867f3759a",
+      "bytes": 1323
+    },
+    {
+      "path": "schemas/trace_expectation.schema.json",
+      "sha256": "601f5b67ea626695eade17ea07cbc116ec76231f899e18a3d8d51b7d037b90eb",
+      "bytes": 1434
+    },
+    {
+      "path": "tests/corroboration_negative_copying.json",
+      "sha256": "bdeefca22a0483cdb008ccbd74fa87fa89a293420dff49b968f34388e78a0818",
+      "bytes": 257
+    },
+    {
+      "path": "tests/evidence_negative_future.json",
+      "sha256": "4d718597e603dec65e6009f756975495aa611352080bb1c80558b2418e16dff7",
+      "bytes": 541
+    },
+    {
+      "path": "tests/evidence_negative_model_only.json",
+      "sha256": "f9511bdee19e192eaf74026cc0481a5fcdbd2cfe625a84938cf3dca1b5189170",
+      "bytes": 546
+    },
+    {
+      "path": "tests/evidence_positive.json",
+      "sha256": "e16c5412c3ca076570a5c848dc804673e26d64db3db8be2228dc56dc5666cfed",
+      "bytes": 527
+    },
+    {
+      "path": "tests/horizon_1891.json",
+      "sha256": "586eeacf31da46e8955dbbe109d7586bd394e684b904e281fa585dd5ad9a6477",
+      "bytes": 318
+    },
+    {
+      "path": "tests/silence_negative_unknown_survival.json",
+      "sha256": "b32152aa87452f883f43167336aef866b2470b206badf933d9af5851d52e38d3",
+      "bytes": 393
+    },
+    {
+      "path": "tests/silence_positive.json",
+      "sha256": "a7f433ef76ba3a91682eb353e20e24ec8fbc24bcac234ca953f8531f86217b53",
+      "bytes": 391
+    },
+    {
+      "path": "tests/trace_negative_synthetic_document.json",
+      "sha256": "1ac4783f5274351784da6959fcc5962b773732c207b83e9601dbc4127ad18b76",
+      "bytes": 402
+    },
+    {
+      "path": "tests/trace_positive.json",
+      "sha256": "a0fcdee4110825720cdca1b5a68df67ebc642bcf8600f68199323acd709d73df",
+      "bytes": 378
+    }
+  ]
+}

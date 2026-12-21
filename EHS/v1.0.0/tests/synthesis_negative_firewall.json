@@ -1,0 +1,18 @@
+{
+  "schema": "EHS-SYNTHESIS-PACKET-1",
+  "id": "SYN-BAD",
+  "product_class": "GENERAL_HISTORY",
+  "status": "READY_FOR_WRITER",
+  "research_question_ids": [
+    "RQ-T1"
+  ],
+  "thesis": "bad",
+  "selected_claims": [
+    "EC-T1"
+  ],
+  "red_team_decision": "PASS_FOR_DESIGNATED_PRODUCT",
+  "writer_firewall": "ENFORCED",
+  "raw_events": [
+    "forbidden"
+  ]
+}

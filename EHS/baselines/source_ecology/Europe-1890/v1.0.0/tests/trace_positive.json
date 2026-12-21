@@ -1,0 +1,13 @@
+{
+  "schema": "EHS-TRACE-EXPECTATION-1",
+  "trace_id": "TR-T1",
+  "occurrence_ref": "CANON:EXAMPLE",
+  "source_family": "OFFICIAL_ADMINISTRATIVE",
+  "creator_institution_id": "INS_EXAMPLE",
+  "production_status": "ROUTINE_EXPECTED",
+  "evidence_status": "NOT_EVIDENCE_UNTIL_ADMITTED",
+  "origin_route_ids": [
+    "ROUTE_EXEC_ADMIN"
+  ],
+  "notes": "A trace expectation only."
+}

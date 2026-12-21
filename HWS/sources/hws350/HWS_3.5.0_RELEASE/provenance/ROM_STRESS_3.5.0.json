@@ -1,0 +1,13 @@
+{
+  "bounds": {
+    "max_abs_inflation": 0.10185950376217975,
+    "max_debt_ratio": 2.5853990648742546,
+    "min_population": 19563480.54386224
+  },
+  "finite": true,
+  "months": 1200,
+  "passed": true,
+  "samples": 400,
+  "schema": "HWS350-ROM-STRESS-EVIDENCE-1",
+  "version": "3.5.0"
+}

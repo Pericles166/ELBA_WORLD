@@ -1,0 +1,23 @@
+{
+  "synthesis_id": "fixture",
+  "revision_id": "fixture",
+  "charter_ref": {
+    "ref_type": "object",
+    "object_id": "urn:elba:fixture:object",
+    "revision_id": "urn:elba:fixture:revision:1",
+    "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+    "schema_sha256": null,
+    "artifact_path_hint": null,
+    "valid_time": null,
+    "selector": null
+  },
+  "question_refs": [],
+  "claim_refs": [],
+  "explanation_refs": [],
+  "opposition_refs": [],
+  "uncertainty_statement": "fixture",
+  "limitations": [],
+  "dependency_refs": [],
+  "status": "DRAFT",
+  "provenance_refs": []
+}
